@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+{% from "parts.html" import page_head, nearby %}
+{# Rutas desde centros educativos públicos de fuera de Cataluña (30/11/2026). Datos: tools/centros_fuera.tsv; textos: data/centros-fuera.json #}
+{% set t = cf.T %}
+{% macro town(m, t) -%}
+<details class="routes cmu" id="{{ m.id }}">
+  <summary><span><strong>{{ m.name }}</strong><small>{{ m.n }} {{ t.center if m.n == 1 else t.centers }}</small></span>{{ icon('caret', 'faq__caret') }}</summary>
+  <ol class="routes__list">
+    {%- for r in m.rows %}
+    <li class="crow" id="{{ r.id }}">
+      <p class="crow__name">{{ r.name }}</p>
+      <p class="crow__info">{{ r.km }} km · {{ r.cam }} {{ t.min }} {{ t.walking }} · {{ r.pau }} {{ t.min }} {{ t.pauses }}</p>
+      <p class="crow__addr">{{ r.addr }}</p>
+      {% if r.type %}<p class="crow__type">{{ r.type }}</p>{% endif %}
+      <p class="crow__links"><a class="route__wl" href="{{ r.wl }}" target="_blank" rel="noopener" aria-label="{{ t.wikiloc_aria }}: {{ r.name }}">{{ t.wikiloc }}</a></p>
+    </li>
+    {%- endfor %}
+  </ol>
+</details>
+{%- endmacro %}
+{% block content %}
+{{ page_head(t.kicker, cf.title, cf.page_lead) }}
+<div class="wrap wrap--mid stack stack--bottom cfuera">
+  {% if cf.parent %}<p class="cfuera__back"><a href="{{ root }}{{ cf.parent[1] }}/">{{ icon('arrow', 'i--back') }}{{ cf.parent[0] }}</a></p>{% endif %}
+
+  {% if cf.kind == 'index' %}
+  {{ nearby(cf.nearby_L, root, src=cf.nearby_src, nid='centros', max=4) }}
+  <section aria-labelledby="h-com">
+    <h2 class="health__h2" id="h-com">{{ t.com_title }}</h2>
+    <ul class="cards cards--cities">
+      {% for c in cf.cards %}
+      <li class="card card--city">
+        <a class="card__link" href="{{ root }}{{ c.path }}/">
+          <span class="card__title">{{ c.name }}</span>
+          <span class="card__text">{{ c.n }} {{ t.centers }}{% if c.provs %} · {{ c.provs }} {{ t.provinces }}{% endif %}</span>
+          <span class="card__more">{{ t.see }} {{ icon('arrow') }}</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+    <p>{{ t.cat_note|replace('{root}', root)|safe }}</p>
+  </section>
+  {% elif cf.kind == 'split' %}
+  <section aria-labelledby="h-prov">
+    <h2 class="health__h2" id="h-prov">{{ t.provinces_title }}</h2>
+    <ul class="cards cards--cities">
+      {% for p in cf.index %}
+      <li class="card card--city">
+        <a class="card__link" href="{{ root }}{{ p.path }}/">
+          <span class="card__title">{{ p.name }}</span>
+          <span class="card__text">{{ p.n }} {{ t.centers }} · {{ p.towns }} {{ t.towns }}</span>
+          <span class="card__more">{{ t.see }} {{ icon('arrow') }}</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% else %}
+  {{ nearby(cf.nearby_L, root, src=cf.nearby_src, nid='centros', max=4) }}
+  <p class="cta-note cta-note--lang">{{ t.lang_note }}</p>
+  <div class="rfilter" data-cfilter data-empty="{{ t.filter_empty }}" data-count="{{ t.filter_count }}">
+    <label class="rfilter__label" for="cf-q">{{ icon('pin') }}{{ t.filter_label }}</label>
+    <input class="rfilter__input" id="cf-q" type="search" placeholder="{{ t.filter_placeholder }}" autocomplete="off">
+    <p class="rfilter__status" role="status" aria-live="polite"></p>
+  </div>
+  {% for p in cf.provs %}
+  <section class="cprov" id="{{ p.id }}">
+    {% if not cf.single %}<h2 class="health__h2">{{ p.name }} <small class="cprov__n">{{ p.n }} {{ t.centers }}</small></h2>{% endif %}
+    <p class="cprov__maps">
+      {% for m in p.maps %}<a class="btn btn--soft" href="{{ m.url }}" target="_blank" rel="noopener">{{ icon('map') }}{{ t.map_btn }}{% if p.maps|length > 1 %}: {{ m.title }}{% else %}{% endif %}</a>{% endfor %}
+    </p>
+    {% for m in p.towns %}{{ town(m, t) }}{% endfor %}
+  </section>
+  {% endfor %}
+  {% endif %}
+</div>
+{% endblock %}

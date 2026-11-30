@@ -360,3 +360,32 @@
   if (st === 'yes') load();
   else if (st === null && frames.length && banner) banner.hidden = false;
 })();
+
+// Centres educatius de fora de Catalunya: filtre per municipi o per centre (obre els municipis amb coincidències)
+(function () {
+  var box = document.querySelector('[data-cfilter]');
+  if (!box) return;
+  var input = box.querySelector('.rfilter__input'), status = box.querySelector('.rfilter__status');
+  var tpl = box.getAttribute('data-count') || '{n}', empty = box.getAttribute('data-empty') || '';
+  function norm(s) { return String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
+  var towns = Array.prototype.map.call(document.querySelectorAll('details.cmu'), function (d) {
+    return {
+      d: d, sec: d.closest('.cprov'), t: norm(d.querySelector('summary strong').textContent),
+      rows: Array.prototype.map.call(d.querySelectorAll('li.crow'), function (li) { return { li: li, t: norm(li.querySelector('.crow__name').textContent) }; })
+    };
+  });
+  var secs = Array.prototype.map.call(document.querySelectorAll('.cprov'), function (s) { return { s: s, tw: towns.filter(function (m) { return m.sec === s; }) }; });
+  function run() {
+    var q = norm(input.value.trim()), total = 0;
+    towns.forEach(function (m) {
+      var hit = !!q && m.t.indexOf(q) !== -1, n = 0;
+      m.rows.forEach(function (r) { var ok = !q || hit || r.t.indexOf(q) !== -1; r.li.hidden = !ok; if (ok) n++; });
+      total += n;
+      m.d.hidden = !!q && !n;
+      m.d.open = !!q && n > 0 && n <= 30;
+    });
+    secs.forEach(function (x) { x.s.hidden = !!q && !x.tw.some(function (m) { return !m.d.hidden; }); });
+    status.textContent = q ? (total ? tpl.replace('{n}', total) : empty) : '';
+  }
+  input.addEventListener('input', run);
+})();

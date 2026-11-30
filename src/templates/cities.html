@@ -5,6 +5,13 @@
 <div class="wrap pagehead__after">
   {{ place_nav('elige-lugar', place_tree(), root, site.place_nav, cls='placenav--center') }}
   {{ nearby(site.nearby, root) }}
+  {% if site.centros_fuera %}{% set cf = site.centros_fuera %}
+  <aside class="note cfuera__link" aria-label="{{ cf.T.link_title }}">
+    <p class="note__title">{{ icon('map') }}{{ cf.T.link_title }}</p>
+    <p class="note__p">{{ cf.T.link_text.replace('{n}', ('{:,}'.format(cf.n // 1000 * 1000)).replace(',', '.')) }}</p>
+    <p><a class="btn btn--soft" href="{{ root }}{{ cf.base }}/">{{ cf.T.link_btn }} {{ icon('arrow') }}</a></p>
+  </aside>
+  {% endif %}
 </div>
 <section class="band band--tight">
   <div class="wrap">
