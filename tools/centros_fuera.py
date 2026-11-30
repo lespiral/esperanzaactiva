@@ -182,5 +182,5 @@ def build(render, ROOT, DATA, OUT, site_t, lang):
            cf=dict(kind="index", T=t, title=t["index_title"], page_lead=t["index_lead"].format(n=f"{total:,}".replace(",", ".")), cards=cards, nearby_L=nl,
                    nearby_src="assets/centros/todos.json", n=total, cat_cards=cat_cards, cat_total=cat_total))
     n_pages += 1
-    site_t["centros_fuera"] = {"base": base, "T": t, "n": total}
+    site_t["centros_fuera"] = {"base": base, "T": t, "n": total, "menu": [{"name": c["name"], "n": c["n"], "path": c["path"]} for c in cards]}
     return {"pages": n_pages, "routes": len(rows), "communities": len(cards), "sin_ubicacion_fiable": len(dub)}

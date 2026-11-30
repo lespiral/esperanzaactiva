@@ -487,6 +487,9 @@
     "none_link": {"text": "¿Eres de Cataluña?", "label": "esperançaactiva.cat (en catalán)", "url": "https://xn--esperanaactiva-mjb.cat/", "lang": "ca"},
     "foot": "Ahora hay rutas en {n} pueblos y ciudades.",
     "foot_course": "Ahora hay rutas de este curso en {n} pueblos y ciudades.",
+    "centros_name": "Rutas desde centros educativos",
+    "routes_centros": ["1 ruta desde centros educativos", "{n} rutas desde centros educativos"],
+    "foot_centros": "Y {n} rutas más que salen de centros educativos públicos.",
     "routes": ["1 ruta", "{n} rutas"],
     "towns": ["1 pueblo o ciudad", "{n} pueblos y ciudades"],
     "units": [["1 comunidad", "{n} comunidades"], ["1 provincia", "{n} provincias"], ["1 comarca", "{n} comarcas"]]

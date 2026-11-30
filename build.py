@@ -476,7 +476,21 @@ def place_tree(course=None):
                 walk(node["kids"][it["name"]], it["id"], level + 1, names + [it["name"]])
 
     walk(root, "tots", 0, [])
-    return {"lists": lists, "depth": depth, "n": len(places), "skip_top": skip_top}
+    # Curs «cuidar»: totes les rutes dels centres educatius són del curs; les comunitats que
+    # no hi són van al nivell 0 com a enllaç directe, i a les que ja hi són, un enllaç al final de les províncies
+    cf = site_t.get("centros_fuera")
+    centros = 0
+    if course == "cuidar" and cf and cf.get("menu"):
+        by_id = {l["id"]: l for l in lists}
+        for m in cf["menu"]:
+            centros += m["n"]
+            cid = slugify(m["name"])
+            if cid in by_id and cid != "tots":
+                by_id[cid]["items"].append({"name": L["centros_name"], "href": m["path"] + "/", "sub": plural(L["routes"], m["n"]).replace(str(m["n"]), f"{m['n']:,}".replace(",", "."), 1), "where": m["name"]})
+            else:
+                by_id["tots"]["items"].append({"name": m["name"], "href": m["path"] + "/", "sub": plural(L["routes_centros"], m["n"]).replace(str(m["n"]), f"{m['n']:,}".replace(",", "."), 1), "where": ""})
+        by_id["tots"]["items"].sort(key=lambda i: sort_key(i["name"]))
+    return {"lists": lists, "depth": depth, "n": len(places), "skip_top": skip_top, "centros": centros}
 
 
 # Sanity checks
