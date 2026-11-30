@@ -488,6 +488,18 @@ def place_tree(course=None):
             cid = slugify(m["name"])
             if cid in by_id and cid != "tots":
                 by_id[cid]["items"].append({"name": L["centros_name"], "href": m["path"] + "/", "sub": sub, "where": m["name"]})
+                # la comunitat ja era al menú: el resum del primer nivell suma les províncies i els pobles de les dues menes de ruta
+                node = next(k for nm, k in root["kids"].items() if slugify(nm) == cid)
+                ps = {slugify(x).replace("castellon", "castello") for x in node["kids"]} | {slugify(x).replace("castellon", "castello") for x in m["provnames"]}
+                ts = set()
+                def _towns(nd):
+                    ts.update(slugify(t["name"]) for t in nd["towns"])
+                    for kk in nd["kids"].values():
+                        _towns(kk)
+                _towns(node)
+                ts |= {slugify(x) for x in m["townnames"]}
+                top = next(i for i in by_id["tots"]["items"] if slugify(i["name"]) == cid)
+                top["sub"] = plural(L["units"][len(L["units"]) - 2], len(ps)) + " · " + plural(L["towns"], len(ts))
             else:
                 by_id["tots"]["items"].append({"name": m["name"], "href": m["path"] + "/", "sub": sub, "where": ""})
         by_id["tots"]["items"].sort(key=lambda i: sort_key(i["name"]))

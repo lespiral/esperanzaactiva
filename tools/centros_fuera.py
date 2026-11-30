@@ -139,7 +139,7 @@ def build(render, ROOT, DATA, OUT, site_t, lang):
             for r in [r for ts in p["towns"].values() for r in ts]:
                 page_of[r["codi"]] = path
             provs_t.append((pn, pslug, path, p))
-        cards.append({"slug": cslug, "name": cdisp, "n": total, "provs": len(provs) if len(provs) > 1 else 0, "nprovs": len(provs), "ntowns": len({(pn, tn) for pn, p in provs.items() for tn in p["towns"]}), "path": cpath, "split": split})
+        cards.append({"slug": cslug, "name": cdisp, "n": total, "provs": len(provs) if len(provs) > 1 else 0, "nprovs": len(provs), "ntowns": len({(pn, tn) for pn, p in provs.items() for tn in p["towns"]}), "provnames": [T.get("prov", {}).get(pn, pn) for pn in provs], "townnames": sorted({tn for p in provs.values() for tn in p["towns"]}), "path": cpath, "split": split})
         if split:
             idx = []
             for pn, pslug, path, p in provs_t:
@@ -182,5 +182,5 @@ def build(render, ROOT, DATA, OUT, site_t, lang):
            cf=dict(kind="index", T=t, title=t["index_title"], page_lead=t["index_lead"].format(n=f"{total:,}".replace(",", ".")), cards=cards, nearby_L=nl,
                    nearby_src="assets/centros/todos.json", n=total, cat_cards=cat_cards, cat_total=cat_total))
     n_pages += 1
-    site_t["centros_fuera"] = {"base": base, "T": t, "n": total, "menu": [{"name": c["name"], "n": c["n"], "path": c["path"], "nprovs": c["nprovs"], "ntowns": c["ntowns"]} for c in cards]}
+    site_t["centros_fuera"] = {"base": base, "T": t, "n": total, "menu": [{"name": c["name"], "n": c["n"], "path": c["path"], "nprovs": c["nprovs"], "ntowns": c["ntowns"], "provnames": c["provnames"], "townnames": c["townnames"]} for c in cards]}
     return {"pages": n_pages, "routes": len(rows), "communities": len(cards), "sin_ubicacion_fiable": len(dub)}
