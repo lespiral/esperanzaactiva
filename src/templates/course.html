@@ -102,6 +102,14 @@
     {% if course.walk_note %}<p>{{ course.walk_note|hl }}</p>{% endif %}
     {% set pt = place_tree(course.key) %}
     {% if pt.n %}{{ place_nav('elige-lugar', pt, root, site.place_nav, course=True) }}{{ nearby(site.nearby, root, course.key) }}{% else %}<p>{{ site.cities_page.empty }}</p>{% endif %}
+    {% if course.key == 'cuidar' and site.centros_fuera %}{% set cf = site.centros_fuera %}
+    <aside class="note cfuera__link" aria-label="{{ cf.T.link_title }}">
+      <p class="note__title">{{ icon('map') }}{{ cf.T.link_title }}</p>
+      <p class="note__p">{{ cf.T.link_text.replace('{n}', ('{:,}'.format(cf.n // 1000 * 1000)).replace(',', '.')) }}</p>
+      <p><a class="btn btn--soft" href="{{ root }}{{ cf.base }}/">{{ cf.T.link_btn }} {{ icon('arrow') }}</a></p>
+    </aside>
+    {% endif %}
+
   </section>
 
   <section class="panel panel--plain next" id="y-despues" aria-labelledby="h-next">
