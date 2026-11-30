@@ -129,7 +129,7 @@ def _rang(fa, fb):
     return fa if fa == fb else f"{fa}–{fb}"
 
 
-def telegraph(groups):
+def telegraph(groups, extra=None):
     """«N rutas · X–Y km · A–B min caminando», calculado a partir del campo «info» de cada ruta
     («2,56 km · 31–38 min caminando · …»): rango mínimo–máximo global de todas las rutas del curso."""
     routes = list(_route_list(groups))
@@ -139,6 +139,8 @@ def telegraph(groups):
         assert m and w, f"«info» no reconocido en la ruta {r.get('id')}: {r['info']}"
         kms.append(float(m.group(1).replace(",", "."))); mins += [int(w.group(1)), int(w.group(2))]
     n = len(routes)
+    if extra:   # rutas que no están en los grupos de la página (las de los centros educativos): n, km mín. y máx., minutos mín. y máx.
+        n += extra["n"]; kms += [extra["kmin"], extra["kmax"]]; mins += [extra["cmin"], extra["cmax"]]
     # Una sola ruta: su distancia redondeada; varias: el rango que las incluye todas
     km = f"{round(kms[0], 1):.1f}".replace(".", ",").removesuffix(",0") if n == 1 else _rang(_fmt(min(kms)), _fmt(max(kms), True))
     return f"{n} {'ruta' if n == 1 else 'rutas'} · {km} km · {_rang(str(min(mins)), str(max(mins)))} min caminando"
@@ -636,6 +638,28 @@ def render(template, path, **ctx):
 sys.path.insert(0, str(ROOT / "tools"))
 import centros_fuera
 CF_STATS = centros_fuera.build(render, ROOT, DATA, OUT, site_t, "es")
+
+# Las rutas de los centros educativos son del curso «cuidar»: en la página de cada ciudad, el resumen del curso las cuenta
+# (sin repetir las rutas: el botón lleva al municipio en la página de su comunidad)
+_cf = site_t.get("centros_fuera") or {}
+_cities_cf = json.loads((DATA / "centros-fuera.json").read_text(encoding="utf-8")).get("cities", {})
+for city in cities:
+    ref = _cities_cf.get(city["slug"])
+    st = ref and _cf.get("muni", {}).get(tuple(ref))
+    if not st:
+        continue
+    key = "cuidar"
+    b = next(b for b in city["blocks"] if b["course"]["key"] == key)
+    groups_total = b["total"]
+    b["school"] = {"n": st["n"], "href": st["href"]}
+    b["total"] = groups_total + st["n"]
+    b["tele"] = telegraph(b["groups"], st) if groups_total else telegraph([], st)
+    b["summary"] = f"{b['total']} rutas"
+    course_summaries[key][city["slug"]] = {"text": b["summary"], "has": True}
+    counts = [f"{x['course']['short']}: {x['total']}" for x in city["blocks"] if x["total"]]
+    city["summary"] = "Rutas a pie por curso. " + " · ".join(counts) + "."
+    summaries[city["slug"]] = {"text": city["summary"], "has": True}
+    city["blocks"] = [x for x in city["blocks"] if x["total"]] + [x for x in city["blocks"] if not x["total"]]
 render("home.html", "", section="inicio")
 render("courses.html", "cursos", section="cursos", page_title="Los cursos", cp=site_t["courses_page"])
 render("cities.html", "ciudades", section="ciudades", page_title=site_t["cities_page"]["title"], cp=site_t["cities_page"])

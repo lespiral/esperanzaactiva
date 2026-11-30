@@ -92,6 +92,7 @@
       {% if b.course.soon %}<span class="btn btn--soon">{{ cc.soon_label }}</span>{% elif cc.cta_building %}<span class="btn btn--soon">{{ cc.building_label }}</span>{% else %}<a class="btn btn--primary" href="{{ b.course.thinkific }}">{{ cc.cta }}</a>{% endif %}
       <a class="btn btn--outline" href="{{ root }}{{ b.course.slug }}/">Vuelve al curso</a>
     </p>
+    {% if b.school %}<p class="block__actions"><a class="btn btn--primary" href="{{ root }}{{ site.centros_fuera.base }}/{{ b.school.href.split('/',1)[1] if b.school.href.startswith(site.centros_fuera.base ~ '/') else b.school.href }}">{{ site.centros_fuera.T.city_btn.replace('{n}', b.school.n|string).replace('{name}', city.name) }} {{ icon('arrow') }}</a></p>{% endif %}
     {% if school_privacy_url and not b.course.soon and not cc.cta_building %}<p class="cta-privacy"><a href="{{ school_privacy_url }}" target="_blank" rel="noopener">Política de privacidad de la escuela en línea</a></p>{% endif %}
     {% set sa = b.see_also or city.see_also %}
     {% if sa and b.total %}

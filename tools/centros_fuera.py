@@ -89,6 +89,8 @@ def build(render, ROOT, DATA, OUT, site_t, lang):
         prov["towns"][r["localitat"]].append(r)
         prov["n"] += 1
 
+    muni = {}
+
     def mapname(title):
         return title.split(" - ", 1)[-1]
 
@@ -111,6 +113,9 @@ def build(render, ROOT, DATA, OUT, site_t, lang):
                     "addr": addr, "wl": T["wikiloc_url"].format(id=r["wikiloc"]), "q": fold(r["centre"] + " " + tn),
                 })
             towns.append({"id": tid, "name": tn, "n": len(items), "rows": items, "q": fold(tn)})
+            rr = p["towns"][tn]
+            muni[(prov_name, tn)] = {"n": len(rr), "kmin": min(float(r["km"]) for r in rr), "kmax": max(float(r["km"]) for r in rr),
+                                     "cmin": min(int(r["cam_min"]) for r in rr), "cmax": max(int(r["cam_max"]) for r in rr), "href": f"{page}/#{tid}"}
         maps = [{"title": mapname(v[0]), "url": "https://www.google.com/maps/d/viewer?mid=" + mid, "n": v[1]} for mid, v in p["maps"].items()]
         return {"name": T.get("prov", {}).get(prov_name, prov_name), "id": pid, "n": p["n"], "towns": towns, "maps": maps}
 
@@ -182,5 +187,5 @@ def build(render, ROOT, DATA, OUT, site_t, lang):
            cf=dict(kind="index", T=t, title=t["index_title"], page_lead=t["index_lead"].format(n=f"{total:,}".replace(",", ".")), cards=cards, nearby_L=nl,
                    nearby_src="assets/centros/todos.json", n=total, cat_cards=cat_cards, cat_total=cat_total))
     n_pages += 1
-    site_t["centros_fuera"] = {"base": base, "T": t, "n": total, "menu": [{"name": c["name"], "n": c["n"], "path": c["path"], "nprovs": c["nprovs"], "ntowns": c["ntowns"], "provnames": c["provnames"], "townnames": c["townnames"]} for c in cards]}
+    site_t["centros_fuera"] = {"base": base, "T": t, "n": total, "muni": muni, "menu": [{"name": c["name"], "n": c["n"], "path": c["path"], "nprovs": c["nprovs"], "ntowns": c["ntowns"], "provnames": c["provnames"], "townnames": c["townnames"]} for c in cards]}
     return {"pages": n_pages, "routes": len(rows), "communities": len(cards), "sin_ubicacion_fiable": len(dub)}
