@@ -171,9 +171,16 @@ def build(render, ROOT, DATA, OUT, site_t, lang):
     cards.sort(key=lambda c: sort_key(c["name"]))
     nearby_json("todos", rows)
     t = T["t"]
-    render("centros_fuera.html", base, section=T.get("section", "educativos"), page_title=t["page_title"], page_description=t["index_lead"].format(n=f"{len(rows):,}".replace(",", ".")),
-           cf=dict(kind="index", T=t, title=t["index_title"], page_lead=t["index_lead"].format(n=f"{len(rows):,}".replace(",", ".")), cards=cards, nearby_L=nl,
-                   nearby_src="assets/centros/todos.json", n=len(rows)))
+    # Cataluña (y, en la .cat, también Cataluña): las rutas están en las páginas de cada ciudad y territorio (T["cat"]: [página, nº de rutas, ancla])
+    names = {c["slug"]: c["name"] for c in site_t["cities"] if c.get("slug")}
+    names.update({c["slug"]: c["name"] for c in site_t.get("territories", []) if c.get("slug")})
+    cat_cards = [{"name": names[sl], "n": n, "path": sl, "anchor": an} for sl, n, an in T.get("cat", [])]
+    cat_cards.sort(key=lambda c: sort_key(c["name"]))
+    cat_total = sum(c["n"] for c in cat_cards)
+    total = len(rows) + cat_total
+    render("centros_fuera.html", base, section=T.get("section", "educativos"), page_title=t["page_title"], page_description=t["index_lead"].format(n=f"{total:,}".replace(",", ".")),
+           cf=dict(kind="index", T=t, title=t["index_title"], page_lead=t["index_lead"].format(n=f"{total:,}".replace(",", ".")), cards=cards, nearby_L=nl,
+                   nearby_src="assets/centros/todos.json", n=total, cat_cards=cat_cards, cat_total=cat_total))
     n_pages += 1
-    site_t["centros_fuera"] = {"base": base, "T": t, "n": len(rows)}
+    site_t["centros_fuera"] = {"base": base, "T": t, "n": total}
     return {"pages": n_pages, "routes": len(rows), "communities": len(cards), "sin_ubicacion_fiable": len(dub)}

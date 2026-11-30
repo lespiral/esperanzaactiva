@@ -107,12 +107,13 @@
   "filter_empty": "No hay ningún centro con ese nombre. Prueba con otra parte del nombre.",
   "provinces": "provincias",
   "index_title": "Rutas desde centros educativos públicos",
-  "index_lead": "{n} rutas a pie que salen de la puerta de centros educativos públicos de 16 comunidades autónomas, Ceuta y Melilla. Busca tu centro o elige tu comunidad.",
+  "index_lead": "{n} rutas a pie que salen de la puerta de centros educativos públicos de 17 comunidades autónomas, Ceuta y Melilla. Busca tu centro o elige tu comunidad.",
   "com_title": "Elige tu comunidad autónoma",
-  "cat_note": "Las rutas de los centros de Cataluña están en las páginas de cada <a href=\"{root}ciudades/\">ciudad y comarca</a>.",
   "link_title": "Rutas desde centros educativos públicos",
-  "link_text": "Más de {n} rutas a pie que salen de la puerta de un centro educativo público, de 16 comunidades autónomas, Ceuta y Melilla. Busca el tuyo.",
-  "link_btn": "Buscar mi centro"
+  "link_text": "Más de {n} rutas a pie que salen de la puerta de un centro educativo público, de 17 comunidades autónomas, Ceuta y Melilla. Busca el tuyo.",
+  "link_btn": "Buscar mi centro",
+  "cat_title": "Cataluña",
+  "cat_text": "Las rutas de los centros de Cataluña están en las páginas de cada ciudad y de cada territorio, dentro del curso «Cuando cuidarnos es una tarea colectiva»."
  },
  "nearby": {
   "title": "Encuentra los centros más cercanos a ti",
@@ -121,5 +122,67 @@
    "results": "Centros más cercanos a {where}",
    "far": "Todavía no hay ningún centro con ruta cerca de ti en esta página: el más cercano está a {d}."
   }
- }
+ },
+ "cat": [
+  [
+   "alt-pirineu-i-aran",
+   63,
+   "cuando-cuidarnos"
+  ],
+  [
+   "anoia-penedes-i-garraf",
+   241,
+   "cuando-cuidarnos"
+  ],
+  [
+   "camp-de-tarragona",
+   338,
+   "cuando-cuidarnos"
+  ],
+  [
+   "catalunya-central",
+   279,
+   "cuando-cuidarnos"
+  ],
+  [
+   "ponent",
+   193,
+   "cuando-cuidarnos"
+  ],
+  [
+   "terres-de-l-ebre",
+   166,
+   "cuando-cuidarnos"
+  ],
+  [
+   "terres-gironines",
+   478,
+   "cuando-cuidarnos"
+  ],
+  [
+   "berga",
+   10,
+   "centres-educatius"
+  ],
+  [
+   "ripoll",
+   7,
+   "centres-educatius"
+  ],
+  [
+   "olot",
+   18,
+   "centres-educatius"
+  ],
+  [
+   "la-seu-d-urgell",
+   10,
+   "centres-educatius"
+  ],
+  [
+   "vic",
+   19,
+   "centres-educatius"
+  ]
+ ]
 }

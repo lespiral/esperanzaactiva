@@ -25,6 +25,23 @@
 
   {% if cf.kind == 'index' %}
   {{ nearby(cf.nearby_L, root, src=cf.nearby_src, nid='centros', max=4) }}
+  {% if cf.cat_cards %}
+  <section aria-labelledby="h-cat">
+    <h2 class="health__h2" id="h-cat">{{ t.cat_title }} <small class="cprov__n">{{ cf.cat_total }} {{ t.centers }}</small></h2>
+    <p>{{ t.cat_text }}</p>
+    <ul class="cards cards--cities">
+      {% for c in cf.cat_cards %}
+      <li class="card card--city">
+        <a class="card__link" href="{{ root }}{{ c.path }}/#{{ c.anchor }}">
+          <span class="card__title">{{ c.name }}</span>
+          <span class="card__text">{{ c.n }} {{ t.centers }}</span>
+          <span class="card__more">{{ t.see }} {{ icon('arrow') }}</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
   <section aria-labelledby="h-com">
     <h2 class="health__h2" id="h-com">{{ t.com_title }}</h2>
     <ul class="cards cards--cities">
@@ -38,7 +55,6 @@
       </li>
       {% endfor %}
     </ul>
-    <p>{{ t.cat_note|replace('{root}', root)|safe }}</p>
   </section>
   {% elif cf.kind == 'split' %}
   <section aria-labelledby="h-prov">
