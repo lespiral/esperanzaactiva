@@ -606,6 +606,9 @@ def render(template, path, **ctx):
     return _render(template, path, **ctx)
 
 
+sys.path.insert(0, str(ROOT / "tools"))
+import centros_fuera
+CF_STATS = centros_fuera.build(render, ROOT, DATA, OUT, site_t, "es")
 render("home.html", "", section="inicio")
 render("courses.html", "cursos", section="cursos", page_title="Los cursos", cp=site_t["courses_page"])
 render("cities.html", "ciudades", section="ciudades", page_title=site_t["cities_page"]["title"], cp=site_t["cities_page"])
@@ -667,4 +670,5 @@ for f in (DATA / "traducciones").glob("*.pendientes.json"):
     if f.name.split(".")[0] not in pending:
         f.unlink()
 
+print(f"Centros de fuera de Cataluña: {CF_STATS}")
 print(f"Fet: {len(cities)} ciutats, {len(territories)} territoris, {n_routes} rutes, {sum(len(g['maps']) for c in cities + territories for b in c['blocks'] for g in b['groups'])} mapes. adreça={SITE_URL} cercadors={'no' if NOINDEX else 'sí'}")

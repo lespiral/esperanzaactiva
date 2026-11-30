@@ -1,0 +1,125 @@
+{
+ "base": "rutas-centros-educativos",
+ "wikiloc_url": "https://es.wikiloc.com/wikiloc/view.do?id={id}",
+ "com": {
+  "Andalusia": [
+   "andalucia",
+   "Andalucía"
+  ],
+  "Aragó": [
+   "aragon",
+   "Aragón"
+  ],
+  "Astúries": [
+   "asturias",
+   "Asturias"
+  ],
+  "Cantàbria": [
+   "cantabria",
+   "Cantabria"
+  ],
+  "Canàries": [
+   "canarias",
+   "Canarias"
+  ],
+  "Castella i Lleó": [
+   "castilla-y-leon",
+   "Castilla y León"
+  ],
+  "Castella-la Manxa": [
+   "castilla-la-mancha",
+   "Castilla-La Mancha"
+  ],
+  "Ceuta": [
+   "ceuta",
+   "Ceuta"
+  ],
+  "Comunitat Valenciana": [
+   "comunitat-valenciana",
+   "Comunitat Valenciana"
+  ],
+  "Comunitat de Madrid": [
+   "comunidad-de-madrid",
+   "Comunidad de Madrid"
+  ],
+  "Euskadi": [
+   "euskadi",
+   "Euskadi"
+  ],
+  "Extremadura": [
+   "extremadura",
+   "Extremadura"
+  ],
+  "Galícia": [
+   "galicia",
+   "Galicia"
+  ],
+  "Illes Balears": [
+   "illes-balears",
+   "Illes Balears"
+  ],
+  "La Rioja": [
+   "la-rioja",
+   "La Rioja"
+  ],
+  "Melilla": [
+   "melilla",
+   "Melilla"
+  ],
+  "Múrcia": [
+   "region-de-murcia",
+   "Región de Murcia"
+  ],
+  "Navarra": [
+   "navarra",
+   "Navarra"
+  ]
+ },
+ "types": {
+  "CEIP": "Colegio público de educación infantil y primaria.",
+  "IES": "Instituto público de educación secundaria.",
+  "CRA": "Colegio rural agrupado público.",
+  "CEE": "Centro público de educación especial.",
+  "CEIPSO": "Colegio público de educación infantil, primaria y secundaria obligatoria.",
+  "IESO": "Instituto público de educación secundaria obligatoria."
+ },
+ "t": {
+  "kicker": "Centros educativos",
+  "page_title": "Rutas desde centros educativos",
+  "index_name": "Rutas desde centros educativos",
+  "lead": "{n} rutas a pie que salen de centros educativos públicos de {name}. Elige tu municipio o busca tu centro.",
+  "lead_split": "{n} rutas a pie que salen de centros educativos públicos de {name}. Elige tu provincia.",
+  "provinces_title": "Elige tu provincia",
+  "see": "Ver los centros",
+  "center": "centro",
+  "centers": "centros",
+  "towns": "municipios",
+  "min": "min",
+  "walking": "caminando",
+  "pauses": "con pausas",
+  "wikiloc": "Ábrela en Wikiloc",
+  "wikiloc_aria": "Abrir la ruta en Wikiloc (pestaña nueva)",
+  "map_btn": "Abrir el mapa",
+  "lang_note": "En los municipios con lengua propia, la ficha de cada ruta en el mapa y en Wikiloc va primero en esa lengua y después en castellano.",
+  "filter_label": "Busca tu municipio o tu centro",
+  "filter_placeholder": "Escribe el nombre de tu municipio o de tu centro",
+  "filter_count": "{n} centros encontrados",
+  "filter_empty": "No hay ningún centro con ese nombre. Prueba con otra parte del nombre.",
+  "provinces": "provincias",
+  "index_title": "Rutas desde centros educativos públicos",
+  "index_lead": "{n} rutas a pie que salen de la puerta de centros educativos públicos de 16 comunidades autónomas, Ceuta y Melilla. Busca tu centro o elige tu comunidad.",
+  "com_title": "Elige tu comunidad autónoma",
+  "cat_note": "Las rutas de los centros de Cataluña están en las páginas de cada <a href=\"{root}ciudades/\">ciudad y comarca</a>.",
+  "link_title": "Rutas desde centros educativos públicos",
+  "link_text": "Más de {n} rutas a pie que salen de la puerta de un centro educativo público, de 16 comunidades autónomas, Ceuta y Melilla. Busca el tuyo.",
+  "link_btn": "Buscar mi centro"
+ },
+ "nearby": {
+  "title": "Encuentra los centros más cercanos a ti",
+  "intro": "Usa tu ubicación o escribe una dirección y te mostramos las rutas que empiezan en los centros más cercanos.",
+  "js": {
+   "results": "Centros más cercanos a {where}",
+   "far": "Todavía no hay ningún centro con ruta cerca de ti en esta página: el más cercano está a {d}."
+  }
+ }
+}
