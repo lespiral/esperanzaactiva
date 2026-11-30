@@ -484,11 +484,12 @@ def place_tree(course=None):
         by_id = {l["id"]: l for l in lists}
         for m in cf["menu"]:
             centros += m["n"]
+            sub = plural(L["units"][len(L["units"]) - 2], m["nprovs"]) + " · " + plural(L["towns"], m["ntowns"])
             cid = slugify(m["name"])
             if cid in by_id and cid != "tots":
-                by_id[cid]["items"].append({"name": L["centros_name"], "href": m["path"] + "/", "sub": plural(L["routes"], m["n"]).replace(str(m["n"]), f"{m['n']:,}".replace(",", "."), 1), "where": m["name"]})
+                by_id[cid]["items"].append({"name": L["centros_name"], "href": m["path"] + "/", "sub": sub, "where": m["name"]})
             else:
-                by_id["tots"]["items"].append({"name": m["name"], "href": m["path"] + "/", "sub": plural(L["routes_centros"], m["n"]).replace(str(m["n"]), f"{m['n']:,}".replace(",", "."), 1), "where": ""})
+                by_id["tots"]["items"].append({"name": m["name"], "href": m["path"] + "/", "sub": sub, "where": ""})
         by_id["tots"]["items"].sort(key=lambda i: sort_key(i["name"]))
     return {"lists": lists, "depth": depth, "n": len(places), "skip_top": skip_top, "centros": centros}
 
