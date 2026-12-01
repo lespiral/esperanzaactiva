@@ -9,9 +9,11 @@
 {% elif cc.cta_building %}
 <p class="panel__cta"><span class="btn btn--soon btn--lg">{{ cc.building_label }}</span></p>
 <p class="soon-note">{{ cc.building_html|safe }}</p>
+{% elif not course.enroll %}
+<p class="panel__cta"><span class="btn btn--soon btn--lg">{{ cc.soon_label }}</span></p>
 {% else %}
-<p class="panel__cta"><a class="btn btn--primary btn--lg" href="{{ course.thinkific }}">{{ cc.cta }} {{ icon('arrow') }}</a></p>
-<p class="cta-note cta-note--lang">{{ cc.lang_note }}{% if note %} {{ cc.cta_note }}{% endif %}</p>
+<p class="panel__cta"><a class="btn btn--primary btn--lg" href="{{ course.enroll }}">{{ cc.cta }} {{ icon('arrow') }}</a></p>
+<p class="cta-note cta-note--lang">{% if cc.lang_note %}{{ cc.lang_note }}{% endif %}{% if note %} {{ cc.cta_note }}{% endif %}</p>
 {% if school_privacy_url %}<p class="cta-privacy"><a href="{{ school_privacy_url }}" target="_blank" rel="noopener">Política de privacidad de la escuela en línea</a></p>{% endif %}
 {% endif %}
 {%- endmacro %}

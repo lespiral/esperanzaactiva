@@ -95,7 +95,7 @@
     {% if b.credit %}<p><small>{{ b.credit }}</small></p>{% endif %}
     {% else %}<p>{{ b.text }}</p>{% endif %}
     <p class="block__actions">
-      {% if b.course.soon %}<span class="btn btn--soon">{{ cc.soon_label }}</span>{% elif cc.cta_building %}<span class="btn btn--soon">{{ cc.building_label }}</span>{% else %}<a class="btn btn--primary" href="{{ b.course.thinkific }}">{{ cc.cta }}</a>{% endif %}
+      {% if b.course.soon %}<span class="btn btn--soon">{{ cc.soon_label }}</span>{% elif cc.cta_building %}<span class="btn btn--soon">{{ cc.building_label }}</span>{% elif not b.course.enroll %}<span class="btn btn--soon">{{ cc.soon_label }}</span>{% else %}<a class="btn btn--primary" href="{{ b.course.enroll }}">{{ cc.cta }}</a>{% endif %}
       <a class="btn btn--outline" href="{{ root }}{{ b.course.slug }}/">Vuelve al curso</a>
     </p>
     {% if b.school %}<p class="block__actions"><a class="btn btn--primary" href="{{ root }}{{ site.centros_fuera.base }}/{{ b.school.href.split('/',1)[1] if b.school.href.startswith(site.centros_fuera.base ~ '/') else b.school.href }}">{{ site.centros_fuera.T.city_btn.replace('{n}', b.school.n|string).replace('{name}', city.name) }} {{ icon('arrow') }}</a></p>{% endif %}
@@ -125,7 +125,7 @@
       <p class="rfilter__status" role="status" aria-live="polite"></p>
     </div>
     {% endif %}
-    {% if not b.course.soon and not cc.cta_building %}<p class="cta-note cta-note--lang block__lang">{{ cc.lang_note }}</p>{% endif %}
+    {% if not b.course.soon and not cc.cta_building and b.course.enroll and cc.lang_note %}<p class="cta-note cta-note--lang block__lang">{{ cc.lang_note }}</p>{% endif %}
 
     {# Un bloc amb diverses parts (Barcelona «Quan la vida»): enllaços a cada part #}
     {% set titled = b.parts|selectattr('title')|list %}
