@@ -1,9 +1,10 @@
-{% macro page_head(kicker, title, lead=None, center=True, cls=None, sub=False, green=False) -%}
+{% macro page_head(kicker, title, lead=None, center=True, cls=None, sub=False, green=False, summary=None) -%}
 <section class="pagehead{% if center %} pagehead--center{% endif %}{% if cls %} {{ cls }}{% endif %}{% if green %} pagehead--green{% endif %}">
   <div class="wrap">
     {% if kicker %}<p class="kicker">{{ kicker }}</p>{% endif %}
     <h1>{{ title }}</h1>
     {% if lead %}<p class="lead{% if sub %} lead--sub{% endif %}">{% if sub %}<span>{{ lead }}</span>{% else %}{{ lead }}{% endif %}</p>{% endif %}
+    {% if summary %}<p class="lead lead--sum"><strong>{{ summary }}</strong></p>{% endif %}
   </div>
 </section>
 {%- endmacro %}
