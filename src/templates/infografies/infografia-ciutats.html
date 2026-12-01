@@ -47,6 +47,7 @@
   transition: background-color .4s, border-color .4s, color .4s, box-shadow .3s, transform .3s, opacity .5s;
 }
 .barri__dot svg { width: 56%; height: 56%; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.barri__dot::before { content: ""; position: absolute; inset: min(0px, calc(50% - 22px)); }
 .barri__node.is-on .barri__dot { background: var(--c8); border-color: var(--c8); color: #fff; }
 .barri__node.is-pop .barri__dot { animation: barri-pop .6s cubic-bezier(.34, 1.56, .64, 1); }
 .barri__node.is-sel .barri__dot { box-shadow: 0 0 0 4px #fff, 0 0 0 7px var(--cs); }
@@ -115,7 +116,7 @@
   opacity: 0; visibility: hidden; transform: translateY(6px); transition: opacity .2s, transform .2s, visibility .2s; z-index: 3;
 }
 .barri__pop.is-open { opacity: 1; visibility: visible; transform: none; }
-.barri__pk { font: 700 11.5px/1.3 var(--fh); letter-spacing: .08em; text-transform: uppercase; color: var(--cs-ink); }
+.barri__pk { font: 700 12px/1.3 var(--fh); letter-spacing: .08em; text-transform: uppercase; color: var(--cs-ink); }
 .barri__pt { font: 700 16px/1.3 var(--fh); color: var(--c9); margin-top: 3px !important; }
 .barri__px { font-size: 15.5px; line-height: 1.45; color: var(--cmuted); margin-top: 3px !important; }
 

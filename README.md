@@ -97,3 +97,13 @@ El que s'ha decidit retirar (una pàgina, uns ids) es posa en un JSON de «perme
 - Comprovació: `python3 tools/comprova_hreflang.py --cat <docs .cat> --org <docs .org> [--base-cat … --base-org …]` (existència, canonical exacte, tornada, taula, descripció de la portada i, amb `--base-*`, que només ha canviat el head).
 - Meta description de la portada: `data/site.json` › `home.meta_description` (només la portada; la resta de pàgines segueixen amb la seva descripció).
 - `tools/comprovador.py` ja no compta les etiquetes hreflang com a enllaços interns.
+
+## Mòbil: zones de toc de 44 px i lletra mínima de 12 px (paquet C, 1/12/2026, branca `pla-web-mobil-1-dic`)
+
+Només CSS (cap canvi de contingut, d'estructura ni d'ids). El mateix canvi, idèntic, a la .cat i a la .org.
+- **Peu**: `.footer__legal a`, `.footer__legal .footer__prefs` (botó de preferències de galetes) i `.footer__sister a` fan 44 px. Bloc únic al final de `src/site.css` («Paquet C»). Els enllaços dins de text corregut («Elara Social», «112» dins d'un paràgraf, «elarasocial.com», la política de galetes del bàner) queden exempts (WCAG 2.5.8).
+- **`.route__tag`**: 14 px (`.875rem`) a les dues webs. A la .org feia 10,9 px.
+- **Infografies** (`src/templates/infografies/*.html`, CSS dins de cada fitxer): els textos de 11 i 11,5 px passen a 12 px (`.espi__num`, `.espi__hk`, `.espi__mt`, `*__pk`, `.llegir__ex`, `.llegir__ck`, `.vies__th`, `.vies__pk`, `.cami__*`…). `.vies__soon` (10 i 8,5 px) **no es toca**: a 12 px no cap a 375 px (les 4 xapes «Properament» se solapen). Pendent de decidir l'alternativa.
+- **Àrees tàctils invisibles** (`::before` amb `inset: min(0px, calc(50% - 22px))`, que dona 44 px sense moure el dibuix): `.espi__dot`, `.llegir__n`, `.nus__tag`, `.barri__dot`. Només s'han posat on no se solapen amb les veïnes a 375 px. `.llegir span.llegir__go` («Obre el mapa») passa a `min-height: 44px`. Les files `.llegir__name/info/addr` es queden com estaven (fan la mateixa acció que el número).
+- **Els dos CSS havien divergit**: la regla del peu (`.footer__legal a, .footer__sister a`) i la mida de `.route__tag` només eren a la .cat; la .org tenia els enllaços legals a 24 px, «esperançaactiva.cat» a 15 px i `.route__tag` a 10,9 px. Ara el bloc és el mateix als dos repositoris: si es toca un, s'ha de tocar l'altre. Altres diferències que **no** s'han tocat: `.health__more a`, `.sr-only` i els `.centre__*` només són a la .cat.
+- **Comprovació**: `python3 tools/comprova_mobil.py` (tarda uns 2–3 minuts; surt amb codi 1 si falla): desbordament horitzontal, alçada del peu, textos <12 px i àrees tàctils (elementFromPoint a 21 px del centre) a 375, 768 i 1200 px. Més el comparador d'abans i després (`tools/comprovador.py`).
