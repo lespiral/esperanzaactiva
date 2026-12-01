@@ -199,6 +199,10 @@
   var out = box.querySelector('.nearby__results');
   var lang = document.documentElement.lang || 'es';
   var data = null, loading = null;
+  // Avís quan no hi ha rutes del curs a prop (només al cercador dels cursos, data-warn):
+  // a més de NEAR km, l'avís surt abans de la ruta; a més de FAR km, no es llista cap ruta (només l'avís).
+  var warn = box.hasAttribute('data-warn'), NEAR = 5, FAR = 40;
+  var places = null, placesLoading = null;
 
   function load() {
     if (data) return Promise.resolve(data);
@@ -215,11 +219,56 @@
     return t.replace('.', ',');
   }
   function say(t) { status.textContent = t || ''; }
+  function fold(s) { return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); }
+  // «Veure les rutes de Vic», «d'Olot», «del Prat»: la preposició segons el nom (en català); en castellà, sempre «de»
+  function de(name) {
+    if (lang.indexOf('ca') !== 0) return 'de ' + name;
+    if (/^els? /i.test(name)) return name.replace(/^el /i, 'del ').replace(/^els /i, 'dels ');
+    if (/^(la|les) /i.test(name)) return 'de ' + name.charAt(0).toLowerCase() + name.slice(1);
+    if (/^l['\u2019]/i.test(name)) return 'de l' + name.slice(1);
+    return /^[aeiouhàèéíòóú]/i.test(name) ? 'd\u2019' + name : 'de ' + name;
+  }
+  function loadPlaces() {
+    if (places) return Promise.resolve(places);
+    if (!placesLoading) placesLoading = fetch(root + 'assets/llocs.json').then(function (r) { if (!r.ok) throw new Error('llocs'); return r.json(); }).then(function (d) { places = d; return d; });
+    return placesLoading;
+  }
+  // La pàgina que ja existeix del lloc de la persona (poble o ciutat, comarca o província); sense adreça o sense pàgina, la de ciutats
+  function placeLink(addr) {
+    var generic = { text: L.warn_generic, href: root + L.cities_path };
+    try { if (new URL(generic.href, location.href).pathname === location.pathname && document.getElementById('tria-lloc')) generic.href = '#tria-lloc'; } catch (e) {}
+    if (!addr) return Promise.resolve(generic);
+    return loadPlaces().then(function (d) {
+      var keys = [['t', ['city', 'town', 'village', 'municipality', 'hamlet', 'city_district']], ['c', ['county', 'state_district']], ['p', ['province', 'county', 'state_district']]];
+      for (var i = 0; i < keys.length; i++) {
+        for (var j = 0; j < keys[i][1].length; j++) {
+          var v = addr[keys[i][1][j]], hit = v && d[keys[i][0]][fold(v)];
+          if (hit) return { text: L.warn_link.replace('{de_where}', de(hit[0])), href: root + hit[1] };
+        }
+      }
+      return generic;
+    }).catch(function () { return generic; });
+  }
+  function warnEl(link) {
+    var p = el('p', 'nearby__far');
+    p.appendChild(document.createTextNode(L.warn_before + ' '));
+    var a = el('a', null, link.text); a.href = link.href; p.appendChild(a);
+    p.appendChild(document.createTextNode('. ' + L.warn_after));
+    return p;
+  }
   function busy(on) { box.classList.toggle('is-busy', on); locBtn.disabled = on; }
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 
-  function show(lat, lon, where) {
+  function show(lat, lon, where, addr) {
     load().then(function (d) {
+      // L'enllaç de l'avís només es busca si cal (i només amb l'adreça escrita: la ubicació del navegador no surt del dispositiu)
+      var need = warn && d.courses.some(function (c, ci) {
+        if (!c.t || (only && c.k !== only)) return false;
+        return !d.routes.some(function (r) { return r[2] === ci && km(lat, lon, r[0], r[1]) <= NEAR; });
+      });
+      return (need ? placeLink(addr) : Promise.resolve(null)).then(function (link) { return [d, link]; });
+    }).then(function (res) {
+      var d = res[0], link = res[1];
       out.textContent = '';
       var head = el('h4', 'nearby__restitle', L.results.replace('{where}', where));
       head.tabIndex = -1;
@@ -228,7 +277,8 @@
         if (only && c.k !== only) return;
         var list = [];
         d.routes.forEach(function (r) { if (r[2] === ci) list.push({ r: r, d: km(lat, lon, r[0], r[1]) }); });
-        if (!list.length) return;
+        var isWarn = warn && c.t;
+        if (!list.length && !isWarn) return;
         list.sort(function (a, b) { return a.d - b.d; });
         var sec = el('section', 'nearby__course');
         if (c.t) {
@@ -236,7 +286,10 @@
           var ca = el('a', null, c.t); ca.href = root + c.s + '/';
           h.appendChild(ca); sec.appendChild(h);
         }
-        if (list[0].d > 40) sec.appendChild(el('p', 'nearby__far', L.far.replace('{d}', fmt(list[0].d))));
+        if (isWarn) {
+          if (!list.length || list[0].d > NEAR) sec.appendChild(warnEl(link));
+          if (!list.length || list[0].d > FAR) { out.appendChild(sec); return; }
+        } else if (list[0].d > 40) sec.appendChild(el('p', 'nearby__far', L.far.replace('{d}', fmt(list[0].d))));
         var ul = el('ul', 'nearby__list');
         list.slice(0, max).forEach(function (x) {
           var r = x.r, li = el('li', 'nearby__item');
@@ -277,12 +330,12 @@
     if (!q) { input.focus(); return; }
     busy(true); say(L.searching);
     load();
-    fetch('https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&countrycodes=es&accept-language=' + encodeURIComponent(lang) + '&q=' + encodeURIComponent(q))
+    fetch('https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&addressdetails=1&countrycodes=es&accept-language=' + encodeURIComponent(lang) + '&q=' + encodeURIComponent(q))
       .then(function (r) { if (!r.ok) throw new Error('geo'); return r.json(); })
       .then(function (res) {
         if (!res || !res.length) { busy(false); say(L.notfound); return; }
         var where = String(res[0].display_name || q).split(', ').slice(0, 3).join(', ');
-        show(parseFloat(res[0].lat), parseFloat(res[0].lon), where);
+        show(parseFloat(res[0].lat), parseFloat(res[0].lon), where, res[0].address || null);
       })
       .catch(function () { busy(false); say(L.network); });
   });

@@ -715,6 +715,32 @@ render("404.html", "404.html", page_title="Página no encontrada", root=BASE, ba
 _ap = site["afins_page"]
 _esp = [[float(e["ll"].split(",")[0]), float(e["ll"].split(",")[1]), 0, "entidades-y-espacios-afines", e["town"], e["id"], e["name"], _ap["routes_map_url"].split("mid=")[-1]] for e in _ap["espais"]]
 (OUT / "assets" / "espais.json").write_text(json.dumps({"courses": [{"k": "espais", "t": "", "s": ""}], "routes": _esp}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+# Avís del cercador («aquest curs no té rutes a prop teu»): pàgina que ja existeix de cada lloc, comarca i província,
+# perquè l'enllaç porti a la de la persona (assets/llocs.json: t = pobles i ciutats; c = comarques; p = províncies).
+# Una comarca o una província només hi surt si tots els seus llocs són a la mateixa pàgina (i el nom no és ambigu).
+def _llocs():
+    pt = place_tree()
+    t, groups = {}, {"c": {}, "p": {}}
+    for lst in pt["lists"]:
+        if lst["level"] != pt["depth"] - 1:
+            continue
+        for it in lst["items"]:
+            t.setdefault(slugify(it["name"]).replace("-", " "), [it["name"], it["href"]])
+            parts = it["where"].split(" · ")
+            page = it["href"].split("#")[0]
+            for key, nm in (("c", parts[0] if parts else ""), ("p", parts[1] if len(parts) > 1 else "")):
+                if nm:
+                    groups[key].setdefault(nm, set()).add(page)
+    out = {"t": t, "c": {}, "p": {}}
+    for key, g in groups.items():
+        seen = {}
+        for nm, pages in g.items():
+            seen.setdefault(slugify(nm).replace("-", " "), []).append((nm, pages))
+        for k, lst in seen.items():
+            if len(lst) == 1 and len(lst[0][1]) == 1:
+                out[key][k] = [lst[0][0], next(iter(lst[0][1]))]
+    return out
+(OUT / "assets" / "llocs.json").write_text(json.dumps(_llocs(), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 (OUT / "assets" / "rutas.json").write_text(json.dumps({"courses": [{"k": k, "t": c["title"], "s": c["slug"]} for k, c in courses.items()], "routes": RUTAS}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 shutil.copy(SRC / "site.css", OUT / "assets" / "site.css")
 shutil.copy(SRC / "site.js", OUT / "assets" / "site.js")

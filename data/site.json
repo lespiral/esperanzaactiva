@@ -469,7 +469,12 @@
       "away": "a {d}",
       "go": "Ver la ruta",
       "map": "Abrir el mapa",
-      "course_go": "Ir al curso"
+      "course_go": "Ir al curso",
+      "warn_before": "Por ahora, este curso no tiene rutas cerca de ti. Mira qué hay en tu ciudad o provincia:",
+      "warn_after": "O camina cerca de casa o por un lugar tranquilo.",
+      "warn_link": "Ver las rutas {de_where}",
+      "warn_generic": "Ver las ciudades con rutas",
+      "cities_path": "ciudades/"
     }
   },
 
