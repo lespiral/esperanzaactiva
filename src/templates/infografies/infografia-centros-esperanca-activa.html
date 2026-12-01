@@ -40,6 +40,7 @@
   transition: opacity .4s, transform .5s cubic-bezier(.34, 1.56, .64, 1), box-shadow .3s;
 }
 .nus__tag.is-on { opacity: 1; transform: translate(-50%, -50%); }
+.nus__tag::before { content: ""; position: absolute; inset: min(0px, calc(50% - 22px)); }
 .nus__tag.is-sel { box-shadow: 0 0 0 3px #fff, 0 0 0 6px var(--cs); }
 .nus__tag:focus { outline: none; }
 .nus__tag:focus-visible { box-shadow: 0 0 0 3px #fff, 0 0 0 6px var(--c7); }
@@ -105,7 +106,7 @@
 }
 .nus__pop.is-open { opacity: 1; visibility: visible; transform: none; }
 .nus__pk[hidden] { display: none; }
-.nus__pk { font: 700 11.5px/1.3 var(--fh); letter-spacing: .08em; text-transform: uppercase; color: var(--cs-ink); }
+.nus__pk { font: 700 12px/1.3 var(--fh); letter-spacing: .08em; text-transform: uppercase; color: var(--cs-ink); }
 .nus__pt { font: 700 16px/1.3 var(--fh); color: var(--c9); margin-top: 3px !important; }
 .nus__px { font-size: 15.5px; line-height: 1.45; color: var(--cmuted); margin-top: 3px !important; }
 

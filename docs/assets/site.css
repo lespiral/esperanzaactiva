@@ -801,3 +801,7 @@ strong.mk { color: var(--green-900); font-weight: 700; background: linear-gradie
 .crow__links { margin-top: 2px; }
 @media (max-width: 700px) { .crow { padding: 12px 16px; } }
 .cfuera .nearby { margin-top: 8px; }
+
+/* ---------- Paquet C (1/12/2026): mòbil. Zones de toc de 44 px al peu i lletra mínima de 12 px. Mateix bloc, idèntic a la .cat i a la .org ---------- */
+.footer__legal a, .footer__legal .footer__prefs, .footer__sister a { display: inline-flex; align-items: center; min-height: 44px; }
+.route__tag { font-size: .875rem; }

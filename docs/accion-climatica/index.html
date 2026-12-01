@@ -14,7 +14,7 @@
   <meta property="og:description" content="Crisis climática, ecoansiedad y futuro incierto">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
-<link rel="icon" type="image/png" sizes="48x48" href="../assets/img/favicon-48.png"><link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">  <link rel="stylesheet" href="../assets/site.css?v=1796126404">
+<link rel="icon" type="image/png" sizes="48x48" href="../assets/img/favicon-48.png"><link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">  <link rel="stylesheet" href="../assets/site.css?v=1796128139">
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -384,10 +384,11 @@
   transition: background-color .4s, border-color .4s, color .4s, box-shadow .3s, transform .3s;
 }
 .espi__dot svg { width: 52%; height: 52%; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.espi__dot::before { content: ""; position: absolute; inset: min(0px, calc(50% - 22px)); }
 .espi__num {
   position: absolute; top: -6px; right: -7px; width: 20px; height: 20px; border-radius: 50%;
   display: grid; place-items: center; background: #fff; border: 1.5px solid var(--c2); color: var(--c8);
-  font: 700 11px/1 var(--fh); transition: background-color .4s, border-color .4s;
+  font: 700 12px/1 var(--fh); transition: background-color .4s, border-color .4s;
 }
 .espi__node.is-on .espi__dot { background: var(--c8); border-color: var(--c8); color: #fff; }
 .espi__node.is-on .espi__num { background: var(--cs); border-color: #fff; color: var(--c9); }
@@ -416,7 +417,7 @@
 
 /* Centre de l'espiral */
 .espi__hub { position: absolute; left: 0; top: 0; transform: translate(-50%, -50%); width: var(--hubw, 170px); text-align: center; pointer-events: none; }
-.espi__hk { font: 700 11px/1.3 var(--fh); letter-spacing: .08em; text-transform: uppercase; color: var(--cs-ink); }
+.espi__hk { font: 700 12px/1.3 var(--fh); letter-spacing: .08em; text-transform: uppercase; color: var(--cs-ink); }
 .espi__ht { font: 700 clamp(15px, calc(var(--hubw, 170px) * .1), 18px)/1.25 var(--fh); color: var(--c9); margin-top: 4px !important; text-wrap: balance; }
 .espi__hx { font-size: clamp(13px, calc(var(--hubw, 170px) * .085), 15px); line-height: 1.4; color: var(--cmuted); margin-top: 4px !important; text-wrap: balance; }
 .espi__hub.is-fresh { animation: espi-fade .4s ease; }
@@ -437,7 +438,7 @@
 .espi__m.is-now .espi__mi { background: var(--cs); color: var(--c9); }
 .espi__mi svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
 .espi__mn { font: 700 15px/1.25 var(--fh); color: var(--c9); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-.espi__mt { font: 700 11.5px/1.2 var(--fh); color: var(--cs-ink); background: #f8efd2; padding: 2px 7px; border-radius: 999px; }
+.espi__mt { font: 700 12px/1.2 var(--fh); color: var(--cs-ink); background: #f8efd2; padding: 2px 7px; border-radius: 999px; }
 .espi__mx { font-size: 14.5px; line-height: 1.35; color: var(--cmuted); }
 .espi__chips { list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .espi__chips li { display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px 5px 8px; border-radius: 999px; background: #fff; border: 1px solid var(--cline); font: 700 13px/1.2 var(--fh); color: var(--c7); }
@@ -927,6 +928,6 @@
     </div>
   </div>
 
-  <script src="../assets/site.js?v=1796126404" defer></script>
+  <script src="../assets/site.js?v=1796128139" defer></script>
 </body>
 </html>
