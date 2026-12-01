@@ -167,9 +167,12 @@
     "nearby_title": "Encuentra una ruta cerca de ti",
     "nearby_intro": "Escribe tu pueblo o tu dirección y mira qué rutas tienes cerca.",
     "nearby_btn": "Encontrar la ruta",
-    "_nota": "Pàgina d'arribada per a qui ve d'una entitat (QR). Doc 46 del Gestor, aprovat per l'Aleix l'01/12/2026. No surt al menú. La frase del barri i el bloc de seguretat són els de la portada (home.neighbourhood, home.therapy). thinkific: claus dels cursos el botó dels quals porta a la inscripció (l'adreça és a courses › thinkific); els altres porten a la pàgina del curs.",
+    "_nota": "Pàgina d'arribada per a qui ve d'una entitat (QR). Doc 46 del Gestor, aprovat per l'Aleix l'01/12/2026. No surt al menú. La frase del barri i el bloc de seguretat són els de la portada (home.neighbourhood, home.therapy). thinkific: claus dels cursos el botó dels quals porta a la inscripció (l'adreça és a courses › thinkific); els altres porten a la pàgina del curs. Des de l'01/12/2026, els 4 (decisió de l'Aleix).",
     "thinkific": [
-      "vida"
+      "vida",
+      "cuidar",
+      "mon",
+      "dia"
     ]
   },
   "courses": [
