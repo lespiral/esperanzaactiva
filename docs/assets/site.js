@@ -220,13 +220,14 @@
   }
   function say(t) { status.textContent = t || ''; }
   function fold(s) { return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); }
-  // «Veure les rutes de Vic», «d'Olot», «del Prat»: la preposició segons el nom (en català); en castellà, sempre «de»
+  // «Veure les rutes de Vic», «d'Olot», «del Prat»: la preposició segons el nom (en català «d'» davant de vocal; en les dues llengües «del» i «de la»)
   function de(name) {
-    if (lang.indexOf('ca') !== 0) return 'de ' + name;
-    if (/^els? /i.test(name)) return name.replace(/^el /i, 'del ').replace(/^els /i, 'dels ');
-    if (/^(la|les) /i.test(name)) return 'de ' + name.charAt(0).toLowerCase() + name.slice(1);
+    var ca = lang.indexOf('ca') === 0;
+    if (/^el /i.test(name)) return 'del ' + name.slice(3);
+    if (/^els /i.test(name)) return ca ? 'dels ' + name.slice(4) : 'de ' + name;
+    if (/^(la|les|las|los) /i.test(name)) return 'de ' + name.charAt(0).toLowerCase() + name.slice(1);
     if (/^l['\u2019]/i.test(name)) return 'de l' + name.slice(1);
-    return /^[aeiouhàèéíòóú]/i.test(name) ? 'd\u2019' + name : 'de ' + name;
+    return ca && /^[aeiouhàèéíòóú]/i.test(name) ? "d'" + name : 'de ' + name;
   }
   function loadPlaces() {
     if (places) return Promise.resolve(places);
@@ -264,7 +265,7 @@
       // L'enllaç de l'avís només es busca si cal (i només amb l'adreça escrita: la ubicació del navegador no surt del dispositiu)
       var need = warn && d.courses.some(function (c, ci) {
         if (!c.t || (only && c.k !== only)) return false;
-        return !d.routes.some(function (r) { return r[2] === ci && km(lat, lon, r[0], r[1]) <= NEAR; });
+        return !d.routes.some(function (r) { return r[2] === ci && Math.round(km(lat, lon, r[0], r[1]) * 10) / 10 <= NEAR; });
       });
       return (need ? placeLink(addr) : Promise.resolve(null)).then(function (link) { return [d, link]; });
     }).then(function (res) {
@@ -287,7 +288,8 @@
           h.appendChild(ca); sec.appendChild(h);
         }
         if (isWarn) {
-          if (!list.length || list[0].d > NEAR) sec.appendChild(warnEl(link));
+          // (es compara amb la distància arrodonida a 0,1 km, la que es veu: «a 5,0 km» no porta avís)
+          if (!list.length || Math.round(list[0].d * 10) / 10 > NEAR) sec.appendChild(warnEl(link));
           if (!list.length || list[0].d > FAR) { out.appendChild(sec); return; }
         } else if (list[0].d > 40) sec.appendChild(el('p', 'nearby__far', L.far.replace('{d}', fmt(list[0].d))));
         var ul = el('ul', 'nearby__list');
