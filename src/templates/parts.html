@@ -9,15 +9,15 @@
 </section>
 {%- endmacro %}
 
-{% macro course_cards(courses, root, heading_level=3) -%}
+{% macro course_cards(courses, root, heading_level=3, btn=None, hrefs=None, badge=True) -%}
 <ul class="cards cards--3">
   {% for c in courses %}
   <li class="card card--course">
     <span class="card__icon" aria-hidden="true">{{ icon(c.icon) }}</span>
-    {% if c.soon %}<span class="card__badge">{{ cc.soon_label }}</span>{% endif %}
+    {% if badge and c.soon %}<span class="card__badge">{{ cc.soon_label }}</span>{% endif %}
     <h{{ heading_level }} class="card__title">{{ c.title }}</h{{ heading_level }}>
     {% if c.subtitle %}<p class="card__sub"><span>{{ c.subtitle }}</span></p>{% endif %}
-    <a class="btn btn--soft btn--block" href="{{ root }}{{ c.slug }}/">Es mi caso</a>
+    <a class="btn btn--soft btn--block" href="{{ hrefs[c.key] if hrefs else root ~ c.slug ~ '/' }}">{{ btn or 'Es mi caso' }}</a>
   </li>
   {% endfor %}
 </ul>
@@ -217,10 +217,10 @@
 {%- endmacro %}
 
 {# Cerca per ubicació o adreça: llista de les rutes que comencen més a prop, per curs (src/site.js › data-nearby; dades a assets/rutas.json) #}
-{% macro nearby(L, root, course=None, src=None, nid=None, max=None) -%}
+{% macro nearby(L, root, course=None, src=None, nid=None, max=None, hl=3) -%}
 {% set nid = nid or course or 'all' %}
 <section class="nearby" data-nearby data-src="{{ root }}{{ src or 'assets/rutas.json' }}" data-root="{{ root }}"{% if max %} data-max="{{ max }}"{% endif %}{% if course %} data-course="{{ course }}"{% endif %} data-labels='{{ L.js|tojson }}'{% if not src %} data-warn{% endif %} aria-labelledby="nearby-h-{{ nid }}">
-  <h3 class="nearby__title" id="nearby-h-{{ nid }}">{{ L.title }}</h3>
+  <h{{ hl }} class="nearby__title" id="nearby-h-{{ nid }}">{{ L.title }}</h{{ hl }}>
   <p class="nearby__intro">{{ L.intro }}</p>
   <div class="nearby__form">
     <button class="btn btn--primary nearby__locate" type="button">{{ icon('pin') }}{{ L.locate }}</button>

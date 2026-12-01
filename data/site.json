@@ -157,6 +157,21 @@
   "subpages": [
     {"slug": "barcelona/taula-tercer-sector", "file": "barcelona-taula", "name": "Barcelona · Mesa del Tercer Sector", "icon": "buildings", "source": "cat"}
   ],
+  "landing": {
+    "slug": "bienvenida",
+    "section": "bienvenida",
+    "title": "Cuando el mundo pesa, da un pequeño paso",
+    "lead": "Escucha una práctica guiada, camina una ruta cerca de casa y da un primer paso posible. Cursos gratuitos, en 7 pasos.",
+    "courses_title": "Elige qué te preocupa",
+    "course_btn": "Empezar el curso gratis (en catalán)",
+    "nearby_title": "Encuentra una ruta cerca de ti",
+    "nearby_intro": "Escribe tu pueblo o tu dirección y mira qué rutas tienes cerca.",
+    "nearby_btn": "Encontrar la ruta",
+    "_nota": "Pàgina d'arribada per a qui ve d'una entitat (QR). Doc 46 del Gestor, aprovat per l'Aleix l'01/12/2026. No surt al menú. La frase del barri i el bloc de seguretat són els de la portada (home.neighbourhood, home.therapy). thinkific: claus dels cursos el botó dels quals porta a la inscripció (l'adreça és a courses › thinkific); els altres porten a la pàgina del curs.",
+    "thinkific": [
+      "vida"
+    ]
+  },
   "courses": [
     {
       "key": "vida",

@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{# Pàgina d'arribada per a qui ve d'una entitat (QR). Dades a data/site.json › landing (doc 46 del Gestor). Només components que ja hi ha a la web. #}
+{% from "parts.html" import page_head, course_cards, nearby, therapy_box %}
+{% block content %}
+{{ page_head(None, lp.title, lp.lead) }}
+<section class="band" id="tria-curs" aria-labelledby="h-tria">
+  <div class="wrap">
+    <p class="band__intro">{{ h.neighbourhood }}</p>
+    <h2 class="band__title" id="h-tria">{{ lp.courses_title }}</h2>
+    {% set hrefs = {} %}
+    {% for c in site.courses %}{% set _ = hrefs.update({c.key: c.thinkific if (c.key in lp.thinkific and c.thinkific) else root ~ c.slug ~ '/'}) %}{% endfor %}
+    {{ course_cards(site.courses, root, btn=lp.course_btn, hrefs=hrefs, badge=False) }}
+  </div>
+</section>
+<section class="band band--white" id="troba-ruta">
+  <div class="wrap">
+    {{ nearby(dict(site.nearby, title=lp.nearby_title, intro=lp.nearby_intro, search=lp.nearby_btn), root, nid='benvinguda', hl=2) }}
+  </div>
+</section>
+<section class="band band--white" id="seguretat">
+  <div class="wrap wrap--narrow">
+    {{ therapy_box(h.therapy) }}
+  </div>
+</section>
+{% endblock %}

@@ -131,3 +131,9 @@ Només presentació: cap ruta es mou, cap secció es fusiona i cap id canvia (co
 - **Adreces velles**: `courses › old_slugs`. `build.py` fa a cada adreça vella una pàgina de redirecció (meta refresh, canonical a la nova i enllaç visible; `redirect.html` sense el text ni la nota d'Elara). No surten al sitemap.
 - **Canvis fets**: .cat `prescripcio-social` → `cura-collectiva`, `economia-social` → `sostenir-la-vida`; .org `economia-social` → `sostener-la-vida`. Cursos 2 i 4 afegits a `data/hreflang.json` (38 parells).
 - **Comprovació**: `tools/comprovador.py --permesos tools/permesos-adreces-cursos.json` (clau nova `moguts`: vella → nova; els ids i enllaços de la vella es busquen a la nova, la vella ha de redirigir a la nova, i surt un error nou si un enllaç intern passa per una pàgina de redirecció), `tools/comprova_adreces_cursos.py`, `tools/comprova_hreflang.py`, `tools/comprova_mobil.py`.
+
+## Pàgina d'arribada (QR d'entitats, 1-12-2026)
+- **Adreça**: .cat `/benvinguda/`, .org `/bienvenida/` (`data/site.json › landing › slug`). Al sitemap i a `data/hreflang.json`; no surt al menú. Imatge per compartir: la general.
+- **Contingut**: `data/site.json › landing` (titular, subtítol, títols i botons dels blocs, textos aprovats al doc 46). La frase del barri i el bloc «No és teràpia» són els de la portada (`home.neighbourhood`, `home.therapy`).
+- **Plantilla**: `src/templates/landing.html`, només amb components que ja hi eren: `page_head`, `course_cards` (paràmetres nous opcionals `btn`, `hrefs`, `badge`; per defecte, com abans), `nearby` (paràmetre nou opcional `hl`, nivell del títol) i `therapy_box`.
+- **Botons dels cursos**: `landing › thinkific` diu quins cursos porten a la inscripció (l'adreça és a `courses › thinkific`, un sol lloc); la resta porten a la pàgina del curs. Ara només `vida`. Per afegir-ne un: posar-ne la clau a la llista i tornar a compilar.
