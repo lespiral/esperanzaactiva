@@ -8,8 +8,9 @@
     <p class="band__intro">{{ h.neighbourhood }}</p>
     <h2 class="band__title" id="h-tria">{{ lp.courses_title }}</h2>
     {% set hrefs = {} %}
-    {% for c in site.courses %}{% set _ = hrefs.update({c.key: c.thinkific if (c.key in lp.thinkific and c.thinkific) else root ~ c.slug ~ '/'}) %}{% endfor %}
-    {{ course_cards(site.courses, root, btn=lp.course_btn, hrefs=hrefs, badge=False) }}
+    {% for c in site.courses %}{% if c.enroll %}{% set _ = hrefs.update({c.key: c.enroll}) %}{% endif %}{% endfor %}
+    {# Curs no disponible (doc 47): rètol no clicable «Properament», amb l'estil del rètol que ja fa servir la web #}
+    {{ course_cards(site.courses, root, btn=lp.course_btn, hrefs=hrefs, badge=False, off_label=cc.soon_label) }}
   </div>
 </section>
 <section class="band band--white" id="troba-ruta">

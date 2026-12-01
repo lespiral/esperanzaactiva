@@ -9,7 +9,7 @@
 </section>
 {%- endmacro %}
 
-{% macro course_cards(courses, root, heading_level=3, btn=None, hrefs=None, badge=True) -%}
+{% macro course_cards(courses, root, heading_level=3, btn=None, hrefs=None, badge=True, off_label=None) -%}
 <ul class="cards cards--3">
   {% for c in courses %}
   <li class="card card--course">
@@ -17,7 +17,11 @@
     {% if badge and c.soon %}<span class="card__badge">{{ cc.soon_label }}</span>{% endif %}
     <h{{ heading_level }} class="card__title">{{ c.title }}</h{{ heading_level }}>
     {% if c.subtitle %}<p class="card__sub"><span>{{ c.subtitle }}</span></p>{% endif %}
+    {% if off_label and c.key not in hrefs %}
+    <span class="btn btn--soon btn--block">{{ off_label }}</span>
+    {% else %}
     <a class="btn btn--soft btn--block" href="{{ hrefs[c.key] if hrefs else root ~ c.slug ~ '/' }}">{{ btn or 'Es mi caso' }}</a>
+    {% endif %}
   </li>
   {% endfor %}
 </ul>

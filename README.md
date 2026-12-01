@@ -136,4 +136,11 @@ Només presentació: cap ruta es mou, cap secció es fusiona i cap id canvia (co
 - **Adreça**: .cat `/benvinguda/`, .org `/bienvenida/` (`data/site.json › landing › slug`). Al sitemap i a `data/hreflang.json`; no surt al menú. Imatge per compartir: la general.
 - **Contingut**: `data/site.json › landing` (titular, subtítol, títols i botons dels blocs, textos aprovats al doc 46). La frase del barri i el bloc «No és teràpia» són els de la portada (`home.neighbourhood`, `home.therapy`).
 - **Plantilla**: `src/templates/landing.html`, només amb components que ja hi eren: `page_head`, `course_cards` (paràmetres nous opcionals `btn`, `hrefs`, `badge`; per defecte, com abans), `nearby` (paràmetre nou opcional `hl`, nivell del títol) i `therapy_box`.
-- **Botons dels cursos**: `landing › thinkific` diu quins cursos porten a la inscripció (l'adreça és a `courses › thinkific`, un sol lloc); la resta porten a la pàgina del curs. Ara els 4 cursos (decisió de l'Aleix, 1-12-2026). Per treure'n un: treure'n la clau de la llista i tornar a compilar.
+- **Botons dels cursos**: segons l'interruptor `disponible` de cada curs (vegeu «Cursos no disponibles fins al llançament»).
+
+## Cursos no disponibles fins al llançament (doc 47, 1-12-2026)
+- **Interruptor**: `data/site.json › courses › disponible` (ara `false` als 4) i `inscripcio` amb un enllaç per llengua (`ca`, `es`; ara buits). `build.py` calcula `enroll` = enllaç de la llengua de la web només si `disponible` és `true` i l'enllaç no és buit; si no, `""`.
+- **Regla**: amb `enroll` buit, cap plantilla genera enllaç a Thinkific (pàgina d'arribada: rètol no clicable `btn--soon` amb `course_common.soon_label`; pàgines de curs i de ciutat: el rètol de sempre). Si cap curs és disponible i surt `thinkific.com/enroll` a cap pàgina, `build.py` s'atura.
+- Els ids provisionals de Thinkific ja no són a les dades.
+- **El dia del llançament**: posar els enllaços a `inscripcio`, `disponible: true`, i fer el paquet de llançament (treure «Properament» / «En construcción» de la resta de la web, `cta_building`, `soon`, «Avisa'm»).
+- Comparador: `tools/comprovador.py --permesos tools/permesos-cursos-no-disponibles.json` (permet la retirada dels 4 enllaços de la pàgina d'arribada).

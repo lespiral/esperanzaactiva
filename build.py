@@ -251,6 +251,11 @@ SITE_URL = site["publish"]["url"].rstrip("/") + "/"
 NOINDEX = not site["publish"].get("index", False)
 BASE = urlparse(SITE_URL).path or "/"   # p. ex. /esperancaactiva/ a GitHub Pages, / amb domini propi
 courses = {c["key"]: c for c in site["courses"]}
+# Inscripció als cursos (doc 47): l'enllaç només existeix si el curs és «disponible» i té enllaç a la llengua d'aquesta web.
+# Amb l'interruptor apagat o l'enllaç buit, enroll = "" i les plantilles no generen cap enllaç a Thinkific.
+LANG = "es"
+for c in site["courses"]:
+    c["enroll"] = (c.get("inscripcio") or {}).get(LANG, "").strip() if c.get("disponible") is True else ""
 
 # HTML fields (written by us in site.json) are trusted markup
 site["safety_html"] = Markup(site["safety_html"])
@@ -793,9 +798,6 @@ site_t["afins_page"]["safety_html"] = Markup(site["afins_page"]["safety_html"])
 render("afines.html", "entidades-y-espacios-afines", section="entidades", page_title="Para entidades y espacios afines", page_description=site["afins_page"]["lead"].replace("**", ""), pp=site_t["afins_page"])
 # Pàgina d'arribada per a qui ve d'una entitat (data/site.json › landing). Surt al sitemap, no al menú.
 _lp = site["landing"]
-for _k in _lp["thinkific"]:
-    if not courses[_k].get("thinkific"):
-        sys.exit(f"landing: el curs {_k} no té enllaç de Thinkific a data/site.json")
 render("landing.html", _lp["slug"], section=_lp["section"], page_title=_lp["title"], page_description=_lp["lead"], lp=_lp)
 for c in site["courses"]:
     render("course.html", c["slug"], section="cursos", page_title=c["title"], page_description=c["subtitle"], course=c)
@@ -852,6 +854,10 @@ def _llocs():
     return out
 (OUT / "assets" / "llocs.json").write_text(json.dumps(_llocs(), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 (OUT / "assets" / "rutas.json").write_text(json.dumps({"courses": [{"k": k, "t": c["title"], "s": c["slug"]} for k, c in courses.items()], "routes": RUTAS}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+if not any(c["enroll"] for c in site["courses"]):
+    _bad = [str(f.relative_to(OUT)) for f in OUT.rglob("*.html") if "thinkific.com/enroll" in f.read_text(encoding="utf-8")]
+    if _bad:
+        sys.exit(f"Cap curs és disponible, però hi ha enllaços d'inscripció a Thinkific a: {_bad[:5]}")
 shutil.copy(SRC / "site.css", OUT / "assets" / "site.css")
 shutil.copy(SRC / "site.js", OUT / "assets" / "site.js")
 # Imatges per compartir (src/og/ → assets/og/), els noms del fitxer són els de data/site.json › og_image
