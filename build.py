@@ -554,7 +554,7 @@ for city in cities + territories + subpages:
 
 # Cerca per ubicació: punt d'inici de cada ruta (data/inicis.json, per pàgina i id de ruta) → docs/assets/rutas.json
 INICIS = json.loads((DATA / "inicis.json").read_text(encoding="utf-8")) if (DATA / "inicis.json").exists() else {}
-RUTAS, sense_inici = [], []
+RUTAS, sense_inici, SENSE_DETALL = [], [], []
 for city in cities + territories + subpages:
     ll = INICIS.get(city["slug"], {})
     for b in city["blocks"]:
@@ -565,11 +565,14 @@ for city in cities + territories + subpages:
                     c = ll.get(r["id"])
                     if not c:
                         sense_inici.append(f"{city['slug']}#{r['id']}")
+                        SENSE_DETALL.append({"pagina": city["slug"], "id": r["id"], "n": r.get("n"), "nom": r.get("name"), "wikiloc": r.get("wikiloc"), "curs": b["course"]["key"], "tipus_pagina": city["kind"], "regio": city.get("region"), "lloc": city["name"], "grup": g.get("title"), "seccio": s.get("title") if s is not g else None})
                         continue
                     lat, lon = c.split(",")
                     mid = r["map_url"].split("mid=")[-1] if r.get("map_url") else ""
                     lloc = g["title"] if city["kind"] == "territory" else city["name"]
                     RUTAS.append([float(lat), float(lon), ci, city["slug"], lloc, r["id"], r["name"], mid])
+if os.environ.get("PUNTS_SENSE"):  # export de les rutes sense punt d'inici (per a tools/punts_inici.py)
+    Path(os.environ["PUNTS_SENSE"]).write_text(json.dumps(SENSE_DETALL, ensure_ascii=False), encoding="utf-8")
 if sense_inici:
     print(f"ATENCIÓ: {len(sense_inici)} rutes sense punt d'inici a data/inicis.json (no surten a la cerca per ubicació): {', '.join(sense_inici[:8])}…")
 

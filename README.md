@@ -87,3 +87,7 @@ Tot és a `data/site.json` i les plantilles; el mateix codi a la .cat i a la .or
 3. `python3 tools/comprovador.py --base /tmp/base/docs --new docs --base-log /tmp/base.log --new-log /tmp/nou.log`
 
 El que s'ha decidit retirar (una pàgina, uns ids) es posa en un JSON de «permesos» (`--permesos`; el format és a la capçalera de l'script). Sense aquest fitxer, qualsevol baixa és un error.
+
+## Càrrega de punts d'inici (1/12/2026)
+
+`tools/carrega_punts_inici.py` omple `data/inicis.json` amb els punts d'inici de les rutes que la web publica i encara no en tenen, a partir del full «Punts d'inici de rutes» (pestanya Punts, exportada en CSV). Passos: `PUNTS_SENSE=/tmp/sense.json python3 build.py` (exporta les rutes sense punt) i després `python3 tools/carrega_punts_inici.py --taula punts.csv --sense /tmp/sense.json --revisio tools/revisio-punts-inici-1-dic.csv --aplica`. Es casa per l'id de Wikiloc, no se sobreescriu cap punt que ja hi és, no s'inventa cap coordenada i el control de distància (30 km) deixa a la llista de revisió els punts dubtosos (`--mode literal` aplica sempre la mediana de la pàgina). Veure la capçalera del fitxer.
