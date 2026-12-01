@@ -508,6 +508,26 @@ def place_tree(course=None):
     return {"lists": lists, "depth": depth, "n": len(places), "skip_top": skip_top, "centros": centros}
 
 
+def course_reach(top=3):
+    """Per a la portada: una línia per curs amb on hi ha rutes. Surt de les dades (no s'escriu a mà):
+    les ciutats amb pàgina pròpia i més rutes del curs, i quants pobles i ciutats més n'hi ha."""
+    R = site["home"]["reach"]
+    lines = []
+    for c in site["courses"]:
+        named = sorted(((b["total"], city["name"]) for city in cities for b in city["blocks"]
+                        if b["course"]["key"] == c["key"] and b["total"]), key=lambda x: (-x[0], sort_key(x[1])))
+        names = [n for _, n in named[:top]]
+        rest = place_tree(c["key"])["n"] - len(names)
+        if rest > 0:
+            where = ", ".join(names) + (" " + R["and"] + " " if names else "") + plural(site["place_nav"]["towns"], rest).replace(str(rest), f"{rest:,}".replace(",", ".")) + "\u00a0" + R["more"]
+        elif names:
+            where = ", ".join(names[:-1]) + (" " + R["and"] + " " if len(names) > 1 else "") + names[-1]
+        else:
+            continue
+        lines.append(f"{c['title']}: {where}.")
+    return lines
+
+
 # Sanity checks
 all_ids = []
 n_routes = 0
@@ -592,7 +612,7 @@ env.globals.update(icon=icon, school_privacy_url=json.loads((DATA / "legal.json"
                    partners_logo=(SRC / "img" / "lespiral-elara.png").exists(),
                    facilitator_photo=(SRC / "img" / "aleix-boronat.jpg").exists(),
                    summaries=summaries, course_summaries=course_summaries,
-                   territory_summaries=territory_summaries, places_for=places_for, place_tree=place_tree,
+                   territory_summaries=territory_summaries, places_for=places_for, place_tree=place_tree, course_reach=course_reach,
                    territories=[t for t in site.get("territories", []) if t.get("slug")],
                    cities_with_a=cities_with_a([c["name"] for c in site["cities"] if c.get("slug")]),
                    h=site_t["home"], cc=site_t["course_common"], hp=hp)

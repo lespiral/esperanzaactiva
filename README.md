@@ -77,3 +77,13 @@ Tot és a `data/site.json` i les plantilles; el mateix codi a la .cat i a la .or
 - **Menú:** `nav.entities*` i `nav.notify` (botó d'avís al mòbil). **.org:** franja superior `langbar` amb enllaç a la .cat. **.cat:** `place_nav.none_link` als resultats buits del cercador.
 - **Mòbil i accessibilitat:** al final de `src/site.css`. Les infografies tenen lletres de 11–13,5 px i alguns botons petits: es van deixar perquè són ginys posicionats.
 - La .org ja no és «només Cataluña»: té també Madrid i Santiago de Compostela (veure `data/lugares.json`).
+
+## Comprovador d'abans i després (1/12/2026)
+
+`tools/comprovador.py` compara el `docs/` publicat (el d'abans) amb el `docs/` nou i falla si desapareix qualsevol cosa que no estigui prevista: pàgines, ids (rutes, seccions, grups, mapes), rutes del cercador per ubicació, enllaços de fora i fitxers, i si apareix cap enllaç intern trencat nou. Sense que passi, no es puja res a `main`.
+
+1. Abans de tocar res: `git worktree add /tmp/base main` (o copiar `docs/` a una carpeta fora del repositori) i `python3 build.py > /tmp/base.log` per tenir el log de «abans».
+2. Fer els canvis, `python3 build.py > /tmp/nou.log`.
+3. `python3 tools/comprovador.py --base /tmp/base/docs --new docs --base-log /tmp/base.log --new-log /tmp/nou.log`
+
+El que s'ha decidit retirar (una pàgina, uns ids) es posa en un JSON de «permesos» (`--permesos`; el format és a la capçalera de l'script). Sense aquest fitxer, qualsevol baixa és un error.

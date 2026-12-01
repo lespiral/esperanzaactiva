@@ -354,16 +354,18 @@
   "home": {
     "title": "Caminos de Esperanza [Activa] · Cursos gratuitos y rutas a pie para cuidarte",
     "kicker": "Una práctica, una caminata, un pequeño paso.",
-    "lead": "Cursos digitales gratuitos de 7 pasos para convertir lo que te preocupa en un primer paso posible, con rutas a pie cerca de casa.",
+    "lead": "Escucha una práctica guiada, camina una ruta cerca de casa y da un primer paso posible. Gratis, en 7 pasos.",
     "q1": "1. ¿Qué te trae aquí?",
     "q2": "2. ¿Dónde quieres caminar?",
     "q2_text": "Cada ciudad, pueblo o comarca tiene su **mapa y sus rutas**. **Cerca de casa**. Las hay muy cortas, de unos 10 minutos, y más largas, de más de una hora.",
     "q2_cities": "Ahora hay rutas {ciudades}, y en pueblos de muchas comarcas. Se irán añadiendo más.",
     "q2_none": "Pronto habrá rutas en las primeras ciudades. Mientras tanto, puedes hacer la caminata cerca de casa o en un lugar tranquilo.",
     "each_course": "Cada curso tiene sus rutas en cada lugar: el curso te da la práctica, y la ruta, el tiempo para caminarla. ¿No encuentras tu pueblo o tu ciudad? Haz la caminata cerca de casa o en un lugar tranquilo.",
+    "reach": {"title": "Dónde hay rutas de cada curso", "and": "y", "more": "más"},
+    "neighbourhood": "Cada ruta empieza en un lugar de tu barrio: un parque, un centro de salud, una entidad o una cooperativa que trabaja lo que te preocupa.",
     "how_title": "Cómo funciona",
     "how": [
-      ["headphones", "1. Haz la práctica", "Escucha el audio o mira el vídeo del paso antes de salir."],
+      ["headphones", "1. Haz la práctica", "Escucha el audio del paso antes de salir."],
       ["map", "2. Elige una ruta", "Mira el mapa de tu ciudad, pueblo o comarca y escoge la que se adapte a tu tiempo."],
       ["sneaker", "3. Camina y observa", "Deja que la práctica te acompañe, a tu ritmo y sin buscar respuestas rápidas."],
       ["sun", "4. Llévalo al día a día", "Piensa qué te llevas: una mirada nueva, una necesidad o un pequeño paso posible."]
@@ -374,7 +376,7 @@
     "seven_moments": [
       ["Practica:", "una práctica guiada de unos 15 minutos."],
       ["Camina:", "un tiempo de reflexión en una de las rutas."],
-      ["Integra:", "un vídeo de cierre para llevarlo a la vida."]
+      ["Integra:", "un momento de cierre para llevarlo a la vida."]
     ],
     "faq_title": "Preguntas frecuentes",
     "faq": [
@@ -404,7 +406,7 @@
       "kicker": "Para entidades",
       "title": "¿Queréis hacer este camino con vuestro equipo?",
       "text": "Si sois una cooperativa, asociación o colectivo, podemos adaptar los 7 pasos y las caminatas a vuestro espacio. Estamos empezando y buscamos las primeras entidades aliadas.",
-      "pending": "La primera colaboración es una prueba piloto gratuita, que diseñamos juntos.",
+      "pending": "La primera conversación es sin compromiso: os explicamos cómo lo haríamos en vuestro espacio.",
       "buttons": [["Ver qué os proponemos", "https://elarasocial.com/es/entidades/caminos/", true]],
       "external_note": "se abre en Elara Social"
     },
@@ -505,7 +507,7 @@
     "how_intro": "Tu centro no tiene que organizar nada: solo **orientar**. El resto lo hace cada persona a su ritmo.",
     "what_title": "Qué es Caminos de Esperanza [Activa]",
     "what": [
-      "Son **cursos en línea gratuitos, de 7 pasos**, para afrontar lo que nos preocupa con más presencia, apoyo y un pequeño paso posible. Cada paso combina una breve explicación con una práctica guiada de audio o vídeo, y una caminata de reflexión.",
+      "Son **cursos en línea gratuitos, de 7 pasos**, para afrontar lo que nos preocupa con más presencia, apoyo y un pequeño paso posible. Cada paso combina una breve explicación con una práctica guiada en audio, y una caminata de reflexión.",
       "Cada curso va acompañado de **rutas a pie, cortas y circulares**, que parten de equipamientos del barrio, como los centros de salud. La persona las hace sola y a su ritmo."
     ],
     "why_title": "Por qué encaja con lo que hace tu centro",
@@ -588,7 +590,7 @@
     "res_end": "Sirve igual para quien viene a una **sesión**, a una **clase**, a un **taller** o a un **servicio**.",
     "what_title": "Qué es Caminos de Esperanza [Activa]",
     "what": [
-      "Son **cursos en línea gratuitos, de 7 pasos**, para afrontar lo que nos preocupa con más presencia, apoyo y un pequeño paso posible. Cada paso combina una breve explicación con una práctica guiada de audio o vídeo y una caminata de reflexión.",
+      "Son **cursos en línea gratuitos, de 7 pasos**, para afrontar lo que nos preocupa con más presencia, apoyo y un pequeño paso posible. Cada paso combina una breve explicación con una práctica guiada en audio y una caminata de reflexión.",
       "Cada curso va acompañado de **rutas a pie, cortas y con mapa**, que parten de entidades, equipamientos y espacios como este. La persona las hace sola y a su ritmo, y así conoce lugares reales donde hay gente que hace una tarea colectiva."
     ],
     "courses_btn": "Ver los cursos",
@@ -696,7 +698,7 @@
     "nus_intro": "Muchas personas de la comunidad educativa llevan dolor, preocupación o cansancio. En el centro pueden encontrar un **recurso** y, con él, ese malestar puede transformarse en **claridad, apoyo y una acción posible**, sostenidos por la comunidad.",
     "what_title": "Qué es Caminos de Esperanza [Activa]",
     "what": [
-      "Son **cursos en línea gratuitos, de 7 pasos**, para afrontar lo que nos preocupa con más presencia, apoyo y un pequeño paso posible. Cada paso combina una breve explicación con una práctica guiada de audio o vídeo y una caminata de reflexión.",
+      "Son **cursos en línea gratuitos, de 7 pasos**, para afrontar lo que nos preocupa con más presencia, apoyo y un pequeño paso posible. Cada paso combina una breve explicación con una práctica guiada en audio y una caminata de reflexión.",
       "Cada curso va acompañado de **rutas a pie, cortas y circulares**. Las de esta página salen de la puerta de centros educativos. La persona las hace sola y a su ritmo."
     ],
     "why_title": "Por qué puede encajar en tu centro",
@@ -758,7 +760,7 @@
           ["¿Y si me preocupa desbordarme emocionalmente?", "Es una preocupación habitual. El curso está planteado como un espacio seguro y respetuoso donde tú marcas el ritmo: puedes parar, respirar o dejarlo cuando lo necesites. Si estás en un momento especialmente sensible, nos lo puedes comentar antes y lo valoramos juntos."],
           ["¿Es realmente gratuito?", "Sí. Solo tienes que darte de alta en nuestra plataforma. Guardaremos tus datos para enviarte futuras comunicaciones, y siempre podrás darte de baja."],
           ["¿En qué idioma está el curso?", "De momento, los cursos están en catalán."],
-          ["¿Cuánto dura un curso?", "Son 7 pasos, y puedes hacerlos en 7 días o a tu ritmo. Cada paso tiene tres momentos: una práctica guiada de unos 15 minutos, un tiempo de reflexión caminando en una de las rutas y un vídeo de cierre."],
+          ["¿Cuánto dura un curso?", "Son 7 pasos, y puedes hacerlos en 7 días o a tu ritmo. Cada paso tiene tres momentos: una práctica guiada de unos 15 minutos, un tiempo de reflexión caminando en una de las rutas y un momento de cierre."],
           ["¿Qué quiere decir «esperanza activa»?", "Es lo que propone este recorrido: transformar el dolor y la incertidumbre en claridad, apoyo y acción significativa, sostenida por la comunidad."],
           ["¿Qué pasa cuando acabo?", "El cierre te deja unos pasos pequeños y concretos y abre la puerta a continuar el camino en comunidad o con procesos más amplios, si quieres. Y siempre puedes volver a empezar, si hace falta revisar o profundizar: es un camino en espiral.", "i-despres"]
         ]

@@ -44,10 +44,20 @@
   </div>
 </section>
 
+<section class="band" id="como-funciona" aria-labelledby="h-how">
+  <div class="wrap">
+    <h2 class="band__title" id="h-how">{{ h.how_title }}</h2>
+    {# Abans hi havia la llista dels 4 passos (h.how a data/site.json): ara la infografia en fa les vegades #}
+    {% include "infografies/infografia-com-funciona.html" %}
+    <p class="band__after">{{ h.neighbourhood }}</p>
+  </div>
+</section>
+
 <section class="band" id="que-te-trae-aqui" aria-labelledby="h-q1">
   <div class="wrap">
     <h2 class="band__title" id="h-q1">{{ h.q1 }}</h2>
     {{ course_cards(site.courses, root) }}
+    {% if h.reach %}{% set reach = course_reach() %}{% if reach %}<p class="band__after"><strong>{{ h.reach.title }}</strong>{% for line in reach %}<br>{{ line }}{% endfor %}</p>{% endif %}{% endif %}
     {% if soon and site.waitlist %}{{ waitlist(site.waitlist, site.waitlist.subject) }}{% endif %}
   </div>
 </section>
@@ -64,14 +74,6 @@
     {{ nearby(site.nearby, root) }}
     <p class="band__after">{{ h.each_course }}</p>
     {% endif %}
-  </div>
-</section>
-
-<section class="band" id="como-funciona" aria-labelledby="h-how">
-  <div class="wrap">
-    <h2 class="band__title" id="h-how">{{ h.how_title }}</h2>
-    {# Abans hi havia la llista dels 4 passos (h.how a data/site.json): ara la infografia en fa les vegades #}
-    {% include "infografies/infografia-com-funciona.html" %}
   </div>
 </section>
 
