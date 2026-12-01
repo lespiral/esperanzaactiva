@@ -255,7 +255,8 @@
     },
     {
       "key": "dia",
-      "slug": "economia-social",
+      "slug": "sostener-la-vida",
+      "old_slugs": ["economia-social"],
       "anchor": "cuando-sostener",
       "title": "Cuando sostener la vida se hace difícil",
       "short": "Sostener el día a día",

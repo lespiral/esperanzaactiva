@@ -125,3 +125,9 @@ Només presentació: cap ruta es mou, cap secció es fusiona i cap id canvia (co
 - **Lògica**: `render()` de `build.py` tria la imatge (la del curs a la pàgina del curs, la general a la resta) i la passa a `base.html`, que escriu al final del `<head>` `og:image`, `og:image:width/height`, `og:image:alt`, `twitter:card` (summary_large_image) i `twitter:image`. L'`alt` és el títol del curs a les pàgines de curs i el nom de la web a la resta. URL absoluta al domini de la pròpia web.
 - **No es toca**: títols, descripcions, canonical, hreflang, ids ni textos.
 - **Comprovació**: `python3 tools/comprova_og.py <repo> <worktree de main compilat>` (una sola og:image i twitter:image per pàgina del sitemap, la imatge correcta, i que res més no canviï a la pàgina) + `tools/comprovador.py`.
+
+## Adreces dels cursos (canvi de l'1-12-2026)
+- **Un sol lloc**: `data/site.json › courses › slug` és l'adreça de cada curs; tota la web la llegeix d'allà (menús, targetes, peu, infografia dels cursos, sitemap, canonical, og:url, hreflang, cercador). La imatge per compartir va per la clau del curs (`og_image`), no per l'adreça.
+- **Adreces velles**: `courses › old_slugs`. `build.py` fa a cada adreça vella una pàgina de redirecció (meta refresh, canonical a la nova i enllaç visible; `redirect.html` sense el text ni la nota d'Elara). No surten al sitemap.
+- **Canvis fets**: .cat `prescripcio-social` → `cura-collectiva`, `economia-social` → `sostenir-la-vida`; .org `economia-social` → `sostener-la-vida`. Cursos 2 i 4 afegits a `data/hreflang.json` (38 parells).
+- **Comprovació**: `tools/comprovador.py --permesos tools/permesos-adreces-cursos.json` (clau nova `moguts`: vella → nova; els ids i enllaços de la vella es busquen a la nova, la vella ha de redirigir a la nova, i surt un error nou si un enllaç intern passa per una pàgina de redirecció), `tools/comprova_adreces_cursos.py`, `tools/comprova_hreflang.py`, `tools/comprova_mobil.py`.
