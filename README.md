@@ -118,3 +118,10 @@ Només presentació: cap ruta es mou, cap secció es fusiona i cap id canvia (co
 - **Avisos de dalt** («Rutes independents» i, a la .org, «Las fichas… en catalán»): sencers, just després de «Tria el teu curs» (macro `top_notes`). Els avisos de dins de cada curs no s'han tocat.
 - **Mapes dins del desplegable**, just sota la capçalera (mateix element i id). Amb `loading=lazy`, un mapa no es descarrega fins que s'obre el seu bloc (`openTarget` ja obre el bloc del destí d'un enllaç).
 - **Comprovació**: `tools/comprovador.py`, `tools/comprova_mobil.py` i la prova de salts (totes les àncores de `assets/llocs.json`, `assets/rutas.json`, els desplegables i `catalunya-central/#manresa-centres-educatius`): el destí existeix, és visible i el seu bloc s'obre.
+
+## Imatges per compartir (og:image i twitter:image, 1-12-2026)
+- **Fitxers**: `src/og/` (5 JPG 1200×630 del projecte Dissenyador gràfic, sense tornar-los a comprimir) → `docs/assets/og/`. `camins-og-general.jpg` i `camins-og-curs1…4.jpg`.
+- **Dades**: `data/site.json › og_image` (carpeta, imatge general i la de cada curs **per la clau del curs**: vida, cuidar, mon, dia). No depèn de l'adreça de la pàgina: quan canviïn les adreces dels cursos 2 i 4, la imatge segueix bé.
+- **Lògica**: `render()` de `build.py` tria la imatge (la del curs a la pàgina del curs, la general a la resta) i la passa a `base.html`, que escriu al final del `<head>` `og:image`, `og:image:width/height`, `og:image:alt`, `twitter:card` (summary_large_image) i `twitter:image`. L'`alt` és el títol del curs a les pàgines de curs i el nom de la web a la resta. URL absoluta al domini de la pròpia web.
+- **No es toca**: títols, descripcions, canonical, hreflang, ids ni textos.
+- **Comprovació**: `python3 tools/comprova_og.py <repo> <worktree de main compilat>` (una sola og:image i twitter:image per pàgina del sitemap, la imatge correcta, i que res més no canviï a la pàgina) + `tools/comprovador.py`.

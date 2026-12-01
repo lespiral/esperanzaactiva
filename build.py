@@ -725,7 +725,13 @@ def render(template, path, **ctx):
         _own = dict(alternates)["ca" if _HL_IDX == 0 else "es"]
         if _own != canonical:
             raise SystemExit(f"hreflang: l'adreça pròpia de «{path}» ({_own}) no coincideix amb el canonical ({canonical})")
-    html = env.get_template(template).render(root=root, canonical=canonical, alternates=alternates, **ctx)
+    # Imatge per compartir (og:image / twitter:image): la del curs a la pàgina del curs (lligada a la clau del curs, no a l'adreça); la general a la resta.
+    _og = site["og_image"]
+    _course = ctx.get("course") if template == "course.html" else None
+    _og_file = _og["cursos"][_course["key"]] if _course else _og["general"]
+    og_image = SITE_URL + _og["carpeta"] + _og_file
+    og_alt = _course["title"] if _course else site["name"]
+    html = env.get_template(template).render(root=root, canonical=canonical, alternates=alternates, og_image=og_image, og_alt=og_alt, **ctx)
     dest = OUT / path / "index.html" if not path.endswith(".html") else OUT / path
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(html, encoding="utf-8")
@@ -837,6 +843,11 @@ def _llocs():
 (OUT / "assets" / "rutas.json").write_text(json.dumps({"courses": [{"k": k, "t": c["title"], "s": c["slug"]} for k, c in courses.items()], "routes": RUTAS}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 shutil.copy(SRC / "site.css", OUT / "assets" / "site.css")
 shutil.copy(SRC / "site.js", OUT / "assets" / "site.js")
+# Imatges per compartir (src/og/ → assets/og/), els noms del fitxer són els de data/site.json › og_image
+for _f in [site["og_image"]["general"], *site["og_image"]["cursos"].values()]:
+    if not (SRC / "og" / _f).exists():
+        sys.exit(f"og_image: falta src/og/{_f}")
+shutil.copytree(SRC / "og", OUT / "assets" / "og")
 if (SRC / "img").exists():
     shutil.copytree(SRC / "img", OUT / "assets" / "img")
 if (SRC / "fonts").exists():
