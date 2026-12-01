@@ -20,7 +20,8 @@ for u in urls:
     if not(len(oi)==1 and len(ti)==1 and len(tc)==1 and oi==ti==[exp]):
         bad+=1; print("MAL",p,oi,ti,exp)
     # només head canvia: treure les 6 línies i comparar amb base
-    b=open(f"{base}/docs/{p}/index.html" if p else f"{base}/docs/index.html",encoding="utf-8").read()
+    q={c["slug"]:(c.get("old_slugs") or [c["slug"]])[0] for c in site["courses"]}.get(p,p)   # curs mogut: es compara amb l'adreça d'abans
+    b=open(f"{base}/docs/{q}/index.html" if q else f"{base}/docs/index.html",encoding="utf-8").read()
     h2=re.sub(r'  <meta property="og:image[^\n]*\n|  <meta name="twitter:[^\n]*\n','',h); h2=re.sub(r"\?v=\d+","",h2)
     b=re.sub(r"\?v=\d+","",b)
     if h2!=b: bad+=1; print("DIFF fora del head",p)

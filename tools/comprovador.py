@@ -29,6 +29,9 @@ Llista permesa (--permesos, JSON): només el que s'ha decidit retirar. Claus, to
   "rutas":     ["pagina#id-ruta"]                         entrades de rutas.json
   "enllacos":  ["pagina -> https://…"]                    enllaços de fora
   "fitxers":   ["assets/img/vell.png"]
+  "moguts":    {"economia-social": "sostenir-la-vida"}   pàgina que canvia d'adreça (vella → nova). La vella ha de passar a
+               ser de redirecció cap a la nova, la nova ha de ser al sitemap, i els ids i enllaços de fora de la vella
+               es busquen a la nova (no compten com a baixes ni com a ids nous).
 Una pàgina permesa que passa a ser de redirecció ha de tenir, a més, el destí existent.
 """
 import argparse, fnmatch, json, re, sys
@@ -178,6 +181,7 @@ def main():
 
     perm = json.loads(Path(a.permesos).read_text(encoding="utf-8")) if a.permesos else {}
     P = {k: perm.get(k, []) for k in ("pagines", "ids", "rutas", "enllacos", "fitxers")}
+    MOV = perm.get("moguts", {})
     A, B = scan(a.base), scan(a.new)
     fails, notes = [], []
 
@@ -200,7 +204,23 @@ def main():
     # 1. Pàgines i sitemap
     gone_pages = [p for p in A["pages"] if p not in B["pages"] and not allowed(p, P["pagines"])]
     show("Pàgines que han desaparegut", gone_pages)
+    for old, new in MOV.items():
+        print(f"\n· Pàgina moguda: /{old}/ → /{new}/")
+        if old not in A["pages"]:
+            show(f"Pàgina moguda que no existia abans ({old})", [old])
+        if new not in B["pages"] or B["pages"][new]["refresh"]:
+            show(f"Pàgina moguda sense destí ({old} → {new})", [new])
+        dest = B["pages"].get(old, {}).get("refresh")
+        c = classify(dest, old) if dest else None
+        if not (c and c[0] == "int" and c[1] == new):
+            show(f"L'adreça vella no redirigeix a la nova ({old} → {dest})", [old])
+        if not any(u.rstrip("/").endswith("/" + new) for u in B["sitemap"]):
+            show(f"L'adreça nova no és al sitemap ({new})", [new])
+        if any(u.rstrip("/").endswith("/" + old) for u in B["sitemap"]):
+            show(f"L'adreça vella encara és al sitemap ({old})", [old])
     for p in A["pages"]:
+        if p in MOV:
+            continue
         if p in B["pages"] and B["pages"][p]["refresh"] and not A["pages"][p]["refresh"]:
             dest = B["pages"][p]["refresh"]
             c = classify(dest, p)
@@ -210,7 +230,8 @@ def main():
             elif not ok:
                 show(f"Redirecció amb destí que no existeix ({p} → {dest})", [p])
     show("Adreces del sitemap que han desaparegut",
-         [u for u in A["sitemap"] - B["sitemap"] if not allowed(u.split("//", 1)[-1].split("/", 1)[-1].rstrip("/"), P["pagines"])])
+         [u for u in A["sitemap"] - B["sitemap"] if not allowed(u.split("//", 1)[-1].split("/", 1)[-1].rstrip("/"), P["pagines"])
+          and u.split("//", 1)[-1].split("/", 1)[-1].rstrip("/") not in MOV])
     show("Adreces noves al sitemap (informatiu)", B["sitemap"] - A["sitemap"], fail=False)
 
     # 2. Ids (pàgines que han desaparegut ja s'han comptat a dalt)
@@ -218,14 +239,19 @@ def main():
     for p, d in A["pages"].items():
         if p not in B["pages"] or p in gone_pages:
             continue
-        for i in d["ids"] - B["pages"][p]["ids"]:
+        q = MOV.get(p, p)   # pàgina moguda: els ids es busquen a l'adreça nova
+        if q not in B["pages"]:
+            continue
+        for i in d["ids"] - B["pages"][q]["ids"]:
             key = f"{p}#{i}"
             if allowed(key, P["ids"]) or allowed(p, P["pagines"]):
                 continue
             (lost_routes if ROUTE_ID_RE.search(i) else lost_ids).append(key)
     show("Ids de RUTA que han desaparegut", lost_routes)
     show("Altres ids (seccions, grups, mapes) que han desaparegut", lost_ids)
-    new_ids = sum(len(d["ids"] - A["pages"].get(p, {"ids": set()})["ids"]) for p, d in B["pages"].items())
+    REV = {n: o for o, n in MOV.items()}
+    new_ids = sum(len(d["ids"] - A["pages"].get(REV.get(p, p), {"ids": set()})["ids"] - (A["pages"][p]["ids"] if p in MOV and p in A["pages"] else set()))
+                  for p, d in B["pages"].items())
     print(f"\n· Ids nous (informatiu): {new_ids}")
 
     # 3. Cercador per ubicació
@@ -252,13 +278,28 @@ def main():
     for p, e in ext_a.items():
         if p not in B["pages"] or p in gone_pages:
             continue
-        for u in e - ext_b.get(p, set()):
+        for u in e - ext_b.get(MOV.get(p, p), set()):
             if not allowed(f"{p or '/'} -> {u}", P["enllacos"]) and not allowed(p, P["pagines"]):
                 lost_ext.append(f"{p or '/'} -> {u}")
     show("Enllaços de fora que una pàgina ha perdut", lost_ext)
     show("Enllaços interns trencats NOUS", broken_b - broken_a)
     show(f"Enllaços interns que ja eren trencats abans (informatiu; abans {len(broken_a)}, després {len(broken_b)})",
          broken_b & broken_a, fail=False)
+
+    # 6b. Enllaços interns que passen per una pàgina de redirecció (p. ex. una adreça vella d'un curs)
+    def via_redirect(s):
+        out = set()
+        for page, d in s["pages"].items():
+            if d["refresh"]:
+                continue
+            for h in d["hrefs"]:
+                c = classify(h, page)
+                if c and c[0] == "int" and c[1] in s["pages"] and s["pages"][c[1]]["refresh"]:
+                    out.add(f"{page or '/'} -> /{c[1]}")
+        return out
+    vr_a, vr_b = via_redirect(A), via_redirect(B)
+    show("Enllaços interns NOUS que passen per una pàgina de redirecció", vr_b - vr_a)
+    show(f"Enllaços interns que ja passaven per una redirecció (informatiu)", vr_b & vr_a, fail=False)
 
     # 7. Fitxers
     show("Fitxers d'assets que han desaparegut", [f for f in A["files"] - B["files"] if not allowed(f, P["fitxers"])])

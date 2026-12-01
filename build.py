@@ -793,6 +793,11 @@ site_t["afins_page"]["safety_html"] = Markup(site["afins_page"]["safety_html"])
 render("afines.html", "entidades-y-espacios-afines", section="entidades", page_title="Para entidades y espacios afines", page_description=site["afins_page"]["lead"].replace("**", ""), pp=site_t["afins_page"])
 for c in site["courses"]:
     render("course.html", c["slug"], section="cursos", page_title=c["title"], page_description=c["subtitle"], course=c)
+    # Adreces velles del curs (data/site.json › courses › old_slugs): pàgina de redirecció a l'adreça nova (meta refresh,
+    # canonical a la nova i enllaç visible), com les de data/site.json › redirects. No surten al sitemap.
+    for _old in c.get("old_slugs", []):
+        _render("redirect.html", _old, section="cursos", page_title=_rd["title"], redirect_to=SITE_URL + c["slug"] + "/",
+                rd={"title": _rd["title"], "link": _rd["link"]}, root="../")
 for city in cities:
     render("city.html", city["slug"], section="ciudades", page_title=city["name"], page_description=city["summary"], city=city)
 for t in subpages:

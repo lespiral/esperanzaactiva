@@ -3,8 +3,10 @@
 {% block content %}
 <section class="wrap wrap--narrow redirect">
   <h1>{{ rd.title }}</h1>
+  {% if rd.text %}
   <p>{{ rd.text }}</p>
-  <p><a class="btn btn--primary" href="{{ redirect_to }}">{{ rd.link }}{{ icon('external', 'ext__i') }}<span class="ext__note ext__note--on">{{ rd.note }}</span></a></p>
+  {% endif %}
+  <p><a class="btn btn--primary" href="{{ redirect_to }}">{{ rd.link }}{% if rd.note %}{{ icon('external', 'ext__i') }}<span class="ext__note ext__note--on">{{ rd.note }}</span>{% endif %}</a></p>
   <p><a href="{{ redirect_to }}">{{ redirect_to }}</a></p>
 </section>
 {% endblock %}
