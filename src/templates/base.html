@@ -10,6 +10,7 @@
   {% if redirect_to %}<meta http-equiv="refresh" content="0; url={{ redirect_to }}">{% endif %}
   {% if canonical %}<link rel="canonical" href="{{ canonical }}">
   <meta property="og:url" content="{{ canonical }}">{% endif %}
+  {% if alternates %}{{ "\n" }}{% for lang, href in alternates %}  <link rel="alternate" hreflang="{{ lang }}" href="{{ href }}">{{ "\n" }}{% endfor %}{% endif %}
   <meta property="og:title" content="{{ page_title or site.name }}">
   <meta property="og:description" content="{{ page_description or site.description }}">
   <meta property="og:type" content="website">

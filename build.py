@@ -622,6 +622,16 @@ env.globals.update(icon=icon, school_privacy_url=json.loads((DATA / "legal.json"
 
 
 PAGES = []
+# ---- hreflang (data/hreflang.json): etiquetes només a les pàgines amb parella real a l'altra web ----
+# Cada pàgina de la taula porta una etiqueta per llengua (ca i es), amb la seva pròpia inclosa; l'adreça de la seva llengua
+# ha de ser exactament el canonical. Si una pàgina de la taula no existeix, la compilació s'atura.
+_hl = json.loads((DATA / "hreflang.json").read_text(encoding="utf-8"))
+_HL_IDX = 1   # 0 = .cat, 1 = .org
+HL = {}
+for _pair in _hl["pairs"]:
+    HL[_pair[_HL_IDX]] = [("ca", _hl["urls"]["ca"] + _pair[0] + ("/" if _pair[0] else "")),
+                          ("es", _hl["urls"]["es"] + _pair[1] + ("/" if _pair[1] else ""))]
+HL_SEEN = set()
 
 
 def render(template, path, **ctx):
@@ -635,7 +645,14 @@ def render(template, path, **ctx):
         canonical = redirect_to
     if isinstance(ctx.get("page_description"), str):
         ctx["page_description"] = ctx["page_description"].replace("**", "")
-    html = env.get_template(template).render(root=root, canonical=canonical, **ctx)
+    alternates = None
+    if path in HL and not redirect_to and canonical:
+        alternates = HL[path]
+        HL_SEEN.add(path)
+        _own = dict(alternates)["ca" if _HL_IDX == 0 else "es"]
+        if _own != canonical:
+            raise SystemExit(f"hreflang: l'adreça pròpia de «{path}» ({_own}) no coincideix amb el canonical ({canonical})")
+    html = env.get_template(template).render(root=root, canonical=canonical, alternates=alternates, **ctx)
     dest = OUT / path / "index.html" if not path.endswith(".html") else OUT / path
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(html, encoding="utf-8")
@@ -683,7 +700,7 @@ for city in cities:
     city["summary"] = "Rutas a pie por curso. " + " · ".join(counts) + "."
     summaries[city["slug"]] = {"text": city["summary"], "has": True}
     city["blocks"] = [x for x in city["blocks"] if x["total"]] + [x for x in city["blocks"] if not x["total"]]
-render("home.html", "", section="inicio")
+render("home.html", "", section="inicio", page_description=site_t["home"]["meta_description"])
 render("courses.html", "cursos", section="cursos", page_title="Los cursos", cp=site_t["courses_page"])
 render("cities.html", "ciudades", section="ciudades", page_title=site_t["cities_page"]["title"], cp=site_t["cities_page"])
 render("faq.html", "preguntas", section="preguntas", page_title="Preguntas", fp=fp)
@@ -752,6 +769,10 @@ if (SRC / "img").exists():
 if (SRC / "fonts").exists():
     shutil.copytree(SRC / "fonts", OUT / "assets" / "fonts")
 (OUT / ".nojekyll").write_text("")
+_hl_falten = sorted(set(HL) - HL_SEEN)
+if _hl_falten:
+    raise SystemExit("hreflang: pàgines de data/hreflang.json que no existeixen en aquesta web: " + ", ".join(_hl_falten))
+print(f"hreflang: {len(HL_SEEN)} pàgines amb etiquetes")
 if NOINDEX:
     (OUT / "robots.txt").write_text("User-agent: *\nDisallow: /\n")
 else:

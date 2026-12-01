@@ -37,6 +37,8 @@ from urllib.parse import urlsplit, unquote
 
 ID_RE = re.compile(r'\bid="([^"]+)"')
 HREF_RE = re.compile(r'\b(?:href|src)="([^"]*)"')
+# Les etiquetes hreflang apunten per definició a l'altra web: no són enllaços interns d'aquesta (no es comproven aquí; ho fa tools/comprova_hreflang.py)
+ALT_RE = re.compile(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">')
 REFRESH_RE = re.compile(r'<meta[^>]+http-equiv="refresh"[^>]+content="[^"]*url=([^"]+)"', re.I)
 LOC_RE = re.compile(r"<loc>([^<]+)</loc>")
 ROUTE_ID_RE = re.compile(r"-ruta-\d+$")
@@ -66,7 +68,7 @@ def scan(docs):
         if f.suffix == ".html":
             txt = f.read_text(encoding="utf-8", errors="replace")
             ids = ID_RE.findall(txt)
-            hrefs = HREF_RE.findall(txt)
+            hrefs = HREF_RE.findall(ALT_RE.sub('', txt))
             m = REFRESH_RE.search(txt)
             pages[page_key(docs, f)] = {"ids": set(ids), "hrefs": hrefs, "refresh": m.group(1) if m else None}
         elif rel.startswith("assets/") or rel in ("CNAME", "robots.txt", "sitemap.xml"):
