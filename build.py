@@ -791,6 +791,12 @@ _nb = dict(site_t["nearby"]); _nb.update({k: v for k, v in site_t["afins_page"][
 site_t["afins_page"]["nearby_L"] = _nb
 site_t["afins_page"]["safety_html"] = Markup(site["afins_page"]["safety_html"])
 render("afines.html", "entidades-y-espacios-afines", section="entidades", page_title="Para entidades y espacios afines", page_description=site["afins_page"]["lead"].replace("**", ""), pp=site_t["afins_page"])
+# Pàgina d'arribada per a qui ve d'una entitat (data/site.json › landing). Surt al sitemap, no al menú.
+_lp = site["landing"]
+for _k in _lp["thinkific"]:
+    if not courses[_k].get("thinkific"):
+        sys.exit(f"landing: el curs {_k} no té enllaç de Thinkific a data/site.json")
+render("landing.html", _lp["slug"], section=_lp["section"], page_title=_lp["title"], page_description=_lp["lead"], lp=_lp)
 for c in site["courses"]:
     render("course.html", c["slug"], section="cursos", page_title=c["title"], page_description=c["subtitle"], course=c)
     # Adreces velles del curs (data/site.json › courses › old_slugs): pàgina de redirecció a l'adreça nova (meta refresh,
