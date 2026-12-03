@@ -245,13 +245,32 @@
 {# ---------- Portada visual (3/12/2026) ----------
    art(): contenidor amb la il·lustració SVG (la de dins del «call»). Si a data/site.json › visuals › <clau> hi ha "src"
    (fitxer dins src/img/), es mostra aquesta foto en lloc de la il·lustració, sense tocar res més. #}
-{% macro art(key, root, cls='') -%}
+{% macro art(key, root, cls='', eager=False) -%}
 {% set v = (site.visuals or {}).get(key) or {} %}
-<div class="arc {{ cls }}">
+{% set photo = v.src and v.foto is not false %}
+{% set fb = caller()|trim if caller else '' %}
+{% if photo or fb %}<div class="arc {{ cls }}{{ ' arc--photo' if photo else '' }}">
   <div class="arc__in">
-    {%- if v.src %}<img src="{{ root }}assets/img/{{ v.src }}" alt="{{ v.alt or '' }}" loading="lazy" decoding="async">{% else %}{{ caller() }}{% endif %}
+    {{ fb|safe }}
+    {%- if photo %}<picture class="arc__ph">{% if v.src_m %}<source media="(max-width: 899px)" srcset="{{ root }}assets/img/{{ v.src_m }}">{% endif %}<img src="{{ root }}assets/img/{{ v.src }}"{% if v.w %} width="{{ v.w }}" height="{{ v.h }}"{% endif %} alt="{{ v.alt or '' }}" {% if eager %}loading="eager" fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async" style="{% if v.pos %}object-position: {{ v.pos }}{% endif %}" onerror="{% if fb %}this.parentNode.remove(){% else %}var a=this.closest('.arc');a&&a.remove(){% endif %}"></picture>{% endif %}
   </div>
-</div>
+</div>{% endif %}
+{%- endmacro %}
+
+{# Mosaic de fotos amb peu (portada, «On vols caminar?»): items = claus de site.visuals; cada una amb src, srcset (opcional), alt i peu #}
+{% macro mosaic(keys, root) -%}
+{% set vs = site.visuals or {} %}
+{% set ns = namespace(ok=true) %}{% for k in keys %}{% if not (vs.get(k) or {}).get('src') %}{% set ns.ok = false %}{% endif %}{% endfor %}
+{% if ns.ok %}
+<ul class="mosaic" role="list">
+  {% for k in keys %}{% set v = vs[k] %}
+  <li class="mosaic__i mosaic__i--{{ loop.index }}"><figure class="mosaic__fig">
+    <img src="{{ root }}assets/img/{{ v.src }}"{% if v.src_m %} srcset="{{ root }}assets/img/{{ v.src_m }} 480w, {{ root }}assets/img/{{ v.src }} 960w" sizes="(max-width: 760px) 92vw, (max-width: 1200px) 50vw, 600px"{% endif %}{% if v.w %} width="{{ v.w }}" height="{{ v.h }}"{% endif %} alt="{{ v.alt or '' }}" loading="lazy" decoding="async"{% if v.pos %} style="object-position: {{ v.pos }}"{% endif %} onerror="var l=this.closest('li');l&&l.remove()">
+    <figcaption class="mosaic__cap">{{ v.caption }}</figcaption>
+  </figure></li>
+  {% endfor %}
+</ul>
+{% endif %}
 {%- endmacro %}
 
 {# Targetes dels cursos de la portada: capçalera il·lustrada i, al mòbil, carrusel horitzontal (punts amb site.js) #}

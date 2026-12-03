@@ -374,14 +374,18 @@
   },
 
   "visuals": {
-    "_nota": "Imatges de la portada. Ara són il·lustracions SVG. Per posar-hi una foto: copia-la a src/img/ i escriu aquí 'src' (nom del fitxer, webp o jpg, idealment menys de 200 KB) i 'alt' (text alternatiu). Sense 'src', surt la il·lustració. Claus: hero, vida, cuidar, mon, dia, mapa, entitats.",
+    "_nota": "Imatges de la portada. Cada clau té una il·lustració SVG com a reserva. Per posar-hi una foto: copia-la a src/img/ i escriu 'src' (webp o jpg, menys de 200 KB), 'alt', i si cal 'src_m' (versió de mòbil), 'w' i 'h', 'pos' (object-position) i 'caption' (peu, només al mosaic). Hero: 'foto': false torna a la il·lustració (la foto es manté a la configuració). Claus: hero, vida, cuidar, mon, dia, mapa, entitats, carrer, jardi, cami, mans.",
     "map_label": true,
-    "hero": {"src": "", "alt": ""},
+    "hero": {"src": "ambient/parc-hero.webp", "src_m": "ambient/parc-hero-m.webp", "w": 840, "h": 1046, "pos": "50% 55%", "foto": true, "alt": "Camino de grava por un parque de ciudad con árboles y bancos"},
     "vida": {"src": "", "alt": ""},
     "cuidar": {"src": "", "alt": ""},
     "mon": {"src": "", "alt": ""},
     "dia": {"src": "", "alt": ""},
     "mapa": {"src": "", "alt": ""},
+    "carrer": {"src": "ambient/carrer.webp", "src_m": "ambient/carrer-480.webp", "w": 960, "h": 640, "alt": "Calle empedrada con plátanos", "caption": "Por las calles"},
+    "jardi": {"src": "ambient/jardi.webp", "src_m": "ambient/jardi-480.webp", "w": 960, "h": 600, "alt": "Jardín con una fuente de piedra y un banco", "caption": "Por parques y jardines"},
+    "cami": {"src": "ambient/cami.webp", "src_m": "ambient/cami-480.webp", "w": 960, "h": 640, "alt": "Camino de tierra junto a un campo", "caption": "Hacia miradores y caminos"},
+    "mans": {"src": "ambient/mans.webp", "src_m": "ambient/mans-m.webp", "w": 760, "h": 680, "pos": "50% 50%", "alt": "Dos manos sosteniendo una taza"},
     "entitats": {"src": "", "alt": ""}
   },
   "home": {

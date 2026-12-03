@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "parts.html" import course_cards, art, course_cards_art, num, stat_icon, faq_item, place_nav, nearby, waitlist, therapy_box %}
+{% from "parts.html" import course_cards, art, mosaic, course_cards_art, num, stat_icon, faq_item, place_nav, nearby, waitlist, therapy_box %}
 {% block content %}
 {# Mientras algún curso sea «Próximamente» (soon), el primer botón lleva a las rutas y el segundo a la lista de espera; si ninguno lo es, vuelven los textos de siempre (h.hero_actions.open) #}
 {% set soon = site.courses|selectattr('soon')|list|length > 0 %}
@@ -20,7 +20,7 @@
       {% endif %}
     </div>
     </div>
-    {% call art('hero', root, 'arc--hero') %}{% include "ilustracions/hero.svg" %}{% endcall %}
+    {% call art('hero', root, 'arc--hero', eager=True) %}{% include "ilustracions/hero.svg" %}{% endcall %}
   </div>
 </section>
 
@@ -78,6 +78,7 @@
         {% if example_route %}<p class="walk__tag" aria-hidden="true">{{ icon('pin') }}<span>{{ example_route }}</span></p>{% endif %}
       </div>
     </div>
+    {{ mosaic(['carrer','jardi','cami'], root) }}
     {% if site.cities %}
     {{ place_nav('elige-lugar', pt, root, site.place_nav, cls='placenav--center') }}
     {{ nearby(site.nearby, root) }}
@@ -88,9 +89,12 @@
 
 <section class="band band--green band--wave band--wave-cream" id="cada-curso-7-pasos" aria-labelledby="h-seven">
   <div class="wrap">
-    <div class="seven__text seven__text--top">
-      <h2 class="band__title band__title--left" id="h-seven">{{ h.seven_title }}</h2>
-      <p>{{ h.seven_text }}</p>
+    <div class="seven__head">
+      <div class="seven__text seven__text--top">
+        <h2 class="band__title band__title--left" id="h-seven">{{ h.seven_title }}</h2>
+        <p>{{ h.seven_text }}</p>
+      </div>
+      {% call art('mans', root, 'arc--mans') %}{% endcall %}
     </div>
     {# Els quatre moments de cada passa ara surten a la llegenda de la infografia (abans, h.seven_moments) #}
     {% include "infografies/infografia-7-passes.html" %}
