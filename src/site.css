@@ -1119,3 +1119,6 @@ strong.mk { color: var(--green-900); font-weight: 700; background: linear-gradie
 /* Portada: frase sola a sobre de la franja de fotos (3/12/2026) */
 .mosaic__lead { margin: 28px auto 0; max-width: 720px; text-align: center; color: var(--muted); font-size: 1rem; line-height: 1.55; }
 .mosaic__lead + .carousel .mosaic { margin-top: 18px; }
+
+/* Portada: nota discreta sota la franja de fotos (3/12/2026) */
+.mosaic__note { margin: 12px auto 28px; max-width: 720px; text-align: center; color: var(--muted); font-size: .875rem; line-height: 1.5; }
