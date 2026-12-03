@@ -1031,6 +1031,7 @@ strong.mk { color: var(--green-900); font-weight: 700; background: linear-gradie
 /* Facilitador: targeta sense foto */
 .cband--about { padding-top: clamp(40px, 6vw, 56px); padding-bottom: clamp(40px, 6vw, 56px); }
 .cabout { padding: clamp(22px, 4vw, 34px); background: var(--cream); border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); }
+.cabout__pic { margin: 0 0 18px; }
 .cabout h2 { font-size: 1.4rem; margin-bottom: 12px; }
 .cabout p:last-child { margin-bottom: 0; }
 
@@ -1049,7 +1050,11 @@ strong.mk { color: var(--green-900); font-weight: 700; background: linear-gradie
   .chero__in { grid-template-columns: minmax(0, 1fr); gap: 22px; text-align: center; }
   .chero__text { display: flex; flex-direction: column; align-items: center; }
   .chero__sub { margin: 0 auto; }
-  .arc--course { order: -1; justify-self: center; width: min(170px, 46vw); }
+  .arc--course { order: -1; justify-self: center; width: min(210px, 56vw); aspect-ratio: 210 / 104; }
+  .arc--course .arc__in svg { inset: auto; left: 0; top: 50%; transform: translateY(-46%); width: 100%; height: auto; }
+  .chero { padding-top: 14px; }
+  .chero__in { gap: 14px; }
+  .chero__back { margin-bottom: 4px; }
   .ccards { grid-template-columns: minmax(0, 1fr); }
   .ccard:last-child:nth-child(odd) { grid-column: auto; }
   .cpath__i { gap: 14px; }

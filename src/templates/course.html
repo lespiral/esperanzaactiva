@@ -94,6 +94,12 @@
 <section class="band band--white cband cband--about" id="sobre-el-facilitador" aria-labelledby="h-about">
   <div class="wrap wrap--mid">
     <div class="cabout">
+      {% if facilitator_photo %}
+      <picture class="about__pic cabout__pic">
+        <source srcset="{{ root }}assets/img/aleix-boronat.webp" type="image/webp">
+        <img class="about__photo" src="{{ root }}assets/img/aleix-boronat.jpg" alt="Aleix Boronat" width="480" height="480" loading="lazy" decoding="async">
+      </picture>
+      {% endif %}
       <p class="about__eyebrow">{{ cc.about_title }}</p>
       <h2 id="h-about">{{ cc.about_name }}</h2>
       {% for p in cc.about %}<p>{{ p|elara }}</p>{% endfor %}
