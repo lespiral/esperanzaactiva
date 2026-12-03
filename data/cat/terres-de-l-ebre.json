@@ -5,7 +5,7 @@
   "title": "Caminar per les Terres de l'Ebre",
   "region": "Baix Ebre, Montsià, Ribera d'Ebre i Terra Alta",
   "summary": "5 rutes de l'economia social i solidària, 166 de centres educatius i 38 de miradors en 52 municipis.",
-  "intro": "Rutes a peu per fer el temps de reflexió de cada passa, des d'entitats de l'economia social i solidària, de centres educatius i de miradors.",
+  "intro": "Rutes a peu per fer el temps de reflexió de cada passa.",
   "zones": {
     "by": "section",
     "label": "Vés directament al teu poble",
@@ -2169,7 +2169,7 @@
               "title": "Amposta",
               "id": "amposta-miradors",
               "route_prefix": "amposta-miradors",
-              "nav": "Amposta (miradors)",
+              "nav": "Amposta (mapa 3)",
               "routes": [
                 {
                   "n": 902,

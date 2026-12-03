@@ -5,7 +5,7 @@
   "title": "Caminar pel Camp de Tarragona",
   "region": "Camp de Tarragona",
   "summary": "16 rutes de l'economia social i solidària, 338 de centres educatius i 58 de miradors en 90 municipis.",
-  "intro": "Rutes a peu per fer el temps de reflexió de cada passa, des d'entitats de l'economia social i solidària, de centres educatius i de miradors.",
+  "intro": "Rutes a peu per fer el temps de reflexió de cada passa.",
   "zones": {
     "by": "section",
     "label": "Vés directament al teu poble",
@@ -4192,7 +4192,7 @@
               "title": "Tarragona",
               "id": "tarragona-miradors",
               "route_prefix": "tarragona-miradors",
-              "nav": "Tarragona (miradors)",
+              "nav": "Tarragona (mapa 8)",
               "routes": [
                 {
                   "n": 911,

@@ -141,7 +141,7 @@
     {% set titled = b.parts|selectattr('title')|list %}
     {% if titled|length > 1 %}
     <nav class="partnav" aria-label="Tipos de rutas">
-      {% for p in titled %}<a class="partnav__a" href="#{{ p.id }}">{{ icon('arrow', 'i--down') }}<span><strong>{{ p.nav or p.title }}</strong><small>{{ p.count }} rutas</small></span></a>{% endfor %}
+      {% for p in titled %}<a class="partnav__a" href="#{{ p.id }}">{{ icon('arrow', 'i--down') }}<span><strong>{{ p.nav or p.title }}</strong><small>{{ p.count }} {{ 'ruta' if p.count == 1 else 'rutas' }}</small></span></a>{% endfor %}
     </nav>
     {% endif %}
 
@@ -186,7 +186,7 @@
     </div>
     {% endfor %}
     {% else %}
-    {% set ttl = (g.head or g.title) ~ ((' · ' ~ g.tag) if g.tag else '') %}
+    {% set ttl = g.head or g.title %}
     <div class="group" id="{{ g.id }}">
       <details class="routes"{% if g.open %} open{% endif %}>
         <summary><span class="routes__ic" aria-hidden="true">{{ icon('pin') }}</span><span class="routes__t"><strong>{{ ttl }}</strong>{% if g.fresh or g.count|string not in g.title %}<small>{{ g.count }} {{ 'ruta' if g.count == 1 else 'rutas' }}</small>{% endif %}</span>{{ icon('caret', 'faq__caret') }}</summary>
