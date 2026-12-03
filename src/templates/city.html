@@ -19,11 +19,11 @@
 </li>
 {%- endmacro %}
 
-{% macro map_box(m, part=0) -%}
+{% macro map_box(m, part=0, cap='') -%}
 <figure class="map"{% if m.id and part != 2 %} id="{{ m.id }}"{% endif %}>
-  {% if m.label %}<div class="map__head"><p class="map__label">{{ icon('map') }}{{ m.title if part else m.label }}</p>{% if m.back %}<a class="map__back" href="#{{ m.back.href }}">{{ icon('caret', 'i--up') }}{{ m.back.text }}</a>{% endif %}</div>{% endif %}
+  {% if m.label %}<div class="map__head"><p class="map__label">{{ icon('map') }}{{ cap or (m.title if part else m.label) }}</p>{% if m.back %}<a class="map__back" href="#{{ m.back.href }}">{{ icon('caret', 'i--up') }}{{ m.back.text }}</a>{% endif %}</div>{% endif %}
   <div class="map__frame">
-    <iframe data-src="https://www.google.com/maps/d/embed?mid={{ m.mid }}&amp;ehbc=2E312F&amp;ll={{ m.ll }}&amp;z={{ m.z }}" title="Mapa: {{ m.title }}" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe><div class="map__consent"><p>{{ site.consent.placeholder }}</p><button type="button" class="btn btn--primary" data-consent="accept">{{ site.consent.show }}</button></div>
+    <iframe data-src="https://www.google.com/maps/d/embed?mid={{ m.mid }}&amp;ehbc=2E312F&amp;ll={{ m.ll }}&amp;z={{ m.z }}" title="Mapa: {{ cap or m.title }}" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe><div class="map__consent"><p>{{ site.consent.placeholder }}</p><button type="button" class="btn btn--primary" data-consent="accept">{{ site.consent.show }}</button></div>
   </div>
   <figcaption><a href="https://www.google.com/maps/d/viewer?mid={{ m.mid }}" target="_blank" rel="noopener">{{ icon('external') }}Abrir el mapa a pantalla completa</a></figcaption>
 </figure>
@@ -111,7 +111,7 @@
     {% if b.school %}<p class="block__actions"><a class="btn btn--primary" href="{{ root }}{{ site.centros_fuera.base }}/{{ b.school.href.split('/',1)[1] if b.school.href.startswith(site.centros_fuera.base ~ '/') else b.school.href }}">{{ site.centros_fuera.T.city_btn.replace('{n}', b.school.n|string).replace('{name}', city.name) }} {{ icon('arrow') }}</a></p>{% endif %}
     {% if school_privacy_url and not b.course.soon and not cc.cta_building %}<p class="cta-privacy"><a href="{{ school_privacy_url }}" target="_blank" rel="noopener">Política de privacidad de la escuela en línea</a></p>{% endif %}
     {% set sa = b.see_also or city.see_also %}
-    {% if sa and b.total %}
+    {% if sa and b.total and not is_territory %}
     <ul class="see-also">
       {% for s in sa %}<li><a href="{{ root }}{{ s.href }}">{{ icon('arrow') }}<span>{{ s.text }}</span></a></li>{% endfor %}
     </ul>
@@ -168,25 +168,30 @@
 
     {% if p.zones %}{{ picker(p.zones.id, p.zones.label, p.zones.placeholder, p.zones.options, 'nav', 'picker--zones') }}{% endif %}
 
+    {% if is_territory %}<div class="towns">
+    {% if loop.first %}{% for r in b.see_rows %}
+    <div class="group group--page"><div class="routes routes--page"><a class="routes__link" href="{{ root }}{{ r.href }}"><span class="routes__ic" aria-hidden="true">{{ icon('pin') }}</span><span class="routes__t"><strong>{{ r.name }}</strong><small>{{ r.n }} {{ 'ruta' if r.n == 1 else 'rutas' }}</small></span>{{ icon('arrow', 'routes__arrow') }}</a></div></div>
+    {% endfor %}{% endif %}{% endif %}
     {% for g in p.groups %}
     {% if g.split %}
-    <div class="group" id="{{ g.id }}">
-      {% for s in g.sections %}
-      <details class="routes{% if not loop.first %} routes--next{% endif %}">
-        <summary><span class="routes__ic" aria-hidden="true">{{ icon('pin') }}</span><span class="routes__t"><strong>{{ s.title }}{% if s.tag %} · {{ s.tag }}{% endif %}</strong><small>{{ s.routes|length }} {{ 'ruta' if s.routes|length == 1 else 'rutas' }}</small></span>{{ icon('caret', 'faq__caret') }}</summary>
-        {% set pf = loop.first %}{% for m in g.maps %}{{ map_box(m, 1 if pf else 2) }}{% endfor %}
+    {% for s in g.sections %}
+    <div class="group"{% if loop.first %} id="{{ g.id }}"{% endif %}>
+      <details class="routes">
+        <summary><span class="routes__ic" aria-hidden="true">{{ icon('pin') }}</span><span class="routes__t"><strong>{{ s.head }}</strong><small>{{ s.routes|length }} {{ 'ruta' if s.routes|length == 1 else 'rutas' }}</small></span>{{ icon('caret', 'faq__caret') }}</summary>
+        {% set sfirst = loop.first %}{% for m in g.maps %}{{ map_box(m, 1 if sfirst else 2, s.head if g.maps|length == 1 else '') }}{% endfor %}
         <h{{ hl }} class="routes__district" id="{{ s.id }}">{{ s.title }}</h{{ hl }}>
         {% if s.town_sum %}<p class="routes__town"><strong>{{ s.town_sum.head }}</strong>{% for t in s.town_sum.parts %} · {% if t.href %}<a href="#{{ t.href }}">{{ t.text }}</a>{% else %}{{ t.text }}{% endif %}{% endfor %}</p>{% endif %}
         <ol class="routes__list">{% for r in s.routes %}{{ route_item(r, hl + 1) }}{% endfor %}</ol>
       </details>
-      {% endfor %}
     </div>
+    {% endfor %}
     {% else %}
+    {% set ttl = (g.head or g.title) ~ ((' · ' ~ g.tag) if g.tag else '') %}
     <div class="group" id="{{ g.id }}">
       <details class="routes"{% if g.open %} open{% endif %}>
-        <summary><span class="routes__ic" aria-hidden="true">{{ icon('pin') }}</span><span class="routes__t"><strong>{{ g.head or g.title }}{% if g.tag %} · {{ g.tag }}{% endif %}</strong>{% if g.count|string not in g.title %}<small>{{ g.count }} {{ 'ruta' if g.count == 1 else 'rutas' }}</small>{% endif %}</span>{{ icon('caret', 'faq__caret') }}</summary>
+        <summary><span class="routes__ic" aria-hidden="true">{{ icon('pin') }}</span><span class="routes__t"><strong>{{ ttl }}</strong>{% if g.fresh or g.count|string not in g.title %}<small>{{ g.count }} {{ 'ruta' if g.count == 1 else 'rutas' }}</small>{% endif %}</span>{{ icon('caret', 'faq__caret') }}</summary>
         {# Paquet A: el mapa, dins del desplegable (es carrega quan s'obre) #}
-        {% for m in g.maps %}{{ map_box(m) }}{% endfor %}
+        {% for m in g.maps %}{{ map_box(m, 0, ttl if (is_territory and g.maps|length == 1) else '') }}{% endfor %}
         {% if not g.maps and g.map_pending %}
         <div class="map map--pending"><p>{{ icon('map') }}<span>{{ g.map_pending }}</span></p></div>
         {% endif %}
@@ -203,6 +208,7 @@
     </div>
     {% endif %}
     {% endfor %}
+    {% if is_territory %}</div>{% endif %}
     {% if p.title %}</div>{% endif %}
     {% endfor %}
   </section>

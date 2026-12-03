@@ -272,6 +272,96 @@ hp = site["health_page"]
 hp["safety_html"] = Markup(hp["safety_html"])
 site["home"]["faq"] = [(q, Markup(f"<p>{a}</p>")) for q, a in site["home"]["faq"]]
 
+# Canvi 6 (3/12/2026): títols i etiquetes de mapes sense números de ruta ni codis.
+_RNG = r"\d+\s*[–-]\s*\d+"
+
+
+def _strip_range1(s):
+    """Treu el rang de rutes d'un títol: torna (base, (i, M) o None, tenia_rang)."""
+    pats = [(rf"\s*\(mapa (\d+)/(\d+), rut[ae]s? {_RNG}\)$", True),
+            (rf"\s*\(rut[ae]s? {_RNG}\)$", False),
+            (r"\s*\(\d+(?:[–-]\d+)?(?:, \d+(?:[–-]\d+)?)*\)$", False),
+            (rf",\s*rut[ae]s? {_RNG}$", False),
+            (r"\s*[·:]\s*rut[ae]s? \d+ a \d+$", False)]
+    for pat, has in pats:
+        m = re.search(pat, s, re.I)
+        if m:
+            return s[:m.start()], ((int(m.group(1)), int(m.group(2))) if has else None), True
+    m = re.match(r"^Rut[ae]s? \d+ a \d+(?: · (.*))?$", s, re.I)
+    if m:
+        return (m.group(1) or ""), None, True
+    return s, None, False
+
+
+def _strip_range(s):
+    """Com _strip_range1, però pot treure un sufix «(1)» i després el prefix «Rutes N a M ·»."""
+    base, info, had = _strip_range1(s)
+    if had:
+        b2, i2, h2 = _strip_range1(base)
+        if h2 and b2.strip():
+            return b2, info or i2, True
+    return base, info, had
+
+
+def _renumber(items):
+    """items: [(objecte, camp, text de reserva)]. Els textos amb rang passen a «Base · mapa i de M»
+    (sense «mapa» si n'hi ha un de sol). Torna el nombre de textos canviats."""
+    parsed = []
+    for o, f, fb in items:
+        s = o.get(f)
+        if not isinstance(s, str):
+            continue
+        base, info, had = _strip_range(s)
+        if not had:
+            continue
+        if not base.strip() and fb:
+            base = fb
+        m = re.match(r"^(.*) · mapa (\d+)$", base)
+        if m:
+            base, info = m.group(1), (int(m.group(2)), None)
+        parsed.append((o, f, base, info))
+    by_base = {}
+    for o, f, base, info in parsed:
+        by_base.setdefault(base, []).append((o, f, info))
+    for base, lst in by_base.items():
+        M = len(lst)
+        for i, (o, f, info) in enumerate(lst, 1):
+            ii, mm = info if info else (i, M)
+            o[f] = base if (M == 1 and not info) else f"{base} · mapa {ii} de {mm or M}"
+            o["fresh"] = True
+    return len(parsed)
+
+
+_CODED = re.compile(r"^(?:Las|Les|Los|Els) \d+ rut(?:as|es)(?: del mapa \S+)?$")
+_MAPN = re.compile(r"^Mapa (\d+) de (\d+) \(\d+ rut[ae]s?\)$")
+
+
+def friendly_part(city, p, course, cfg):
+    groups = p["groups"]
+    # Els ids dels mapes (selector «Vés directament al mapa») es congelen abans de canviar els noms
+    if cfg.get("by") != "section" and len(groups) == 1 and len(groups[0]["maps"]) > 1:
+        for m in groups[0]["maps"]:
+            m["id"] = m.get("id") or f"{course['anchor']}-{slugify(m.get('zone') or m.get('label') or m['title'])}"
+    maps = [m for g in groups for m in g["maps"]]
+    def title_base(m):
+        t = _strip_range(m["title"])[0] if isinstance(m.get("title"), str) else ""
+        return t
+    _renumber([(m, "title", None) for m in maps])
+    for f in ("label", "zone"):
+        _renumber([(m, f, title_base(m)) for m in maps])
+    _renumber([(g, "title", None) for g in groups])
+    # «Les 5 rutes del mapa 1cCAoJ» → «Cuenca · mapa 2 de 4» (també els germans sense codi); «Mapa 5 de 12 (4 rutes)» → «Vic · mapa 5 de 12»
+    cand = [g for g in groups if " del mapa " in g["title"] and _CODED.match(g["title"])]
+    if cand:
+        for i, g in enumerate(cand, 1):
+            g["title"] = f"{city['name']} · mapa {i} de {len(cand)}" if len(cand) > 1 else city["name"]
+            g["fresh"] = True
+    for g in groups:
+        m = _MAPN.match(g["title"])
+        if m:
+            g["title"] = f"{city['name']} · mapa {m.group(1)} de {m.group(2)}"
+            g["fresh"] = True
+
 # Paquet A (1/12/2026): només presentació, cap id ni ruta es mou.
 PRES_T = {"rutes": "rutas", "ruta": "ruta", "here": "en esta página", "munis": "municipios"}
 
@@ -289,30 +379,41 @@ def presentacio(city, blocks, is_territory):
                 t = town.setdefault(s["title"], {})
                 v = t.setdefault(b["course"]["anchor"], [0, s["id"], b["course"]["short"]])
                 v[0] += len(s["routes"])
+        b["_per_key"] = per_key
+    # Canvis 4 i 6 (3/12/2026): un desplegable per poble (territoris); si un poble surt en més d'un tipus de ruta,
+    # el títol en porta el tipus; si en té més d'un mapa: «Girona · centres educatius · mapa 2 de 4».
+    TAGS = {'dia': 'economía social', 'cuidar': 'centros educativos', 'mon': 'miradores', 'vida': 'vida'}
+    kinds = {}
+    for b in blocks:
+        for g in b["groups"]:
+            for s in g.get("sections") or []:
+                kinds.setdefault(s["title"], set()).add(b["course"]["key"])
+    for b in blocks:
+        per_key, idx = b["_per_key"], {}
         for g in b["groups"]:
             secs = g.get("sections") or []
-            if len(secs) == 1 and len(per_key[_town_key(secs[0])]) > 1:
-                ns = [r["n"] for r in secs[0]["routes"]]
-                g["head"] = f"{secs[0]['title']} · {T['rutes']} {min(ns)}–{max(ns)}"
-                for m in g["maps"]:
-                    if m.get("label") == g["title"]:
-                        m["label"] = g["head"]
-        b["_per_key"] = per_key
-    # Canvi 4 (3/12/2026): a les pàgines de territori, un desplegable per poble; si un poble surt en més d'un tipus de ruta, el títol porta el tipus.
-    if is_territory:
-        TAGS = {'dia': 'economía social', 'cuidar': 'centros educativos', 'mon': 'miradores', 'vida': 'vida'}
-        kinds = {}
-        for b in blocks:
-            for g in b["groups"]:
-                for s in g.get("sections") or []:
-                    kinds.setdefault(s["title"], set()).add(b["course"]["key"])
-        for b in blocks:
-            for g in b["groups"]:
-                secs = g.get("sections") or []
+            if is_territory:
                 g["split"] = len(secs) > 1
-                for s in secs:
-                    s["tag"] = TAGS.get(b["course"]["key"]) if len(kinds[s["title"]]) > 1 else None
-                g["tag"] = secs[0]["tag"] if len(secs) == 1 else None
+            for s in secs:
+                key = _town_key(s)
+                tag = TAGS.get(b["course"]["key"]) if is_territory and len(kinds[s["title"]]) > 1 else None
+                s["tag"] = tag
+                base = f"{s['title']} · {tag}" if tag else s["title"]
+                n = len(per_key[key])
+                if n > 1:
+                    idx[key] = idx.get(key, 0) + 1
+                    s["head"] = f"{base} · mapa {idx[key]} de {n}"
+                else:
+                    s["head"] = base
+            if len(secs) == 1:
+                s = secs[0]
+                if len(per_key[_town_key(s)]) > 1:
+                    g["head"], g["fresh"], g["tag"] = s["head"], True, None
+                    for m in g["maps"]:
+                        if m.get("label") == g["title"]:
+                            m["label"] = g["head"]
+                else:
+                    g["tag"] = s["tag"]
     for b in blocks:
         done = set()
         for g in b["groups"]:
@@ -367,6 +468,7 @@ def process_groups(groups, course):
 # Ciutats i territoris. Un territori (p. ex. el Baix Llobregat) té la mateixa forma que
 # una ciutat, però agrupa les rutes per municipi i només mostra els cursos que hi tenen rutes.
 cities, territories = [], []
+BLOCK_TOTALS, CITY_NAMES = {}, {}   # nombre de rutes de cada curs a la pàgina de cada lloc (per als enllaços «té pàgina pròpia»)
 summaries = {}
 course_summaries = {k: {} for k in courses}
 territory_summaries = {k: {} for k in courses}
@@ -421,6 +523,7 @@ for c in site["cities"] + site.get("territories", []) + site.get("subpages", [])
                     p[nk] = dict(p[nk], html=[Markup(h) for h in p[nk]["html"]])
             # La primera part manté el desplegable del curs (#quan-la-vida-tria); les altres, el seu (#caminant-fem-salut-tria)
             cfg = dict(city.get("zones") or {}, **(b.get("zones") or {}), **(p.get("zones") or {}))
+            friendly_part(city, p, course, cfg)
             add_zones(p, p["groups"], course, cfg, pid=None if i == 0 else f"{p['id']}-tria")
         for nk in ("notice", "notice_pafes"):
             if b.get(nk):
@@ -428,6 +531,8 @@ for c in site["cities"] + site.get("territories", []) + site.get("subpages", [])
         b["parts"] = parts
         b["groups"] = [g for p in parts for g in p["groups"]]
         b["total"] = total
+        BLOCK_TOTALS[(city["slug"], key)] = total
+        CITY_NAMES[city["slug"]] = city["name"]
         b["summary"] = b.get("summary") or ("Todavía no hay rutas de este curso" if not total else f"{total} rutas")
         b["tele"] = telegraph(b["groups"]) if total else "Todavía no hay rutas de este curso"
         if not is_subpage:
@@ -441,6 +546,26 @@ for c in site["cities"] + site.get("territories", []) + site.get("subpages", [])
     city["tele"] = True
     # Primer els cursos que tenen rutes en aquesta ciutat; després, els que encara no en tenen
     city["blocks"] = [b for b in blocks if b["total"]] + [b for b in blocks if not b["total"]]
+    # Canvi 7: l'enllaç a la pàgina pròpia d'un poble és una fila de la llista de pobles del seu curs, amb el nombre de rutes
+    # de la pàgina d'aquell poble (no un text escrit a mà) i només al bloc del seu propi curs.
+    if is_territory:
+        placed = 0
+        for b in blocks:
+            b["see_rows"] = []
+            for sa in (b.get("see_also") or []) + (city.get("see_also") or []):
+                if sa["course"] == b["course"]["key"]:
+                    assert (sa["city"], sa["course"]) in BLOCK_TOTALS, f"{sa['city']} s'ha de generar abans que {city['slug']}"
+                    b["see_rows"].append({"name": CITY_NAMES[sa["city"]], "n": BLOCK_TOTALS[(sa["city"], sa["course"])], "href": sa["href"]})
+                    placed += 1
+        assert placed == len(city.get("see_also") or []) + sum(len(b.get("see_also") or []) for b in blocks), f"{city['slug']}: hi ha enllaços a pàgina pròpia que no surten a cap bloc"
+        # El poble amb pàgina pròpia surt també a la targeta de cada altre curs on aquella pàgina té rutes
+        # (abans l'enllaç del curs «dia» es repetia a totes les targetes, amb el nombre i l'àncora d'un altre curs).
+        linked = list(dict.fromkeys(sa["city"] for sa in (city.get("see_also") or [])))   # només els enllaços de tota la pàgina (abans es repetien a totes les targetes)
+        for b in blocks:
+            have = {r["href"].split("/")[0] for r in b["see_rows"]}
+            for cs in linked:
+                if cs not in have and BLOCK_TOTALS.get((cs, b["course"]["key"])):
+                    b["see_rows"].append({"name": CITY_NAMES[cs], "n": BLOCK_TOTALS[(cs, b["course"]["key"])], "href": f"{cs}/#{b['course']['anchor']}"})
     presentacio(city, blocks, is_territory)
     if is_subpage:   # página colgada de una ciudad: no sale en las listas de ciudades, menús ni resúmenes
         subpages.append(city)

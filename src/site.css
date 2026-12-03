@@ -1131,5 +1131,18 @@ strong.mk { color: var(--green-900); font-weight: 700; background: linear-gradie
 .therapy__crisis .therapy__num { font-size: clamp(1.15rem, 4vw, 1.4rem); }
 .therapy__crisis .therapy__lbl { font-size: .8rem; }
 
-/* Canvi 4 (3/12/2026): un desplegable per poble dins del mateix grup */
-.group > .routes + .routes { margin-top: 10px; }
+
+/* Canvis 5 i 7 (3/12/2026): llista de pobles en dues columnes a l'escriptori; fila amb fletxa cap a la pàgina pròpia del poble */
+.towns { margin-top: 22px; }
+.towns > .group { margin-top: 10px; }
+.towns > .group:first-child { margin-top: 0; }
+.routes__link { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 18px 22px; background: var(--green-50); font: 700 1.02rem/1.35 var(--font-head); color: var(--green-900); text-decoration: none; }
+.routes__link:hover { background: var(--green-100); }
+.routes__link small { display: inline-block; margin-top: 6px; padding: 2px 11px; border-radius: 999px; background: var(--sun-100); color: var(--sun-ink); font: 700 .8rem/1.5 var(--font-head); }
+.routes__arrow { flex: none; color: var(--green-600); }
+@media (max-width: 560px) { .routes__link { padding: 16px 18px; } }
+@media (min-width: 900px) {
+  .towns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 20px; grid-auto-flow: row dense; align-items: start; }
+  .towns > .group { margin-top: 0; }
+  .towns > .group:has(> details[open]) { grid-column: 1 / -1; }
+}
