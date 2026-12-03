@@ -1,0 +1,14 @@
+<svg viewBox="0 0 1200 160" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+<circle cx="800" cy="84" r="40" fill="#e2c668" opacity=".16"/><circle cx="800" cy="84" r="22" fill="#e2c668" opacity=".55"/>
+<path d="M0 96C120 70 240 74 360 92S600 118 760 88S1040 62 1200 84V160H0Z" fill="#2e7561"/>
+<path d="M0 122C150 96 290 104 430 122S700 146 880 118S1100 100 1200 112V160H0Z" fill="#22604f"/>
+<path d="M0 142C160 124 320 130 470 144S760 158 960 138S1130 128 1200 134V160H0Z" fill="#1a4d40"/>
+<path d="M520 160C560 146 640 142 690 126C730 114 800 112 850 96L870 100C816 120 750 122 712 138C666 156 600 158 560 160Z" fill="#fcf8ea"/>
+<path d="M545 160C596 146 664 146 706 130C750 114 810 116 860 98" fill="none" stroke="#e2c668" stroke-width="3" stroke-dasharray="0.1 8" stroke-linecap="round"/>
+<rect x="88.5" y="100" width="3" height="14" fill="#11352c"/><circle cx="90" cy="100" r="16" fill="#22604f"/>
+<rect x="138.5" y="108" width="3" height="11" fill="#11352c"/><circle cx="140" cy="108" r="12" fill="#1a4d40"/>
+<rect x="298.5" y="104" width="3" height="13" fill="#11352c"/><circle cx="300" cy="104" r="14" fill="#1a4d40"/>
+<rect x="1008.5" y="98" width="3" height="14" fill="#11352c"/><circle cx="1010" cy="98" r="15" fill="#1a4d40"/>
+<rect x="1088.5" y="92" width="3" height="16" fill="#11352c"/><circle cx="1090" cy="92" r="18" fill="#22604f"/>
+<rect x="1148.5" y="100" width="3" height="11" fill="#11352c"/><circle cx="1150" cy="100" r="12" fill="#1a4d40"/>
+</svg>

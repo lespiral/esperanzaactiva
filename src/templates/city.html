@@ -7,7 +7,7 @@
   <div class="route__body">
     <h{{ hl }} class="route__name"><span class="sr">Ruta {{ r.n }}: </span>{% if r.pafes %}<span class="route__tag" title="Ruta saludable del programa PAFES (Plan de Actividad Física, Deporte y Salud)">Ruta PAFES</span>{% endif %}{{ r.name }}</h{{ hl }}>
     {% if r.start %}<p class="route__start">{{ r.start }}</p>{% endif %}
-    <p class="route__info">{{ r.info }}</p>
+    <p class="route__info">{% for t in (r.info|string).split(' · ') %}{% if t|trim %}<span class="route__chip">{{ t }}</span>{% if not loop.last %}<span class="sr"> · </span>{% endif %}{% endif %}{% endfor %}</p>
     {% if r.address %}<p class="route__addr">{{ icon('pin') }}<span{% if '[' in r.address %} class="pending"{% endif %}>{{ r.address }}</span></p>{% endif %}
     {% if r.note %}<p class="route__note{% if '[' in r.note %} pending{% endif %}">{{ r.note }}</p>{% endif %}
     {% if r.desc %}<p class="route__desc">{{ r.desc }}</p>{% endif %}
@@ -36,8 +36,9 @@
 
 {% block content %}
 {% set is_territory = city.kind == 'territory' %}
+<div class="thead thead--{{ 'terr' if is_territory else 'city' }}">
 {% if is_territory %}
-{{ page_head(site.territories_page.kicker ~ ' · ' ~ city.region, city.title, city.intro|hl, summary=city.page_sum) }}
+{{ page_head(site.territories_page.kicker ~ ' · ' ~ city.region, city.title, city.intro|hl, summary=city.page_sum, cls='pagehead--land') }}
 
 <div class="wrap">
 <div class="picker picker--center">
@@ -55,39 +56,48 @@
 </div>
 </div>
 {% elif city.kind == 'subpage' %}
-{{ page_head(site.cities_page.cities_title ~ ' · ' ~ city.name, city.title, city.intro|hl) }}
+{{ page_head(site.cities_page.cities_title ~ ' · ' ~ city.name, city.title, city.intro|hl, cls='pagehead--land') }}
 {% else %}
-{{ page_head(site.cities_page.cities_title ~ ' · ' ~ city.region, city.title, site.cities_page.city_intro, summary=city.page_sum) }}
+{{ page_head(site.cities_page.cities_title ~ ' · ' ~ city.region, city.title, site.cities_page.city_intro, summary=city.page_sum, cls='pagehead--land') }}
 {% endif %}
+<div class="thead__scene" aria-hidden="true">{% include 'ilustracions/escena-' ~ ('territori' if is_territory else 'ciutat') ~ '.svg' %}</div>
+</div>
 
-<div class="wrap wrap--mid stack">
-  {% set has_jump = city.blocks|length > 1 %}
+{% set has_jump = city.blocks|length > 1 %}
+{% set tn %}{{ top_notes() }}{% endset %}
+{% if has_jump or tn|trim %}
+<div class="band band--white tband tband--intro"><div class="wrap wrap--mid stack">
   {% if not has_jump %}{{ top_notes() }}{% endif %}
   {% if city.blocks|length > 1 %}
   <nav class="jump" aria-label="Cursos en esta ciudad">
     <p class="jump__h">Elige tu curso</p>
     <ul>
       {% for b in city.blocks %}
-      <li><a href="#{{ b.course.anchor }}">{{ icon(b.course.icon) }}<span><strong>{{ b.course.title }}</strong>{% if city.tele %}<small>{{ b.course.subtitle }}</small><small>{{ b.tele }}</small>{% else %}<small>{{ b.summary }}</small>{% endif %}</span></a></li>
+      <li><a href="#{{ b.course.anchor }}"><span class="jump__art" aria-hidden="true">{% include "ilustracions/curs-" ~ b.course.key ~ ".svg" %}</span><span><strong>{{ b.course.title }}</strong>{% if city.tele %}<small>{{ b.course.subtitle }}</small><small class="jump__stats">{% for t in (b.tele|string).split(' · ') %}<span class="jump__chip">{{ t }}</span>{% if not loop.last %}<span class="sr"> · </span>{% endif %}{% endfor %}</small>{% else %}<small>{{ b.summary }}</small>{% endif %}</span></a></li>
       {% endfor %}
     </ul>
   </nav>
   {{ top_notes() }}
   {% endif %}
+</div></div>
+{% endif %}
 
+<div class="band band--green tband tband--read"><div class="wrap wrap--mid">
   <section class="infosec" id="como-leer-una-ruta" aria-labelledby="h-llegir">
     <h2 class="infosec__title" id="h-llegir">{{ site.read_route_title }}</h2>
     {% include "infografies/infografia-llegir-ruta.html" %}
   </section>
+</div></div>
 
+<div class="band band--wave band--wave-green tband tband--blocks"><div class="wrap wrap--mid stack">
   {% for b in city.blocks %}
   <section class="panel block{% if not b.groups %} block--empty{% endif %}" id="{{ b.course.anchor }}" aria-labelledby="h-{{ b.course.anchor }}">
     <div class="panel__head">
-      <span class="panel__icon" aria-hidden="true">{{ icon(b.course.icon) }}</span>
+      <span class="panel__icon panel__icon--art" aria-hidden="true">{% include "ilustracions/curs-" ~ b.course.key ~ ".svg" %}</span>
       <h2 id="h-{{ b.course.anchor }}">{{ b.course.title }}</h2>
     </div>
     {% if city.tele and b.total %}
-    {% if is_territory and b.course.soon %}<p class="soon-note"><span class="btn btn--soon">{{ cc.soon_label }}</span> {{ cc.soon_text }} <a href="mailto:{{ site.contact.email }}?subject={{ ("Avísame cuando se abra el curso: " ~ b.course.title)|urlencode }}">{{ cc.notify_label }}</a></p>{% endif %}
+    {% if is_territory and b.course.soon %}<p class="soon-note"><span class="btn btn--soon">{{ cc.soon_label }}</span> {{ cc.soon_text }} <a class="soon-note__btn" href="mailto:{{ site.contact.email }}?subject={{ ("Avísame cuando se abra el curso: " ~ b.course.title)|urlencode }}">{{ cc.notify_label }}</a></p>{% endif %}
     <p>{{ b.course.use }}</p>
     <p><strong>{{ b.tele }}</strong></p>
     {% set gen = b.course.origin_generic_walks if (b.walks and b.course.origin_generic_walks) else b.course.origin_generic %}<p>{{ gen }} {{ cc.origin_tail }}</p>
@@ -161,7 +171,7 @@
     {% for g in p.groups %}
     <div class="group" id="{{ g.id }}">
       <details class="routes"{% if g.open %} open{% endif %}>
-        <summary><span><strong>{{ g.head or g.title }}</strong>{% if g.count|string not in g.title %}<small>{{ g.count }} {{ 'ruta' if g.count == 1 else 'rutas' }}</small>{% endif %}</span>{{ icon('caret', 'faq__caret') }}</summary>
+        <summary><span class="routes__ic" aria-hidden="true">{{ icon('pin') }}</span><span class="routes__t"><strong>{{ g.head or g.title }}</strong>{% if g.count|string not in g.title %}<small>{{ g.count }} {{ 'ruta' if g.count == 1 else 'rutas' }}</small>{% endif %}</span>{{ icon('caret', 'faq__caret') }}</summary>
         {# Paquet A: el mapa, dins del desplegable (es carrega quan s'obre) #}
         {% for m in g.maps %}{{ map_box(m) }}{% endfor %}
         {% if not g.maps and g.map_pending %}
@@ -183,7 +193,9 @@
     {% endfor %}
   </section>
   {% endfor %}
+</div></div>
 
+<div class="band band--white tband tband--walk"><div class="wrap wrap--mid">
   {{ before_walk(site.before_walk) }}
-</div>
+</div></div>
 {% endblock %}

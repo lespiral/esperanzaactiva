@@ -1060,3 +1060,58 @@ strong.mk { color: var(--green-900); font-weight: 700; background: linear-gradie
   .cpath__i { gap: 14px; }
   .cband--others .others ul { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Pàgines de territori i de ciutat (3/12/2026): capçalera clara amb franja il·lustrada, targetes de curs, fitxes amb pastilles i ritme de bandes */
+.thead { position: relative; background: linear-gradient(180deg, var(--green-50) 0%, var(--green-100) 100%); }
+.thead .pagehead--land { background: transparent; padding-bottom: 6px; }
+.thead .pagehead .kicker { background: #fff; box-shadow: 0 1px 0 rgba(17, 53, 44, .06); }
+.thead .picker--center { margin-bottom: 14px; }
+.thead .picker__select { background: #fff; }
+.thead__scene { height: clamp(84px, 11vw, 150px); margin-top: 10px; line-height: 0; overflow: hidden; }
+.thead__scene svg { display: block; width: 100%; height: 100%; }
+.tband--intro { padding: clamp(28px, 5vw, 44px) 0 clamp(6px, 2vw, 14px); }
+.tband--read { padding: clamp(34px, 6vw, 56px) 0; }
+.tband--blocks { padding: clamp(46px, 7vw, 68px) 0 clamp(36px, 6vw, 56px); }
+.tband--walk { padding: clamp(32px, 6vw, 52px) 0; }
+.tband .langnote { padding: 18px 22px; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); }
+.tband .langnote .i { flex: none; width: 1.5em; height: 1.5em; margin-top: 0; }
+
+/* «Tria el teu curs» */
+.jump a { align-items: center; padding: 14px 16px; }
+.jump__art { flex: none; width: 58px; height: 58px; border-radius: 50%; overflow: hidden; background: var(--green-50); box-shadow: 0 0 0 3px rgba(226, 198, 104, .6); }
+.jump__art svg { display: block; width: 100%; height: 100%; }
+.jump small.jump__stats { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.jump__chip { display: inline-block; padding: 3px 11px; border-radius: 999px; background: rgba(255, 255, 255, .14); color: #fff; font: 700 .8rem/1.5 var(--font-head); }
+
+/* Panell de curs */
+.panel__icon--art { position: relative; width: 62px; height: 70px; border-radius: 50% 50% 12px 12px / 58% 58% 12px 12px; background: none; overflow: visible; margin-right: 6px; }
+.panel__icon--art::before { content: ""; position: absolute; inset: 0; border: 2px dashed var(--sun); border-radius: inherit; transform: translate(5px, -5px); }
+.panel__icon--art svg { position: relative; display: block; width: 100%; height: 100%; border-radius: inherit; background: var(--green-50); }
+.block--empty .panel__icon--art { width: 50px; height: 56px; }
+.block .soon-note { display: block; margin: 0 0 18px; padding: 14px 18px 16px; background: var(--sun-50); border: 1px solid var(--sun-200); border-radius: var(--radius); color: var(--ink); }
+.block .soon-note .btn--soon { min-height: 0; padding: 3px 14px; margin-right: 8px; font-size: .88rem; vertical-align: .08em; }
+.soon-note__btn { display: flex; width: fit-content; align-items: center; justify-content: center; min-height: 44px; margin-top: 12px; padding: 10px 22px; border-radius: 999px; background: var(--sun); color: var(--green-900); font: 700 .95rem/1.2 var(--font-head); text-decoration: none; box-shadow: var(--shadow-sm); }
+.soon-note__btn:hover { background: #ecd383; color: var(--green-900); }
+
+/* Desplegables i fitxes de ruta */
+.routes { box-shadow: var(--shadow-sm); border-radius: var(--radius-lg); }
+.routes summary { gap: 14px; }
+.routes__ic { flex: none; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: var(--green-100); color: var(--green-700); }
+.routes__ic .i { width: 22px; height: 22px; }
+.routes__t { flex: 1; min-width: 0; }
+.routes summary small { display: inline-block; margin-top: 6px; padding: 2px 11px; border-radius: 999px; background: var(--sun-100); color: var(--sun-ink); font: 700 .8rem/1.5 var(--font-head); }
+.route__info { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 8px; }
+.route__chip { display: inline-block; padding: 2px 11px; border-radius: 999px; background: var(--green-50); border: 1px solid var(--green-100); color: var(--green-800); font: 700 .82rem/1.55 var(--font-head); }
+.route__go { min-height: 44px; padding: 10px 16px; }
+.route__wl { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; background: #fff; }
+.route__wl:hover { background: var(--green-50); border-color: var(--green-200); }
+.group { margin-top: 22px; }
+@media (max-width: 560px) {
+  .jump a { padding: 12px; gap: 12px; }
+  .jump__art { width: 50px; height: 50px; }
+  .panel__icon--art { width: 54px; height: 62px; }
+  .routes__ic { width: 36px; height: 36px; }
+  .routes summary { padding: 14px 16px; gap: 10px; }
+  .block .soon-note { padding: 12px 14px; }
+}
+.tband--intro .langnote { margin-top: 22px; }
