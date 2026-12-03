@@ -4,7 +4,7 @@
 {% set t = cf.T %}
 {% macro town(m, t) -%}
 <details class="routes cmu" id="{{ m.id }}">
-  <summary><span><strong>{{ m.name }}</strong><small>{{ m.n }} {{ t.center if m.n == 1 else t.centers }}</small></span>{{ icon('caret', 'faq__caret') }}</summary>
+  <summary><span><strong>{{ m.name }}</strong><small>{{ m.n|milers }} {{ t.center if m.n == 1 else t.centers }}</small></span>{{ icon('caret', 'faq__caret') }}</summary>
   <ol class="routes__list">
     {%- for r in m.rows %}
     <li class="crow" id="{{ r.id }}">
@@ -34,7 +34,7 @@
       <li class="card card--city">
         <a class="card__link" href="{{ root }}{{ c.path }}/#{{ c.anchor }}">
           <span class="card__title">{{ c.name }}</span>
-          <span class="card__text">{{ c.n }} {{ t.centers }}</span>
+          <span class="card__text">{{ c.n|milers }} {{ t.centers }}</span>
           <span class="card__more">{{ t.see }} {{ icon('arrow') }}</span>
         </a>
       </li>
@@ -49,7 +49,7 @@
       <li class="card card--city">
         <a class="card__link" href="{{ root }}{{ c.path }}/">
           <span class="card__title">{{ c.name }}</span>
-          <span class="card__text">{{ c.n }} {{ t.centers }}{% if c.provs %} · {{ c.provs }} {{ t.provinces }}{% endif %}</span>
+          <span class="card__text">{{ c.n|milers }} {{ t.centers }}{% if c.provs %} · {{ c.provs }} {{ t.provinces }}{% endif %}</span>
           <span class="card__more">{{ t.see }} {{ icon('arrow') }}</span>
         </a>
       </li>
@@ -64,7 +64,7 @@
       <li class="card card--city">
         <a class="card__link" href="{{ root }}{{ p.path }}/">
           <span class="card__title">{{ p.name }}</span>
-          <span class="card__text">{{ p.n }} {{ t.centers }} · {{ p.towns }} {{ t.towns }}</span>
+          <span class="card__text">{{ p.n|milers }} {{ t.centers }} · {{ p.towns|milers }} {{ t.towns }}</span>
           <span class="card__more">{{ t.see }} {{ icon('arrow') }}</span>
         </a>
       </li>
@@ -81,7 +81,7 @@
   </div>
   {% for p in cf.provs %}
   <section class="cprov" id="{{ p.id }}">
-    {% if not cf.single %}<h2 class="health__h2">{{ p.name }} <small class="cprov__n">{{ p.n }} {{ t.centers }}</small></h2>{% endif %}
+    {% if not cf.single %}<h2 class="health__h2">{{ p.name }} <small class="cprov__n">{{ p.n|milers }} {{ t.centers }}</small></h2>{% endif %}
     <p class="cprov__maps">
       {% for m in p.maps %}<a class="btn btn--soft" href="{{ m.url }}" target="_blank" rel="noopener">{{ icon('map') }}{{ t.map_btn }}{% if p.maps|length > 1 %}: {{ m.title }}{% else %}{% endif %}</a>{% endfor %}
     </p>

@@ -99,7 +99,7 @@
       <p class="placenav__none" hidden>{{ L.none }}{% if L.none_link %} <span class="placenav__other">{{ L.none_link.text }} <a href="{{ L.none_link.url }}" hreflang="{{ L.none_link.lang }}" lang="{{ L.none_link.lang }}">{{ L.none_link.label }}</a></span>{% endif %}</p>
       <ul class="placenav__list placenav__reslist"></ul>
     </div>
-    <p class="placenav__foot">{{ (L.foot_course if course else L.foot)|replace('{n}', tree.n|string) }}{% if course and tree.centros %} {{ L.foot_centros|replace('{n}', ('{:,}'.format(tree.centros)).replace(',', '.')) }}{% endif %}</p>
+    <p class="placenav__foot">{{ (L.foot_course if course else L.foot)|replace('{n}', tree.n|milers) }}{% if course and tree.centros %} {{ L.foot_centros|replace('{n}', milers(tree.centros)) }}{% endif %}</p>
   </section>
 </div>
 {%- endmacro %}
@@ -296,8 +296,8 @@
 </div>
 {%- endmacro %}
 
-{# Número amb punt de milers (1.576), igual a les dues webs #}
-{% macro num(n) -%}{{ ('{:,}'.format(n)).replace(',', '.') }}{%- endmacro %}
+{# Número: 4 xifres sense punt (1576), 5 o més amb punt (11.125) #}
+{% macro num(n) -%}{{ milers(n) }}{%- endmacro %}
 
 {# Icones de traç fi de la targeta de xifres #}
 {% macro stat_icon(name) -%}

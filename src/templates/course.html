@@ -120,7 +120,7 @@
     {% if course.key == 'cuidar' and site.centros_fuera %}{% set cf = site.centros_fuera %}
     <aside class="note cfuera__link" aria-label="{{ cf.T.link_title }}">
       <p class="note__title">{{ icon('map') }}{{ cf.T.link_title }}</p>
-      <p class="note__p">{{ cf.T.link_text.replace('{n}', ('{:,}'.format(cf.n // 1000 * 1000)).replace(',', '.')) }}</p>
+      <p class="note__p">{{ cf.T.link_text.replace('{n}', milers(cf.n // 1000 * 1000)) }}</p>
       <p><a class="btn btn--soft" href="{{ root }}{{ cf.base }}/">{{ cf.T.link_btn }} {{ icon('arrow') }}</a></p>
     </aside>
     {% endif %}

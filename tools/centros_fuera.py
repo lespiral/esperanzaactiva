@@ -24,6 +24,11 @@ def slugify(s):
     return re.sub(r"[^a-z0-9]+", "-", fold(s)).strip("-")
 
 
+def milers(n):
+    """Regla de l'Aleix (3/12/2026): 4 xifres sense punt (1822); 5 o més amb punt (11.125)."""
+    n = int(n)
+    return f"{n:,}".replace(",", ".") if abs(n) >= 10000 else str(n)
+
 def fmt_km(x):
     return str(x).replace(".", ",")
 
@@ -168,7 +173,7 @@ def build(render, ROOT, DATA, OUT, site_t, lang):
             ctx["nearby_src"] = f"assets/centros/{key}.json"
         t = T["t"]
         lead = t["lead_split"] if ctx["kind"] == "split" else t["lead"]
-        ctx.update(T=t, page_lead=lead.format(n=f'{ctx["n"]:,}'.replace(",", "."), name=ctx["title"]), nearby_L=nl)
+        ctx.update(T=t, page_lead=lead.format(n=milers(ctx["n"]), name=ctx["title"]), nearby_L=nl)
         render("centros_fuera.html", path, section=T.get("section", "educativos"), page_title=f'{t["page_title"]}: {ctx["title"]}',
                page_description=ctx["page_lead"], cf=ctx)
         n_pages += 1
@@ -183,8 +188,8 @@ def build(render, ROOT, DATA, OUT, site_t, lang):
     cat_cards.sort(key=lambda c: sort_key(c["name"]))
     cat_total = sum(c["n"] for c in cat_cards)
     total = len(rows) + cat_total
-    render("centros_fuera.html", base, section=T.get("section", "educativos"), page_title=t["page_title"], page_description=t["index_lead"].format(n=f"{total:,}".replace(",", ".")),
-           cf=dict(kind="index", T=t, title=t["index_title"], page_lead=t["index_lead"].format(n=f"{total:,}".replace(",", ".")), cards=cards, nearby_L=nl,
+    render("centros_fuera.html", base, section=T.get("section", "educativos"), page_title=t["page_title"], page_description=t["index_lead"].format(n=milers(total)),
+           cf=dict(kind="index", T=t, title=t["index_title"], page_lead=t["index_lead"].format(n=milers(total)), cards=cards, nearby_L=nl,
                    nearby_src="assets/centros/todos.json", n=total, cat_cards=cat_cards, cat_total=cat_total))
     n_pages += 1
     site_t["centros_fuera"] = {"base": base, "T": t, "n": total, "muni": muni, "menu": [{"name": c["name"], "n": c["n"], "path": c["path"], "nprovs": c["nprovs"], "ntowns": c["ntowns"], "provnames": c["provnames"], "townnames": c["townnames"]} for c in cards]}
