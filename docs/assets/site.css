@@ -1115,3 +1115,7 @@ strong.mk { color: var(--green-900); font-weight: 700; background: linear-gradie
   .block .soon-note { padding: 12px 14px; }
 }
 .tband--intro .langnote { margin-top: 22px; }
+
+/* Portada: frase sola a sobre de la franja de fotos (3/12/2026) */
+.mosaic__lead { margin: 28px auto 0; max-width: 720px; text-align: center; color: var(--muted); font-size: 1rem; line-height: 1.55; }
+.mosaic__lead + .carousel .mosaic { margin-top: 18px; }

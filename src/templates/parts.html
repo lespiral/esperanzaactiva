@@ -257,18 +257,18 @@
 </div>{% endif %}
 {%- endmacro %}
 
-{# Mosaic de fotos amb peu (portada, «On vols caminar?»): items = claus de site.visuals; cada una amb src, srcset (opcional), alt i peu #}
+{# Mosaic de fotos (sense peus; frase curta a sobre) (portada, «On vols caminar?»): items = claus de site.visuals; cada una amb src, srcset (opcional), alt i peu #}
 {% macro mosaic(keys, root) -%}
 {% set vs = site.visuals or {} %}
 {% set ns = namespace(ok=true) %}{% for k in keys %}{% if not (vs.get(k) or {}).get('src') %}{% set ns.ok = false %}{% endif %}{% endfor %}
 {% if ns.ok %}
+{% if site.mosaic_lead %}<p class="mosaic__lead">{{ site.mosaic_lead }}</p>{% endif %}
 <div class="carousel carousel--mosaic" data-carousel>
 <div class="carousel__track" role="region" aria-labelledby="h-q2" tabindex="0">
 <ul class="mosaic" role="list">
   {% for k in keys %}{% set v = vs[k] %}
   <li class="mosaic__i mosaic__i--{{ loop.index }}" data-card data-title="{{ v.caption }}"><figure class="mosaic__fig">
     <img src="{{ root }}assets/img/{{ v.src }}"{% if v.src_m %} srcset="{{ root }}assets/img/{{ v.src_m }} 480w, {{ root }}assets/img/{{ v.src }} 960w" sizes="(max-width: 760px) 78vw, (max-width: 1200px) 50vw, 600px"{% endif %}{% if v.w %} width="{{ v.w }}" height="{{ v.h }}"{% endif %} alt="{{ v.alt or '' }}" loading="lazy" decoding="async"{% if v.pos %} style="object-position: {{ v.pos }}"{% endif %} onerror="var l=this.closest('li');l&&l.remove()">
-    <figcaption class="mosaic__cap">{{ v.caption }}</figcaption>
   </figure></li>
   {% endfor %}
 </ul>

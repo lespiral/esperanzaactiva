@@ -376,6 +376,7 @@
     ]
   },
 
+  "mosaic_lead": "Cada ruta empieza en un lugar de tu barrio: un parque, un centro de salud, una entidad o una cooperativa.",
   "visuals": {
     "_nota": "Imatges de la portada. Cada clau té una il·lustració SVG com a reserva. Per posar-hi una foto: copia-la a src/img/ i escriu 'src' (webp o jpg, menys de 200 KB), 'alt', i si cal 'src_m' (versió de mòbil), 'w' i 'h', 'pos' (object-position) i 'caption' (peu, només al mosaic). Hero: 'foto': false torna a la il·lustració (la foto es manté a la configuració). Claus: hero, vida, cuidar, mon, dia, mapa, entitats, carrer, jardi, cami, mans.",
     "map_label": true,
