@@ -60,7 +60,6 @@
   <div class="wrap">
     <h2 class="band__title" id="h-q1">{{ h.q1 }}</h2>
     {{ course_cards_art(site.courses, root, label=h.q1) }}
-    {% if h.reach %}{% set reach = course_reach() %}{% if reach %}<p class="band__after"><strong>{{ h.reach.title }}</strong>{% for line in reach %}<br>{{ line }}{% endfor %}</p>{% endif %}{% endif %}
     {% if soon and site.waitlist %}{{ waitlist(site.waitlist, site.waitlist.subject) }}{% endif %}
   </div>
 </section>

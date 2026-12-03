@@ -358,7 +358,7 @@
     "walk_intro": "Elige tu ciudad o tu pueblo y haz el **tiempo de reflexión** de cada paso en una de las rutas. Si todavía no hay rutas cerca de ti, puedes caminar cerca de casa o por un lugar tranquilo."
   },
 
-  "safety_html": "Este curso no sustituye un proceso de psicoterapia ni un tratamiento médico o psicológico. Si estás pasando un momento muy difícil, habla con tu centro de salud. Si piensas en hacerte daño, llama al <a href=\"tel:024\">024</a>. En una emergencia, al <a href=\"tel:112\">112</a>.",
+  "safety_html": "Si en algún momento necesitas que alguien te acompañe, en L'Espiral hay psicólogos y terapeutas que pueden atenderte, de forma presencial y online. Llámanos al <a href=\"tel:+34626626127\">626 626 127</a> o escríbenos a <a href=\"mailto:lespiral@lespiral.cat\">lespiral@lespiral.cat</a>. Si estás pasando un momento muy difícil, habla con tu centro de salud. Si piensas en hacerte daño, llama al <a href=\"tel:024\">024</a>. En una emergencia, al <a href=\"tel:112\">112</a>.",
 
   "read_route_title": "Cómo leer una ruta",
 
@@ -376,7 +376,7 @@
     ]
   },
 
-  "mosaic_note": "Imágenes de ambiente, no son lugares reales de las rutas.",
+  "mosaic_close": "Empiezas escuchando y sigues caminando: el camino se hace poco a poco, a tu ritmo.",
   "mosaic_lead": "Cada ruta empieza en un lugar de tu barrio: un parque, un centro de salud, una entidad o una cooperativa.",
   "visuals": {
     "_nota": "Imatges de la portada. Cada clau té una il·lustració SVG com a reserva. Per posar-hi una foto: copia-la a src/img/ i escriu 'src' (webp o jpg, menys de 200 KB), 'alt', i si cal 'src_m' (versió de mòbil), 'w' i 'h', 'pos' (object-position) i 'caption' (peu, només al mosaic). Hero: 'foto': false torna a la il·lustració (la foto es manté a la configuració). Claus: hero, vida, cuidar, mon, dia, mapa, entitats, carrer, jardi, cami, mans.",
@@ -404,7 +404,6 @@
     "q2_cities": "Ahora hay rutas {ciudades}, y en pueblos de muchas comarcas. Se irán añadiendo más.",
     "q2_none": "Pronto habrá rutas en las primeras ciudades. Mientras tanto, puedes hacer la caminata cerca de casa o en un lugar tranquilo.",
     "each_course": "Cada curso tiene sus rutas en cada lugar: el curso te da la práctica, y la ruta, el tiempo para caminarla. ¿No encuentras tu pueblo o tu ciudad? Haz la caminata cerca de casa o en un lugar tranquilo.",
-    "reach": {"title": "Dónde hay rutas de cada curso", "and": "y", "more": "más"},
     "neighbourhood": "Cada ruta empieza en un lugar de tu barrio: un parque, un centro de salud, una entidad o una cooperativa que trabaja lo que te preocupa.",
     "how_title": "Cómo funciona",
     "how": [
@@ -425,7 +424,7 @@
     "faq": [
       ["¿Hay rutas de todos los cursos en todas las ciudades y pueblos?", "Todavía no. Las rutas se piensan para cada curso y vamos añadiendo más. Si en tu pueblo o en tu ciudad todavía no hay rutas de tu curso, puedes hacer la caminata cerca de casa o en un lugar tranquilo."],
       ["¿Es realmente gratuito?", "Sí. Solo tienes que darte de alta en la plataforma de los cursos, y puedes darte de baja cuando quieras."],
-      ["¿Es terapia?", "No. Es un minicurso vivencial de prácticas y reflexión. Puede ayudar mucho, pero no sustituye la psicoterapia si estás en un momento clínicamente delicado."],
+      ["¿Y si necesito acompañamiento?", "Si en algún momento necesitas que alguien te acompañe, en L'Espiral hay psicólogos y terapeutas que pueden atenderte, de forma presencial y online: <a href=\"tel:+34626626127\">626 626 127</a> · <a href=\"mailto:lespiral@lespiral.cat\">lespiral@lespiral.cat</a>."],
       ["Donde vivo todavía no hay rutas. ¿Puedo hacer el curso?", "Claro. Puedes hacer el tiempo de reflexión en un paseo cerca de casa o en un lugar tranquilo."],
       ["Soy de una entidad: ¿podemos hacerlo con nuestro equipo?", "Sí. Podéis orientar a las personas hacia estos cursos y rutas sin ningún acuerdo, haceros centro colaborador o encargarnos un curso a medida. Lo explicamos en Elara Social.</p><p><a class=\"btn btn--soft\" href=\"https://elarasocial.com/es/entidades/caminos/\" target=\"_blank\" rel=\"noopener\">Ver qué os proponemos <span class=\"ext__note ext__note--on\">(se abre en Elara Social)</span></a>"]
     ],
@@ -453,8 +452,9 @@
       "external_note": "se abre en Elara Social"
     },
     "therapy": {
-      "title": "No es terapia",
-      "text": "Es un curso vivencial de prácticas y reflexión: no sustituye la psicoterapia ni un tratamiento médico o psicológico. Si estás pasando un momento muy difícil, habla con tu centro de salud. Y si lo necesitas, llama:",
+      "title": "Si necesitas acompañamiento",
+      "text": "Este camino es un curso vivencial de prácticas y reflexión. Si en algún momento necesitas que alguien te acompañe, en L'Espiral hay psicólogos y terapeutas que pueden atenderte, de forma presencial y online. Llámanos al <a href=\"tel:+34626626127\">626 626 127</a> o escríbenos a <a href=\"mailto:lespiral@lespiral.cat\">lespiral@lespiral.cat</a>.",
+      "crisis": "Si estás pasando un momento muy difícil, habla con tu centro de salud. Y si lo necesitas, llama:",
       "phones": [["024", "si piensas en hacerte daño"], ["112", "emergencia"]]
     },
     "initiative_title": "Una iniciativa de",
@@ -803,7 +803,7 @@
         "title": "Sobre los cursos",
         "items": [
           ["¿Tengo que tener experiencia previa?", "No. Las prácticas están pensadas para que sean accesibles y progresivas."],
-          ["¿Es terapia?", "No. Es un minicurso vivencial de prácticas y reflexión. Puede ayudar mucho, pero no sustituye la psicoterapia si estás en un momento clínicamente delicado. Si estás pasando un momento muy difícil, habla con tu centro de salud. Si piensas en hacerte daño, llama al <a href=\"tel:024\">024</a>."],
+          ["¿Y si necesito acompañamiento?", "Si en algún momento necesitas que alguien te acompañe, en L'Espiral hay psicólogos y terapeutas que pueden atenderte, de forma presencial y online: <a href=\"tel:+34626626127\">626 626 127</a> · <a href=\"mailto:lespiral@lespiral.cat\">lespiral@lespiral.cat</a>. Si estás pasando un momento muy difícil, habla con tu centro de salud. Si piensas en hacerte daño, llama al <a href=\"tel:024\">024</a>."],
           ["¿Y si me preocupa desbordarme emocionalmente?", "Es una preocupación habitual. El curso está planteado como un espacio seguro y respetuoso donde tú marcas el ritmo: puedes parar, respirar o dejarlo cuando lo necesites. Si estás en un momento especialmente sensible, nos lo puedes comentar antes y lo valoramos juntos."],
           ["¿Es realmente gratuito?", "Sí. Solo tienes que darte de alta en nuestra plataforma. Guardaremos tus datos para enviarte futuras comunicaciones, y siempre podrás darte de baja."],
           ["¿Cuánto dura un curso?", "Son 7 pasos, y puedes hacerlos en 7 días o a tu ritmo. Cada paso tiene tres momentos: una práctica guiada de unos 15 minutos, un tiempo de reflexión caminando en una de las rutas y un momento de cierre."],

@@ -1120,5 +1120,13 @@ strong.mk { color: var(--green-900); font-weight: 700; background: linear-gradie
 .mosaic__lead { margin: 28px auto 0; max-width: 720px; text-align: center; color: var(--muted); font-size: 1rem; line-height: 1.55; }
 .mosaic__lead + .carousel .mosaic { margin-top: 18px; }
 
-/* Portada: nota discreta sota la franja de fotos (3/12/2026) */
-.mosaic__note { margin: 12px auto 28px; max-width: 720px; text-align: center; color: var(--muted); font-size: .875rem; line-height: 1.5; }
+/* Portada: frase de tancament sota la franja de fotos (3/12/2026) */
+.mosaic__close { margin: 12px auto 28px; max-width: 720px; text-align: center; color: var(--green-700); font-size: 1.0625rem; line-height: 1.55; font-style: normal; }
+
+/* Bloc «Si necessites acompanyament»: línies de crisi en petit al final (3/12/2026) */
+.therapy a:not(.therapy__tel) { color: var(--care-ink); font-weight: 700; }
+.therapy__crisis { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--care-line); }
+.therapy__crisis-t { margin: 0 0 10px; font-size: .9rem; line-height: 1.45; }
+.therapy__crisis .therapy__tel { min-height: 56px; padding: 6px 8px; }
+.therapy__crisis .therapy__num { font-size: clamp(1.15rem, 4vw, 1.4rem); }
+.therapy__crisis .therapy__lbl { font-size: .8rem; }

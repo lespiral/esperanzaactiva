@@ -209,14 +209,17 @@
 </section>
 {%- endmacro %}
 
-{# Caixa «No és teràpia» amb els telèfons com a botons grans (T = data/site.json › home.therapy; a la .org només 024 i 112) #}
+{# Caixa «Si necessites acompanyament» (contacte de L'Espiral) i, en petit al final, les línies de crisi com a botons com a botons grans (T = data/site.json › home.therapy; a la .org només 024 i 112) #}
 {% macro therapy_box(T) -%}
 <aside class="therapy" aria-labelledby="no-es-terapia-h">
   <h2 class="therapy__title" id="no-es-terapia-h">{{ icon('lifebuoy') }}{{ T.title }}</h2>
-  <p>{{ T.text }}</p>
-  <ul class="therapy__phones therapy__phones--{{ T.phones|length }}">
-    {% for num, label in T.phones %}<li><a class="therapy__tel" href="tel:{{ num }}"><span class="therapy__num">{{ num }}</span><span class="therapy__lbl">{{ label }}</span></a></li>{% endfor %}
-  </ul>
+  <p>{{ T.text|safe }}</p>
+  <div class="therapy__crisis">
+    <p class="therapy__crisis-t">{{ T.crisis }}</p>
+    <ul class="therapy__phones therapy__phones--{{ T.phones|length }}">
+      {% for num, label in T.phones %}<li><a class="therapy__tel" href="tel:{{ num }}"><span class="therapy__num">{{ num }}</span><span class="therapy__lbl">{{ label }}</span></a></li>{% endfor %}
+    </ul>
+  </div>
 </aside>
 {%- endmacro %}
 
@@ -274,7 +277,7 @@
 </ul>
 </div>
 </div>
-{% if site.mosaic_note %}<p class="mosaic__note">{{ site.mosaic_note }}</p>{% endif %}
+{% if site.mosaic_close %}<p class="mosaic__close">{{ site.mosaic_close }}</p>{% endif %}
 {% endif %}
 {%- endmacro %}
 
