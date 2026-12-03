@@ -954,3 +954,104 @@ strong.mk { color: var(--green-900); font-weight: 700; background: linear-gradie
   .seven__head { grid-template-columns: minmax(0, 1fr); gap: 26px; }
   .arc--mans { order: -1; justify-self: center; width: min(210px, 56vw); }
 }
+
+/* Pàgina de curs (3/12/2026): mateix aspecte que la portada */
+.chero { position: relative; overflow: hidden; color: #fff; background: linear-gradient(160deg, var(--green-700) 0%, var(--green-800) 46%, var(--green-900) 100%); padding: clamp(26px, 4vw, 40px) 0 clamp(92px, 10vw, 112px); }
+.chero::before { content: ""; position: absolute; inset: -150px -130px auto auto; width: 440px; height: 440px; background: radial-gradient(closest-side, rgba(226, 198, 104, .34), rgba(226, 198, 104, 0)); pointer-events: none; }
+.chero__in { position: relative; z-index: 1; max-width: 1040px; display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, .5fr); gap: clamp(24px, 4vw, 56px); align-items: center; }
+.chero__back { margin: 0 0 18px; }
+.chero__back a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: #e7efeb; font: 700 .95rem/1.2 var(--font-head); text-decoration: none; }
+.chero__back a:hover { color: #fff; text-decoration: underline; }
+.chero__back .i { width: 1.1em; height: 1.1em; transform: rotate(180deg); }
+.chero__kicker { display: inline-flex; align-items: center; gap: 9px; max-width: 100%; margin: 0 0 14px; padding: 6px 15px 6px 11px; border-radius: 14px; background: rgba(255, 255, 255, .12); color: #f1f6f3; font: 700 .9rem/1.35 var(--font-head); }
+.chero__kicker::before { content: ""; flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--sun); box-shadow: 0 0 0 3px rgba(226, 198, 104, .38); }
+.chero__title { margin: 0 0 14px; color: #fff; font-size: clamp(2rem, 4.6vw, 3rem); line-height: 1.12; font-weight: 800; letter-spacing: -.02em; }
+.chero__sub { margin: 0; max-width: 620px; color: var(--sun); font: 700 clamp(1.12rem, 2.4vw, 1.4rem)/1.4 var(--font-head); }
+.arc--course { width: min(250px, 100%); aspect-ratio: 5 / 5.6; justify-self: end; }
+.arc--course::before { content: ""; position: absolute; inset: 0; border: 3px dashed var(--sun); border-radius: 50% 50% 20px 20px / 58% 58% 20px 20px; transform: translate(12px, -11px); opacity: .9; pointer-events: none; }
+.arc--course .arc__in { border-radius: 50% 50% 20px 20px / 58% 58% 20px 20px; background: var(--green-50); box-shadow: 0 18px 40px rgba(0, 0, 0, .28); }
+.arc--course .arc__in svg { position: absolute; inset: 0; }
+
+/* Targeta blanca flotant (llista d'espera) */
+.chero__float { position: relative; z-index: 2; margin-top: -64px; }
+.chero__float .waitlist { margin: 0 auto; background: var(--paper); border: 1px solid var(--line); box-shadow: var(--shadow); }
+.chero__float .waitlist__icon { background: var(--sun-100); }
+.chero__float .btn--primary { background: var(--sun); color: var(--green-900); box-shadow: 0 6px 18px rgba(0, 0, 0, .12); }
+.chero__float .btn--primary:hover { background: #ecd383; color: var(--green-900); }
+.chero__float .waitlist__input { background: #fff; }
+
+/* Zona d'introducció: pastilles, frase, infografia i canvi de curs */
+.cintro { padding: 36px 0 clamp(28px, 5vw, 48px); }
+.cintro--float { padding-top: 28px; }
+.cintro__lead { margin: 0 auto 22px; max-width: 760px; }
+.facts--c { justify-content: center; margin: 0 0 26px; gap: 10px; }
+.facts--c li { padding: 10px 18px 10px 14px; background: var(--paper); border-color: var(--green-200); box-shadow: var(--shadow-sm); font-size: .98rem; }
+.facts--c .i { width: 1.3em; height: 1.3em; }
+.cintro .pills { margin: 8px 0 0; }
+
+/* Bandes */
+.cband h2 { margin-top: 0; }
+.cband__head { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+.cband__head h2 { margin: 0; }
+.cband__lead { margin: 0 0 22px; max-width: 720px; }
+.cband--gains { background: var(--cream); }
+.cband--passes { padding-bottom: clamp(48px, 7vw, 72px); }
+.cband__cta { margin-top: 8px; }
+.cband--soft { background: var(--cream); padding-top: clamp(40px, 6vw, 60px); padding-bottom: clamp(40px, 6vw, 60px); }
+.cband--soft .stack { padding-bottom: 0; }
+.cband--next { padding-top: clamp(40px, 6vw, 56px); padding-bottom: clamp(40px, 6vw, 56px); }
+.cband--others { padding-top: clamp(40px, 6vw, 56px); padding-bottom: clamp(60px, 8vw, 84px); }
+.cband--others .others a { background: var(--paper); }
+
+/* «És per a tu si…»: una targeta blanca per frase, amb marca de verificació verda */
+.ccards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.ccard { display: flex; gap: 14px; align-items: flex-start; padding: 18px 20px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-sm); }
+.ccard .i { flex: none; width: 1.5em; height: 1.5em; margin-top: .05em; padding: 3px; border-radius: 50%; background: var(--green-50); color: var(--green-600); }
+.ccard:last-child:nth-child(odd) { grid-column: 1 / -1; }
+
+/* «Què et pot aportar?»: punts grocs i frase final en caixa destacada */
+.cdots { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.cdots li { position: relative; padding-left: 30px; }
+.cdots li::before { content: ""; position: absolute; left: 4px; top: .55em; width: 11px; height: 11px; border-radius: 50%; background: var(--sun); box-shadow: 0 0 0 4px rgba(226, 198, 104, .3); }
+.gains__end--box { margin: 28px 0 0; padding: 20px 24px; background: var(--paper); border: 1px solid var(--sun-200); border-left: 6px solid var(--sun); border-radius: var(--radius); box-shadow: var(--shadow-sm); font: 700 clamp(1.05rem, 2.2vw, 1.22rem)/1.5 var(--font-head); color: var(--green-900); }
+
+/* Camí de passes (substitueix la llista plana) */
+.cpath { list-style: none; margin: 30px 0 0; padding: 0; position: relative; }
+.cpath__i { position: relative; display: flex; gap: 18px; align-items: flex-start; padding: 0 0 26px; }
+.cpath__i::before { content: ""; position: absolute; left: 21px; top: 44px; bottom: 0; border-left: 3px dotted rgba(46, 117, 97, .5); }
+.cpath__i--last { padding-bottom: 0; }
+.cpath__i--last::before { display: none; }
+.cpath__n { position: relative; z-index: 1; flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--green-800); color: #fff; font: 800 1.05rem/1 var(--font-head); box-shadow: 0 0 0 5px var(--green-50); }
+.cpath__i:nth-child(even) .cpath__n { background: var(--sun); color: var(--green-900); }
+.cpath__t { margin: 0; padding-top: 8px; flex: 1; min-width: 0; }
+.cpath__t strong { color: var(--green-900); font-family: var(--font-head); }
+.cpath__i--last .cpath__t { padding: 14px 20px; background: var(--paper); border: 1px solid var(--sun-200); border-left: 6px solid var(--sun); border-radius: var(--radius); box-shadow: var(--shadow-sm); }
+.cpath__i--last .cpath__n { width: 52px; height: 52px; margin-left: -4px; margin-right: -4px; background: var(--sun); color: var(--green-900); box-shadow: 0 0 0 5px var(--green-50), 0 6px 16px rgba(0, 0, 0, .15); font-size: 1.2rem; }
+
+/* Facilitador: targeta sense foto */
+.cband--about { padding-top: clamp(40px, 6vw, 56px); padding-bottom: clamp(40px, 6vw, 56px); }
+.cabout { padding: clamp(22px, 4vw, 34px); background: var(--cream); border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); }
+.cabout h2 { font-size: 1.4rem; margin-bottom: 12px; }
+.cabout p:last-child { margin-bottom: 0; }
+
+/* Banda final verda */
+.cfinal { padding: clamp(52px, 8vw, 76px) 0; text-align: center; }
+.cfinal .panel__cta { margin: 0; }
+.cfinal .soon-note { color: #e7efeb; max-width: 560px; margin: 14px auto 0; }
+.cfinal .soon-note a { color: var(--sun); font-weight: 700; }
+.cfinal .cta-note, .cfinal .cta-privacy { color: #d4e1db; }
+.cfinal .cta-privacy a { color: var(--sun); }
+.cfinal__btn { margin: 22px 0 0; }
+.cfinal .btn--primary { background: var(--sun); color: var(--green-900); }
+
+@media (max-width: 760px) {
+  .chero { padding: 22px 0 92px; }
+  .chero__in { grid-template-columns: minmax(0, 1fr); gap: 22px; text-align: center; }
+  .chero__text { display: flex; flex-direction: column; align-items: center; }
+  .chero__sub { margin: 0 auto; }
+  .arc--course { order: -1; justify-self: center; width: min(170px, 46vw); }
+  .ccards { grid-template-columns: minmax(0, 1fr); }
+  .ccard:last-child:nth-child(odd) { grid-column: auto; }
+  .cpath__i { gap: 14px; }
+  .cband--others .others ul { grid-template-columns: minmax(0, 1fr); }
+}
