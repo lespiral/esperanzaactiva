@@ -173,6 +173,7 @@
     {
       "key": "vida",
       "slug": "malestar-emocional",
+      "badge_soon": true,
       "anchor": "cuando-la-vida",
       "title": "Cuando la vida te desborda",
       "short": "La vida te desborda",
@@ -206,6 +207,7 @@
     {
       "key": "cuidar",
       "slug": "cuidado-colectivo",
+      "badge_soon": true,
       "anchor": "cuando-cuidarnos",
       "title": "Cuando cuidarnos es una tarea colectiva",
       "short": "Tarea colectiva",
@@ -239,6 +241,7 @@
     {
       "key": "mon",
       "slug": "accion-climatica",
+      "badge_soon": true,
       "anchor": "cuando-el-mundo",
       "title": "Cuando el mundo te preocupa",
       "short": "El mundo te preocupa",

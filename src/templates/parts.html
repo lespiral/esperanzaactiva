@@ -14,7 +14,7 @@
   {% for c in courses %}
   <li class="card card--course">
     <span class="card__icon" aria-hidden="true">{{ icon(c.icon) }}</span>
-    {% if badge and c.soon %}<span class="card__badge">{{ cc.soon_label }}</span>{% endif %}
+    {% if badge and (c.soon or c.badge_soon) %}<span class="card__badge">{{ cc.soon_label }}</span>{% endif %}
     <h{{ heading_level }} class="card__title">{{ c.title }}</h{{ heading_level }}>
     {% if c.subtitle %}<p class="card__sub"><span>{{ c.subtitle }}</span></p>{% endif %}
     {% if off_label and c.key not in hrefs %}
@@ -285,7 +285,7 @@
     {% for c in courses %}
     <li class="card card--course card--art" data-card data-title="{{ c.title }}">
       {% call art(c.key, root, 'card__art') %}{% include "ilustracions/curs-" ~ c.key ~ ".svg" %}{% endcall %}
-      {% if c.soon %}<span class="card__badge">{{ cc.soon_label }}</span>{% endif %}
+      {% if c.soon or c.badge_soon %}<span class="card__badge">{{ cc.soon_label }}</span>{% endif %}
       <h{{ heading_level }} class="card__title">{{ c.title }}</h{{ heading_level }}>
       {% if c.subtitle %}<p class="card__sub"><span>{{ c.subtitle }}</span></p>{% endif %}
       <a class="btn btn--soft btn--block" href="{{ root }}{{ c.slug }}/">{{ btn or 'Es mi caso' }}</a>
