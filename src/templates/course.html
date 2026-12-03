@@ -33,11 +33,11 @@
 </section>
 
 {# Mentre el curs és «Properament», la llista d'espera és la targeta blanca flotant del hero #}
-{% if course.soon and site.waitlist %}
+{% if (course.soon or cc.cta_building) and site.waitlist %}
 <div class="wrap wrap--mid chero__float">{{ waitlist(site.waitlist, site.waitlist.subject_course|replace('{curs}', course.title)) }}</div>
 {% endif %}
 
-<div class="cintro{% if course.soon and site.waitlist %} cintro--float{% endif %}">
+<div class="cintro{% if (course.soon or cc.cta_building) and site.waitlist %} cintro--float{% endif %}">
   <div class="wrap wrap--mid">
     <ul class="facts facts--c" aria-label="El curso, de un vistazo">
       {% for ic, t in cc.facts %}<li>{{ icon(ic) }}<span>{{ t }}</span></li>{% endfor %}
