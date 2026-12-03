@@ -35,6 +35,7 @@
        "routes": [
         {
          "n": 881,
+         "tipus": "miradors",
          "name": "Miradoiro Monte Ventoso",
          "start": "Inicio y final: Miradoiro Monte Ventoso",
          "info": "1,18 km · 15–18 min caminando · 25–40 min con pausas · circular",
@@ -42,6 +43,7 @@
         },
         {
          "n": 882,
+         "tipus": "miradors",
          "name": "Miradoiro da Cabana",
          "start": "Inicio y final: Miradoiro da Cabana",
          "info": "1,58 km · 19–24 min caminando · 30–45 min con pausas · circular",
@@ -49,6 +51,7 @@
         },
         {
          "n": 883,
+         "tipus": "miradors",
          "name": "Miradoiro de San Felipe",
          "start": "Inicio y final: Miradoiro de San Felipe",
          "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -56,6 +59,7 @@
         },
         {
          "n": 884,
+         "tipus": "miradors",
          "name": "Miradoiro Cabo Prioriño Grande",
          "start": "Inicio y final: Miradoiro Cabo Prioriño Grande",
          "info": "1,48 km · 18–23 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -63,6 +67,7 @@
         },
         {
          "n": 885,
+         "tipus": "miradors",
          "name": "Miradoiro Cabo Prior",
          "start": "Inicio y final: Miradoiro Cabo Prior",
          "info": "1,71 km · 21–26 min caminando · 30–45 min con pausas · circular",
@@ -70,6 +75,7 @@
         },
         {
          "n": 886,
+         "tipus": "miradors",
          "name": "Miradoiro Cabo Prioriño Chico",
          "start": "Inicio y final: Miradoiro Cabo Prioriño Chico",
          "info": "1,26 km · 16–19 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -77,6 +83,7 @@
         },
         {
          "n": 887,
+         "tipus": "miradors",
          "name": "Miradoiro da Ermida de Chamorro",
          "start": "Inicio y final: Miradoiro da Ermida de Chamorro",
          "info": "1,45 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -84,6 +91,7 @@
         },
         {
          "n": 888,
+         "tipus": "miradors",
          "name": "Miradoiro de Caranza",
          "start": "Inicio y final: Miradoiro de Caranza",
          "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · circular",

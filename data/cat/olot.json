@@ -50,6 +50,7 @@
           "routes": [
             {
               "n": 1,
+              "tipus": "cap",
               "name": "Hospital d'Olot i Comarcal de la Garrotxa",
               "info": "2,15 km · 26–32 min caminant · 35–50 min amb pauses · circular",
               "address": "Avinguda dels Països Catalans, 86, Olot",
@@ -58,6 +59,7 @@
             },
             {
               "n": 2,
+              "tipus": "cap",
               "name": "CAP Garrotxa",
               "info": "2,39 km · 29–36 min caminant · 40–55 min amb pauses · circular",
               "address": "Passeig de Barcelona, 42, Olot",
@@ -65,6 +67,7 @@
             },
             {
               "n": 3,
+              "tipus": "cap",
               "name": "CAP Garrotxa · passeig de Sant Roc",
               "info": "1,25 km · 15–19 min caminant · 25–40 min amb pauses · circular",
               "address": "Passeig de Barcelona, 42, Olot",
@@ -73,6 +76,7 @@
             },
             {
               "n": 4,
+              "tipus": "cap",
               "name": "CAP Olot Nord",
               "info": "2,10 km · 25–31 min caminant · 35–50 min amb pauses · circular",
               "address": "Carrer del Rei Martí l'Humà, cantonada amb el carrer de l'Abat Racimir, Olot",
@@ -80,6 +84,7 @@
             },
             {
               "n": 5,
+              "tipus": "pafes",
               "name": "Plaça Major · centre d'Olot",
               "info": "2,36 km · 28–35 min caminant · 40–55 min amb pauses · circular",
               "address": "Plaça Major, Olot",
@@ -89,6 +94,7 @@
             },
             {
               "n": 6,
+              "tipus": "pafes",
               "name": "Pont de Sant Roc · els Tossols",
               "info": "2,25 km · 27–34 min caminant · 35–55 min amb pauses · circular",
               "address": "Pont de Sant Roc, Olot",
@@ -98,6 +104,7 @@
             },
             {
               "n": 7,
+              "tipus": "pafes",
               "name": "Parc de les Mores · Pla de Llacs",
               "info": "1,95 km · 23–29 min caminant · 35–50 min amb pauses · circular",
               "address": "Parc de les Mores, carretera del Triai, a prop de l'avinguda de Sant Jordi, Olot",
@@ -107,6 +114,7 @@
             },
             {
               "n": 8,
+              "tipus": "pafes",
               "name": "Parc de les Mores · el Triai",
               "info": "3,16 km · 38–47 min caminant · 50–65 min amb pauses · circular",
               "address": "Parc de les Mores, carretera del Triai, a prop de l'avinguda de Sant Jordi, Olot",
@@ -116,6 +124,7 @@
             },
             {
               "n": 9,
+              "tipus": "pafes",
               "name": "Paratges de la Moixina",
               "info": "1,42 km · 17–21 min caminant · 25–40 min amb pauses · circular",
               "address": "Avinguda de Sant Jordi, cruïlla amb el camí dels Tres Roures, Olot",
@@ -125,6 +134,7 @@
             },
             {
               "n": 10,
+              "tipus": "pafes",
               "name": "Plaça Amèrica · Parc Nou",
               "info": "1,23 km · 15–18 min caminant · 25–40 min amb pauses · circular",
               "address": "Plaça Amèrica, avinguda de l'Equador, Olot",
@@ -134,6 +144,7 @@
             },
             {
               "n": 11,
+              "tipus": "pafes",
               "name": "Pont de Colom · pont de Ferro",
               "info": "0,58 km · 7–9 min caminant · 15–30 min amb pauses · circular",
               "address": "Pont de Colom, avinguda de les Balears, Olot",
@@ -143,6 +154,7 @@
             },
             {
               "n": 12,
+              "tipus": "pafes",
               "name": "Pont de les Mores · pont de Colom",
               "info": "0,98 km · 12–15 min caminant · 20–35 min amb pauses · circular",
               "address": "Pont de les Mores, avinguda d'Astúries, Olot",
@@ -152,6 +164,7 @@
             },
             {
               "n": 13,
+              "tipus": "pafes",
               "name": "Parc atlètic dels Tossols · via verda",
               "info": "1,18 km · 14–18 min caminant · 25–40 min amb pauses · circular",
               "address": "Parc atlètic dels Tossols, via verda Olot–Girona, Olot",
@@ -211,6 +224,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "tercer-sector",
                   "name": "AEiG Nostra Dona del Tura",
                   "info": "2,5 km aprox. · 30–38 min caminant · circular",
                   "address": "Carrer Molí d'en Climent, s/n, Olot",
@@ -219,6 +233,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "tercer-sector",
                   "name": "Associació El Paraigua",
                   "info": "2,5 km aprox. · 30–38 min caminant · circular",
                   "address": "Carrer Cistell, 9, Olot",
@@ -227,6 +242,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "tercer-sector",
                   "name": "Associació de Gent Gran d'Olot",
                   "info": "2,5 km aprox. · 30–38 min caminant · circular",
                   "address": "Carrer Bisbe Lorenzana, 2, Olot",
@@ -235,6 +251,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "tercer-sector",
                   "name": "Creu Roja Oficina Comarcal La Garrotxa",
                   "info": "2,5 km aprox. · 30–37 min caminant · circular",
                   "address": "Carrer Hondures, 5, Olot",
@@ -243,6 +260,7 @@
                 },
                 {
                   "n": 5,
+                  "tipus": "tercer-sector",
                   "name": "Càritas Garrotxa",
                   "info": "2,5 km aprox. · 30–37 min caminant · circular",
                   "address": "Carrer Ronda Paraires, 1, Olot",
@@ -251,6 +269,7 @@
                 },
                 {
                   "n": 6,
+                  "tipus": "tercer-sector",
                   "name": "INTEGRA, Associació per la inclusió de col·lectius en risc",
                   "info": "2,5 km aprox. · 30–38 min caminant · circular",
                   "address": "Carrer Serra i Ginesta, 14, Olot",
@@ -259,6 +278,7 @@
                 },
                 {
                   "n": 7,
+                  "tipus": "tercer-sector",
                   "name": "L'Encant EI ADAD",
                   "info": "2,5 km aprox. · 30–37 min caminant · circular",
                   "address": "Carrer Fluvià, 18-20, Olot",
@@ -304,6 +324,7 @@
               "routes": [
                 {
                   "n": 8,
+                  "tipus": "biblioteques-i-centres",
                   "name": "Biblioteca Marià Vayreda",
                   "info": "1,35 km · 16–20 min caminant · 25–40 min amb pauses · circular",
                   "address": "Carrer del Pati, 2, Olot",
@@ -311,18 +332,21 @@
                 },
                 {
                   "n": 9,
+                  "tipus": "biblioteques-i-centres",
                   "name": "Casal Cívic i Comunitari d'Olot",
                   "info": "1,29 km · 15–19 min caminant · 25–40 min amb pauses · circular",
                   "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=297216414"
                 },
                 {
                   "n": 10,
+                  "tipus": "biblioteques-i-centres",
                   "name": "Centre Cultural Els Catòlics",
                   "info": "1,17 km · 14–18 min caminant · 25–40 min amb pauses · circular",
                   "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=297216450"
                 },
                 {
                   "n": 11,
+                  "tipus": "biblioteques-i-centres",
                   "name": "Casino Olotí",
                   "info": "1,36 km · 16–20 min caminant · 25–40 min amb pauses · circular",
                   "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=297216482"
@@ -367,6 +391,7 @@
               "routes": [
                 {
                   "n": 12,
+                  "tipus": "centres-educatius",
                   "name": "Institut La Garrotxa",
                   "info": "1,49 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carretera de Riudaura, 110, Olot",
@@ -375,6 +400,7 @@
                 },
                 {
                   "n": 13,
+                  "tipus": "centres-educatius",
                   "name": "Escola Sant Roc",
                   "info": "1,36 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Còrdova, 1, Olot",
@@ -383,6 +409,7 @@
                 },
                 {
                   "n": 14,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Sant Roc",
                   "info": "1,25 km · 15–19 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Sant Feliu, 60, Olot",
@@ -391,6 +418,7 @@
                 },
                 {
                   "n": 15,
+                  "tipus": "centres-educatius",
                   "name": "Institut Bosc de la Coma",
                   "info": "1,66 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Toledo, s/n, Olot",
@@ -399,6 +427,7 @@
                 },
                 {
                   "n": 16,
+                  "tipus": "centres-educatius",
                   "name": "CFA La Garrotxa",
                   "info": "1,52 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda de l'Estació, 13, Olot",
@@ -433,6 +462,7 @@
               "routes": [
                 {
                   "n": 17,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Sant Pere Màrtir",
                   "info": "1,37 km · 16–20 min caminant · 25–40 min amb pauses · circular",
                   "address": "Carrer Clavells, 1 - Circumval·lació Jaume I, Olot",
@@ -441,6 +471,7 @@
                 },
                 {
                   "n": 18,
+                  "tipus": "centres-educatius",
                   "name": "Escola Pla de Dalt",
                   "info": "1,13 km · 14–17 min caminant · 25–35 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Alforja, 2-4, Olot",
@@ -449,6 +480,7 @@
                 },
                 {
                   "n": 19,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Municipal la gredera del Morrot",
                   "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Avinguda Morrot, 23, Olot",
@@ -457,6 +489,7 @@
                 },
                 {
                   "n": 20,
+                  "tipus": "centres-educatius",
                   "name": "EOI d'Olot",
                   "info": "1,14 km · 14–17 min caminant · 25–35 min amb pauses · circular",
                   "address": "Avinguda Sant Joan de les Abadesses, 20-22, Olot",
@@ -465,6 +498,7 @@
                 },
                 {
                   "n": 21,
+                  "tipus": "centres-educatius",
                   "name": "EA d'Olot",
                   "info": "1,26 km · 15–19 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Pare Antoni Soler, 1-3, Olot",
@@ -473,6 +507,7 @@
                 },
                 {
                   "n": 22,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Les Fonts",
                   "info": "1,49 km · 18–22 min caminant · 30–40 min amb pauses · circular",
                   "address": "Ronda de les Fonts, 25, Olot",
@@ -481,6 +516,7 @@
                 },
                 {
                   "n": 23,
+                  "tipus": "centres-educatius",
                   "name": "Escola Malagrida",
                   "info": "1,25 km · 15–19 min caminant · 25–40 min amb pauses · circular",
                   "address": "Avinguda de les Corts Catalanes, 30, Olot",
@@ -489,6 +525,7 @@
                 },
                 {
                   "n": 24,
+                  "tipus": "centres-educatius",
                   "name": "Esc. de Música Municipal Xavier Montsalvatge",
                   "info": "1,49 km · 18–22 min caminant · 30–40 min amb pauses · circular",
                   "address": "Avinguda Anselm Clavé, 7, Olot",
@@ -497,6 +534,7 @@
                 },
                 {
                   "n": 25,
+                  "tipus": "centres-educatius",
                   "name": "Escola Volcà Bisaroques",
                   "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Pare Nolasc del Molar, 6, Olot",
@@ -526,6 +564,7 @@
               "routes": [
                 {
                   "n": 26,
+                  "tipus": "centres-educatius",
                   "name": "Institut Escola Greda",
                   "info": "1,17 km · 14–18 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer dels Garganta, 11, Olot",
@@ -534,6 +573,7 @@
                 },
                 {
                   "n": 27,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Sant Miquel",
                   "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Circumval·lació Jaume I, s/n, Olot",
@@ -542,6 +582,7 @@
                 },
                 {
                   "n": 28,
+                  "tipus": "centres-educatius",
                   "name": "Institut Montsacopa",
                   "info": "1,56 km · 19–23 min caminant · 30–45 min amb pauses · circular",
                   "address": "Avinguda Joan de Cabirol, s/n, Olot",
@@ -550,6 +591,7 @@
                 },
                 {
                   "n": 29,
+                  "tipus": "centres-educatius",
                   "name": "Escola El Morrot",
                   "info": "1,98 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                   "address": "Avinguda del Morrot, 25, Olot",
@@ -589,6 +631,7 @@
           "routes": [
             {
               "n": 1,
+              "tipus": "parcs",
               "name": "Volcans del Montsacopa i del Montolivet",
               "info": "8,25 km · 99–124 min caminant · 110–145 min amb pauses · circular",
               "address": "Plaça de Clarà, Olot",
@@ -597,6 +640,7 @@
             },
             {
               "n": 2,
+              "tipus": "parcs",
               "name": "Parc Nou",
               "info": "1,62 km · 19–24 min caminant · 30–45 min amb pauses · circular",
               "address": "Parc Nou, Olot",
@@ -634,6 +678,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Núria Social",
                   "info": "2,14 km · 25–33 min caminant · circular",
                   "address": "Carrer de la Verge del Carme, 8, Olot",
@@ -642,6 +687,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "economia-social",
                   "name": "Resilience Earth",
                   "info": "2,00 km · 24–31 min caminant · circular",
                   "address": "Carrer de la Verge del Carme, 8 (Núria Social), Olot",
@@ -650,6 +696,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "economia-social",
                   "name": "Arriant Formació i Lleure",
                   "info": "2,03 km · 24–31 min caminant · circular",
                   "address": "Carrer de la Verge del Carme, 8 (Núria Social), Olot",
@@ -693,6 +740,7 @@
               "routes": [
                 {
                   "n": 4,
+                  "tipus": "cooperatives",
                   "name": "La Granja de la Fageda",
                   "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
                   "note": "El tram final passa per la sortida d'un aparcament.",
@@ -701,6 +749,7 @@
                 },
                 {
                   "n": 5,
+                  "tipus": "cooperatives",
                   "name": "La Fageda (plaça Major de Santa Pau)",
                   "info": "1,41 km · 17–21 min caminant · 25–40 min amb pauses · circular",
                   "address": "Plaça Major, Santa Pau",

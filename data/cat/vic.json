@@ -27,6 +27,7 @@
               "routes": [
                 {
                   "n": 24,
+                  "tipus": "cap",
                   "name": "CAP Osona (Vic Nord)",
                   "info": "2,20 km · 26–33 min caminant · 40–50 min amb pauses · circular",
                   "address": "Plaça de la Divina Pastora, Vic",
@@ -34,6 +35,7 @@
                 },
                 {
                   "n": 25,
+                  "tipus": "cap",
                   "name": "CAP El Remei (Vic Sud)",
                   "info": "2,18 km · 26–33 min caminant · 40–50 min amb pauses · circular",
                   "address": "Passatge Pla del Remei, 12, Vic",
@@ -42,6 +44,7 @@
                 },
                 {
                   "n": 26,
+                  "tipus": "cap",
                   "name": "Hospital Universitari de Vic",
                   "info": "2,12 km · 25–32 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer d'en Francesc Pla «el Vigatà», 1, Vic",
@@ -49,6 +52,7 @@
                 },
                 {
                   "n": 27,
+                  "tipus": "cap",
                   "name": "Hospital Universitari de la Santa Creu",
                   "info": "2,24 km · 27–34 min caminant · 40–50 min amb pauses · circular",
                   "address": "Rambla de l'Hospital, 52, Vic",
@@ -56,6 +60,7 @@
                 },
                 {
                   "n": 28,
+                  "tipus": "cap",
                   "name": "Clínica de Vic",
                   "info": "2,18 km · 26–33 min caminant · 40–50 min amb pauses · circular",
                   "address": "Ronda de Francesc Camprodon, 4, Vic",
@@ -98,6 +103,7 @@
               "routes": [
                 {
                   "n": 29,
+                  "tipus": "pafes",
                   "name": "Carrer de Sant Jordi · Calldetenes",
                   "info": "3,98 km · 48–60 min caminant · 60–80 min amb pauses · circular",
                   "address": "Carrer de Sant Jordi, Vic",
@@ -107,6 +113,7 @@
                 },
                 {
                   "n": 30,
+                  "tipus": "pafes",
                   "name": "Plaça de la Divina Pastora · carretera de Roda",
                   "info": "2,94 km · 35–44 min caminant · 45–65 min amb pauses · circular",
                   "address": "Plaça de la Divina Pastora, Vic",
@@ -116,6 +123,7 @@
                 },
                 {
                   "n": 31,
+                  "tipus": "pafes",
                   "name": "Passeig de la Generalitat · Horta Vermella",
                   "info": "2,91 km · 35–44 min caminant · 45–65 min amb pauses · circular",
                   "address": "Passeig de la Generalitat, Vic",
@@ -125,6 +133,7 @@
                 },
                 {
                   "n": 32,
+                  "tipus": "pafes",
                   "name": "CAP El Remei (Vic Sud) · zona universitària",
                   "info": "3,77 km · 45–57 min caminant · 55–75 min amb pauses · circular",
                   "address": "Passatge Pla del Remei, 12, Vic",
@@ -198,6 +207,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal Cívic i Comunitari Vic – La Rambla",
                   "info": "1,96 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                   "address": "Rambla de l'Hospital, 15, Vic",
@@ -205,6 +215,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "equipaments",
                   "name": "Casal Cívic i Comunitari Vic – Mossèn Josep Guiteras",
                   "info": "1,98 km · 23–30 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer de la Soledat, 13, Vic",
@@ -212,6 +223,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "equipaments",
                   "name": "Centre Cívic Can Pau Raba",
                   "info": "1,98 km · 23–30 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer del Raval Cortines, 24, Vic",
@@ -219,6 +231,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "equipaments",
                   "name": "Centre Cívic Santa Anna",
                   "info": "1,98 km · 23–30 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer de Tagamanent, 1, Vic",
@@ -227,6 +240,7 @@
                 },
                 {
                   "n": 5,
+                  "tipus": "equipaments",
                   "name": "Biblioteca Pilarin Bayés",
                   "info": "1,99 km · 23–30 min caminant · 35–50 min amb pauses · circular",
                   "address": "Passeig de la Generalitat, 1, Vic",
@@ -235,6 +249,7 @@
                 },
                 {
                   "n": 6,
+                  "tipus": "equipaments",
                   "name": "Espai Comunitari Remei–Estadi",
                   "info": "1,88 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                   "address": "Passeig de la Generalitat, 31, Vic",
@@ -243,6 +258,7 @@
                 },
                 {
                   "n": 7,
+                  "tipus": "equipaments",
                   "name": "Centre Cívic Plaça d'Osona",
                   "info": "1,98 km · 23–30 min caminant · 35–50 min amb pauses · circular",
                   "address": "Plaça d'Osona, 3, Vic",
@@ -251,6 +267,7 @@
                 },
                 {
                   "n": 8,
+                  "tipus": "equipaments",
                   "name": "Centre Cívic El Montseny",
                   "info": "2,02 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                   "address": "Avinguda del Montseny, 16, Vic",
@@ -259,6 +276,7 @@
                 },
                 {
                   "n": 9,
+                  "tipus": "equipaments",
                   "name": "Centre Cívic Serra-de-senferm",
                   "info": "1,80 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer de la Riera Major, 2, Vic",
@@ -266,6 +284,7 @@
                 },
                 {
                   "n": 10,
+                  "tipus": "equipaments",
                   "name": "Centre Cívic La Guixa (Sentfores)",
                   "info": "1,98 km · 23–30 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer del Pla del Maset, s/n, Vic",
@@ -274,6 +293,7 @@
                 },
                 {
                   "n": 11,
+                  "tipus": "equipaments",
                   "name": "Centre Cívic Joan Triadú",
                   "info": "1,99 km · 23–30 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer de l'Arquebisbe Alemany, 5, Vic",
@@ -281,6 +301,7 @@
                 },
                 {
                   "n": 12,
+                  "tipus": "equipaments",
                   "name": "Espai ETC",
                   "info": "1,82 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Passeig de la Generalitat, 46, Vic",
@@ -289,6 +310,7 @@
                 },
                 {
                   "n": 13,
+                  "tipus": "equipaments",
                   "name": "La Central",
                   "info": "1,92 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                   "address": "Plaça de Vicenç Albert Ballester, s/n, Vic",
@@ -297,6 +319,7 @@
                 },
                 {
                   "n": 14,
+                  "tipus": "equipaments",
                   "name": "ACVIC Centre d'Arts Contemporànies",
                   "info": "1,98 km · 23–30 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer de Sant Francesc, 1, Vic",
@@ -305,6 +328,7 @@
                 },
                 {
                   "n": 15,
+                  "tipus": "equipaments",
                   "name": "L'Atlàntida – Centre d'Arts Escèniques d'Osona",
                   "info": "1,90 km · 22–29 min caminant · 30–50 min amb pauses · circular",
                   "address": "Carrer de Francesc Maria Masferrer, 4, Vic",
@@ -313,6 +337,7 @@
                 },
                 {
                   "n": 16,
+                  "tipus": "equipaments",
                   "name": "L'Orfeó",
                   "info": "1,95 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer de Sant Pere, 7, Vic",
@@ -391,6 +416,7 @@
               "routes": [
                 {
                   "n": 17,
+                  "tipus": "tercer-sector",
                   "name": "AEiG Guillem de Montrodon",
                   "info": "4,0 km aprox. · 48–60 min caminant · circular",
                   "address": "Plaça Santa Elisabet, 3-4, Vic",
@@ -399,6 +425,7 @@
                 },
                 {
                   "n": 18,
+                  "tipus": "tercer-sector",
                   "name": "AEiG Tsunami",
                   "info": "3,8 km aprox. · 46–57 min caminant · circular",
                   "address": "Carrer Sant Francesc, 55, Vic",
@@ -408,6 +435,7 @@
                 },
                 {
                   "n": 19,
+                  "tipus": "tercer-sector",
                   "name": "Associació de Disminuïts Físics d'Osona",
                   "info": "4,0 km aprox. · 48–60 min caminant · circular",
                   "address": "Carrer Sant Pere, 9, Vic",
@@ -416,6 +444,7 @@
                 },
                 {
                   "n": 20,
+                  "tipus": "tercer-sector",
                   "name": "Associació Sant Tomàs Parmo",
                   "info": "3,8 km aprox. · 46–57 min caminant · circular",
                   "address": "Carrer Sot dels Pradals, 7, Vic",
@@ -424,6 +453,7 @@
                 },
                 {
                   "n": 21,
+                  "tipus": "tercer-sector",
                   "name": "Associació Tapís",
                   "info": "4,1 km aprox. · 49–61 min caminant · circular",
                   "address": "Carrer Adoberies, 9, Vic",
@@ -432,6 +462,7 @@
                 },
                 {
                   "n": 22,
+                  "tipus": "tercer-sector",
                   "name": "Associació de Donants de Sang d'Osona",
                   "info": "3,8 km aprox. · 46–57 min caminant · circular",
                   "address": "Carrer Historiador Ramon d'Abadal i de Vinyals, 5, Vic",
@@ -440,6 +471,7 @@
                 },
                 {
                   "n": 23,
+                  "tipus": "tercer-sector",
                   "name": "Casal Claret",
                   "info": "3,8 km aprox. · 46–57 min caminant · circular",
                   "address": "Carrer Ramada, 14, Vic",
@@ -448,6 +480,7 @@
                 },
                 {
                   "n": 24,
+                  "tipus": "tercer-sector",
                   "name": "Centre Especial de Treball Calandra",
                   "info": "4,1 km aprox. · 49–61 min caminant · circular",
                   "address": "Carrer Sot dels Pradals, 9, Vic",
@@ -456,6 +489,7 @@
                 },
                 {
                   "n": 25,
+                  "tipus": "tercer-sector",
                   "name": "Cet Areté",
                   "info": "4,0 km aprox. · 48–60 min caminant · circular",
                   "address": "Carrer Sant Miquel Xic, 1, Vic",
@@ -464,6 +498,7 @@
                 },
                 {
                   "n": 26,
+                  "tipus": "tercer-sector",
                   "name": "Creu Roja Comarcal d'Osona",
                   "info": "3,9 km aprox. · 47–58 min caminant · circular",
                   "address": "Carrer Molí d'en Saborit, 5-7, Vic",
@@ -472,6 +507,7 @@
                 },
                 {
                   "n": 27,
+                  "tipus": "tercer-sector",
                   "name": "Creu Roja Osona – Magatzem del Programa d'Aliments",
                   "info": "3,9 km aprox. · 47–58 min caminant · circular",
                   "address": "Carrer Joan Traveria, 10-12, Vic",
@@ -480,6 +516,7 @@
                 },
                 {
                   "n": 28,
+                  "tipus": "tercer-sector",
                   "name": "Càritas Diocesana de Vic",
                   "info": "4,0 km aprox. · 48–60 min caminant · circular",
                   "address": "Carrer Bisbe Torras i Bages, 4, Vic",
@@ -488,6 +525,7 @@
                 },
                 {
                   "n": 29,
+                  "tipus": "tercer-sector",
                   "name": "Empresa Social Tac Osona Vic",
                   "info": "4,2 km aprox. · 50–63 min caminant · circular",
                   "address": "Carrer Sot dels Pradals, 7, Vic",
@@ -496,6 +534,7 @@
                 },
                 {
                   "n": 30,
+                  "tipus": "tercer-sector",
                   "name": "Fundació Centre Mèdic Psicopedagògic d'Osona",
                   "info": "3,7 km aprox. · 44–56 min caminant · circular",
                   "address": "Carrer Josep Maria Selva, 2, Vic",
@@ -504,6 +543,7 @@
                 },
                 {
                   "n": 31,
+                  "tipus": "tercer-sector",
                   "name": "Fundació Projecte i Vida",
                   "info": "3,8 km aprox. · 46–57 min caminant · circular",
                   "address": "Carretera de Manlleu, 10, Vic",
@@ -512,6 +552,7 @@
                 },
                 {
                   "n": 32,
+                  "tipus": "tercer-sector",
                   "name": "Fundació Suport Social Solidari",
                   "info": "3,8 km aprox. · 46–57 min caminant · circular",
                   "address": "Carretera de Manlleu, 8, Vic",
@@ -520,6 +561,7 @@
                 },
                 {
                   "n": 33,
+                  "tipus": "tercer-sector",
                   "name": "Fundació Tutelar l'Esguard",
                   "info": "3,7 km aprox. · 44–56 min caminant · circular",
                   "address": "Carrer Sant Pere, 4, Vic",
@@ -528,6 +570,7 @@
                 },
                 {
                   "n": 34,
+                  "tipus": "tercer-sector",
                   "name": "Fundació Casa Caritat de Vic – Llar juvenil",
                   "info": "3,8 km aprox. · 46–57 min caminant · circular",
                   "address": "Avinguda Pius XII, 20, Vic",
@@ -536,6 +579,7 @@
                 },
                 {
                   "n": 35,
+                  "tipus": "tercer-sector",
                   "name": "Osona contra el Càncer",
                   "info": "3,8 km aprox. · 46–57 min caminant · circular",
                   "address": "Carrer del Dr. Junyent, 3, Vic",
@@ -578,6 +622,7 @@
               "routes": [
                 {
                   "n": 36,
+                  "tipus": "biblioteques-i-centres",
                   "name": "Casino de Vic",
                   "info": "1,24 km · 15–19 min caminant · 25–40 min amb pauses · circular",
                   "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=297216541"
@@ -621,6 +666,7 @@
               "routes": [
                 {
                   "n": 37,
+                  "tipus": "centres-educatius",
                   "name": "Institut La Plana",
                   "info": "2,39 km · 29–36 min caminant · 40–55 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Rector de Vallfogona, 65, Vic",
@@ -629,6 +675,7 @@
                 },
                 {
                   "n": 38,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Horta Vermella",
                   "info": "1,44 km · 17–22 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Josep M. Pratdesaba, 3, Vic",
@@ -637,6 +684,7 @@
                 },
                 {
                   "n": 39,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants de la Serra de Sanferm",
                   "info": "1,44 km · 17–22 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Gurri, s/n, Vic",
@@ -645,6 +693,7 @@
                 },
                 {
                   "n": 40,
+                  "tipus": "centres-educatius",
                   "name": "Escola Doctor Joaquim Salarich",
                   "info": "1,41 km · 17–21 min caminant · 25–40 min amb pauses · circular",
                   "address": "Avinguda Rafael Casanova, 33, Vic",
@@ -680,6 +729,7 @@
               "routes": [
                 {
                   "n": 41,
+                  "tipus": "centres-educatius",
                   "name": "Escola La Sínia",
                   "info": "1,41 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda Països Catalans, 44, Vic",
@@ -688,6 +738,7 @@
                 },
                 {
                   "n": 42,
+                  "tipus": "centres-educatius",
                   "name": "CFA Montseny",
                   "info": "1,82 km · 22–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda Montseny, 16, Vic",
@@ -696,6 +747,7 @@
                 },
                 {
                   "n": 43,
+                  "tipus": "centres-educatius",
                   "name": "Escola Sentfores",
                   "info": "1,79 km · 21–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Pla del Maset, 5, Vic",
@@ -704,6 +756,7 @@
                 },
                 {
                   "n": 44,
+                  "tipus": "centres-educatius",
                   "name": "Escola Andersen",
                   "info": "1,66 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda Olímpia, s/n, Vic",
@@ -712,6 +765,7 @@
                 },
                 {
                   "n": 45,
+                  "tipus": "centres-educatius",
                   "name": "Institut Jaume Callís",
                   "info": "1,53 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda Olímpia, 2, Vic",
@@ -720,6 +774,7 @@
                 },
                 {
                   "n": 46,
+                  "tipus": "centres-educatius",
                   "name": "EA de Vic",
                   "info": "1,43 km · 17–21 min caminant · 25–40 min amb pauses · circular",
                   "address": "Rambla Sant Domènec, 24, Vic",
@@ -728,6 +783,7 @@
                 },
                 {
                   "n": 47,
+                  "tipus": "centres-educatius",
                   "name": "Escola Vic-centre",
                   "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer de Joan Pau II, 3, Vic",
@@ -736,6 +792,7 @@
                 },
                 {
                   "n": 48,
+                  "tipus": "centres-educatius",
                   "name": "Esc. de Música Municipal de Vic",
                   "info": "1,74 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Torras i Bages, 6, Vic",
@@ -744,6 +801,7 @@
                 },
                 {
                   "n": 49,
+                  "tipus": "centres-educatius",
                   "name": "Cons. de Música de Vic",
                   "info": "1,22 km · 15–18 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Francesc Maria Masferrer, 4, Vic",
@@ -752,6 +810,7 @@
                 },
                 {
                   "n": 50,
+                  "tipus": "centres-educatius",
                   "name": "EOI Osona",
                   "info": "1,83 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Pla de Balenyà, 30-32, Vic",
@@ -782,6 +841,7 @@
               "routes": [
                 {
                   "n": 51,
+                  "tipus": "centres-educatius",
                   "name": "Institut Comtat d'Osona",
                   "info": "1,42 km · 17–21 min caminant · 25–40 min amb pauses · circular",
                   "address": "Avinguda de Sant Bernat Calbó, 8, Vic",
@@ -790,6 +850,7 @@
                 },
                 {
                   "n": 52,
+                  "tipus": "centres-educatius",
                   "name": "Institut de Vic",
                   "info": "1,58 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer del Dr. Fleming, s/n, Vic",
@@ -798,6 +859,7 @@
                 },
                 {
                   "n": 53,
+                  "tipus": "centres-educatius",
                   "name": "HDA Hospital de Dia de Vic - HDA",
                   "info": "1,52 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Sant Miquel Xic, 2, Vic",
@@ -806,6 +868,7 @@
                 },
                 {
                   "n": 54,
+                  "tipus": "centres-educatius",
                   "name": "Escola Bressol Caputxins",
                   "info": "1,77 km · 21–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda Bernat Calbó/ctra. de Roda, Vic",
@@ -814,6 +877,7 @@
                 },
                 {
                   "n": 55,
+                  "tipus": "centres-educatius",
                   "name": "Escola Guillem de Mont-rodon",
                   "info": "1,46 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer de Sant Miquel Xic, 2, Vic",
@@ -887,6 +951,7 @@
           "routes": [
             {
               "n": 1,
+              "tipus": "parcs",
               "name": "Parc de l'Era d'en Sellés",
               "info": "1,65 km · 20–25 min caminant · 30–45 min amb pauses · circular",
               "dest": "Parc de l'Era d'en Sellés, Vic",
@@ -894,6 +959,7 @@
             },
             {
               "n": 2,
+              "tipus": "parcs",
               "name": "Parc de Sant Llàtzer",
               "info": "1,56 km · 19–23 min caminant · 30–45 min amb pauses · circular",
               "dest": "Parc de Sant Llàtzer, Vic",
@@ -901,6 +967,7 @@
             },
             {
               "n": 3,
+              "tipus": "parcs",
               "name": "Parc de Jaume Balmes",
               "info": "1,64 km · 20–25 min caminant · 30–45 min amb pauses · circular",
               "dest": "Parc de Jaume Balmes, Vic",
@@ -908,6 +975,7 @@
             },
             {
               "n": 4,
+              "tipus": "parcs",
               "name": "Parc del Blanqueig",
               "info": "1,57 km · 19–24 min caminant · 30–45 min amb pauses · circular",
               "note": "Inici a la riba del Mèder, al pont del Blanqueig.",
@@ -916,6 +984,7 @@
             },
             {
               "n": 6,
+              "tipus": "parcs",
               "name": "Parc de Sant Jaume",
               "info": "1,63 km · 20–24 min caminant · 30–45 min amb pauses · circular",
               "dest": "Parc de Sant Jaume, Vic",
@@ -923,6 +992,7 @@
             },
             {
               "n": 7,
+              "tipus": "parcs",
               "name": "Parc de l'Horta d'en Pau",
               "info": "1,45 km · 17–22 min caminant · 25–40 min amb pauses · circular",
               "dest": "Parc de l'Horta d'en Pau, Vic",
@@ -930,6 +1000,7 @@
             },
             {
               "n": 8,
+              "tipus": "parcs",
               "name": "Parc de l'Horta Vermella",
               "info": "1,6 km · 19–24 min caminant · 30–45 min amb pauses · circular",
               "dest": "Parc de l'Horta Vermella, Vic",
@@ -937,6 +1008,7 @@
             },
             {
               "n": 9,
+              "tipus": "parcs",
               "name": "Parc de Santa Anna",
               "info": "1,52 km · 18–23 min caminant · 30–45 min amb pauses · circular",
               "dest": "Parc de Santa Anna, Vic",
@@ -944,6 +1016,7 @@
             },
             {
               "n": 10,
+              "tipus": "parcs",
               "name": "Parc d'Occitània",
               "info": "1,64 km · 20–25 min caminant · 30–45 min amb pauses · circular",
               "dest": "Parc d'Occitània, Vic",
@@ -951,6 +1024,7 @@
             },
             {
               "n": 11,
+              "tipus": "parcs",
               "name": "Pla del Maset",
               "info": "1,64 km · 20–25 min caminant · 30–45 min amb pauses · circular",
               "note": "Inici al carrer del Pla del Maset (Sentfores). Té trams rurals.",
@@ -959,6 +1033,7 @@
             },
             {
               "n": 12,
+              "tipus": "parcs",
               "name": "Parc de Maria Àngels Anglada i d'Abadal",
               "info": "1,64 km · 20–25 min caminant · 30–45 min amb pauses · circular",
               "dest": "Parc de Maria Àngels Anglada i d'Abadal, Vic",
@@ -966,6 +1041,7 @@
             },
             {
               "n": 13,
+              "tipus": "parcs",
               "name": "Parc de Can Forcada",
               "info": "1,67 km · 20–25 min caminant · 30–45 min amb pauses · circular",
               "dest": "Parc de Can Forcada, Vic",
@@ -973,6 +1049,7 @@
             },
             {
               "n": 14,
+              "tipus": "parcs",
               "name": "Parc de l'Horta de la Sínia",
               "info": "1,57 km · 19–24 min caminant · 30–45 min amb pauses · circular",
               "dest": "Parc de l'Horta de la Sínia, Vic",
@@ -980,6 +1057,7 @@
             },
             {
               "n": 15,
+              "tipus": "parcs",
               "name": "Parc d'Antoni Rovira i Virgili",
               "info": "1,83 km · 22–27 min caminant · 30–45 min amb pauses · circular",
               "dest": "Parc d'Antoni Rovira i Virgili, Vic",
@@ -987,6 +1065,7 @@
             },
             {
               "n": 16,
+              "tipus": "parcs",
               "name": "Parc de Sant Julià d'Auvèrnia",
               "info": "1,62 km · 19–24 min caminant · 30–45 min amb pauses · circular",
               "dest": "Parc de Sant Julià d'Auvèrnia, Vic",
@@ -994,6 +1073,7 @@
             },
             {
               "n": 17,
+              "tipus": "parcs",
               "name": "Parc dels Tortosins",
               "info": "1,54 km · 18–23 min caminant · 30–45 min amb pauses · circular",
               "note": "Bona part del recorregut passa per un polígon industrial.",
@@ -1002,6 +1082,7 @@
             },
             {
               "n": 18,
+              "tipus": "parcs",
               "name": "Parc de Jaume Portell",
               "info": "1,6 km · 19–24 min caminant · 30–45 min amb pauses · circular",
               "dest": "Parc de Jaume Portell, Vic",
@@ -1009,6 +1090,7 @@
             },
             {
               "n": 19,
+              "tipus": "parcs",
               "name": "Parc de Miquel Coll i Alentorn",
               "info": "1,61 km · 19–24 min caminant · 30–45 min amb pauses · circular",
               "dest": "Parc de Miquel Coll i Alentorn, Vic",
@@ -1016,6 +1098,7 @@
             },
             {
               "n": 20,
+              "tipus": "parcs",
               "name": "Parc de Fèlix Macià i Bonaplata",
               "info": "1,65 km · 20–25 min caminant · 30–45 min amb pauses · circular",
               "dest": "Parc de Fèlix Macià i Bonaplata, Vic",
@@ -1023,6 +1106,7 @@
             },
             {
               "n": 21,
+              "tipus": "parcs",
               "name": "Parc de la Vall de Sau",
               "info": "1,65 km · 20–25 min caminant · 30–45 min amb pauses · circular",
               "dest": "Parc de la Vall de Sau, Vic",
@@ -1030,6 +1114,7 @@
             },
             {
               "n": 22,
+              "tipus": "parcs",
               "name": "Passeig de Pep Ventura",
               "info": "1,6 km · 19–24 min caminant · 30–45 min amb pauses · circular",
               "dest": "Passeig de Pep Ventura, Vic",
@@ -1037,6 +1122,7 @@
             },
             {
               "n": 23,
+              "tipus": "parcs",
               "name": "Bosc del Puig dels Jueus",
               "info": "0,96 km · 11–14 min caminant · 20–35 min amb pauses · circular",
               "note": "Camí de terra pel bosc, sense llum: millor de dia.",
@@ -1069,6 +1155,7 @@
           "routes": [
             {
               "n": 1,
+              "tipus": "economia-social",
               "name": "Dies d'Agost SCCL",
               "info": "1,91 km · 22–29 min caminant · circular",
               "address": "Carrer del Doctor Candi Bayés, 32, Vic",

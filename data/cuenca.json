@@ -35,6 +35,7 @@
        "routes": [
         {
          "n": 601,
+         "tipus": "miradors",
          "name": "Mirador del Cerro del Socorro",
          "start": "Inicio y final: Mirador del Cerro del Socorro",
          "info": "1,47 km · 18–23 min caminando · 30–45 min con pausas · circular",
@@ -42,6 +43,7 @@
         },
         {
          "n": 602,
+         "tipus": "miradors",
          "name": "Miradores del Huécar",
          "start": "Inicio y final: Miradores del Huécar",
          "info": "1,47 km · 18–23 min caminando · 30–45 min con pausas · circular",
@@ -49,6 +51,7 @@
         },
         {
          "n": 603,
+         "tipus": "miradors",
          "name": "Mirador de Ronda",
          "start": "Inicio y final: Mirador de Ronda",
          "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -56,6 +59,7 @@
         },
         {
          "n": 604,
+         "tipus": "miradors",
          "name": "Mirador Vistas de Cuenca",
          "start": "Inicio y final: Mirador Vistas de Cuenca",
          "info": "1,45 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -63,6 +67,7 @@
         },
         {
          "n": 605,
+         "tipus": "miradors",
          "name": "Mirador de Florencio Cañas",
          "start": "Inicio y final: Mirador de Florencio Cañas",
          "info": "1,44 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -70,6 +75,7 @@
         },
         {
          "n": 606,
+         "tipus": "miradors",
          "name": "Mirador Hoz del Júcar",
          "start": "Inicio y final: Mirador Hoz del Júcar",
          "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -77,6 +83,7 @@
         },
         {
          "n": 607,
+         "tipus": "miradors",
          "name": "Mirador Barrio del Castillo",
          "start": "Inicio y final: Mirador Barrio del Castillo",
          "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -84,6 +91,7 @@
         },
         {
          "n": 608,
+         "tipus": "miradors",
          "name": "Mirador de Mangana",
          "start": "Inicio y final: Mirador de Mangana",
          "info": "1,57 km · 19–24 min caminando · 30–45 min con pausas · circular",
@@ -91,6 +99,7 @@
         },
         {
          "n": 609,
+         "tipus": "miradors",
          "name": "Miradores de San Miguel",
          "start": "Inicio y final: Miradores de San Miguel",
          "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -98,6 +107,7 @@
         },
         {
          "n": 610,
+         "tipus": "miradors",
          "name": "Mirador del Rey",
          "start": "Inicio y final: Mirador del Rey",
          "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -120,6 +130,7 @@
        "routes": [
         {
          "n": 5068,
+         "tipus": "miradors",
          "name": "Mirador",
          "start": "Inicio y final: Mirador",
          "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -143,6 +154,7 @@
        "routes": [
         {
          "n": 5074,
+         "tipus": "miradors",
          "name": "Mirador Hoces de Cuenca",
          "start": "Inicio y final: Mirador Hoces de Cuenca",
          "info": "1,51 km · 19–23 min caminando · 30–45 min con pausas · circular",
@@ -150,6 +162,7 @@
         },
         {
          "n": 5075,
+         "tipus": "miradors",
          "name": "Mirador de Camilo José Cela",
          "start": "Inicio y final: Mirador de Camilo José Cela",
          "info": "1,48 km · 18–23 min caminando · 30–45 min con pausas · circular",
@@ -157,6 +170,7 @@
         },
         {
          "n": 5076,
+         "tipus": "miradors",
          "name": "Mirador de la Hoz",
          "start": "Inicio y final: Mirador de la Hoz",
          "info": "1,32 km · 16–20 min caminando · 25–40 min con pausas · circular",
@@ -164,6 +178,7 @@
         },
         {
          "n": 5077,
+         "tipus": "miradors",
          "name": "Mirador del Pintor Víctor de la Vega",
          "start": "Inicio y final: Mirador del Pintor Víctor de la Vega",
          "info": "1,45 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -171,6 +186,7 @@
         },
         {
          "n": 5078,
+         "tipus": "miradors",
          "name": "Mirador sobre el Júcar",
          "start": "Inicio y final: Mirador sobre el Júcar",
          "info": "1,48 km · 18–23 min caminando · 30–45 min con pausas · circular",
@@ -193,6 +209,7 @@
        "routes": [
         {
          "n": 5085,
+         "tipus": "miradors",
          "name": "Mirador Ronda Julián Romero",
          "start": "Inicio y final: Mirador Ronda Julián Romero",
          "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · circular",

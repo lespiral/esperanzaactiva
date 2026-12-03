@@ -42,6 +42,7 @@
           "routes": [
             {
               "n": 1,
+              "tipus": "cap",
               "name": "CAP de la Seu d'Urgell",
               "info": "2,44 km · 29–37 min caminant · 40–55 min amb pauses · circular",
               "address": "Carrer del Bisbe Guitart, 40, la Seu d'Urgell",
@@ -49,6 +50,7 @@
             },
             {
               "n": 2,
+              "tipus": "cap",
               "name": "Fundació Sant Hospital",
               "info": "1,94 km · 23–29 min caminant · 35–50 min amb pauses · circular",
               "address": "Plaça de Soldevila, 8, la Seu d'Urgell",
@@ -56,6 +58,7 @@
             },
             {
               "n": 3,
+              "tipus": "pafes",
               "name": "Passeig de Joan Brudieu · parc del Segre",
               "info": "2,06 km · 25–31 min caminant · 35–50 min amb pauses · circular",
               "address": "Passeig de Joan Brudieu, la Seu d'Urgell",
@@ -65,6 +68,7 @@
             },
             {
               "n": 4,
+              "tipus": "pafes",
               "name": "Passeig de Joan Brudieu · parcs de Ponent",
               "info": "2,52 km · 30–38 min caminant · 40–60 min amb pauses · circular",
               "address": "Passeig de Joan Brudieu, la Seu d'Urgell",
@@ -74,6 +78,7 @@
             },
             {
               "n": 5,
+              "tipus": "pafes",
               "name": "Passeig de Joan Brudieu · nucli antic",
               "info": "1,57 km · 19–24 min caminant · 30–45 min amb pauses · circular",
               "address": "Passeig de Joan Brudieu, la Seu d'Urgell",
@@ -83,6 +88,7 @@
             },
             {
               "n": 6,
+              "tipus": "pafes",
               "name": "Passeig de Joan Brudieu · Horta del Segre",
               "info": "2,99 km · 36–45 min caminant · 45–65 min amb pauses · circular",
               "address": "Passeig de Joan Brudieu, la Seu d'Urgell",
@@ -156,6 +162,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "tercer-sector",
                   "name": "AEiG Urgellenc",
                   "info": "2,5 km aprox. · 30–37 min caminant · circular",
                   "address": "Carrer d'Albert Vives, 12, la Seu d'Urgell",
@@ -164,6 +171,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "tercer-sector",
                   "name": "Associació de Donants de Sang de l'Alt Urgell",
                   "info": "2,5 km aprox. · 30–38 min caminant · circular",
                   "address": "Passeig Joan Brudieu, 10, la Seu d'Urgell",
@@ -172,6 +180,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "tercer-sector",
                   "name": "Associació de familiars i amics dels malalts mentals de l'Alt Urgell",
                   "info": "2,4 km aprox. · 29–36 min caminant · circular",
                   "address": "Passeig Joan Brudieu, 10-14, la Seu d'Urgell",
@@ -180,6 +189,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "tercer-sector",
                   "name": "Centre d'Esplai TxT",
                   "info": "2,5 km aprox. · 30–38 min caminant · circular",
                   "address": "Carrer Pati Palau, 1, la Seu d'Urgell",
@@ -188,6 +198,7 @@
                 },
                 {
                   "n": 5,
+                  "tipus": "tercer-sector",
                   "name": "Creu Roja Oficina Comarcal Alt Urgell",
                   "info": "2,5 km aprox. · 30–37 min caminant · circular",
                   "address": "Camí del Parc del Segre, s/n, la Seu d'Urgell",
@@ -196,6 +207,7 @@
                 },
                 {
                   "n": 6,
+                  "tipus": "tercer-sector",
                   "name": "Càritas Centre Sant Ot",
                   "info": "2,5 km aprox. · 30–38 min caminant · circular",
                   "address": "Carrer Bisbe Guitart, 27-29, la Seu d'Urgell",
@@ -204,6 +216,7 @@
                 },
                 {
                   "n": 7,
+                  "tipus": "tercer-sector",
                   "name": "Càritas Diocesana d'Urgell",
                   "info": "2,5 km aprox. · 30–38 min caminant · circular",
                   "address": "Carrer Bisbe Guitart, 27, la Seu d'Urgell",
@@ -212,6 +225,7 @@
                 },
                 {
                   "n": 8,
+                  "tipus": "tercer-sector",
                   "name": "Càritas Parroquial La Seu d'Urgell",
                   "info": "2,5 km aprox. · 29–37 min caminant · circular",
                   "address": "Carrer Mare Janer, 55, la Seu d'Urgell",
@@ -220,6 +234,7 @@
                 },
                 {
                   "n": 9,
+                  "tipus": "tercer-sector",
                   "name": "Esplai Gent Gran Seu d'Urgell",
                   "info": "2,5 km aprox. · 30–38 min caminant · circular",
                   "address": "Plaça Pati del Palau, s/n, la Seu d'Urgell",
@@ -228,6 +243,7 @@
                 },
                 {
                   "n": 10,
+                  "tipus": "tercer-sector",
                   "name": "Fundació Privada Integra Pirineus",
                   "info": "2,5 km aprox. · 30–38 min caminant · circular",
                   "address": "Passeig Joan Brudieu, 15, la Seu d'Urgell",
@@ -236,6 +252,7 @@
                 },
                 {
                   "n": 11,
+                  "tipus": "tercer-sector",
                   "name": "L'Associació Claror – Alt Urgell",
                   "info": "2,5 km aprox. · 30–38 min caminant · circular",
                   "address": "Avinguda Valira, 19, la Seu d'Urgell",
@@ -244,6 +261,7 @@
                 },
                 {
                   "n": 12,
+                  "tipus": "tercer-sector",
                   "name": "Nou grapats, Empresa d'Inserció, S.L.U",
                   "info": "2,5 km aprox. · 30–38 min caminant · circular",
                   "address": "Avinguda Guillem Graell, 24, la Seu d'Urgell",
@@ -289,6 +307,7 @@
               "routes": [
                 {
                   "n": 13,
+                  "tipus": "biblioteques-i-centres",
                   "name": "Biblioteca Sant Agustí",
                   "info": "1,36 km · 16–20 min caminant · 25–40 min amb pauses · circular",
                   "address": "Carrer de Lluís de Sabater, 10-14, la Seu d'Urgell",
@@ -296,6 +315,7 @@
                 },
                 {
                   "n": 14,
+                  "tipus": "biblioteques-i-centres",
                   "name": "Casal Cívic i Comunitari de la Seu d'Urgell",
                   "info": "1,32 km · 16–20 min caminant · 25–40 min amb pauses · circular",
                   "note": "Un tram del recorregut és pel camí del Clos, que pot no estar asfaltat.",
@@ -303,12 +323,14 @@
                 },
                 {
                   "n": 15,
+                  "tipus": "biblioteques-i-centres",
                   "name": "Sala de Cultura Sant Domènec",
                   "info": "1,35 km · 16–20 min caminant · 25–40 min amb pauses · circular",
                   "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=297216353"
                 },
                 {
                   "n": 16,
+                  "tipus": "biblioteques-i-centres",
                   "name": "Centre Cultural Les Monges",
                   "info": "1,15 km · 14–17 min caminant · 25–35 min amb pauses · circular",
                   "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=297216363"
@@ -352,6 +374,7 @@
               "routes": [
                 {
                   "n": 17,
+                  "tipus": "centres-educatius",
                   "name": "Escola Mossèn Albert Vives",
                   "info": "0,74 km · 9–11 min caminant · 20–30 min amb pauses · circular",
                   "address": "Carrer d'Albert Vives, 12, La Seu d'Urgell",
@@ -360,6 +383,7 @@
                 },
                 {
                   "n": 18,
+                  "tipus": "centres-educatius",
                   "name": "Institut Joan Brudieu",
                   "info": "1,27 km · 15–19 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Dr. Iglesias Navarri, 27, La Seu d'Urgell",
@@ -368,6 +392,7 @@
                 },
                 {
                   "n": 19,
+                  "tipus": "centres-educatius",
                   "name": "Institut La Valira",
                   "info": "1,89 km · 23–28 min caminant · 35–50 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer de l'Orri, 66, La Seu d'Urgell",
@@ -376,6 +401,7 @@
                 },
                 {
                   "n": 20,
+                  "tipus": "centres-educatius",
                   "name": "Escola Castell-Ciutat - ZER Urgellet",
                   "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Sant Isidre, s/n, La Seu d'Urgell",
@@ -407,6 +433,7 @@
               "routes": [
                 {
                   "n": 21,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Els Minairons",
                   "info": "1,35 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer de Sant Ermengol, 73, La Seu d'Urgell",
@@ -415,6 +442,7 @@
                 },
                 {
                   "n": 22,
+                  "tipus": "centres-educatius",
                   "name": "EOI de La Seu d'Urgell",
                   "info": "1,48 km · 18–22 min caminant · 30–40 min amb pauses · circular",
                   "address": "Carrer de Capdevila, 29, La Seu d'Urgell",
@@ -423,6 +451,7 @@
                 },
                 {
                   "n": 23,
+                  "tipus": "centres-educatius",
                   "name": "CFA La Seu d'Urgell",
                   "info": "1,21 km · 14–18 min caminant · 25–40 min amb pauses · circular",
                   "address": "Carrer de Capdevila, 29-35, La Seu d'Urgell",
@@ -431,6 +460,7 @@
                 },
                 {
                   "n": 24,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants La Grandalla",
                   "info": "1,51 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Capdevila, 29-35, La Seu d'Urgell",
@@ -439,6 +469,7 @@
                 },
                 {
                   "n": 25,
+                  "tipus": "centres-educatius",
                   "name": "Esc. de Música Municipal de la Seu d'Urgell",
                   "info": "1,51 km · 18–23 min caminant · 30–45 min amb pauses · circular",
                   "address": "Avinguda Pau Claris, 16, La Seu d'Urgell",
@@ -447,6 +478,7 @@
                 },
                 {
                   "n": 26,
+                  "tipus": "centres-educatius",
                   "name": "Escola Pau Claris",
                   "info": "1,34 km · 16–20 min caminant · 25–40 min amb pauses · circular",
                   "address": "Carrer Bisbe Benlloch, 7, La Seu d'Urgell",
@@ -486,6 +518,7 @@
           "routes": [
             {
               "n": 1,
+              "tipus": "cooperatives",
               "name": "Integra Pirineus",
               "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
               "address": "Carrer de Llorenç Tomàs i Costa, 58, la Seu d'Urgell",
@@ -522,6 +555,7 @@
           "routes": [
             {
               "n": 1,
+              "tipus": "parcs",
               "name": "Volta al Segre des del Parc Olímpic del Segre",
               "info": "8,72 km · 105–131 min caminant · 115–150 min amb pauses · circular",
               "address": "Parc Olímpic del Segre, la Seu d'Urgell",
@@ -530,6 +564,7 @@
             },
             {
               "n": 2,
+              "tipus": "parcs",
               "name": "Parc de la Boixadera",
               "info": "1,95 km · 23–29 min caminant · 35–50 min amb pauses · circular",
               "address": "Parc de la Boixadera, la Seu d'Urgell",

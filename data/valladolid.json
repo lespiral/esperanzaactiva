@@ -35,6 +35,7 @@
        "routes": [
         {
          "n": 1001,
+         "tipus": "miradors",
          "name": "Mirador de Parquesol",
          "start": "Inicio y final: Mirador de Parquesol",
          "info": "1,54 km · 19–24 min caminando · 30–45 min con pausas · circular",
@@ -42,6 +43,7 @@
         },
         {
          "n": 1002,
+         "tipus": "miradors",
          "name": "Mirador Parque de los Almendros",
          "start": "Inicio y final: Mirador Parque de los Almendros",
          "info": "1,47 km · 18–23 min caminando · 30–45 min con pausas · circular",
@@ -49,6 +51,7 @@
         },
         {
          "n": 1003,
+         "tipus": "miradors",
          "name": "Mirador de la Dehesa",
          "start": "Inicio y final: Mirador de la Dehesa",
          "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -56,6 +59,7 @@
         },
         {
          "n": 1004,
+         "tipus": "miradors",
          "name": "Mirador al Estadio",
          "start": "Inicio y final: Mirador al Estadio",
          "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -63,6 +67,7 @@
         },
         {
          "n": 1005,
+         "tipus": "miradors",
          "name": "Mirador de Fuente El Sol",
          "start": "Inicio y final: Mirador de Fuente El Sol",
          "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · circular",

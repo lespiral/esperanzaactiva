@@ -27,6 +27,7 @@
           "routes": [
             {
               "n": 1,
+              "tipus": "economia-social",
               "name": "La Suculenta",
               "info": "1,88 km · 22–29 min caminant · circular",
               "address": "Avinguda d'Amèrica, 61 (edifici 61–67), l'Hospitalet de Llobregat",
@@ -35,6 +36,7 @@
             },
             {
               "n": 2,
+              "tipus": "economia-social",
               "name": "Tallers Bellvitge",
               "info": "1,54 km · 18–24 min caminant · circular",
               "address": "Avinguda de la Mare de Déu de Bellvitge, 170, l'Hospitalet de Llobregat",
@@ -43,6 +45,7 @@
             },
             {
               "n": 3,
+              "tipus": "economia-social",
               "name": "L'H en Bici i Associació L'H en Bici",
               "info": "2,08 km · 25–32 min caminant · circular",
               "address": "Avinguda d'Europa, 174–176, altell, l'Hospitalet de Llobregat",
@@ -51,6 +54,7 @@
             },
             {
               "n": 4,
+              "tipus": "economia-social",
               "name": "Lacho Baji Cali",
               "info": "2,00 km · 24–31 min caminant · circular",
               "address": "Avinguda de Vilanova, 22, baixos, locals 1 i 3, l'Hospitalet de Llobregat",
@@ -59,6 +63,7 @@
             },
             {
               "n": 5,
+              "tipus": "economia-social",
               "name": "Associació Mujeres Pa'lante",
               "info": "1,73 km · 20–26 min caminant · circular",
               "address": "Carrer de la Creu Roja, 8, local, l'Hospitalet de Llobregat",
@@ -67,6 +72,7 @@
             },
             {
               "n": 6,
+              "tipus": "economia-social",
               "name": "Fundació Akwaba",
               "info": "1,52 km · 18–23 min caminant · circular",
               "address": "Carrer del Llobregat, 145, l'Hospitalet de Llobregat",
@@ -75,6 +81,7 @@
             },
             {
               "n": 7,
+              "tipus": "economia-social",
               "name": "Llibreria Llavors i Espai Llavors SCCL",
               "info": "1,59 km · 19–24 min caminant · circular",
               "address": "Carrer del Llobregat, 66, l'Hospitalet de Llobregat",
@@ -83,6 +90,7 @@
             },
             {
               "n": 8,
+              "tipus": "economia-social",
               "name": "LaFundició",
               "info": "1,99 km · 23–30 min caminant · circular",
               "address": "Carrer del Prat, 11, baixos, l'Hospitalet de Llobregat",
@@ -91,6 +99,7 @@
             },
             {
               "n": 9,
+              "tipus": "economia-social",
               "name": "Illay Legal",
               "info": "1,63 km · 19–25 min caminant · circular",
               "address": "Plaça d'Europa, 9–11, planta 14A, l'Hospitalet de Llobregat",
@@ -99,6 +108,7 @@
             },
             {
               "n": 10,
+              "tipus": "economia-social",
               "name": "Centre d'Estudis Jaume Balmes (Institut Jaume Balmes al web de l'ateneu)",
               "info": "1,59 km · 19–24 min caminant · circular",
               "address": "Travessia Industrial, 157–161, l'Hospitalet de Llobregat",

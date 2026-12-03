@@ -49,6 +49,7 @@
      "routes": [
       {
        "n": 1,
+       "tipus": "tercer-sector",
        "name": "ABCCE-Asociación de Bolivianos Cruceños en Cataluña (España)",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Nou de Sant Francesc, 15, Barcelona",
@@ -57,6 +58,7 @@
       },
       {
        "n": 2,
+       "tipus": "tercer-sector",
        "name": "AEiG La Salle Barceloneta",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Balboa, 18, Barcelona",
@@ -65,6 +67,7 @@
       },
       {
        "n": 3,
+       "tipus": "tercer-sector",
        "name": "AEiG Sant Antoni Abat",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de la Cera, 46, Barcelona",
@@ -73,6 +76,7 @@
       },
       {
        "n": 4,
+       "tipus": "tercer-sector",
        "name": "ALEJOP",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Passeig Picasso, 38 bis, Barcelona",
@@ -81,6 +85,7 @@
       },
       {
        "n": 5,
+       "tipus": "tercer-sector",
        "name": "Acció Social Montalegre",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Valldonzella, 13, Barcelona",
@@ -89,6 +94,7 @@
       },
       {
        "n": 6,
+       "tipus": "tercer-sector",
        "name": "Agrupament Esplai Santa Maria del Pi",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer del Cardenal Casañas, 16, Barcelona",
@@ -97,6 +103,7 @@
       },
       {
        "n": 7,
+       "tipus": "tercer-sector",
        "name": "Arrels Fundació",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Riereta, 24, Barcelona",
@@ -105,6 +112,7 @@
       },
       {
        "n": 8,
+       "tipus": "tercer-sector",
        "name": "Art Integrat SL",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Via Laietana, 54, Barcelona",
@@ -113,6 +121,7 @@
       },
       {
        "n": 9,
+       "tipus": "tercer-sector",
        "name": "Asociación Casal Colombiano",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Nou de Sant Francesc, 15, Barcelona",
@@ -121,6 +130,7 @@
       },
       {
        "n": 10,
+       "tipus": "tercer-sector",
        "name": "Asociación Cultural Joaquín Lencina (Candombe del Uruguay)",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Riera Baixa, 22, Barcelona",
@@ -145,6 +155,7 @@
      "routes": [
       {
        "n": 11,
+       "tipus": "tercer-sector",
        "name": "Asociación Movimiento Peruano en Catalunya (Movi Perú)",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Nou de Sant Francesc, 15, Barcelona",
@@ -153,6 +164,7 @@
       },
       {
        "n": 12,
+       "tipus": "tercer-sector",
        "name": "Asociación Paraguayos y Amigos del Paraguay",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Nou de Sant Francesc, 15, Barcelona",
@@ -161,6 +173,7 @@
       },
       {
        "n": 13,
+       "tipus": "tercer-sector",
        "name": "Asociación SIDA STUDI",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer del Carme, 16, Barcelona",
@@ -169,6 +182,7 @@
       },
       {
        "n": 14,
+       "tipus": "tercer-sector",
        "name": "Asociación de Amigos de las Personas con la Enfermedad de Chagas",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Nou de Sant Francesc, 15, Barcelona",
@@ -177,6 +191,7 @@
       },
       {
        "n": 15,
+       "tipus": "tercer-sector",
        "name": "Asociación de Jóvenes Ecuatorianos en Catalunya",
        "info": "2,5 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer Lleó, 10, Barcelona",
@@ -185,6 +200,7 @@
       },
       {
        "n": 16,
+       "tipus": "tercer-sector",
        "name": "Asociación de Pacientes Dependientes a Opiáceos",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Nou de la Rambla, 81, Barcelona",
@@ -193,6 +209,7 @@
       },
       {
        "n": 17,
+       "tipus": "tercer-sector",
        "name": "Asociación para las Naciones Unidas en España",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Via Laietana, 51, Barcelona",
@@ -201,6 +218,7 @@
       },
       {
        "n": 18,
+       "tipus": "tercer-sector",
        "name": "Associació Casal dels Infants",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Junta de Comerç, 16, Barcelona",
@@ -209,6 +227,7 @@
       },
       {
        "n": 19,
+       "tipus": "tercer-sector",
        "name": "Associació Centre Bolivià Català",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Reina Amàlia, 30-32, Barcelona",
@@ -217,6 +236,7 @@
       },
       {
        "n": 20,
+       "tipus": "tercer-sector",
        "name": "Associació Cintra per a la Promoció de Projectes Socials i Cultural",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Riereta, 21, Barcelona",
@@ -241,6 +261,7 @@
      "routes": [
       {
        "n": 21,
+       "tipus": "tercer-sector",
        "name": "Associació Ciutadana Anti-Sida de Catalunya - ACASC",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de la Lluna, 11, Barcelona",
@@ -249,6 +270,7 @@
       },
       {
        "n": 22,
+       "tipus": "tercer-sector",
        "name": "Associació Cultural Catòlica Cristiana i Social Conesti",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Reina Amàlia, 17, Barcelona",
@@ -257,6 +279,7 @@
       },
       {
        "n": 23,
+       "tipus": "tercer-sector",
        "name": "Associació Cultural Ràdio Nikosia",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Comerç, 36, Barcelona",
@@ -265,6 +288,7 @@
       },
       {
        "n": 24,
+       "tipus": "tercer-sector",
        "name": "Associació Dret a Morir Dignament - Catalunya (DMD - CAT)",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Avinguda Portal de l'Àngel, 7, Barcelona",
@@ -273,6 +297,7 @@
       },
       {
        "n": 25,
+       "tipus": "tercer-sector",
        "name": "Associació Educativa Integral del Raval",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Rambla del Raval, 29, Barcelona",
@@ -281,6 +306,7 @@
       },
       {
        "n": 26,
+       "tipus": "tercer-sector",
        "name": "Associació Esquitx",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Plaça Pons i Clerch, 4, Barcelona",
@@ -289,6 +315,7 @@
       },
       {
        "n": 27,
+       "tipus": "tercer-sector",
        "name": "Associació Estrep",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Via Laietana, 54, Barcelona",
@@ -297,6 +324,7 @@
       },
       {
        "n": 28,
+       "tipus": "tercer-sector",
        "name": "Associació Gent Dinàmica Barceloneta",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Baluard, 28, Barcelona",
@@ -305,6 +333,7 @@
       },
       {
        "n": 29,
+       "tipus": "tercer-sector",
        "name": "Associació Professionals d'autors i creadors de la Rumba Catalana",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Passeig Colom, 6, Barcelona",
@@ -312,6 +341,7 @@
       },
       {
        "n": 30,
+       "tipus": "tercer-sector",
        "name": "Associació Punt de Referència, acompanyament de joves extutelats",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Sant Antoni Abat, 10, Barcelona",
@@ -336,6 +366,7 @@
      "routes": [
       {
        "n": 31,
+       "tipus": "tercer-sector",
        "name": "Associació Salut i Família",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Via Laietana, 40, Barcelona",
@@ -344,6 +375,7 @@
       },
       {
        "n": 32,
+       "tipus": "tercer-sector",
        "name": "Associació Social Gabella",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer d'En Rull, 9, Barcelona",
@@ -352,6 +384,7 @@
       },
       {
        "n": 33,
+       "tipus": "tercer-sector",
        "name": "Associació Teràpia a l'Abast",
        "info": "2,5 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer Portaferrissa, 18, Barcelona",
@@ -360,6 +393,7 @@
       },
       {
        "n": 34,
+       "tipus": "tercer-sector",
        "name": "Associació d'Ajuda a Assistents Socials Jubilades Equip 65",
        "info": "2,5 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer Portaferrissa, 18, Barcelona",
@@ -368,6 +402,7 @@
       },
       {
        "n": 35,
+       "tipus": "tercer-sector",
        "name": "Associació d'Oci Inclusiu SARAU",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Correu Vell, 8, Barcelona",
@@ -376,6 +411,7 @@
       },
       {
        "n": 36,
+       "tipus": "tercer-sector",
        "name": "Associació de Famílies Monoparentals",
        "info": "2,6 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer Erasme de Janer, 8, Barcelona",
@@ -384,6 +420,7 @@
       },
       {
        "n": 37,
+       "tipus": "tercer-sector",
        "name": "Associació de Gent Gran Voluntària en Ciència, Cultura, Informàtica i Àmbit Social (ASVOL)",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Via Laietana, 46 bis, Barcelona",
@@ -392,6 +429,7 @@
       },
       {
        "n": 38,
+       "tipus": "tercer-sector",
        "name": "Associació de Gent Gran de l'Esplai Barri de Ribera - Esplai Tantarantana",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Allada Vermell, 3, Barcelona",
@@ -400,6 +438,7 @@
       },
       {
        "n": 39,
+       "tipus": "tercer-sector",
        "name": "Associació de Jubilats i Pensionistes de Catalunya (AJUP-USOC)",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Sant Rafael, 38-42, Barcelona",
@@ -408,6 +447,7 @@
       },
       {
        "n": 40,
+       "tipus": "tercer-sector",
        "name": "Associació de Suport a les Organitzacions Populars Xilenes (ASOPXI)",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Regomir, 23, Barcelona",
@@ -432,6 +472,7 @@
      "routes": [
       {
        "n": 41,
+       "tipus": "tercer-sector",
        "name": "Association de la Fondation Etudiante pour la Ville – AFEV",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Avinyó, 44, Barcelona",
@@ -440,6 +481,7 @@
       },
       {
        "n": 42,
+       "tipus": "tercer-sector",
        "name": "Aula d'Extensió Universitària Ciutat Vella per a la Gent Gran",
        "info": "2,6 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer Reina Amàlia, 31, Barcelona",
@@ -448,6 +490,7 @@
       },
       {
        "n": 43,
+       "tipus": "tercer-sector",
        "name": "Aula d'Extensió Universitària per a la Gent Gran dels Enginyers Industrials de Catalunya",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Via Laietana, 39, Barcelona",
@@ -456,6 +499,7 @@
       },
       {
        "n": 44,
+       "tipus": "tercer-sector",
        "name": "Ballet Folklorico Boliviano Sayariy Urus",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Nou de Sant Francesc, 15, Barcelona",
@@ -464,6 +508,7 @@
       },
       {
        "n": 45,
+       "tipus": "tercer-sector",
        "name": "CET Estel Tàpia",
        "info": "2,5 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer de l'Om, 7-9, Barcelona",
@@ -472,6 +517,7 @@
       },
       {
        "n": 46,
+       "tipus": "tercer-sector",
        "name": "Casal de Joves Calassanç",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de la Cera, 46, Barcelona",
@@ -480,6 +526,7 @@
       },
       {
        "n": 47,
+       "tipus": "tercer-sector",
        "name": "Casal dels Infants - Acció Social als Barris El Raval",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Reina Amàlia, 22, Barcelona",
@@ -488,6 +535,7 @@
       },
       {
        "n": 48,
+       "tipus": "tercer-sector",
        "name": "Centre Ocupacional Grand Disminuits Ciutat Vella Societat Cooperativa Catalana Limitada",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Banys Nous, 16, Barcelona",
@@ -496,6 +544,7 @@
       },
       {
        "n": 49,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Natzaret i Betània",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Escudellers, 48, Barcelona",
@@ -504,6 +553,7 @@
       },
       {
        "n": 50,
+       "tipus": "tercer-sector",
        "name": "Ciutadania Multicultural - Mescladís",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Passatge de l'Hort dels Velluters, 3, Barcelona",
@@ -528,6 +578,7 @@
      "routes": [
       {
        "n": 51,
+       "tipus": "tercer-sector",
        "name": "Club Padres Camilos Barcelona",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de Sant Pere Més Baix, 33, Barcelona",
@@ -536,6 +587,7 @@
       },
       {
        "n": 52,
+       "tipus": "tercer-sector",
        "name": "Colònies Jordi Turull",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Sant Antoni Abat, 61-63, Barcelona",
@@ -544,6 +596,7 @@
       },
       {
        "n": 53,
+       "tipus": "tercer-sector",
        "name": "Comissió Catalana d'Ajuda al Refugiat",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de la Junta de Comerç, 26, Barcelona",
@@ -552,6 +605,7 @@
       },
       {
        "n": 54,
+       "tipus": "tercer-sector",
        "name": "Coordinadora de Fundacions d'Habitatge Social de Catalunya",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Rull, 1, Barcelona",
@@ -560,6 +614,7 @@
       },
       {
        "n": 55,
+       "tipus": "tercer-sector",
        "name": "Coordinadora per la inserció Sociolaboral - Anem Per Feina",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Guàrdia, 11, Barcelona",
@@ -568,6 +623,7 @@
       },
       {
        "n": 56,
+       "tipus": "tercer-sector",
        "name": "Creu Roja Oficina Local Barcelona",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Avinguda Drassanes, 13-15, Barcelona",
@@ -576,6 +632,7 @@
       },
       {
        "n": 57,
+       "tipus": "tercer-sector",
        "name": "Creu Roja Servei d'Atenció i Prevenció Sociosanitari (SAPS)",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Davant Portal Nou, 2, Barcelona",
@@ -584,6 +641,7 @@
       },
       {
        "n": 58,
+       "tipus": "tercer-sector",
        "name": "Càritas Barcelona - Casc Antic, Gòtic, Barceloneta, Raval",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Plaça Nova, 1, Barcelona",
@@ -592,6 +650,7 @@
       },
       {
        "n": 59,
+       "tipus": "tercer-sector",
        "name": "Càritas Catalunya",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer dels Àngels, 18, Barcelona",
@@ -600,6 +659,7 @@
       },
       {
        "n": 60,
+       "tipus": "tercer-sector",
        "name": "Càritas Diocesana de Barcelona",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Via Laietana, 5, Barcelona",
@@ -624,6 +684,7 @@
      "routes": [
       {
        "n": 61,
+       "tipus": "tercer-sector",
        "name": "Diversia, Associació de Promoció de la Diversitat i l'Intercanvi Cultural",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Nou de Sant Francesc, 15, Barcelona",
@@ -632,6 +693,7 @@
       },
       {
        "n": 62,
+       "tipus": "tercer-sector",
        "name": "El lloc de la dona - Germanes Oblates",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer de l'Om, 5, Barcelona",
@@ -640,6 +702,7 @@
       },
       {
        "n": 63,
+       "tipus": "tercer-sector",
        "name": "Escola Pia de Catalunya",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Ronda Sant Pau, 80, Barcelona",
@@ -648,6 +711,7 @@
       },
       {
        "n": 64,
+       "tipus": "tercer-sector",
        "name": "Espai d'Inclusió i Formació Casc Antic",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Comerç, 42, Barcelona",
@@ -656,6 +720,7 @@
       },
       {
        "n": 65,
+       "tipus": "tercer-sector",
        "name": "Esplai Cra-Crac",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Sant Miquel, 44, Barcelona",
@@ -664,6 +729,7 @@
       },
       {
        "n": 66,
+       "tipus": "tercer-sector",
        "name": "Federació Catalana de Voluntariat Social",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Avinguda de les Drassanes, 3, Barcelona",
@@ -672,6 +738,7 @@
       },
       {
        "n": 67,
+       "tipus": "tercer-sector",
        "name": "Federació Salut Mental Catalunya",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Nou de Sant Francesc, 42, Barcelona",
@@ -680,6 +747,7 @@
       },
       {
        "n": 68,
+       "tipus": "tercer-sector",
        "name": "Federació de Jubilats i Pensionistes de la Unió sindical Obrera de Catalunya",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de Sant Rafael, 38-42, Barcelona",
@@ -688,6 +756,7 @@
       },
       {
        "n": 69,
+       "tipus": "tercer-sector",
        "name": "Federació d'Entitats amb Projectes i Pisos Assistits",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Via Laietana, 48, Barcelona",
@@ -696,6 +765,7 @@
       },
       {
        "n": 70,
+       "tipus": "tercer-sector",
        "name": "Federación de Entidades Latinoamericanas de Catalunya",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Nou de Sant Francesc, 15, Barcelona",
@@ -720,6 +790,7 @@
      "routes": [
       {
        "n": 71,
+       "tipus": "tercer-sector",
        "name": "Fundacio APIP ACAM",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer de la Paloma, 21-23, Barcelona",
@@ -728,6 +799,7 @@
       },
       {
        "n": 72,
+       "tipus": "tercer-sector",
        "name": "Fundacio CECAS (Centre Català de Solidaritat)",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Banys Nous, 16, Barcelona",
@@ -735,6 +807,7 @@
       },
       {
        "n": 73,
+       "tipus": "tercer-sector",
        "name": "Fundacio Comunitat i Valors",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Via Laietana, 54, Barcelona",
@@ -743,6 +816,7 @@
       },
       {
        "n": 74,
+       "tipus": "tercer-sector",
        "name": "Fundació Ajuda i Esperança, Telèfon de l'esperança",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Avinguda del Portal de l'Àngel, 7, Barcelona",
@@ -751,6 +825,7 @@
       },
       {
        "n": 75,
+       "tipus": "tercer-sector",
        "name": "Fundació Bayt al-Thaqafa",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de la Princesa, 14, Barcelona",
@@ -759,6 +834,7 @@
       },
       {
        "n": 76,
+       "tipus": "tercer-sector",
        "name": "Fundació Casc Antic",
        "info": "2,6 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer Bou de Sant Pere, 3, Barcelona",
@@ -767,6 +843,7 @@
       },
       {
        "n": 77,
+       "tipus": "tercer-sector",
        "name": "Fundació Centre Obert Joan Salvador Gavina",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Nou de la Rambla, 39-41, Barcelona",
@@ -775,6 +852,7 @@
       },
       {
        "n": 78,
+       "tipus": "tercer-sector",
        "name": "Fundació Escó",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Sant Ramon, 2, Barcelona",
@@ -783,6 +861,7 @@
       },
       {
        "n": 79,
+       "tipus": "tercer-sector",
        "name": "Fundació Foment de l'Habitatge Social",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Via Laietana, 5, Barcelona",
@@ -791,6 +870,7 @@
       },
       {
        "n": 80,
+       "tipus": "tercer-sector",
        "name": "Fundació Mercè Fontanilles",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Via Laietana, 54-1, Barcelona",
@@ -815,6 +895,7 @@
      "routes": [
       {
        "n": 81,
+       "tipus": "tercer-sector",
        "name": "Fundació Obra Mercedària",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Plaça de Castella, 6, Barcelona",
@@ -823,6 +904,7 @@
       },
       {
        "n": 82,
+       "tipus": "tercer-sector",
        "name": "Fundació Privada La Roda d'Accions Culturals i del Lleure",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer de la Sèquia, 9-11, Barcelona",
@@ -831,6 +913,7 @@
       },
       {
        "n": 83,
+       "tipus": "tercer-sector",
        "name": "Fundació Privada Migra Studium",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Palau, 3, Barcelona",
@@ -839,6 +922,7 @@
       },
       {
        "n": 84,
+       "tipus": "tercer-sector",
        "name": "Fundació Privada Servei Solidari per a la Inclusió Social",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Sant Antoni Abat, 61, Barcelona",
@@ -847,6 +931,7 @@
       },
       {
        "n": 85,
+       "tipus": "tercer-sector",
        "name": "Fundació Quatre Vents",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de Sant Ramon, 6, Barcelona",
@@ -855,6 +940,7 @@
       },
       {
        "n": 86,
+       "tipus": "tercer-sector",
        "name": "Fundació Roure",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Basses de Sant Pere, 3, Barcelona",
@@ -863,6 +949,7 @@
       },
       {
        "n": 87,
+       "tipus": "tercer-sector",
        "name": "Fundació Social del Raval",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Bisbe Laguarda, 1, Barcelona",
@@ -871,6 +958,7 @@
       },
       {
        "n": 88,
+       "tipus": "tercer-sector",
        "name": "Fundació Surt",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Guàrdia, 14, Barcelona",
@@ -879,6 +967,7 @@
       },
       {
        "n": 89,
+       "tipus": "tercer-sector",
        "name": "Fundació privada Catalana Comtal",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Forn de la Fonda, 5, Barcelona",
@@ -887,6 +976,7 @@
       },
       {
        "n": 90,
+       "tipus": "tercer-sector",
        "name": "Fundació Èxit",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Pelai, 44, Barcelona",
@@ -911,6 +1001,7 @@
      "routes": [
       {
        "n": 91,
+       "tipus": "tercer-sector",
        "name": "Fundación Babel Punto de Encuentro",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer dels Salvadors, 4, Barcelona",
@@ -919,6 +1010,7 @@
       },
       {
        "n": 92,
+       "tipus": "tercer-sector",
        "name": "Fundación Família i Benestar Social",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Rull, 1, Barcelona",
@@ -927,6 +1019,7 @@
       },
       {
        "n": 93,
+       "tipus": "tercer-sector",
        "name": "Grup Cooperatiu TEB",
        "info": "2,6 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer Grau i Torras, 25, Barcelona",
@@ -935,6 +1028,7 @@
       },
       {
        "n": 94,
+       "tipus": "tercer-sector",
        "name": "Grup de Colònies El Guirigall",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Sant Miquel, 29, Barcelona",
@@ -943,6 +1037,7 @@
       },
       {
        "n": 95,
+       "tipus": "tercer-sector",
        "name": "Hermanas Oblatas del Santísimo Redentor",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de l'Om, 5, Barcelona",
@@ -951,6 +1046,7 @@
       },
       {
        "n": 96,
+       "tipus": "tercer-sector",
        "name": "Impulsem SCCL",
        "info": "2,5 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer Tàpies, 6, Barcelona",
@@ -959,6 +1055,7 @@
       },
       {
        "n": 97,
+       "tipus": "tercer-sector",
        "name": "Iniciativa Social Fundació Privada",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer d'En Rull, 1, Barcelona",
@@ -967,6 +1064,7 @@
       },
       {
        "n": 98,
+       "tipus": "tercer-sector",
        "name": "L'Hora de Déu",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Rambla del Raval, 4, Barcelona",
@@ -975,6 +1073,7 @@
       },
       {
        "n": 99,
+       "tipus": "tercer-sector",
        "name": "Llar La Mercè i Centre de Dia",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Rull, 1, Barcelona",
@@ -983,6 +1082,7 @@
       },
       {
        "n": 100,
+       "tipus": "tercer-sector",
        "name": "Llar de l'Avi Carrer de la Cera",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer de la Cera, 11, Barcelona",
@@ -1007,6 +1107,7 @@
      "routes": [
       {
        "n": 101,
+       "tipus": "tercer-sector",
        "name": "L'Associació de Veïns del Raval",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Lleó, 26, Barcelona",
@@ -1015,6 +1116,7 @@
       },
       {
        "n": 102,
+       "tipus": "tercer-sector",
        "name": "Oficina Territorial Creu Roja Joventut Barcelona",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de la Fusina, 6, Barcelona",
@@ -1023,6 +1125,7 @@
       },
       {
        "n": 103,
+       "tipus": "tercer-sector",
        "name": "PROBENS Promoció i Benestar Social",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Sant Rafael, 10, Barcelona",
@@ -1031,6 +1134,7 @@
       },
       {
        "n": 104,
+       "tipus": "tercer-sector",
        "name": "Patronato Inca España – Instituto Nazionale Confederale di Assistenza",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Via Laietana, 16, Barcelona",
@@ -1039,6 +1143,7 @@
       },
       {
        "n": 105,
+       "tipus": "tercer-sector",
        "name": "Plataforma per la Llengua",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Sant Honorat, 7, Barcelona",
@@ -1047,6 +1152,7 @@
       },
       {
        "n": 106,
+       "tipus": "tercer-sector",
        "name": "Real Hermandad de Veteranos de las Fuerzas Armadas y Guardia Civil (Delegación de Barcelona)",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Portal de la Pau, 1, Barcelona",
@@ -1055,6 +1161,7 @@
       },
       {
        "n": 107,
+       "tipus": "tercer-sector",
        "name": "Red Solidaria Argentina en Barcelona",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Nou de Sant Francesc, 15, Barcelona",
@@ -1063,6 +1170,7 @@
       },
       {
        "n": 108,
+       "tipus": "tercer-sector",
        "name": "Sènior Cooperació Desenvolupament",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Elisabets, 12, Barcelona",
@@ -1071,6 +1179,7 @@
       },
       {
        "n": 109,
+       "tipus": "tercer-sector",
        "name": "Taller Sant Jordi",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Plaça de les Caramelles, 1, Barcelona",
@@ -1079,6 +1188,7 @@
       },
       {
        "n": 110,
+       "tipus": "tercer-sector",
        "name": "Unión Romaní",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Peracamps, 2 bis, Barcelona",
@@ -1103,6 +1213,7 @@
      "routes": [
       {
        "n": 1,
+       "tipus": "tercer-sector",
        "name": "A-12 Estudis i Recerca Interuniversitària",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Comte Borrell, 307, Barcelona",
@@ -1111,6 +1222,7 @@
       },
       {
        "n": 2,
+       "tipus": "tercer-sector",
        "name": "ADRA Catalunya Agència Adventista pel Desenvolupament i els Recursos Assistencials - Barcelona",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Compte Urgell, 133, Barcelona",
@@ -1119,6 +1231,7 @@
       },
       {
        "n": 3,
+       "tipus": "tercer-sector",
        "name": "AEiG Anselm Albareda",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Sardenya, 368, Barcelona",
@@ -1127,6 +1240,7 @@
       },
       {
        "n": 4,
+       "tipus": "tercer-sector",
        "name": "AEiG Mare de Déu de Núria",
        "info": "2,6 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer Diputació, 277, Barcelona",
@@ -1135,6 +1249,7 @@
       },
       {
        "n": 5,
+       "tipus": "tercer-sector",
        "name": "AEiG Pau Claris",
        "info": "2,4 km aprox. · 29–36 min caminant · circular",
        "address": "Carrer Viladomat, 2-8, Barcelona",
@@ -1143,6 +1258,7 @@
       },
       {
        "n": 6,
+       "tipus": "tercer-sector",
        "name": "AEiG Sant Ferran",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Gran Via de les Corts Catalanes, 406, Barcelona",
@@ -1151,6 +1267,7 @@
       },
       {
        "n": 7,
+       "tipus": "tercer-sector",
        "name": "AEiG Ítaca",
        "info": "2,4 km aprox. · 29–36 min caminant · circular",
        "address": "Carrer Mallorca, 106, Barcelona",
@@ -1159,6 +1276,7 @@
       },
       {
        "n": 8,
+       "tipus": "tercer-sector",
        "name": "APUNTS",
        "info": "2,5 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer Consell de Cent, 221, Barcelona",
@@ -1167,6 +1285,7 @@
       },
       {
        "n": 9,
+       "tipus": "tercer-sector",
        "name": "Agrupació d'Aules de Formació Permanent per a la Gent Gran de Catalunya",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Casanova, 36, Barcelona",
@@ -1175,6 +1294,7 @@
       },
       {
        "n": 10,
+       "tipus": "tercer-sector",
        "name": "Agrupació d'Empleats Jubilats i Pensionistes de la Caixa d'Estalvis i Pensions de Barcelona",
        "info": "2,6 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer París, 189, Barcelona",
@@ -1199,6 +1319,7 @@
      "routes": [
       {
        "n": 11,
+       "tipus": "tercer-sector",
        "name": "Agrupació de Treballadors Jubilats de Catalunya",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Calàbria, 166, Barcelona",
@@ -1207,6 +1328,7 @@
       },
       {
        "n": 12,
+       "tipus": "tercer-sector",
        "name": "Aldees Infantils SOS Catalunya",
        "info": "2,6 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer Ausias March, 7, Barcelona",
@@ -1215,6 +1337,7 @@
       },
       {
        "n": 13,
+       "tipus": "tercer-sector",
        "name": "Asociación ACCEM Barcelona",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Casp, 118, Barcelona",
@@ -1223,6 +1346,7 @@
       },
       {
        "n": 14,
+       "tipus": "tercer-sector",
        "name": "Asociación Cultural Ecuatoriana por los Derechos y la Igualdad en Cataluña Andres Recalde",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Vilamarí, 78, Barcelona",
@@ -1231,6 +1355,7 @@
       },
       {
        "n": 15,
+       "tipus": "tercer-sector",
        "name": "Asociación Intercultural Latinoamericana Dosmundosmil",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Girona, 147, Barcelona",
@@ -1239,6 +1364,7 @@
       },
       {
        "n": 16,
+       "tipus": "tercer-sector",
        "name": "Asociación Socio-Cultural Chilena Neruda",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Ronda Sant Pau, 21-23, Barcelona",
@@ -1247,6 +1373,7 @@
       },
       {
        "n": 17,
+       "tipus": "tercer-sector",
        "name": "Asociación Tandem Team Barcelona",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Còrsega, 211, Barcelona",
@@ -1255,6 +1382,7 @@
       },
       {
        "n": 18,
+       "tipus": "tercer-sector",
        "name": "Asociación de Pensionados y Jubilados de Venezuela en Cetalunya",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Muntaner, 48, Barcelona",
@@ -1263,6 +1391,7 @@
       },
       {
        "n": 19,
+       "tipus": "tercer-sector",
        "name": "Associació Catalana Familiars, Usuaris i Col·laboradors Centres Geriàtrics Assistits",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Provença, 238, Barcelona",
@@ -1271,6 +1400,7 @@
       },
       {
        "n": 20,
+       "tipus": "tercer-sector",
        "name": "Associació Catalana d'Afectats per la Fibromiàlgia (FM-SFC-SQM)",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Gran Via de les Corts Catalanes, 491, Barcelona",
@@ -1295,6 +1425,7 @@
      "routes": [
       {
        "n": 21,
+       "tipus": "tercer-sector",
        "name": "Associació Catalana d'Atàxies Hereditàries",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Gran Via de les Corts Catalanes, 562, Barcelona",
@@ -1303,6 +1434,7 @@
       },
       {
        "n": 22,
+       "tipus": "tercer-sector",
        "name": "Associació Catalana d'Estimul al Depressiu",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de la Diputació, 135, Barcelona",
@@ -1311,6 +1443,7 @@
       },
       {
        "n": 23,
+       "tipus": "tercer-sector",
        "name": "Associació Catalana per la Prevenció del Suïcidi",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Viladomat, 127, Barcelona",
@@ -1319,6 +1452,7 @@
       },
       {
        "n": 24,
+       "tipus": "tercer-sector",
        "name": "Associació Centre Juvenil Sagrada Familia",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de Provença, 450, Barcelona",
@@ -1327,6 +1461,7 @@
       },
       {
        "n": 25,
+       "tipus": "tercer-sector",
        "name": "Associació Coordinadora per l'Ancianitat (ACA)",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Provença, 542-544, Barcelona",
@@ -1335,6 +1470,7 @@
       },
       {
        "n": 26,
+       "tipus": "tercer-sector",
        "name": "Associació Espai de Gent Gran de Fort Pienc",
        "info": "2,6 km aprox. · 32–39 min caminant · circular",
        "address": "Plaça Fort Pienc, 4-5, Barcelona",
@@ -1343,6 +1479,7 @@
       },
       {
        "n": 27,
+       "tipus": "tercer-sector",
        "name": "Associació Espai de Gent Gran de Sant Antoni",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Comte Borrell, 44-46, Barcelona",
@@ -1351,6 +1488,7 @@
       },
       {
        "n": 28,
+       "tipus": "tercer-sector",
        "name": "Associació Fons de Coneixements i Experiència \"CONEX\"",
        "info": "2,6 km aprox. · 32–39 min caminant · circular",
        "address": "Gran Via de les Corts Catalanes, 562, Barcelona",
@@ -1359,6 +1497,7 @@
       },
       {
        "n": 29,
+       "tipus": "tercer-sector",
        "name": "Associació Formació i Desenvolupament",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer del Parlament, 49, Barcelona",
@@ -1367,6 +1506,7 @@
       },
       {
        "n": 30,
+       "tipus": "tercer-sector",
        "name": "Associació Gitana Tots els Colors",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Ronda de Sant Pau, 51, Barcelona",
@@ -1390,6 +1530,7 @@
      "routes": [
       {
        "n": 31,
+       "tipus": "tercer-sector",
        "name": "Associació Justícia i Pau Barcelona",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Roger de Llúria, 126, Barcelona",
@@ -1398,6 +1539,7 @@
       },
       {
        "n": 32,
+       "tipus": "tercer-sector",
        "name": "Associació Lligam per a la Inserció Social de Dones-Lligam Dona",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Borrell, 20, Barcelona",
@@ -1406,6 +1548,7 @@
       },
       {
        "n": 33,
+       "tipus": "tercer-sector",
        "name": "Associació Malalts d'Escoliosi (ASMADES)",
        "info": "2,4 km aprox. · 29–37 min caminant · circular",
        "address": "Carrer Nàpols, 137, Barcelona",
@@ -1414,6 +1557,7 @@
       },
       {
        "n": 34,
+       "tipus": "tercer-sector",
        "name": "Associació contra l'Anorèxia i la Bulímia (ACAB)",
        "info": "2,6 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer Mallorca, 198, Barcelona",
@@ -1422,6 +1566,7 @@
       },
       {
        "n": 35,
+       "tipus": "tercer-sector",
        "name": "Associació d'Educació per a la Pau",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Calàbria, 150, Barcelona",
@@ -1430,6 +1575,7 @@
       },
       {
        "n": 36,
+       "tipus": "tercer-sector",
        "name": "Associació de Dones Gitanes del Carrer de la Cera",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Ronda de Sant Pau, 51, Barcelona",
@@ -1437,6 +1583,7 @@
       },
       {
        "n": 37,
+       "tipus": "tercer-sector",
        "name": "Associació de Familiars de Malalts d'Alzheimer de Barcelona - AFAB",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Cartagena, 182, Barcelona",
@@ -1445,6 +1592,7 @@
       },
       {
        "n": 38,
+       "tipus": "tercer-sector",
        "name": "Associació de Jubilats i Pensionistes del Ferrocarril Metropolità de Barcelona, SA",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Lepant, 299, Barcelona",
@@ -1453,6 +1601,7 @@
       },
       {
        "n": 39,
+       "tipus": "tercer-sector",
        "name": "Associacó Gent Gran de l'EspaiCaixa Bruc - Esplai Bruc",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Bruc, 72, Barcelona",
@@ -1461,6 +1610,7 @@
       },
       {
        "n": 40,
+       "tipus": "tercer-sector",
        "name": "Aula d'Extensió Universitària per a la Gent Gran “Ramon Juncosa”",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Rocafort, 242 bis, Barcelona",
@@ -1485,6 +1635,7 @@
      "routes": [
       {
        "n": 41,
+       "tipus": "tercer-sector",
        "name": "Aules d'Extensió Universitària per a la Gent Gran de Barcelona",
        "info": "2,6 km aprox. · 32–40 min caminant · circular",
        "address": "Carrer Casanova, 36, Barcelona",
@@ -1493,6 +1644,7 @@
       },
       {
        "n": 42,
+       "tipus": "tercer-sector",
        "name": "Banc Farmacèutic",
        "info": "2,7 km aprox. · 32–40 min caminant · circular",
        "address": "Carrer Rocafort, 242 bis, Barcelona",
@@ -1501,6 +1653,7 @@
       },
       {
        "n": 43,
+       "tipus": "tercer-sector",
        "name": "Barna Verd S.C.C.L.",
        "info": "2,7 km aprox. · 32–40 min caminant · circular",
        "address": "Carrer Pelai, 9, Barcelona",
@@ -1509,6 +1662,7 @@
       },
       {
        "n": 44,
+       "tipus": "tercer-sector",
        "name": "Barnaciber S.C.C.L.",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Casp, 43, Barcelona",
@@ -1517,6 +1671,7 @@
       },
       {
        "n": 45,
+       "tipus": "tercer-sector",
        "name": "CATNOVA, Por los Derechos Humanos y la Paz",
        "info": "2,6 km aprox. · 32–39 min caminant · circular",
        "address": "Carrer de Muntaner, 48, Barcelona",
@@ -1525,6 +1680,7 @@
       },
       {
        "n": 46,
+       "tipus": "tercer-sector",
        "name": "CIM, Associació Juvenil",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Balmes, 138, Barcelona",
@@ -1533,6 +1689,7 @@
       },
       {
        "n": 47,
+       "tipus": "tercer-sector",
        "name": "Capacita2 Barcelona",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Entença, 12, Barcelona",
@@ -1541,6 +1698,7 @@
       },
       {
        "n": 48,
+       "tipus": "tercer-sector",
        "name": "Casa Eslava - Catalunya",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Provença, 529, Barcelona",
@@ -1549,6 +1707,7 @@
       },
       {
        "n": 49,
+       "tipus": "tercer-sector",
        "name": "Casa del Uruguay",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Casanova, 244, Barcelona",
@@ -1557,6 +1716,7 @@
       },
       {
        "n": 50,
+       "tipus": "tercer-sector",
        "name": "Casal Gent Gran Associació Veïns Esquerra Eixample",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de Calàbria, 262, Barcelona",
@@ -1581,6 +1741,7 @@
      "routes": [
       {
        "n": 51,
+       "tipus": "tercer-sector",
        "name": "Casal Gent Gran Carlit",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Roger de Flor, 162-164, Barcelona",
@@ -1589,6 +1750,7 @@
       },
       {
        "n": 52,
+       "tipus": "tercer-sector",
        "name": "Centre Comarcal Lleidatà - Associació Dones de l'Eixample",
        "info": "2,4 km aprox. · 29–37 min caminant · circular",
        "address": "Ronda de la Universitat, 1, Barcelona",
@@ -1597,6 +1759,7 @@
       },
       {
        "n": 53,
+       "tipus": "tercer-sector",
        "name": "Centre Condal d'Artesania per Adolescents Psicòtics",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Muntaner, 217, Barcelona",
@@ -1605,6 +1768,7 @@
       },
       {
        "n": 54,
+       "tipus": "tercer-sector",
        "name": "Centre Obert Eixample",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Pau Claris, 121, Barcelona",
@@ -1613,6 +1777,7 @@
       },
       {
        "n": 55,
+       "tipus": "tercer-sector",
        "name": "Centre d'Atenció al Soci d'ATAM a Catalunya",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Sant Antoni Maria Claret, 132, Barcelona",
@@ -1621,6 +1786,7 @@
       },
       {
        "n": 56,
+       "tipus": "tercer-sector",
        "name": "Centre d'Educació Especial Fàsia Sl - Escola Fàsia Eixample",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Passatge Domingo, 3, Barcelona",
@@ -1629,6 +1795,7 @@
       },
       {
        "n": 57,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Grup de Gent",
        "info": "2,4 km aprox. · 29–36 min caminant · circular",
        "address": "Carrer Comte Borrell, 307, Barcelona",
@@ -1637,6 +1804,7 @@
       },
       {
        "n": 58,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Oriols",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Villarroel, 83, Barcelona",
@@ -1645,6 +1813,7 @@
       },
       {
        "n": 59,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Passatge",
        "info": "2,7 km aprox. · 32–40 min caminant · circular",
        "address": "Passatge Domingo, 3, Barcelona",
@@ -1653,6 +1822,7 @@
       },
       {
        "n": 60,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Sant Ignasi",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Provença, 544, Barcelona",
@@ -1677,6 +1847,7 @@
      "routes": [
       {
        "n": 61,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Sant Isidor",
        "info": "2,5 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer Comte d'Urgell, 178, Barcelona",
@@ -1685,6 +1856,7 @@
       },
       {
        "n": 62,
+       "tipus": "tercer-sector",
        "name": "Centre d'Estudis Naturistes",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Mallorca, 257, Barcelona",
@@ -1693,6 +1865,7 @@
       },
       {
        "n": 63,
+       "tipus": "tercer-sector",
        "name": "Centre de Dia - Residència Assistida per a Gent Gran Ramon Sala",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Aragó, 344, Barcelona",
@@ -1701,6 +1874,7 @@
       },
       {
        "n": 64,
+       "tipus": "tercer-sector",
        "name": "Centre de Dia Les Saleses",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Consell de Cent, 403, Barcelona",
@@ -1709,6 +1883,7 @@
       },
       {
        "n": 65,
+       "tipus": "tercer-sector",
        "name": "Centre de Documentació Begoña Raventós",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Comte Borrell, 201-203, Barcelona",
@@ -1717,6 +1892,7 @@
       },
       {
        "n": 66,
+       "tipus": "tercer-sector",
        "name": "Centre de diàgnosi \"Els Llimoners\"",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Gran Via de les Corts Catalanes, 584, Barcelona",
@@ -1725,6 +1901,7 @@
       },
       {
        "n": 67,
+       "tipus": "tercer-sector",
        "name": "Centro Peruano de Barcelona",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Avinguda Diagonal, 441, Barcelona",
@@ -1733,6 +1910,7 @@
       },
       {
        "n": 68,
+       "tipus": "tercer-sector",
        "name": "Club d'Avis les Saleses",
        "info": "2,4 km aprox. · 28–36 min caminant · circular",
        "address": "Carrer Consell de Cent, 403, Barcelona",
@@ -1741,6 +1919,7 @@
       },
       {
        "n": 69,
+       "tipus": "tercer-sector",
        "name": "Comissió de jubilats del col·legi de farmacèutics",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Girona, 64-66, Barcelona",
@@ -1749,6 +1928,7 @@
       },
       {
        "n": 70,
+       "tipus": "tercer-sector",
        "name": "Creu Roja Oficina Local Caldes de Montbui-Palau Solità i Plegamans",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Rocafort, 242 bis, Barcelona",
@@ -1773,6 +1953,7 @@
      "routes": [
       {
        "n": 71,
+       "tipus": "tercer-sector",
        "name": "Càritas Parroquial Sant Sever i Sant Vicenç de Paül",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Provença, 210, Barcelona",
@@ -1781,6 +1962,7 @@
       },
       {
        "n": 72,
+       "tipus": "tercer-sector",
        "name": "EQMON, Associació pel Quart Món",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Consell de Cent, 118, Barcelona",
@@ -1789,6 +1971,7 @@
       },
       {
        "n": 73,
+       "tipus": "tercer-sector",
        "name": "Espai Brotes",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Bruc, 46, Barcelona",
@@ -1797,6 +1980,7 @@
       },
       {
        "n": 74,
+       "tipus": "tercer-sector",
        "name": "Espai de Gent Gran Centre Cívic Sagrada Família",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Mallorca, 425-433, Barcelona",
@@ -1805,6 +1989,7 @@
       },
       {
        "n": 75,
+       "tipus": "tercer-sector",
        "name": "Esplai el Bon Recer",
        "info": "2,8 km aprox. · 33–42 min caminant · circular",
        "address": "Carrer del Consell de Cent, 116, Barcelona",
@@ -1813,6 +1998,7 @@
       },
       {
        "n": 76,
+       "tipus": "tercer-sector",
        "name": "Federació Catalana d'Esports per a Persones amb Discpacitat Intel.lectual",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Gran Via de les Corts Catalanes, 645, Barcelona",
@@ -1821,6 +2007,7 @@
       },
       {
        "n": 77,
+       "tipus": "tercer-sector",
        "name": "Federació ECOM",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Gran Via de les Corts Catalanes, 562, Barcelona",
@@ -1829,6 +2016,7 @@
       },
       {
        "n": 78,
+       "tipus": "tercer-sector",
        "name": "Federació d'Associacions de Familiars de Malalts d'Alzheimer i Altres Demències de Catalunya",
        "info": "2,8 km aprox. · 34–42 min caminant · circular",
        "address": "Carrer Cartagena, 182, Barcelona",
@@ -1837,6 +2025,7 @@
       },
       {
        "n": 79,
+       "tipus": "tercer-sector",
        "name": "Federació d'Associacions de Gent Gran de Catalunya",
        "info": "2,2 km aprox. · 27–34 min caminant · circular",
        "address": "Carrer Casanova, 36, Barcelona",
@@ -1845,6 +2034,7 @@
       },
       {
        "n": 80,
+       "tipus": "tercer-sector",
        "name": "Fem Costat a la Gent Gran - Ma Amiga",
        "info": "2,4 km aprox. · 29–37 min caminant · circular",
        "address": "Carrer Roger de Llúria, 95, Barcelona",
@@ -1869,6 +2059,7 @@
      "routes": [
       {
        "n": 81,
+       "tipus": "tercer-sector",
        "name": "Fundació AGI - Assistència i Gestió Integral, FP",
        "info": "2,5 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer Pau Claris, 138, Barcelona",
@@ -1877,6 +2068,7 @@
       },
       {
        "n": 82,
+       "tipus": "tercer-sector",
        "name": "Fundació Alzheimer Catalunya",
        "info": "2,4 km aprox. · 29–36 min caminant · circular",
        "address": "Carrer Bruc, 65, Barcelona",
@@ -1885,6 +2077,7 @@
       },
       {
        "n": 83,
+       "tipus": "tercer-sector",
        "name": "Fundació Catalana Síndrome de Down",
        "info": "2,1 km aprox. · 25–31 min caminant · circular",
        "address": "Carrer Comte Borrell, 201, Barcelona",
@@ -1893,6 +2086,7 @@
       },
       {
        "n": 84,
+       "tipus": "tercer-sector",
        "name": "Fundació Catalunya - La Pedrera, fundació especial",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Provença, 261-265, Barcelona",
@@ -1901,6 +2095,7 @@
       },
       {
        "n": 85,
+       "tipus": "tercer-sector",
        "name": "Fundació Esclerosi Múltiple",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Tamarit, 104, Barcelona",
@@ -1909,6 +2104,7 @@
       },
       {
        "n": 86,
+       "tipus": "tercer-sector",
        "name": "Fundació Escoles Parroquials",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Balmes, 79, Barcelona",
@@ -1917,6 +2113,7 @@
       },
       {
        "n": 87,
+       "tipus": "tercer-sector",
        "name": "Fundació Filles de la Caritat",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Provença, 24, Barcelona",
@@ -1925,6 +2122,7 @@
       },
       {
        "n": 88,
+       "tipus": "tercer-sector",
        "name": "Fundació Friends Asperger",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Rosselló, 330, Barcelona",
@@ -1933,6 +2131,7 @@
       },
       {
        "n": 89,
+       "tipus": "tercer-sector",
        "name": "Fundació Hospitalitat MDL",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Consell de Cent, 224-228, Barcelona",
@@ -1941,6 +2140,7 @@
       },
       {
        "n": 90,
+       "tipus": "tercer-sector",
        "name": "Fundació ISER",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Consell de Cent, 226, Barcelona",
@@ -1965,6 +2165,7 @@
      "routes": [
       {
        "n": 91,
+       "tipus": "tercer-sector",
        "name": "Fundació Iniciatives Solidàries",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Consell de Cent, 140, Barcelona",
@@ -1973,6 +2174,7 @@
       },
       {
        "n": 92,
+       "tipus": "tercer-sector",
        "name": "Fundació Institut de Reinserció Social",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Avinguda de Roma, 157, Barcelona",
@@ -1981,6 +2183,7 @@
       },
       {
        "n": 93,
+       "tipus": "tercer-sector",
        "name": "Fundació Joia - Consell de Cent",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Consell de Cent, 217, Barcelona",
@@ -1989,6 +2192,7 @@
       },
       {
        "n": 94,
+       "tipus": "tercer-sector",
        "name": "Fundació Jubert Figueras",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Rambla de Catalunya, 32, Barcelona",
@@ -1997,6 +2201,7 @@
       },
       {
        "n": 95,
+       "tipus": "tercer-sector",
        "name": "Fundació Malalts Mentals de Catalunya",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Mallorca, 333-335, Barcelona",
@@ -2005,6 +2210,7 @@
       },
       {
        "n": 96,
+       "tipus": "tercer-sector",
        "name": "Fundació Mambré",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Nàpols, 133, Barcelona",
@@ -2013,6 +2219,7 @@
       },
       {
        "n": 97,
+       "tipus": "tercer-sector",
        "name": "Fundació Privada Lethe",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Balmes, 129, Barcelona",
@@ -2021,6 +2228,7 @@
       },
       {
        "n": 98,
+       "tipus": "tercer-sector",
        "name": "Fundació Privada Pedro Salesa Cabo",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Gran Via de les Corts Catalanes, 623, Barcelona",
@@ -2029,6 +2237,7 @@
       },
       {
        "n": 99,
+       "tipus": "tercer-sector",
        "name": "Fundació Privada d'Ajuda i Investigació sobre el Trastorn Límit de Personalitat",
        "info": "2,5 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer Rocafort, 242 bis, Barcelona",
@@ -2037,6 +2246,7 @@
       },
       {
        "n": 100,
+       "tipus": "tercer-sector",
        "name": "Fundació Salut i Comunitat",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Ali Bei, 25, Barcelona",
@@ -2061,6 +2271,7 @@
      "routes": [
       {
        "n": 101,
+       "tipus": "tercer-sector",
        "name": "Fundació Yamuna pel Desenvolupament de Poblacions Marginals",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer París, 97, Barcelona",
@@ -2069,6 +2280,7 @@
       },
       {
        "n": 102,
+       "tipus": "tercer-sector",
        "name": "Fundació font Picant",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Còrsega, 528, Barcelona",
@@ -2077,6 +2289,7 @@
       },
       {
        "n": 103,
+       "tipus": "tercer-sector",
        "name": "Fundación Cepaim",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Aragó, 281, Barcelona",
@@ -2085,6 +2298,7 @@
       },
       {
        "n": 104,
+       "tipus": "tercer-sector",
        "name": "Fòrum d'iniciatives en assistència i gestió en salut mental i addiccions a Catalunya",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer València, 333, Barcelona",
@@ -2093,6 +2307,7 @@
       },
       {
        "n": 105,
+       "tipus": "tercer-sector",
        "name": "GRAMIC - Grups Amics Minusvalids de Catalunya",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer d'Enric Granados, 6, Barcelona",
@@ -2101,6 +2316,7 @@
       },
       {
        "n": 106,
+       "tipus": "tercer-sector",
        "name": "Grup de Colònies i Campaments Casp",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer de Casp, 25, Barcelona",
@@ -2109,6 +2325,7 @@
       },
       {
        "n": 107,
+       "tipus": "tercer-sector",
        "name": "IDENTE - Associació Internacional de Joventut",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Còrsega, 372, Barcelona",
@@ -2117,6 +2334,7 @@
       },
       {
        "n": 108,
+       "tipus": "tercer-sector",
        "name": "INTRESS Centre d'Atenció a la Família",
        "info": "2,9 km aprox. · 34–43 min caminant · circular",
        "address": "Gran Via de les Corts Catalanes, 584, Barcelona",
@@ -2125,6 +2343,7 @@
       },
       {
        "n": 109,
+       "tipus": "tercer-sector",
        "name": "INTRESS Centre de serveis d'acolliment pre-adoptius i val·loració dels sol·licitants d'adopció nacional",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Comte Borrell, 115, Barcelona",
@@ -2133,6 +2352,7 @@
       },
       {
        "n": 110,
+       "tipus": "tercer-sector",
        "name": "INTRESS Serveis d'acolliment simples en familia aliena Barcelona",
        "info": "3,0 km aprox. · 36–45 min caminant · circular",
        "address": "Gran Via de les Corts Catalanes, 584, Barcelona",
@@ -2157,6 +2377,7 @@
      "routes": [
       {
        "n": 111,
+       "tipus": "tercer-sector",
        "name": "Insercoop S.C.C.L",
        "info": "2,4 km aprox. · 29–37 min caminant · circular",
        "address": "Carrer París, 71, Barcelona",
@@ -2165,6 +2386,7 @@
       },
       {
        "n": 112,
+       "tipus": "tercer-sector",
        "name": "L'apòstrof - Serveis Integrals de Comunicació",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Casp, 43, Barcelona",
@@ -2173,6 +2395,7 @@
       },
       {
        "n": 113,
+       "tipus": "tercer-sector",
        "name": "Llar Joan Trias",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Enric Granados, 87, Barcelona",
@@ -2181,6 +2404,7 @@
       },
       {
        "n": 114,
+       "tipus": "tercer-sector",
        "name": "Llar d'Avis Sant Ignasi de Loiola",
        "info": "2,5 km aprox. · 29–37 min caminant · circular",
        "address": "Carrer Provença, 542-544, Barcelona",
@@ -2189,6 +2413,7 @@
       },
       {
        "n": 115,
+       "tipus": "tercer-sector",
        "name": "Llar de Jubilats el Bon Recer",
        "info": "3,0 km aprox. · 35–44 min caminant · circular",
        "address": "Carrer Consell de Cent, 118, Barcelona",
@@ -2197,6 +2422,7 @@
       },
       {
        "n": 116,
+       "tipus": "tercer-sector",
        "name": "Malla, Associació Catalana Tutelar de Persones amb Discapacitat Psíquica",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Castillejos, 265, Barcelona",
@@ -2205,6 +2431,7 @@
       },
       {
        "n": 117,
+       "tipus": "tercer-sector",
        "name": "Multicopy Grafic SCCL (Copisteria Barcelona)",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Consell de Cent, 119, Barcelona",
@@ -2213,6 +2440,7 @@
       },
       {
        "n": 118,
+       "tipus": "tercer-sector",
        "name": "Más Que Iniciativas",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Aragó, 208-210, Barcelona",
@@ -2221,6 +2449,7 @@
       },
       {
        "n": 119,
+       "tipus": "tercer-sector",
        "name": "Nutrició Sense Fronteres",
        "info": "2,2 km aprox. · 27–34 min caminant · circular",
        "address": "Carrer Rocafort, 242 bis, Barcelona",
@@ -2229,6 +2458,7 @@
       },
       {
        "n": 120,
+       "tipus": "tercer-sector",
        "name": "OBINSO. Obra d'Integració Social",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Villarroel, 81, Barcelona",
@@ -2253,6 +2483,7 @@
      "routes": [
       {
        "n": 121,
+       "tipus": "tercer-sector",
        "name": "Observatori DESC",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Casp, 43, Barcelona",
@@ -2261,6 +2492,7 @@
       },
       {
        "n": 122,
+       "tipus": "tercer-sector",
        "name": "Oficina Creu Roja Joventut Eixample-Les Corts-Sant Martí",
        "info": "2,5 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer Entença, 42, Barcelona",
@@ -2269,6 +2501,7 @@
       },
       {
        "n": 123,
+       "tipus": "tercer-sector",
        "name": "Pds, Promoció i Desenvolupament Social",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Provença, 79, Barcelona",
@@ -2277,6 +2510,7 @@
       },
       {
        "n": 124,
+       "tipus": "tercer-sector",
        "name": "Recursos Solidaris, Empresa d'Inserció, SL",
        "info": "2,6 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer Consell de Cent, 145-147, Barcelona",
@@ -2285,6 +2519,7 @@
       },
       {
        "n": 125,
+       "tipus": "tercer-sector",
        "name": "Residencia Sagrada Família per Ancians",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Rosselló, 344, Barcelona",
@@ -2293,6 +2528,7 @@
       },
       {
        "n": 126,
+       "tipus": "tercer-sector",
        "name": "Residència Ricard Julià",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer València, 263, Barcelona",
@@ -2301,6 +2537,7 @@
       },
       {
        "n": 127,
+       "tipus": "tercer-sector",
        "name": "Selectiva serveis auxiliars",
        "info": "2,6 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer Aragó, 11, Barcelona",
@@ -2309,6 +2546,7 @@
       },
       {
        "n": 128,
+       "tipus": "tercer-sector",
        "name": "Spora Sinergies sccl",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Floridablanca, 146, Barcelona",
@@ -2317,6 +2555,7 @@
       },
       {
        "n": 129,
+       "tipus": "tercer-sector",
        "name": "Tallers Blancs, SCCL",
        "info": "2,5 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer Castillejos, 281, Barcelona",
@@ -2325,6 +2564,7 @@
       },
       {
        "n": 130,
+       "tipus": "tercer-sector",
        "name": "Tuti - Serveis Pedagògics i Socials",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Villarroel, 181, Barcelona",
@@ -2349,6 +2589,7 @@
      "routes": [
       {
        "n": 131,
+       "tipus": "tercer-sector",
        "name": "Unió Catalana d'Hospitals",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer València, 333, Barcelona",
@@ -2357,6 +2598,7 @@
       },
       {
        "n": 132,
+       "tipus": "tercer-sector",
        "name": "Vincle, Associació per la recerca i l'acció social",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Marina, 164, Barcelona",
@@ -2365,6 +2607,7 @@
       },
       {
        "n": 133,
+       "tipus": "tercer-sector",
        "name": "Voluntariat d'Acció Socioeducativa",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Ronda Universitat, 22, Barcelona",
@@ -2373,6 +2616,7 @@
       },
       {
        "n": 134,
+       "tipus": "tercer-sector",
        "name": "Xarxa d'Economia Solidària",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Casp, 43, Barcelona",
@@ -2397,6 +2641,7 @@
      "routes": [
       {
        "n": 1,
+       "tipus": "tercer-sector",
        "name": "AEiG Baden Powell",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Palaudaries, 23, Barcelona",
@@ -2405,6 +2650,7 @@
       },
       {
        "n": 2,
+       "tipus": "tercer-sector",
        "name": "AEiG Mn. Puig i Moliner",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Plaça Bonet i Muixi, 5, Barcelona",
@@ -2413,6 +2659,7 @@
       },
       {
        "n": 3,
+       "tipus": "tercer-sector",
        "name": "AEiG Montserrat - Xavier",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Leiva, 41-43, Barcelona",
@@ -2421,6 +2668,7 @@
       },
       {
        "n": 4,
+       "tipus": "tercer-sector",
        "name": "Amics de la Gent Gran de Sants, Can Mantega",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Violant d'Hongria Reina d'Aragó, 135, Barcelona",
@@ -2429,6 +2677,7 @@
       },
       {
        "n": 5,
+       "tipus": "tercer-sector",
        "name": "Asociación Cultural Social Arte Culinario de Honduras y Amigos en Cataluña",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer d'Elkano, 24, Barcelona",
@@ -2437,6 +2686,7 @@
       },
       {
        "n": 6,
+       "tipus": "tercer-sector",
        "name": "Asociación Hispanovenezolana de Intercambio Cultural",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer del Rector Triadó, 31, Barcelona",
@@ -2445,6 +2695,7 @@
       },
       {
        "n": 7,
+       "tipus": "tercer-sector",
        "name": "Asociación de Uruguayos en Cataluña",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Olzinelles, 30, Barcelona",
@@ -2453,6 +2704,7 @@
       },
       {
        "n": 8,
+       "tipus": "tercer-sector",
        "name": "Asperger New Life",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Passeig de Montjuïc, 36, Barcelona",
@@ -2461,6 +2713,7 @@
       },
       {
        "n": 9,
+       "tipus": "tercer-sector",
        "name": "Associació Catalana \"La Llar\" de l'Afectat d'Esclerosi Múltiple",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Passeig de l'Exposició, 16-20, Barcelona",
@@ -2485,6 +2738,7 @@
      "routes": [
       {
        "n": 10,
+       "tipus": "tercer-sector",
        "name": "Associació Coordinadora d'entitats Sinergia Social",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Via Laietana, 54, Barcelona",
@@ -2493,6 +2747,7 @@
       },
       {
        "n": 11,
+       "tipus": "tercer-sector",
        "name": "Associació Cultural Mexicano Catalana",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Mir Geribert, 8, Barcelona",
@@ -2501,6 +2756,7 @@
       },
       {
        "n": 12,
+       "tipus": "tercer-sector",
        "name": "Associació Educativa Xera",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Rambla Badal, 121, Barcelona",
@@ -2509,6 +2765,7 @@
       },
       {
        "n": 13,
+       "tipus": "tercer-sector",
        "name": "Associació Esplai Sant Medir",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de la Constitució, 17, Barcelona",
@@ -2517,6 +2774,7 @@
       },
       {
        "n": 14,
+       "tipus": "tercer-sector",
        "name": "Associació Grup d'Opinió Àmfora",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Alpens, 32-34, Barcelona",
@@ -2525,6 +2783,7 @@
       },
       {
        "n": 15,
+       "tipus": "tercer-sector",
        "name": "Associació Pallapupas - Pallassos d'Hospital",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Sant Germà, 5, Barcelona",
@@ -2533,6 +2792,7 @@
       },
       {
        "n": 16,
+       "tipus": "tercer-sector",
        "name": "Associació de Gent Gran de Sants, de Barcelona - Esplai Sants",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Joan Güell, 23-27, Barcelona",
@@ -2541,6 +2801,7 @@
       },
       {
        "n": 17,
+       "tipus": "tercer-sector",
        "name": "Associació de Gent Gran de l'Esplai Santa Madrona",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Avinguda Paral·lel, 95, Barcelona",
@@ -2549,6 +2810,7 @@
       },
       {
        "n": 18,
+       "tipus": "tercer-sector",
        "name": "Associació de Pares de Minusvàlids de FECSA",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Avinguda Paral·lel, 51, Barcelona",
@@ -2573,6 +2835,7 @@
      "routes": [
       {
        "n": 19,
+       "tipus": "tercer-sector",
        "name": "Associació de Veïns de San Cristobal",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Bronze, 5-7, Barcelona",
@@ -2581,6 +2844,7 @@
       },
       {
        "n": 20,
+       "tipus": "tercer-sector",
        "name": "Associació de Veïns i Veïnes Font de la Guatlla - Magòria",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Rabí Rubèn, 22, Barcelona",
@@ -2589,6 +2853,7 @@
       },
       {
        "n": 21,
+       "tipus": "tercer-sector",
        "name": "Associació de familiars d'afectats per trastorn de conducta",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Numància, 29, Barcelona",
@@ -2597,6 +2862,7 @@
       },
       {
        "n": 22,
+       "tipus": "tercer-sector",
        "name": "Associació per a la lluita contra les malalties de ronyó",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Jocs Florals, 159, Barcelona",
@@ -2605,6 +2871,7 @@
       },
       {
        "n": 23,
+       "tipus": "tercer-sector",
        "name": "Atlàntida Professionals per a la Interculturalitat",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de Trajà, 14, Barcelona",
@@ -2613,6 +2880,7 @@
       },
       {
        "n": 24,
+       "tipus": "tercer-sector",
        "name": "Aules Gent Gran Hostafrancs Fem Camí",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Vilardell, 48, Barcelona",
@@ -2621,6 +2889,7 @@
       },
       {
        "n": 25,
+       "tipus": "tercer-sector",
        "name": "Bona voluntat en acció",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Passeig de Montjuïc, 70, Barcelona",
@@ -2629,6 +2898,7 @@
       },
       {
        "n": 26,
+       "tipus": "tercer-sector",
        "name": "Bonobo Community",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Papin, 8, Barcelona",
@@ -2637,6 +2907,7 @@
       },
       {
        "n": 27,
+       "tipus": "tercer-sector",
        "name": "COCEMFE Barcelona",
        "info": "2,4 km aprox. · 29–36 min caminant · circular",
        "address": "Carrer 60, 19, Barcelona",
@@ -2661,6 +2932,7 @@
      "routes": [
       {
        "n": 28,
+       "tipus": "tercer-sector",
        "name": "Casal de Gent Gran Sant Cristòfol",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Bronze, 5-7, Barcelona",
@@ -2669,6 +2941,7 @@
       },
       {
        "n": 29,
+       "tipus": "tercer-sector",
        "name": "Centre Socioeducatiu Poble-sec",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Poeta Cabanyes, 80, Barcelona",
@@ -2677,6 +2950,7 @@
       },
       {
        "n": 30,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Spai-T",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Mare de Déu de Port, 135, Barcelona",
@@ -2685,6 +2959,7 @@
       },
       {
        "n": 31,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Xerinola",
        "info": "2,5 km aprox. · 29–37 min caminant · circular",
        "address": "Carrer Poeta Cabanyes, 80, Barcelona",
@@ -2693,6 +2968,7 @@
       },
       {
        "n": 32,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Xiroia",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Begur, 8, Barcelona",
@@ -2701,6 +2977,7 @@
       },
       {
        "n": 33,
+       "tipus": "tercer-sector",
        "name": "Confederació Catalana de Persones amb Discapacitat Física i orgànica",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer 60, 19, Barcelona",
@@ -2709,6 +2986,7 @@
       },
       {
        "n": 34,
+       "tipus": "tercer-sector",
        "name": "Cooperatives de Treball de Catalunya",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Premià, 15, Barcelona",
@@ -2717,6 +2995,7 @@
       },
       {
        "n": 35,
+       "tipus": "tercer-sector",
        "name": "Coordinadora Nacional de Jubilats i Pensionistes de Catalunya",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Elkano, 24-26, Barcelona",
@@ -2725,6 +3004,7 @@
       },
       {
        "n": 36,
+       "tipus": "tercer-sector",
        "name": "Coordinadora d'Entitats del Poble Sec",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Elkano, 24-26, Barcelona",
@@ -2749,6 +3029,7 @@
      "routes": [
       {
        "n": 37,
+       "tipus": "tercer-sector",
        "name": "Creu Roja Projecte d'Atenció Domiciliària a Malalts de Sida",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Font Honrada, 10, Barcelona",
@@ -2757,6 +3038,7 @@
       },
       {
        "n": 38,
+       "tipus": "tercer-sector",
        "name": "Càritas Barcelona - Poble Sec",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Taipolas, 10, Barcelona",
@@ -2765,6 +3047,7 @@
       },
       {
        "n": 39,
+       "tipus": "tercer-sector",
        "name": "Càritas Barcelona - Sants, Marina",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de la Mare de Déu de Port, 348, Barcelona",
@@ -2773,6 +3056,7 @@
       },
       {
        "n": 40,
+       "tipus": "tercer-sector",
        "name": "Càritas Parroquial Sant Medir Barcelona - Sants i La Marina",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Constitució, 17, Barcelona",
@@ -2781,6 +3065,7 @@
       },
       {
        "n": 41,
+       "tipus": "tercer-sector",
        "name": "E.I. CODEC, SL",
        "info": "3,1 km aprox. · 37–46 min caminant · circular",
        "address": "Carrer Àrtic, 136, Barcelona",
@@ -2789,6 +3074,7 @@
       },
       {
        "n": 42,
+       "tipus": "tercer-sector",
        "name": "FUNDACIO ASPACE CATALUNYA",
        "info": "2,4 km aprox. · 29–36 min caminant · circular",
        "address": "Carrer Tres Pins, 31-35, Barcelona",
@@ -2797,6 +3083,7 @@
       },
       {
        "n": 43,
+       "tipus": "tercer-sector",
        "name": "Federació Catalana del Banc dels Aliments",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Motors, 122, Barcelona",
@@ -2805,6 +3092,7 @@
       },
       {
        "n": 44,
+       "tipus": "tercer-sector",
        "name": "Fundació Canpedró",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Sant Crist, 13, Barcelona",
@@ -2813,6 +3101,7 @@
       },
       {
        "n": 45,
+       "tipus": "tercer-sector",
        "name": "Fundació Catalunya Voluntària",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Albareda, 1-13, Barcelona",
@@ -2837,6 +3126,7 @@
      "routes": [
       {
        "n": 46,
+       "tipus": "tercer-sector",
        "name": "Fundació Centres d'Alt Rendiment Empresarial i Social",
        "info": "2,9 km aprox. · 35–43 min caminant · circular",
        "address": "Carrer de l'Àrtic, 136, Barcelona",
@@ -2845,6 +3135,7 @@
       },
       {
        "n": 47,
+       "tipus": "tercer-sector",
        "name": "Fundació Joia",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Avinguda Josep Tarradellas, 19-21, Barcelona",
@@ -2853,6 +3144,7 @@
       },
       {
        "n": 48,
+       "tipus": "tercer-sector",
        "name": "Fundació Persona i Valors, serveis i iniciatives de les comarques de Lleida",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de Trajà, 10, Barcelona",
@@ -2861,6 +3153,7 @@
       },
       {
        "n": 49,
+       "tipus": "tercer-sector",
        "name": "Fundació Privada Artesà per la Integració Sociolaboral",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de Tapioles, 27, Barcelona",
@@ -2869,6 +3162,7 @@
       },
       {
        "n": 50,
+       "tipus": "tercer-sector",
        "name": "Fundació Privada Avismón-Catalunya",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Jocs Florals, 59, Barcelona",
@@ -2877,6 +3171,7 @@
       },
       {
        "n": 51,
+       "tipus": "tercer-sector",
        "name": "Fundació Privada DAU",
        "info": "2,9 km aprox. · 35–44 min caminant · circular",
        "address": "Carrer de la Lletra C, 12-14, Barcelona",
@@ -2885,6 +3180,7 @@
       },
       {
        "n": 52,
+       "tipus": "tercer-sector",
        "name": "Fundació Privada Mans a les Mans",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Foc, 100, Barcelona",
@@ -2893,6 +3189,7 @@
       },
       {
        "n": 53,
+       "tipus": "tercer-sector",
        "name": "Fundació Serveis Socials Sant Pere Claver",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Vila i Vilà, 16, Barcelona",
@@ -2917,6 +3214,7 @@
      "routes": [
       {
        "n": 54,
+       "tipus": "tercer-sector",
        "name": "Fundació Àmbit Prevenció",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer dels Jocs Florals, 171, Barcelona",
@@ -2925,6 +3223,7 @@
       },
       {
        "n": 55,
+       "tipus": "tercer-sector",
        "name": "Grup LD",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Elkano, 64-66, Barcelona",
@@ -2933,6 +3232,7 @@
       },
       {
        "n": 56,
+       "tipus": "tercer-sector",
        "name": "IPRES - Integració de persones en risc d'exclusió social",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Rector Triadó, 52, Barcelona",
@@ -2941,6 +3241,7 @@
       },
       {
        "n": 57,
+       "tipus": "tercer-sector",
        "name": "La ciutat invisible",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Riego, 35-37, Barcelona",
@@ -2949,6 +3250,7 @@
       },
       {
        "n": 58,
+       "tipus": "tercer-sector",
        "name": "Pretallers Sant Josep SCL",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Tenor Masini, 67, Barcelona",
@@ -2957,6 +3259,7 @@
       },
       {
        "n": 59,
+       "tipus": "tercer-sector",
        "name": "Projecte Home Catalunya",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Gran Via de les Corts Catalanes, 204 bis, Barcelona",
@@ -2965,6 +3268,7 @@
       },
       {
        "n": 60,
+       "tipus": "tercer-sector",
        "name": "Residència i Centre de dia Esclat la Marina",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Tortosa, 22, Barcelona",
@@ -2973,6 +3277,7 @@
       },
       {
        "n": 61,
+       "tipus": "tercer-sector",
        "name": "Sant Pere Claver - Fundació sanitària",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Vila i Vilà, 16, Barcelona",
@@ -2997,6 +3302,7 @@
      "routes": [
       {
        "n": 1,
+       "tipus": "tercer-sector",
        "name": "AECC - Catalunya Contra el Càncer de Barcelona",
        "info": "3,9 km aprox. · 47–59 min caminant · circular",
        "address": "Travessera de les Corts, 268, Barcelona",
@@ -3005,6 +3311,7 @@
       },
       {
        "n": 2,
+       "tipus": "tercer-sector",
        "name": "AEiG Estrella del Mar",
        "info": "3,7 km aprox. · 44–55 min caminant · circular",
        "address": "Avinguda Madrid, 107, Barcelona",
@@ -3013,6 +3320,7 @@
       },
       {
        "n": 3,
+       "tipus": "tercer-sector",
        "name": "Alumni Solidari - Esade",
        "info": "4,2 km aprox. · 50–62 min caminant · circular",
        "address": "Avinguda Pedralbes, 60-62, Barcelona",
@@ -3021,6 +3329,7 @@
       },
       {
        "n": 4,
+       "tipus": "tercer-sector",
        "name": "Associació Esclat",
        "info": "3,9 km aprox. · 47–58 min caminant · circular",
        "address": "Carrer Guitard, 80-92, Barcelona",
@@ -3029,6 +3338,7 @@
       },
       {
        "n": 5,
+       "tipus": "tercer-sector",
        "name": "Associació Jubilats Nestlé",
        "info": "3,6 km aprox. · 43–54 min caminant · circular",
        "address": "Travessera de les Corts, 196, Barcelona",
@@ -3037,6 +3347,7 @@
       },
       {
        "n": 6,
+       "tipus": "tercer-sector",
        "name": "Associació Les Corts per la Inserció laboral",
        "info": "3,8 km aprox. · 46–58 min caminant · circular",
        "address": "Carrer Numància, 107-109, Barcelona",
@@ -3045,6 +3356,7 @@
       },
       {
        "n": 7,
+       "tipus": "tercer-sector",
        "name": "Associació d'Acompanyament Social Azinnia",
        "info": "3,9 km aprox. · 47–58 min caminant · circular",
        "address": "Avinguda Madrid, 35, Barcelona",
@@ -3053,6 +3365,7 @@
       },
       {
        "n": 8,
+       "tipus": "tercer-sector",
        "name": "Aula d'Extensió Universitària per a la Gent Gran les Corts Oest",
        "info": "3,6 km aprox. · 43–53 min caminant · circular",
        "address": "Carrer Riera Blanca, 1-3, Barcelona",
@@ -3061,6 +3374,7 @@
       },
       {
        "n": 9,
+       "tipus": "tercer-sector",
        "name": "Aula d'Extensió Universitària per a la Gent Gran, Les Corts Est.",
        "info": "4,0 km aprox. · 48–60 min caminant · circular",
        "address": "Carrer de Dolors Masferrer, 33-35, Barcelona",
@@ -3069,6 +3383,7 @@
       },
       {
        "n": 10,
+       "tipus": "tercer-sector",
        "name": "Basedi SL",
        "info": "3,9 km aprox. · 47–59 min caminant · circular",
        "address": "Passatge Pere Rodríguez, 14-16, Barcelona",
@@ -3093,6 +3408,7 @@
      "routes": [
       {
        "n": 11,
+       "tipus": "tercer-sector",
        "name": "CET Xavier Aguilar Pedrerol SL",
        "info": "3,6 km aprox. · 43–54 min caminant · circular",
        "address": "Avinguda Diagonal, 523, Barcelona",
@@ -3101,6 +3417,7 @@
       },
       {
        "n": 12,
+       "tipus": "tercer-sector",
        "name": "Casal de Gent Gran Sant Ramon",
        "info": "3,8 km aprox. · 45–57 min caminant · circular",
        "address": "Carrer Cardenal Reig, 11, Barcelona",
@@ -3109,6 +3426,7 @@
       },
       {
        "n": 13,
+       "tipus": "tercer-sector",
        "name": "Casal de Gent Gran les Corts",
        "info": "3,5 km aprox. · 42–53 min caminant · circular",
        "address": "Carrer Montnegre, 33-35, Barcelona",
@@ -3117,6 +3435,7 @@
       },
       {
        "n": 14,
+       "tipus": "tercer-sector",
        "name": "Centre Ocupacional Ariadna",
        "info": "3,8 km aprox. · 45–57 min caminant · circular",
        "address": "Carrer Felipe de Paz, 17-19, Barcelona",
@@ -3125,6 +3444,7 @@
       },
       {
        "n": 15,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai i Convivència de les Corts",
        "info": "4,0 km aprox. · 48–59 min caminant · circular",
        "address": "Carrer Anglesola, 29, Barcelona",
@@ -3133,6 +3453,7 @@
       },
       {
        "n": 16,
+       "tipus": "tercer-sector",
        "name": "Centre de dia Àgora",
        "info": "3,9 km aprox. · 46–58 min caminant · circular",
        "address": "Carrer Comtes de Bell-lloc, 180, Barcelona",
@@ -3141,6 +3462,7 @@
       },
       {
        "n": 17,
+       "tipus": "tercer-sector",
        "name": "Col·legi Paideia CEE",
        "info": "3,9 km aprox. · 46–58 min caminant · circular",
        "address": "Carrer del Montnegre, 36-42, Barcelona",
@@ -3149,6 +3471,7 @@
       },
       {
        "n": 18,
+       "tipus": "tercer-sector",
        "name": "Coordinació catalana de colònies, casals i clubs d'esplai",
        "info": "4,0 km aprox. · 48–61 min caminant · circular",
        "address": "Carrer Numància, 149-151, Barcelona",
@@ -3157,6 +3480,7 @@
       },
       {
        "n": 19,
+       "tipus": "tercer-sector",
        "name": "Coordinadora d'Entitats de Persones amb Disminució de Les Corts",
        "info": "3,6 km aprox. · 44–55 min caminant · circular",
        "address": "Carrer Entença, 275, Barcelona",
@@ -3165,6 +3489,7 @@
       },
       {
        "n": 20,
+       "tipus": "tercer-sector",
        "name": "Esclat Centre d'Educació Especial",
        "info": "3,5 km aprox. · 42–52 min caminant · circular",
        "address": "Carrer Guitard, 80-92, Barcelona",
@@ -3189,6 +3514,7 @@
      "routes": [
       {
        "n": 21,
+       "tipus": "tercer-sector",
        "name": "Escola Mirall - Associació Mirall al Servei de l'Educació en el Lleure i de l'Animació Sòcio-cultural",
        "info": "3,9 km aprox. · 47–59 min caminant · circular",
        "address": "Carrer Vallespir, 162, Barcelona",
@@ -3197,6 +3523,7 @@
       },
       {
        "n": 22,
+       "tipus": "tercer-sector",
        "name": "Escola Moragas",
        "info": "3,4 km aprox. · 41–52 min caminant · circular",
        "address": "Carrer de Panamà, 18, Barcelona",
@@ -3205,6 +3532,7 @@
       },
       {
        "n": 23,
+       "tipus": "tercer-sector",
        "name": "Esplai Natzaret",
        "info": "3,5 km aprox. · 42–52 min caminant · circular",
        "address": "Travessera de les Corts, 331, Barcelona",
@@ -3213,6 +3541,7 @@
       },
       {
        "n": 24,
+       "tipus": "tercer-sector",
        "name": "Federació d'Entitats d'Atenció a la Infància i l'Adolescència",
        "info": "3,6 km aprox. · 44–55 min caminant · circular",
        "address": "Carrer Caballero, 79, Barcelona",
@@ -3221,6 +3550,7 @@
       },
       {
        "n": 25,
+       "tipus": "tercer-sector",
        "name": "Fundació Champagnat – Maristes",
        "info": "3,6 km aprox. · 43–54 min caminant · circular",
        "address": "Carrer Evarist Arnús, 44, Barcelona",
@@ -3229,6 +3559,7 @@
       },
       {
        "n": 26,
+       "tipus": "tercer-sector",
        "name": "Fundació Intermedia",
        "info": "4,3 km aprox. · 52–65 min caminant · circular",
        "address": "Gran Via Carles III, 62, Barcelona",
@@ -3237,6 +3568,7 @@
       },
       {
        "n": 27,
+       "tipus": "tercer-sector",
        "name": "Fundació Privada Llars Compartides",
        "info": "4,3 km aprox. · 51–64 min caminant · circular",
        "address": "Travessera de les Corts, 39-43, Barcelona",
@@ -3245,6 +3577,7 @@
       },
       {
        "n": 28,
+       "tipus": "tercer-sector",
        "name": "Fundació Vicki Bernadet",
        "info": "3,6 km aprox. · 43–54 min caminant · circular",
        "address": "Carrer Taquígraf Martí, 30-32, Barcelona",
@@ -3253,6 +3586,7 @@
       },
       {
        "n": 29,
+       "tipus": "tercer-sector",
        "name": "Fundación Nazareth",
        "info": "3,9 km aprox. · 47–58 min caminant · circular",
        "address": "Avinguda Esplugues, 42, Barcelona",
@@ -3261,6 +3595,7 @@
       },
       {
        "n": 30,
+       "tipus": "tercer-sector",
        "name": "INTRESS Centre Especial de Treball Enei-Neteja",
        "info": "3,9 km aprox. · 47–58 min caminant · circular",
        "address": "Carrer Pintor Tapiró, 4, Barcelona",
@@ -3285,6 +3620,7 @@
      "routes": [
       {
        "n": 1,
+       "tipus": "tercer-sector",
        "name": "AAT (Associació d'Acollida i Acció Terapèutica)",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Balmes, 184, Barcelona",
@@ -3293,6 +3629,7 @@
       },
       {
        "n": 2,
+       "tipus": "tercer-sector",
        "name": "AEiG Bonanova - Joan Bosco",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Passeig Bonanova, 8, Barcelona",
@@ -3301,6 +3638,7 @@
       },
       {
        "n": 3,
+       "tipus": "tercer-sector",
        "name": "AEiG Joan Maragall",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Amigó, 19, Barcelona",
@@ -3309,6 +3647,7 @@
       },
       {
        "n": 4,
+       "tipus": "tercer-sector",
        "name": "AEiG Mare de Déu de Montserrat",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Sant Joan de la Salle, 3, Barcelona",
@@ -3317,6 +3656,7 @@
       },
       {
        "n": 5,
+       "tipus": "tercer-sector",
        "name": "AEiG Pere Quart",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Passeig Sant Gervasi, 66, Barcelona",
@@ -3325,6 +3665,7 @@
       },
       {
        "n": 6,
+       "tipus": "tercer-sector",
        "name": "AEiG Sant Ignasi",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Eduardo Conde, 22, Barcelona",
@@ -3333,6 +3674,7 @@
       },
       {
        "n": 7,
+       "tipus": "tercer-sector",
        "name": "AEiG Santa Maria i Santa Agnès",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Manacor, 1, Barcelona",
@@ -3341,6 +3683,7 @@
       },
       {
        "n": 8,
+       "tipus": "tercer-sector",
        "name": "AIS Ayuda a la infancia sin recursos- Ajuda a la infància sense recursos",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Craywinckel, 27, Barcelona",
@@ -3349,6 +3692,7 @@
       },
       {
        "n": 9,
+       "tipus": "tercer-sector",
        "name": "Asociación Asistencial Paype (Programas de Apoyo al Perú)",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer de l'Avenir, 66, Barcelona",
@@ -3357,6 +3701,7 @@
       },
       {
        "n": 10,
+       "tipus": "tercer-sector",
        "name": "Asociación de Voluntarios Para Enfermos Sanables - Grup de Dol",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Avinguda Diagonal, 512, Barcelona",
@@ -3381,6 +3726,7 @@
      "routes": [
       {
        "n": 11,
+       "tipus": "tercer-sector",
        "name": "Associació ASSÍS Centre d'Acollida",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer d'Isaac Albéniz, 14-28, Barcelona",
@@ -3389,6 +3735,7 @@
       },
       {
        "n": 12,
+       "tipus": "tercer-sector",
        "name": "Associació Ateneu Divers",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Pàdua, 30, Barcelona",
@@ -3397,6 +3744,7 @@
       },
       {
        "n": 13,
+       "tipus": "tercer-sector",
        "name": "Associació Auxilia",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Anglí, 50, Barcelona",
@@ -3405,6 +3753,7 @@
       },
       {
        "n": 14,
+       "tipus": "tercer-sector",
        "name": "Associació CEDRE",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Cardenal Vives i Tutó, 2, Barcelona",
@@ -3413,6 +3762,7 @@
       },
       {
        "n": 15,
+       "tipus": "tercer-sector",
        "name": "Associació Catalana d'Ostomitzats",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Rector Ubach, 37-39, Barcelona",
@@ -3421,6 +3771,7 @@
       },
       {
        "n": 16,
+       "tipus": "tercer-sector",
        "name": "Associació Catalana d'Universitats Públiques",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Avinguda del Tibidabo, 39, Barcelona",
@@ -3429,6 +3780,7 @@
       },
       {
        "n": 17,
+       "tipus": "tercer-sector",
        "name": "Associació Catalana per a la Recerca Oncològica i les seves implicacions Sanitàries i Socials",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Avinguda Diagonal, 572, Barcelona",
@@ -3437,6 +3789,7 @@
       },
       {
        "n": 18,
+       "tipus": "tercer-sector",
        "name": "Associació Centre Cultural de Sarrià",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Pare Miquel de Sarrià, 8, Barcelona",
@@ -3445,6 +3798,7 @@
       },
       {
        "n": 19,
+       "tipus": "tercer-sector",
        "name": "Associació Centre Pedralbes",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de Can Móra, 7, Barcelona",
@@ -3453,6 +3807,7 @@
       },
       {
        "n": 20,
+       "tipus": "tercer-sector",
        "name": "Associació Esportiva Sarrià-Sant Gervasi",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Major de Sarrià, 108, Barcelona",
@@ -3477,6 +3832,7 @@
      "routes": [
       {
        "n": 21,
+       "tipus": "tercer-sector",
        "name": "Associació Foro per a la Defensa de la Tercera Edad",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Balmes, 350, Barcelona",
@@ -3485,6 +3841,7 @@
       },
       {
        "n": 22,
+       "tipus": "tercer-sector",
        "name": "Associació Mujeres Latinas Sin Fronteras",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer d'Elisa, 23, Barcelona",
@@ -3493,6 +3850,7 @@
       },
       {
        "n": 23,
+       "tipus": "tercer-sector",
        "name": "Associació Solidària amb la Tercera Edat de Barcelona",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Mandri, 6, Barcelona",
@@ -3501,6 +3859,7 @@
       },
       {
        "n": 24,
+       "tipus": "tercer-sector",
        "name": "Associació TOC 2.0 Barcelona",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer d'Anglí, 54, Barcelona",
@@ -3509,6 +3868,7 @@
       },
       {
        "n": 25,
+       "tipus": "tercer-sector",
        "name": "Associació Zen Dana Paramita",
        "info": "2,6 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer Lincoln, 6, Barcelona",
@@ -3517,6 +3877,7 @@
       },
       {
        "n": 26,
+       "tipus": "tercer-sector",
        "name": "Aula d'Extensió Universitària CIC de la Gent Gran",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Via Augusta, 205, Barcelona",
@@ -3525,6 +3886,7 @@
       },
       {
        "n": 27,
+       "tipus": "tercer-sector",
        "name": "Casa Orlandai",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Jaume Piquet, 23, Barcelona",
@@ -3533,6 +3895,7 @@
       },
       {
        "n": 28,
+       "tipus": "tercer-sector",
        "name": "Casal de Gent Gran Can Castelló",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Castelló, 1-7, Barcelona",
@@ -3541,6 +3904,7 @@
       },
       {
        "n": 29,
+       "tipus": "tercer-sector",
        "name": "Casal de Gent Gran Can Fàbregas",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Pere Figuera i Serra, 1, Barcelona",
@@ -3549,6 +3913,7 @@
       },
       {
        "n": 30,
+       "tipus": "tercer-sector",
        "name": "Centre Obert Heura",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Avinguda República Argentina, 1, Barcelona",
@@ -3573,6 +3938,7 @@
      "routes": [
       {
        "n": 31,
+       "tipus": "tercer-sector",
        "name": "Centre Ocupacional La Gavina",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de les Escoles Pies, 119-121, Barcelona",
@@ -3581,6 +3947,7 @@
       },
       {
        "n": 32,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Sant Ildefons",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Madrazo, 92, Barcelona",
@@ -3589,6 +3956,7 @@
       },
       {
        "n": 33,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Sant Vicenç de Sarrià",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Pare Miquel de Sarrià, 8, Barcelona",
@@ -3597,6 +3965,7 @@
       },
       {
        "n": 34,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Verge de la Pau",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Plaça Ferran Casablancas, 4, Barcelona",
@@ -3605,6 +3974,7 @@
       },
       {
        "n": 35,
+       "tipus": "tercer-sector",
        "name": "Centre l'Alba",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Portolà, 6, Barcelona",
@@ -3613,6 +3983,7 @@
       },
       {
        "n": 36,
+       "tipus": "tercer-sector",
        "name": "Congregació de religioses de Jesús Maria Sant Gervasi",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Passeig Sant Gervasi, 15, Barcelona",
@@ -3621,6 +3992,7 @@
       },
       {
        "n": 37,
+       "tipus": "tercer-sector",
        "name": "Escola Guimbarda, SCCL",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer del Lluçanès, 48, Barcelona",
@@ -3629,6 +4001,7 @@
       },
       {
        "n": 38,
+       "tipus": "tercer-sector",
        "name": "Facultat d'Educació Social i Treball Social Pere Tarrés (URL)",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Santaló, 37, Barcelona",
@@ -3637,6 +4010,7 @@
       },
       {
        "n": 39,
+       "tipus": "tercer-sector",
        "name": "Finestra Oberta La Salle",
        "info": "2,6 km aprox. · 31–38 min caminant · circular",
        "address": "Avinguda Bonanova, 8, Barcelona",
@@ -3661,6 +4035,7 @@
      "routes": [
       {
        "n": 40,
+       "tipus": "tercer-sector",
        "name": "Fundació ASPASIM - Vicenta Verdú",
        "info": "2,7 km aprox. · 33–41 min caminant · circular",
        "address": "Carrer Mont d'Orsà, 22-24, Barcelona",
@@ -3669,6 +4044,7 @@
       },
       {
        "n": 41,
+       "tipus": "tercer-sector",
        "name": "Fundació Ajuda en Acció",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Guillem Tell, 47, Barcelona",
@@ -3677,6 +4053,7 @@
       },
       {
        "n": 42,
+       "tipus": "tercer-sector",
        "name": "Fundació Canigó",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Avinguda Vallvidrera, 22, Barcelona",
@@ -3685,6 +4062,7 @@
       },
       {
        "n": 43,
+       "tipus": "tercer-sector",
        "name": "Fundació Carta de la Pau Dirigida a l'ONU",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Modolell, 41, Barcelona",
@@ -3693,6 +4071,7 @@
       },
       {
        "n": 44,
+       "tipus": "tercer-sector",
        "name": "Fundació Catalana Guimbarda",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer del Lluçanès, 48, Barcelona",
@@ -3701,6 +4080,7 @@
       },
       {
        "n": 45,
+       "tipus": "tercer-sector",
        "name": "Fundació Esportsalus",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Teodora Lamadrid, 47, Barcelona",
@@ -3709,6 +4089,7 @@
       },
       {
        "n": 46,
+       "tipus": "tercer-sector",
        "name": "Fundació Estimia Barcelona",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Anglí, 50, Barcelona",
@@ -3717,6 +4098,7 @@
       },
       {
        "n": 47,
+       "tipus": "tercer-sector",
        "name": "Fundació IPSS",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Laforja, 67, Barcelona",
@@ -3725,6 +4107,7 @@
       },
       {
        "n": 48,
+       "tipus": "tercer-sector",
        "name": "Fundació Internacional Josep Carreras per a la lluita contra la leucèmia",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Muntaner, 383, Barcelona",
@@ -3749,6 +4132,7 @@
      "routes": [
       {
        "n": 49,
+       "tipus": "tercer-sector",
        "name": "Fundació Lliga Catalana d'ajuda oncològica Oncolliga-Fundació Oncolliga",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Rector Ubach, 37-39, Barcelona",
@@ -3757,6 +4141,7 @@
       },
       {
        "n": 50,
+       "tipus": "tercer-sector",
        "name": "Fundació Maria Raventós",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Plantada, 1-5, Barcelona",
@@ -3765,6 +4150,7 @@
       },
       {
        "n": 51,
+       "tipus": "tercer-sector",
        "name": "Fundació Paliaclínic",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Balmes, 397, Barcelona",
@@ -3773,6 +4159,7 @@
       },
       {
        "n": 52,
+       "tipus": "tercer-sector",
        "name": "Fundació Privada AURA",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Ronda General Mitre, 174, Barcelona",
@@ -3781,6 +4168,7 @@
       },
       {
        "n": 53,
+       "tipus": "tercer-sector",
        "name": "Fundació Privada AURA",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Ronda General Mitre, 174, Barcelona",
@@ -3789,6 +4177,7 @@
       },
       {
        "n": 54,
+       "tipus": "tercer-sector",
        "name": "Fundació Privada Boscana",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Can Caralleu, 18, Barcelona",
@@ -3797,6 +4186,7 @@
       },
       {
        "n": 55,
+       "tipus": "tercer-sector",
        "name": "Fundació Privada María Auxiliadora",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Passeig Sant Joan Bosco, 24, Barcelona",
@@ -3805,6 +4195,7 @@
       },
       {
        "n": 56,
+       "tipus": "tercer-sector",
        "name": "Fundació Privada Putxet",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Putxet, 26, Barcelona",
@@ -3813,6 +4204,7 @@
       },
       {
        "n": 57,
+       "tipus": "tercer-sector",
        "name": "Fundació Pro Vida de Catalunya",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Bonaplata, 42, Barcelona",
@@ -3837,6 +4229,7 @@
      "routes": [
       {
        "n": 58,
+       "tipus": "tercer-sector",
        "name": "Fundació Taller Escola d'Arts Sumptuàries d'Educació Especial - Teas",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Ronda General Mitre, 202-204, Barcelona",
@@ -3845,6 +4238,7 @@
       },
       {
        "n": 59,
+       "tipus": "tercer-sector",
        "name": "Fundació cardenal Vidal i Barraquer",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Sant Gervasi de Cassoles, 88-90, Barcelona",
@@ -3853,6 +4247,7 @@
       },
       {
        "n": 60,
+       "tipus": "tercer-sector",
        "name": "Fundació per l'Educació i la Salut Mental (Fundació ESMEN)",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de les Escoles Pies, 119-121, Barcelona",
@@ -3861,6 +4256,7 @@
       },
       {
        "n": 61,
+       "tipus": "tercer-sector",
        "name": "Fundación Cromosuma",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de Ballester, 17, Barcelona",
@@ -3869,6 +4265,7 @@
       },
       {
        "n": 62,
+       "tipus": "tercer-sector",
        "name": "Fundación Nuestros Pequeños Hermanos",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Elisa, 23, Barcelona",
@@ -3877,6 +4274,7 @@
       },
       {
        "n": 63,
+       "tipus": "tercer-sector",
        "name": "Fundación Reto",
        "info": "2,5 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer de Carme Karr, 13, Barcelona",
@@ -3885,6 +4283,7 @@
       },
       {
        "n": 64,
+       "tipus": "tercer-sector",
        "name": "FÀSIA Sarrià",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Iradier, 28, Barcelona",
@@ -3893,6 +4292,7 @@
       },
       {
        "n": 65,
+       "tipus": "tercer-sector",
        "name": "Gesesa SL",
        "info": "2,5 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer Muntaner, 262, Barcelona",
@@ -3901,6 +4301,7 @@
       },
       {
        "n": 66,
+       "tipus": "tercer-sector",
        "name": "Grup de Dones en Forma de Torre Llobeta",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Santa Fe, 2, Barcelona",
@@ -3925,6 +4326,7 @@
      "routes": [
       {
        "n": 67,
+       "tipus": "tercer-sector",
        "name": "Llar Emilio Benedetti",
        "info": "2,6 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer Benedetti, 60-62, Barcelona",
@@ -3933,6 +4335,7 @@
       },
       {
        "n": 68,
+       "tipus": "tercer-sector",
        "name": "Llar Jubilats Mossèn Lluís Vidal",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de Bigai, 12, Barcelona",
@@ -3941,6 +4344,7 @@
       },
       {
        "n": 69,
+       "tipus": "tercer-sector",
        "name": "Llar Residència Albatros",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer de les Escoles Pies, 119-121, Barcelona",
@@ -3949,6 +4353,7 @@
       },
       {
        "n": 70,
+       "tipus": "tercer-sector",
        "name": "Llars de l'Amistat Cheshire Fundació Privada",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Benedetti, 60-62, Barcelona",
@@ -3957,6 +4362,7 @@
       },
       {
        "n": 71,
+       "tipus": "tercer-sector",
        "name": "Metropolis CET SL",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Francesc Carbonell, 43, Barcelona",
@@ -3965,6 +4371,7 @@
       },
       {
        "n": 72,
+       "tipus": "tercer-sector",
        "name": "Mòduls Independents de Convivència Sant Jordi",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Via Augusta, 269-273, Barcelona",
@@ -3973,6 +4380,7 @@
       },
       {
        "n": 73,
+       "tipus": "tercer-sector",
        "name": "Salesians Sant Jordi",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Plaça Artós, 4, Barcelona",
@@ -3981,6 +4389,7 @@
       },
       {
        "n": 74,
+       "tipus": "tercer-sector",
        "name": "Sant Joan de Déu Serveis Socials Barcelona (Hort de la Vila)",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Hort de la Vila, 46, Barcelona",
@@ -3989,6 +4398,7 @@
       },
       {
        "n": 75,
+       "tipus": "tercer-sector",
        "name": "Secretariat de Joves La Salle Catalunya",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Sant Joan de la Salle, 42, Barcelona",
@@ -4013,6 +4423,7 @@
      "routes": [
       {
        "n": 1,
+       "tipus": "tercer-sector",
        "name": "ABD Associació Benestar i Desenvolupament",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Quevedo, 2, Barcelona",
@@ -4021,6 +4432,7 @@
       },
       {
        "n": 2,
+       "tipus": "tercer-sector",
        "name": "AEiG Lluïsos de Gràcia",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Plaça del Nord, 7-10, Barcelona",
@@ -4029,6 +4441,7 @@
       },
       {
        "n": 3,
+       "tipus": "tercer-sector",
        "name": "AEiG Montnegre-Josep Carner",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Santa Magdalena, 12, Barcelona",
@@ -4037,6 +4450,7 @@
       },
       {
        "n": 4,
+       "tipus": "tercer-sector",
        "name": "ATRA Associació",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Gran de Gràcia, 239, Barcelona",
@@ -4045,6 +4459,7 @@
       },
       {
        "n": 5,
+       "tipus": "tercer-sector",
        "name": "ATRC Associació de Terapeutes de Reiki de Catalunya",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Sant Agustí, 5, Barcelona",
@@ -4053,6 +4468,7 @@
       },
       {
        "n": 6,
+       "tipus": "tercer-sector",
        "name": "Acció Solidària Contra l'Atur",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Riera Sant Miquel, 1 bis, Barcelona",
@@ -4061,6 +4477,7 @@
       },
       {
        "n": 7,
+       "tipus": "tercer-sector",
        "name": "Agrupament Esplai Collserola",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de Romans, 3-5, Barcelona",
@@ -4069,6 +4486,7 @@
       },
       {
        "n": 8,
+       "tipus": "tercer-sector",
        "name": "Arekabaes (Associació de Residents de Kami Ayopaya en Barcelona España)",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Jesús, 12, Barcelona",
@@ -4077,6 +4495,7 @@
       },
       {
        "n": 9,
+       "tipus": "tercer-sector",
        "name": "Associació ARAPDIS",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de Verntallat, 9, Barcelona",
@@ -4085,6 +4504,7 @@
       },
       {
        "n": 10,
+       "tipus": "tercer-sector",
        "name": "Associació Catalana d'Integració i Desenvolupament Humà",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Siracusa, 53, Barcelona",
@@ -4109,6 +4529,7 @@
      "routes": [
       {
        "n": 11,
+       "tipus": "tercer-sector",
        "name": "Associació Catalana de Lupus E.G.",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Providència, 42, Barcelona",
@@ -4117,6 +4538,7 @@
       },
       {
        "n": 12,
+       "tipus": "tercer-sector",
        "name": "Associació Cultural Recreativa Germanor de Jubilats i Pensionistes",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Siracusa, 23-27, Barcelona",
@@ -4125,6 +4547,7 @@
       },
       {
        "n": 13,
+       "tipus": "tercer-sector",
        "name": "Associació Eixic lleure i Esport",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Gomis, 110, Barcelona",
@@ -4133,6 +4556,7 @@
       },
       {
        "n": 14,
+       "tipus": "tercer-sector",
        "name": "Associació Jubilats de Banesto Barcelona",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Travessera de Sant Antoni, 6-8, Barcelona",
@@ -4141,6 +4565,7 @@
       },
       {
        "n": 15,
+       "tipus": "tercer-sector",
        "name": "Associació La Miranda, Casal del Barri",
        "info": "2,6 km aprox. · 31–38 min caminant · circular",
        "address": "Avinguda Coll del Portell, 74, Barcelona",
@@ -4149,6 +4574,7 @@
       },
       {
        "n": 16,
+       "tipus": "tercer-sector",
        "name": "Associació Per a la No Exclusió",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Sardenya, 533-535, Barcelona",
@@ -4157,6 +4583,7 @@
       },
       {
        "n": 17,
+       "tipus": "tercer-sector",
        "name": "Associació Rauxa",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Doctor Rizal, 14, Barcelona",
@@ -4165,6 +4592,7 @@
       },
       {
        "n": 18,
+       "tipus": "tercer-sector",
        "name": "Associació Ressò de Musicoteràpia",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Rambla del Prat, 4, Barcelona",
@@ -4173,6 +4601,7 @@
       },
       {
        "n": 19,
+       "tipus": "tercer-sector",
        "name": "Associació Sport2live",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Martí, 110, Barcelona",
@@ -4181,6 +4610,7 @@
       },
       {
        "n": 20,
+       "tipus": "tercer-sector",
        "name": "Associació amics de la Llar, Rosa Naudi Ros",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer de la Mare de Déu del Coll, 61, Barcelona",
@@ -4205,6 +4635,7 @@
      "routes": [
       {
        "n": 21,
+       "tipus": "tercer-sector",
        "name": "Associació de Dones no Estandards",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer d'en Grassot, 56-58, Barcelona",
@@ -4213,6 +4644,7 @@
       },
       {
        "n": 22,
+       "tipus": "tercer-sector",
        "name": "Associació de Jubilats i Pensionistes La Sedeta - Camp d'en Grassot",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Sicília, 321, Barcelona",
@@ -4221,6 +4653,7 @@
       },
       {
        "n": 23,
+       "tipus": "tercer-sector",
        "name": "Associació de Jubilats, Prejubilats i Pensionistes de Fecsa, Enher i Grup Endesa",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Domènech, 4, Barcelona",
@@ -4229,6 +4662,7 @@
       },
       {
        "n": 24,
+       "tipus": "tercer-sector",
        "name": "Associació de Suport als Afectats de Cardiopaties Congènites",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Sors, 30, Barcelona",
@@ -4237,6 +4671,7 @@
       },
       {
        "n": 25,
+       "tipus": "tercer-sector",
        "name": "Associació de Sèniors de Catalunya per a l'orientació del talent emprenedor",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Avinguda Diagonal, 452, Barcelona",
@@ -4245,6 +4680,7 @@
       },
       {
        "n": 26,
+       "tipus": "tercer-sector",
        "name": "Associació de pares Sant Guillem",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Grassot, 60-62, Barcelona",
@@ -4253,6 +4689,7 @@
       },
       {
        "n": 27,
+       "tipus": "tercer-sector",
        "name": "Aula d'Extensió Universitària de Gràcia",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Maspons, 6, Barcelona",
@@ -4261,6 +4698,7 @@
       },
       {
        "n": 28,
+       "tipus": "tercer-sector",
        "name": "Bon Repòs Residència",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Passeig de Sant Joan, 156, Barcelona",
@@ -4269,6 +4707,7 @@
       },
       {
        "n": 29,
+       "tipus": "tercer-sector",
        "name": "Centre Transferència de Coneixement en l'Acció Social",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Carolines, 10, Barcelona",
@@ -4277,6 +4716,7 @@
       },
       {
        "n": 30,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Abat Cassià",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de Sors, 30, Barcelona",
@@ -4301,6 +4741,7 @@
      "routes": [
       {
        "n": 31,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Josepets",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Plaça de Lesseps, 25, Barcelona",
@@ -4309,6 +4750,7 @@
       },
       {
        "n": 32,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Lisieux",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Via Augusta, 68, Barcelona",
@@ -4317,6 +4759,7 @@
       },
       {
        "n": 33,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Món Jove",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Gran de Gràcia, 236, Barcelona",
@@ -4325,6 +4768,7 @@
       },
       {
        "n": 34,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Oratori de Sant Felip Neri - JASD",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Sol, 8, Barcelona",
@@ -4333,6 +4777,7 @@
       },
       {
        "n": 35,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Rikki Tikki Tavi",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de Ros de Olano, 7-9, Barcelona",
@@ -4341,6 +4786,7 @@
       },
       {
        "n": 36,
+       "tipus": "tercer-sector",
        "name": "Club Social Arapdis",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Sant Lluís, 74, Barcelona",
@@ -4349,6 +4795,7 @@
       },
       {
        "n": 37,
+       "tipus": "tercer-sector",
        "name": "Coordinadora de Comunitats Terapèutiques, Pisos de Reinserció i Centres de Dia per a Drogodependents de Catalunya",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Gran de Gràcia, 239, Barcelona",
@@ -4357,6 +4804,7 @@
       },
       {
        "n": 38,
+       "tipus": "tercer-sector",
        "name": "Càmeres i acció",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer del Profeta, 7, Barcelona",
@@ -4365,6 +4813,7 @@
       },
       {
        "n": 39,
+       "tipus": "tercer-sector",
        "name": "Esplai Sant Lluís",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Sant Lluís, 80-82, Barcelona",
@@ -4373,6 +4822,7 @@
       },
       {
        "n": 40,
+       "tipus": "tercer-sector",
        "name": "Federació Catalana d'Autisme",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Providència, 42, Barcelona",
@@ -4397,6 +4847,7 @@
      "routes": [
       {
        "n": 41,
+       "tipus": "tercer-sector",
        "name": "Federació Catalana d'Entitats d'Ajuda al Drogodependent",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Quevedo, 2, Barcelona",
@@ -4405,6 +4856,7 @@
       },
       {
        "n": 42,
+       "tipus": "tercer-sector",
        "name": "Federació d'Empreses d'Inserció de Catalunya",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Passeig Sant Joan, 172, Barcelona",
@@ -4413,6 +4865,7 @@
       },
       {
        "n": 43,
+       "tipus": "tercer-sector",
        "name": "Fundació ACIS, Centre de Joves i Adults",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Molist, 17, Barcelona",
@@ -4421,6 +4874,7 @@
       },
       {
        "n": 44,
+       "tipus": "tercer-sector",
        "name": "Fundació Banc De Recursos",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Gran de Gràcia, 167, Barcelona",
@@ -4429,6 +4883,7 @@
       },
       {
        "n": 45,
+       "tipus": "tercer-sector",
        "name": "Fundació Infantil Ronald McDonald - Casa Ronald McDonald Barcelona",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Passeig de Vall d'Hebron, 59-63, Barcelona",
@@ -4437,6 +4892,7 @@
       },
       {
        "n": 46,
+       "tipus": "tercer-sector",
        "name": "Fundació Lucia Per a La Sida Pediàtrica",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Gomis, 26, Barcelona",
@@ -4445,6 +4901,7 @@
       },
       {
        "n": 47,
+       "tipus": "tercer-sector",
        "name": "Fundació Ludàlia",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Balcells, 13-15, Barcelona",
@@ -4453,6 +4910,7 @@
       },
       {
        "n": 48,
+       "tipus": "tercer-sector",
        "name": "Fundació Privada Amics de la Gent Gran",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer d'en Grassot, 3, Barcelona",
@@ -4461,6 +4919,7 @@
       },
       {
        "n": 49,
+       "tipus": "tercer-sector",
        "name": "Fundació Privada Eulàlia Torras de Beà, Institut de Psiquiatria i Psicologia",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Santa Eulàlia, 11-13, Barcelona",
@@ -4469,6 +4928,7 @@
       },
       {
        "n": 50,
+       "tipus": "tercer-sector",
        "name": "Fundación Best Buddies España",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Llibertat, 47, Barcelona",
@@ -4493,6 +4953,7 @@
      "routes": [
       {
        "n": 51,
+       "tipus": "tercer-sector",
        "name": "Instituto de Religiosas de San José de Gerona",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Argentona, 14, Barcelona",
@@ -4501,6 +4962,7 @@
       },
       {
        "n": 52,
+       "tipus": "tercer-sector",
        "name": "LLIGA REUMATOLOGICA CATALANA",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Llibertat, 48, Barcelona",
@@ -4509,6 +4971,7 @@
       },
       {
        "n": 53,
+       "tipus": "tercer-sector",
        "name": "La Tutela, Fundació privada catalana tutelar de discapacitats psíquics i persones grans",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Hipòlit Lázaro, 18, Barcelona",
@@ -4517,6 +4980,7 @@
       },
       {
        "n": 54,
+       "tipus": "tercer-sector",
        "name": "Llar Sant Josep de la Muntanya",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Avinguda del Santuari Sant Josep de la Muntanya, 25, Barcelona",
@@ -4525,6 +4989,7 @@
       },
       {
        "n": 55,
+       "tipus": "tercer-sector",
        "name": "L'Associació Drets Sexuals i Reproductius",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer de la Granja, 19, Barcelona",
@@ -4533,6 +4998,7 @@
       },
       {
        "n": 56,
+       "tipus": "tercer-sector",
        "name": "Nexe Fundació Privada",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Escorial, 169, Barcelona",
@@ -4541,6 +5007,7 @@
       },
       {
        "n": 57,
+       "tipus": "tercer-sector",
        "name": "Obra Social Sanitària Cor de Maria",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Grassot, 32, Barcelona",
@@ -4549,6 +5016,7 @@
       },
       {
        "n": 58,
+       "tipus": "tercer-sector",
        "name": "Oficina Creu Roja Joventut Gràcia-Sant Andreu",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Verdi, 20, Barcelona",
@@ -4557,6 +5025,7 @@
       },
       {
        "n": 59,
+       "tipus": "tercer-sector",
        "name": "Oratge Associació, Activitats de Lleure per a Persones amb Discapacitat Intrel·lectual",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Carolines, 9, Barcelona",
@@ -4565,6 +5034,7 @@
       },
       {
        "n": 60,
+       "tipus": "tercer-sector",
        "name": "Pompeia Retrobament",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Avinguda Diagonal, 450, Barcelona",
@@ -4589,6 +5059,7 @@
      "routes": [
       {
        "n": 61,
+       "tipus": "tercer-sector",
        "name": "Província de Framenors Caputxins de Catalunya i Balears",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Avinguda Diagonal, 450, Barcelona",
@@ -4597,6 +5068,7 @@
       },
       {
        "n": 62,
+       "tipus": "tercer-sector",
        "name": "Saihua. Sentimiento Andino - Internacional Humano Artístico (Sin Fronteras)",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de Jaén, 12, Barcelona",
@@ -4605,6 +5077,7 @@
       },
       {
        "n": 63,
+       "tipus": "tercer-sector",
        "name": "Secretariat Català pel Voluntariat Social",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Grassot, 2, Barcelona",
@@ -4612,6 +5085,7 @@
       },
       {
        "n": 64,
+       "tipus": "tercer-sector",
        "name": "Teresianos Sin Fronteras",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Nàpols, 351, Barcelona",
@@ -4620,6 +5094,7 @@
       },
       {
        "n": 65,
+       "tipus": "tercer-sector",
        "name": "UNICEF Comité de Catalunya",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Via Augusta, 13-15, Barcelona",
@@ -4628,6 +5103,7 @@
       },
       {
        "n": 66,
+       "tipus": "tercer-sector",
        "name": "Unió Gitana Units per Gràcia",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Travessera de Gràcia, 319, Barcelona",
@@ -4636,6 +5112,7 @@
       },
       {
        "n": 67,
+       "tipus": "tercer-sector",
        "name": "Voraviu",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Siracusa, 53, Barcelona",
@@ -4644,6 +5121,7 @@
       },
       {
        "n": 68,
+       "tipus": "tercer-sector",
        "name": "YMCA",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Jaén, 7-15, Barcelona",
@@ -4668,6 +5146,7 @@
      "routes": [
       {
        "n": 1,
+       "tipus": "tercer-sector",
        "name": "AEiG El Carmel",
        "info": "2,4 km aprox. · 29–36 min caminant · circular",
        "address": "Carrer Coves D'en Cimany, 42-54, Barcelona",
@@ -4676,6 +5155,7 @@
       },
       {
        "n": 2,
+       "tipus": "tercer-sector",
        "name": "AEiG Salvador Espriu",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Petrarca, 52, Barcelona",
@@ -4684,6 +5164,7 @@
       },
       {
        "n": 3,
+       "tipus": "tercer-sector",
        "name": "Asociación Identidad Cultural Ecuatoriana Sin Fronteras",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Canigó, 94, Barcelona",
@@ -4692,6 +5173,7 @@
       },
       {
        "n": 4,
+       "tipus": "tercer-sector",
        "name": "Asociación de Salud Mental Horta Guinardó",
        "info": "2,7 km aprox. · 32–40 min caminant · circular",
        "address": "Carrer Arquitectura, 20-24, Barcelona",
@@ -4700,6 +5182,7 @@
       },
       {
        "n": 5,
+       "tipus": "tercer-sector",
        "name": "Associació Aules d'Extensió Universitària per al Temps Lliure",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer de Sant Antoni Maria Claret, 171, Barcelona",
@@ -4708,6 +5191,7 @@
       },
       {
        "n": 6,
+       "tipus": "tercer-sector",
        "name": "Associació Catalana de Familiars de Malalts d'Esquizofrènia",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Avinguda Frederic Rahola, 12, Barcelona",
@@ -4716,6 +5200,7 @@
       },
       {
        "n": 7,
+       "tipus": "tercer-sector",
        "name": "Associació Dones de Teixonera - Penitents",
        "info": "2,5 km aprox. · 29–37 min caminant · circular",
        "address": "Carrer Besòs, 17, Barcelona",
@@ -4724,6 +5209,7 @@
       },
       {
        "n": 8,
+       "tipus": "tercer-sector",
        "name": "Associació Nou Horitzó",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de l'Art, 18, Barcelona",
@@ -4732,6 +5218,7 @@
       },
       {
        "n": 9,
+       "tipus": "tercer-sector",
        "name": "Associació d'ajuda per la fibromiàlgia de Catalunya",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Tossa, 13, Barcelona",
@@ -4740,6 +5227,7 @@
       },
       {
        "n": 10,
+       "tipus": "tercer-sector",
        "name": "Associació de Cardiopaties Congènites",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Martí i Alsina, 22, Barcelona",
@@ -4764,6 +5252,7 @@
      "routes": [
       {
        "n": 11,
+       "tipus": "tercer-sector",
        "name": "Associació de Discapacitats del Carmel- Teixonera, \"Sense Traves\"",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer del Santuari, 27, Barcelona",
@@ -4772,6 +5261,7 @@
       },
       {
        "n": 12,
+       "tipus": "tercer-sector",
        "name": "Associació de Familiars de Malalts Mentals de Catalunya",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Avinguda Frederic Rahola, 12, Barcelona",
@@ -4780,6 +5270,7 @@
       },
       {
        "n": 13,
+       "tipus": "tercer-sector",
        "name": "Associació de Familiars i Amics de Nens Oncològics de Catalunya",
        "info": "2,7 km aprox. · 33–41 min caminant · circular",
        "address": "Carrer Hipatia d'Alexandria, 5-7, Barcelona",
@@ -4788,6 +5279,7 @@
       },
       {
        "n": 14,
+       "tipus": "tercer-sector",
        "name": "Associació de Gent Gran Esplai Sanllehy",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Vallseca, 2, Barcelona",
@@ -4796,6 +5288,7 @@
       },
       {
        "n": 15,
+       "tipus": "tercer-sector",
        "name": "Associació de Gent Gran del Carmel - Esplai El Carmel",
        "info": "2,4 km aprox. · 29–36 min caminant · circular",
        "address": "Carrer Can Xirot, s/n, Barcelona",
@@ -4804,6 +5297,7 @@
       },
       {
        "n": 16,
+       "tipus": "tercer-sector",
        "name": "Associació de Lleure i Esport COMKEDEM",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Avinguda Cardenal Vidal i Barraquer, 45, Barcelona",
@@ -4812,6 +5306,7 @@
       },
       {
        "n": 17,
+       "tipus": "tercer-sector",
        "name": "Associació de Persones d'Edat de Dante - Esplai Dante",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Farners, 1-3, Barcelona",
@@ -4820,6 +5315,7 @@
       },
       {
        "n": 18,
+       "tipus": "tercer-sector",
        "name": "Aula d'Extensió Universitària d'Horta",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Feliu i Codina, 20, Barcelona",
@@ -4828,6 +5324,7 @@
       },
       {
        "n": 19,
+       "tipus": "tercer-sector",
        "name": "Aula d'Extensió Universitària del Baix-Guinardó",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Marina, 380, Barcelona",
@@ -4852,6 +5349,7 @@
      "routes": [
       {
        "n": 20,
+       "tipus": "tercer-sector",
        "name": "Aula d'Extensió Universitària per a la Gent Gran Montbau",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Sorolla, 14, Barcelona",
@@ -4860,6 +5358,7 @@
       },
       {
        "n": 21,
+       "tipus": "tercer-sector",
        "name": "Aula d'Extensió Universitària per al Temps Lliure",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Sant Antoni Maria Claret, 171, Barcelona",
@@ -4868,6 +5367,7 @@
       },
       {
        "n": 22,
+       "tipus": "tercer-sector",
        "name": "Cades Centre d'Atenció Diürna Especialitzada",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Rambla de la Muntanya, 59, Barcelona",
@@ -4876,6 +5376,7 @@
       },
       {
        "n": 23,
+       "tipus": "tercer-sector",
        "name": "Casal Gent Gran Baix Guinardó",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Marina, 380, Barcelona",
@@ -4884,6 +5385,7 @@
       },
       {
        "n": 24,
+       "tipus": "tercer-sector",
        "name": "Casal Gent Gran Font d'en Fargues",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Pedrell, 67-69, Barcelona",
@@ -4892,6 +5394,7 @@
       },
       {
        "n": 25,
+       "tipus": "tercer-sector",
        "name": "Casal de Gent Gran Canigó",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Canigó, 137, Barcelona",
@@ -4900,6 +5403,7 @@
       },
       {
        "n": 26,
+       "tipus": "tercer-sector",
        "name": "Casal de Gent Gran Parc del Guinardó",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Garriga i Roca, 62-64, Barcelona",
@@ -4908,6 +5412,7 @@
       },
       {
        "n": 27,
+       "tipus": "tercer-sector",
        "name": "Casal de Gent Gran Vall d'Hebron",
        "info": "2,6 km aprox. · 32–39 min caminant · circular",
        "address": "Carrer Arquitecte Moragas, 5, Barcelona",
@@ -4916,6 +5421,7 @@
       },
       {
        "n": 28,
+       "tipus": "tercer-sector",
        "name": "Casal de Gent Gran d'Horta",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de Feliu i Codina, 37-43, Barcelona",
@@ -4940,6 +5446,7 @@
      "routes": [
       {
        "n": 29,
+       "tipus": "tercer-sector",
        "name": "Centre Ocupacional Taller Sant Camil",
        "info": "2,5 km aprox. · 29–37 min caminant · circular",
        "address": "Carrer Ercilla, 57, Barcelona",
@@ -4948,6 +5455,7 @@
       },
       {
        "n": 30,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Aguiluchos",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de Feliu i Codina, 59, Barcelona",
@@ -4956,6 +5464,7 @@
       },
       {
        "n": 31,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Arc Iris de l'Esperit Sant",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Bergnes de las Casas, s/n, Barcelona",
@@ -4964,6 +5473,7 @@
       },
       {
        "n": 32,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai La Gralla",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Avinguda Mare de Déu de Montserrat, 34-40, Barcelona",
@@ -4972,6 +5482,7 @@
       },
       {
        "n": 33,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Sant Cebrià",
        "info": "2,7 km aprox. · 32–40 min caminant · circular",
        "address": "Carrer Besòs, 17, Barcelona",
@@ -4980,6 +5491,7 @@
       },
       {
        "n": 34,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Tonxué",
        "info": "2,4 km aprox. · 29–37 min caminant · circular",
        "address": "Carrer Doctor Letamendi, 63, Barcelona",
@@ -4988,6 +5500,7 @@
       },
       {
        "n": 35,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Trencaclosques",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de Petrarca, 52, Barcelona",
@@ -4996,6 +5509,7 @@
       },
       {
        "n": 36,
+       "tipus": "tercer-sector",
        "name": "Esclat 2 Centre Ocupacional",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Rambla de la Muntanya, 61, Barcelona",
@@ -5004,6 +5518,7 @@
       },
       {
        "n": 37,
+       "tipus": "tercer-sector",
        "name": "Esclatec Centre Especial de Treball",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Plaça Guinardó, 8, Barcelona",
@@ -5028,6 +5543,7 @@
      "routes": [
       {
        "n": 38,
+       "tipus": "tercer-sector",
        "name": "Fundació Adsis Barcelona",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Lugo, 61, Barcelona",
@@ -5036,6 +5552,7 @@
       },
       {
        "n": 39,
+       "tipus": "tercer-sector",
        "name": "Fundació Els Tres Turons",
        "info": "2,7 km aprox. · 32–40 min caminant · circular",
        "address": "Carrer Fastenrath, 208-212, Barcelona",
@@ -5044,6 +5561,7 @@
       },
       {
        "n": 40,
+       "tipus": "tercer-sector",
        "name": "Fundació Nen Déu",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Passeig Maragall, 185, Barcelona",
@@ -5052,6 +5570,7 @@
       },
       {
        "n": 41,
+       "tipus": "tercer-sector",
        "name": "Fundació Obra de Fàtima",
        "info": "2,9 km aprox. · 35–44 min caminant · circular",
        "address": "Carrer Santuari, 94, Barcelona",
@@ -5060,6 +5579,7 @@
       },
       {
        "n": 42,
+       "tipus": "tercer-sector",
        "name": "Fundació Privada Kàlida",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Sant Antoni Maria Claret, 167, Barcelona",
@@ -5068,6 +5588,7 @@
       },
       {
        "n": 43,
+       "tipus": "tercer-sector",
        "name": "Fundació Privada Viaclara",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Natzaret, 119-129, Barcelona",
@@ -5076,6 +5597,7 @@
       },
       {
        "n": 44,
+       "tipus": "tercer-sector",
        "name": "Fundació Via Activa",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Natzaret, 119-129, Barcelona",
@@ -5084,6 +5606,7 @@
       },
       {
        "n": 45,
+       "tipus": "tercer-sector",
        "name": "Fundació privada d'oncologia infantil Enriqueta Villavecchia",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Sant Antoni Maria Claret, 167, Barcelona",
@@ -5092,6 +5615,7 @@
       },
       {
        "n": 46,
+       "tipus": "tercer-sector",
        "name": "Gresol - Ajuda i Solidaritat del Guinardó",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Xiprer, 43, Barcelona",
@@ -5116,6 +5640,7 @@
      "routes": [
       {
        "n": 47,
+       "tipus": "tercer-sector",
        "name": "Grup Especial d'Acompanyaments a Dones Maltractades",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Feliu i Codina, 20, Barcelona",
@@ -5124,6 +5649,7 @@
       },
       {
        "n": 48,
+       "tipus": "tercer-sector",
        "name": "Grup Voluntaris Centre Sociosanitari Palau",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Sant Antoni Maria Claret, 135, Barcelona",
@@ -5132,6 +5658,7 @@
       },
       {
        "n": 49,
+       "tipus": "tercer-sector",
        "name": "Integral Cad Cam CET",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Plaça Josep Pallach, 1, Barcelona",
@@ -5140,6 +5667,7 @@
       },
       {
        "n": 50,
+       "tipus": "tercer-sector",
        "name": "Oficina Creu Roja Joventut Horta-Guinardó-Nou Barris",
        "info": "2,3 km aprox. · 27–34 min caminant · circular",
        "address": "Carrer Àngel Marquès, s/n, Barcelona",
@@ -5148,6 +5676,7 @@
       },
       {
        "n": 51,
+       "tipus": "tercer-sector",
        "name": "Passar Via, Empresa d'Inserció, SL",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Farnés, 15, Barcelona",
@@ -5156,6 +5685,7 @@
       },
       {
        "n": 52,
+       "tipus": "tercer-sector",
        "name": "Rel Cooperativa Escolar",
        "info": "2,4 km aprox. · 29–36 min caminant · circular",
        "address": "Carrer Montserrat Casanovas, 44, Barcelona",
@@ -5164,6 +5694,7 @@
       },
       {
        "n": 53,
+       "tipus": "tercer-sector",
        "name": "Salesians Sant Jordi - PES Martí-Codolar",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Avinguda Cardenal Vidal i Barraquer, 8-12, Barcelona",
@@ -5172,6 +5703,7 @@
       },
       {
        "n": 54,
+       "tipus": "tercer-sector",
        "name": "Serveis per Persones amb Autisme, CARRILET",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Campoamor, 5, Barcelona",
@@ -5180,6 +5712,7 @@
       },
       {
        "n": 55,
+       "tipus": "tercer-sector",
        "name": "Voluntariat de l'Hospital Sant Rafael - Germanes Hospitalàries",
        "info": "2,5 km aprox. · 31–38 min caminant · circular",
        "address": "Avinguda Jordà, 8, Barcelona",
@@ -5204,6 +5737,7 @@
      "routes": [
       {
        "n": 1,
+       "tipus": "tercer-sector",
        "name": "AEiG Santa Eulàlia",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de Sabastida, 12, Barcelona",
@@ -5212,6 +5746,7 @@
       },
       {
        "n": 2,
+       "tipus": "tercer-sector",
        "name": "Asociación Cultural Calli Mexica",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer de Palamós, 87, Barcelona",
@@ -5220,6 +5755,7 @@
       },
       {
        "n": 3,
+       "tipus": "tercer-sector",
        "name": "Asociación de Ecuatorianos en Cataluña",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Antonio Machado, 24, Barcelona",
@@ -5228,6 +5764,7 @@
       },
       {
        "n": 4,
+       "tipus": "tercer-sector",
        "name": "Associació Can Ensenya",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer de Beret, 83, Barcelona",
@@ -5236,6 +5773,7 @@
       },
       {
        "n": 5,
+       "tipus": "tercer-sector",
        "name": "Associació Centre d'Higiene Mental Nou Barris",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Avinguda de Borbó, 18, Barcelona",
@@ -5244,6 +5782,7 @@
       },
       {
        "n": 6,
+       "tipus": "tercer-sector",
        "name": "Associació Cultural el Casalet del Turó",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Passeig de la Peira, 80, Barcelona",
@@ -5252,6 +5791,7 @@
       },
       {
        "n": 7,
+       "tipus": "tercer-sector",
        "name": "Associació Educació i Lleure Ubuntu",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Pedraforca, 5, Barcelona",
@@ -5260,6 +5800,7 @@
       },
       {
        "n": 8,
+       "tipus": "tercer-sector",
        "name": "Associació EnriquezArte",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer del Teide, 26, Barcelona",
@@ -5268,6 +5809,7 @@
       },
       {
        "n": 9,
+       "tipus": "tercer-sector",
        "name": "Associació Esportiva i Educativa Dinàmic",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Sant Iscle, 35-43, Barcelona",
@@ -5276,6 +5818,7 @@
       },
       {
        "n": 10,
+       "tipus": "tercer-sector",
        "name": "Associació Gent Gran Trinitat Nova",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer la Fosca, 4-8, Barcelona",
@@ -5300,6 +5843,7 @@
      "routes": [
       {
        "n": 11,
+       "tipus": "tercer-sector",
        "name": "Associació Socio-Cultural Andina Kichwas",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Passeig Urrutia, 102, Barcelona",
@@ -5308,6 +5852,7 @@
       },
       {
        "n": 12,
+       "tipus": "tercer-sector",
        "name": "Associació Vida Abundant",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Cartellà, 164, Barcelona",
@@ -5316,6 +5861,7 @@
       },
       {
        "n": 13,
+       "tipus": "tercer-sector",
        "name": "Associació d'Avis Pedraforca",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Pedraforca, 16-22, Barcelona",
@@ -5324,6 +5870,7 @@
       },
       {
        "n": 14,
+       "tipus": "tercer-sector",
        "name": "Associació de Famílies per la Salut Mental de Nou Barris",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de l'Estudiant, 22-24, Barcelona",
@@ -5332,6 +5879,7 @@
       },
       {
        "n": 15,
+       "tipus": "tercer-sector",
        "name": "Associació de Persones amb Discapacitat de Nou Barris- APERDIS",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de l'Estudiant, s/n, Barcelona",
@@ -5340,6 +5888,7 @@
       },
       {
        "n": 16,
+       "tipus": "tercer-sector",
        "name": "Associació de Veïns i Veïnes de la Trinitat Nova",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de la Pedrosa, 21, Barcelona",
@@ -5348,6 +5897,7 @@
       },
       {
        "n": 17,
+       "tipus": "tercer-sector",
        "name": "Aula d'Extensió Universitària per a la Gent Gran Torre Llobeta",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Plaça Carmen Laforet, 11, Barcelona",
@@ -5356,6 +5906,7 @@
       },
       {
        "n": 18,
+       "tipus": "tercer-sector",
        "name": "Casal de Gent Gran \"Casa Nostra\"",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Maladeta, 38, Barcelona",
@@ -5364,6 +5915,7 @@
       },
       {
        "n": 19,
+       "tipus": "tercer-sector",
        "name": "Casal de Gent Gran Guineueta",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Guineueta, 19, Barcelona",
@@ -5372,6 +5924,7 @@
       },
       {
        "n": 20,
+       "tipus": "tercer-sector",
        "name": "Casal de Gent Gran Les Roquetes",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Plaça Titellaires, 1, Barcelona",
@@ -5396,6 +5949,7 @@
      "routes": [
       {
        "n": 21,
+       "tipus": "tercer-sector",
        "name": "Casal de Gent Gran Verdum - Artesania",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Artesania, 96, Barcelona",
@@ -5404,6 +5958,7 @@
       },
       {
        "n": 22,
+       "tipus": "tercer-sector",
        "name": "Centre Socioeducatiu La Rotllana",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Almansa, 52-54, Barcelona",
@@ -5412,6 +5967,7 @@
       },
       {
        "n": 23,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Druida",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Vesuvi, 35, Barcelona",
@@ -5420,6 +5976,7 @@
       },
       {
        "n": 24,
+       "tipus": "tercer-sector",
        "name": "Centre de Difusió Audiovisual",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Passeig Maragall, 194, Barcelona",
@@ -5428,6 +5985,7 @@
       },
       {
        "n": 25,
+       "tipus": "tercer-sector",
        "name": "Delegación en Barcelona de la Fundación Juan Pablo Segundo de Ecuador",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Deià, 3, Barcelona",
@@ -5436,6 +5994,7 @@
       },
       {
        "n": 26,
+       "tipus": "tercer-sector",
        "name": "Esplai Virrei Amat",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Felip II, 305-307, Barcelona",
@@ -5444,6 +6003,7 @@
       },
       {
        "n": 27,
+       "tipus": "tercer-sector",
        "name": "Fundació Adapta2 - Fundación Privada para la Promoción del Deportista Adaptado",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Viladrosa, 148, Barcelona",
@@ -5452,6 +6012,7 @@
       },
       {
        "n": 28,
+       "tipus": "tercer-sector",
        "name": "Fundació Hospital de Dia de Nou Barris",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Almansa, 43, Barcelona",
@@ -5460,6 +6021,7 @@
       },
       {
        "n": 29,
+       "tipus": "tercer-sector",
        "name": "Fundació Nou Barris per la Salut Mental Fundació Privada (F9B)",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Passeig Valldaura, 214, Barcelona",
@@ -5468,6 +6030,7 @@
       },
       {
        "n": 30,
+       "tipus": "tercer-sector",
        "name": "Fundació Pare Manel",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Via Favència, 244, Barcelona",
@@ -5492,6 +6055,7 @@
      "routes": [
       {
        "n": 31,
+       "tipus": "tercer-sector",
        "name": "Fundació Pro Disminuïts Psíquics Jacinta Sastrada Morelló",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Amílcar, 36, Barcelona",
@@ -5500,6 +6064,7 @@
       },
       {
        "n": 32,
+       "tipus": "tercer-sector",
        "name": "GSIS - Grup Serveis Iniciativa Social, S.C.C.L.",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Escultor Llimona, 50, Barcelona",
@@ -5508,6 +6073,7 @@
       },
       {
        "n": 33,
+       "tipus": "tercer-sector",
        "name": "Grup Xarxa",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carretera de Roquetes, 156, Barcelona",
@@ -5516,6 +6082,7 @@
       },
       {
        "n": 34,
+       "tipus": "tercer-sector",
        "name": "Moviment d'Infants i Joves Santa Engràcia",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Plaça Santa Engràcia, 1, Barcelona",
@@ -5524,6 +6091,7 @@
       },
       {
        "n": 35,
+       "tipus": "tercer-sector",
        "name": "TEB Verdum",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Artesania, 57-59, Barcelona",
@@ -5532,6 +6100,7 @@
       },
       {
        "n": 36,
+       "tipus": "tercer-sector",
        "name": "Voluntaris en Assesoria Empresarial",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Marie Curie, 8-14, Barcelona",
@@ -5556,6 +6125,7 @@
      "routes": [
       {
        "n": 1,
+       "tipus": "tercer-sector",
        "name": "AEiG Flor de Neu",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Fraga, 23, Barcelona",
@@ -5564,6 +6134,7 @@
       },
       {
        "n": 2,
+       "tipus": "tercer-sector",
        "name": "AEiG Gregal",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Vallès, 40, Barcelona",
@@ -5572,6 +6143,7 @@
       },
       {
        "n": 3,
+       "tipus": "tercer-sector",
        "name": "AEiG Pare Bertran",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Sant Sebastià, 55, Barcelona",
@@ -5580,6 +6152,7 @@
       },
       {
        "n": 4,
+       "tipus": "tercer-sector",
        "name": "AEiG Pau Casals",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Berenguer de Palou, 64-66, Barcelona",
@@ -5588,6 +6161,7 @@
       },
       {
        "n": 5,
+       "tipus": "tercer-sector",
        "name": "AEiG Perot Guinarda",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Plaça Salvador Riera, 2, Barcelona",
@@ -5596,6 +6170,7 @@
       },
       {
        "n": 6,
+       "tipus": "tercer-sector",
        "name": "AEiG Sant Pius Xè",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Pardo, 5, Barcelona",
@@ -5604,6 +6179,7 @@
       },
       {
        "n": 7,
+       "tipus": "tercer-sector",
        "name": "ASOCIACIÓN DE PACIENTES DE PSORIASIS, ARTRITIS PSORIÁSICA Y FAMILIARES, ACCIÓN PSORIASIS",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de Palomar, 40, Barcelona",
@@ -5612,6 +6188,7 @@
       },
       {
        "n": 8,
+       "tipus": "tercer-sector",
        "name": "Agrupació de Gent Gran de Trinitat Vella",
        "info": "2,4 km aprox. · 29–37 min caminant · circular",
        "address": "Carrer Madriguera, 38-42, Barcelona",
@@ -5620,6 +6197,7 @@
       },
       {
        "n": 9,
+       "tipus": "tercer-sector",
        "name": "Aixec, Cooperativa de Serveis Educatius",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Pas de Sant Tarcisi, 3, Barcelona",
@@ -5628,6 +6206,7 @@
       },
       {
        "n": 10,
+       "tipus": "tercer-sector",
        "name": "Apepa, Associació Promotora de l'Educació Permanent d'Adults de Sant Andreu-Sagrera",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Segadors, 2, Barcelona",
@@ -5652,6 +6231,7 @@
      "routes": [
       {
        "n": 11,
+       "tipus": "tercer-sector",
        "name": "Asociación Gitana de Mujeres Drom Kotar Mestipen de Barcelona",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer de Claramunt, 4, Barcelona",
@@ -5660,6 +6240,7 @@
       },
       {
        "n": 12,
+       "tipus": "tercer-sector",
        "name": "Associació Casal de Gent Gran Bon Pastor",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Mollerussa, 3, Barcelona",
@@ -5668,6 +6249,7 @@
       },
       {
        "n": 13,
+       "tipus": "tercer-sector",
        "name": "Associació Casal de Gent Gran Mossèn Clapés",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Gran de Sant Andreu, 467, Barcelona",
@@ -5676,6 +6258,7 @@
       },
       {
        "n": 14,
+       "tipus": "tercer-sector",
        "name": "Associació Catalana de Trasplantats Hepàtics",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Cuba, 2, Barcelona",
@@ -5684,6 +6267,7 @@
       },
       {
        "n": 15,
+       "tipus": "tercer-sector",
        "name": "Associació Ciutadana pels Drets de les Dones",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Cuba, 2, Barcelona",
@@ -5692,6 +6276,7 @@
       },
       {
        "n": 16,
+       "tipus": "tercer-sector",
        "name": "Associació Esplai La Tortuga Ceit",
        "info": "2,2 km aprox. · 27–33 min caminant · circular",
        "address": "Carrer Foradada, 36, Barcelona",
@@ -5700,6 +6285,7 @@
       },
       {
        "n": 17,
+       "tipus": "tercer-sector",
        "name": "Associació Residencial Maragall - Llar Residència la Ginesta",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Passeig Maragall, 130, Barcelona",
@@ -5708,6 +6294,7 @@
       },
       {
        "n": 18,
+       "tipus": "tercer-sector",
        "name": "Associació d'Ajuda Social Cel Obert",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Avinguda Meridiana, 354, Barcelona",
@@ -5716,6 +6303,7 @@
       },
       {
        "n": 19,
+       "tipus": "tercer-sector",
        "name": "Associació d'Amputats Sant Jordi",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Cuba, 2, Barcelona",
@@ -5724,6 +6312,7 @@
       },
       {
        "n": 20,
+       "tipus": "tercer-sector",
        "name": "Associació de Bipolars de Catalunya",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Cuba, 2, Barcelona",
@@ -5748,6 +6337,7 @@
      "routes": [
       {
        "n": 21,
+       "tipus": "tercer-sector",
        "name": "Associació de Foment per a l'Ocupació contra l'Atur",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Cardenal Tedeschini, 67, Barcelona",
@@ -5756,6 +6346,7 @@
       },
       {
        "n": 22,
+       "tipus": "tercer-sector",
        "name": "Associació de Gent Gran de Meridiana - Esplai Meridiana",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Sant Antoni Maria Claret, 474, Barcelona",
@@ -5764,6 +6355,7 @@
       },
       {
        "n": 23,
+       "tipus": "tercer-sector",
        "name": "Associació de Gent Gran del Casal de Sant Andreu",
        "info": "2,5 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer Gran de Sant Andreu, 22, Barcelona",
@@ -5772,6 +6364,7 @@
       },
       {
        "n": 24,
+       "tipus": "tercer-sector",
        "name": "Associació de Persones d'Edat del Congrés - Esplai Congrés l'Espiga",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer L'Espiga, 15, Barcelona",
@@ -5780,6 +6373,7 @@
       },
       {
        "n": 25,
+       "tipus": "tercer-sector",
        "name": "Associació del Centre Ocupacional Camí",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Fraga, 19-21, Barcelona",
@@ -5788,6 +6382,7 @@
       },
       {
        "n": 26,
+       "tipus": "tercer-sector",
        "name": "Associació per la Salut Familiar i Comunitària Ventijol",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Sagrera, 179-197, Barcelona",
@@ -5796,6 +6391,7 @@
       },
       {
        "n": 27,
+       "tipus": "tercer-sector",
        "name": "Aula d'Extensió Universitària Sant Andreu",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Cuba, 2, Barcelona",
@@ -5804,6 +6400,7 @@
       },
       {
        "n": 28,
+       "tipus": "tercer-sector",
        "name": "CET La Calaixera",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Passeig Maragall, 124, Barcelona",
@@ -5812,6 +6409,7 @@
       },
       {
        "n": 29,
+       "tipus": "tercer-sector",
        "name": "Casa Asil Sant Andreu de Palomar",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Agustí i Milà, 72-82, Barcelona",
@@ -5820,6 +6418,7 @@
       },
       {
        "n": 30,
+       "tipus": "tercer-sector",
        "name": "Casal d'Avis La Palmera",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Olesa, 41, Barcelona",
@@ -5844,6 +6443,7 @@
      "routes": [
       {
        "n": 31,
+       "tipus": "tercer-sector",
        "name": "Centre Especial Minusval SL",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Tucumán, 6, Barcelona",
@@ -5852,6 +6452,7 @@
       },
       {
        "n": 32,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai El Drop",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer de la Riera d'Horta, 51, Barcelona",
@@ -5860,6 +6461,7 @@
       },
       {
        "n": 33,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai La Sagrera",
        "info": "2,6 km aprox. · 31–38 min caminant · circular",
        "address": "Plaça Jardins d'Elx, 1, Barcelona",
@@ -5868,6 +6470,7 @@
       },
       {
        "n": 34,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Sant Pacià",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Sòcrates, 43, Barcelona",
@@ -5876,6 +6479,7 @@
       },
       {
        "n": 35,
+       "tipus": "tercer-sector",
        "name": "Centre de Dia Casa Bloc",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer de l'Almirall Pròixida, 1, Barcelona",
@@ -5884,6 +6488,7 @@
       },
       {
        "n": 36,
+       "tipus": "tercer-sector",
        "name": "Club de Joves Aixec",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Pas de Sant Tarcisi, 3, Barcelona",
@@ -5892,6 +6497,7 @@
       },
       {
        "n": 37,
+       "tipus": "tercer-sector",
        "name": "Càritas Barcelona - Altres barris",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Alexandre Galí, 46, Barcelona",
@@ -5900,6 +6506,7 @@
       },
       {
        "n": 38,
+       "tipus": "tercer-sector",
        "name": "Esplai Gent Gran Trinitat",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Mare de Déu de Lorda, 10, Barcelona",
@@ -5908,6 +6515,7 @@
       },
       {
        "n": 39,
+       "tipus": "tercer-sector",
        "name": "Federació Catalana Escacs - Gent Gran",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Sant Adrià, 20, Barcelona",
@@ -5916,6 +6524,7 @@
       },
       {
        "n": 40,
+       "tipus": "tercer-sector",
        "name": "Federació d'Associacions Culturals i Educatives de Persones Adultes",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Claramunt, 4, Barcelona",
@@ -5940,6 +6549,7 @@
      "routes": [
       {
        "n": 41,
+       "tipus": "tercer-sector",
        "name": "Femarec - Integració Social, Laboral i Cultural de Col·lectius en Risc d'Exclusió",
        "info": "2,7 km aprox. · 32–40 min caminant · circular",
        "address": "Carrer Torrent de l'Estadella, 46, Barcelona",
@@ -5948,6 +6558,7 @@
       },
       {
        "n": 42,
+       "tipus": "tercer-sector",
        "name": "Fundació Hàbitat3",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Residència, 10, Barcelona",
@@ -5956,6 +6567,7 @@
       },
       {
        "n": 43,
+       "tipus": "tercer-sector",
        "name": "Fundació Obra Social d'Ajuda a les Persones amb Discapacitat Intel·lectual (OSAS)",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de Manigua, 45-47, Barcelona",
@@ -5964,6 +6576,7 @@
       },
       {
        "n": 44,
+       "tipus": "tercer-sector",
        "name": "Fundació Privada Centre Educatiu i de Lleure (CEL)",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer del Pont, 3, Barcelona",
@@ -5972,6 +6585,7 @@
       },
       {
        "n": 45,
+       "tipus": "tercer-sector",
        "name": "Fundació Secretariat Gitano",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Condesa Pardo Bazán, 4-6, Barcelona",
@@ -5980,6 +6594,7 @@
       },
       {
        "n": 46,
+       "tipus": "tercer-sector",
        "name": "Garbet, Neteja i Manteniment Integral, E.I., SCCL",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Josep Estivil, 10, Barcelona",
@@ -5988,6 +6603,7 @@
       },
       {
        "n": 47,
+       "tipus": "tercer-sector",
        "name": "Integració Social de Menors - ISOM SCCL",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Garcilaso, 153, Barcelona",
@@ -5996,6 +6612,7 @@
       },
       {
        "n": 48,
+       "tipus": "tercer-sector",
        "name": "Llar Don Bosco de Gent Gran - Parròquia de Sant Joan Bosco",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Plaça Ferran Reyes, 2, Barcelona",
@@ -6004,6 +6621,7 @@
       },
       {
        "n": 49,
+       "tipus": "tercer-sector",
        "name": "Minusvàlids Associats del Transport Adaptat",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Cuba, 2, Barcelona",
@@ -6012,6 +6630,7 @@
       },
       {
        "n": 50,
+       "tipus": "tercer-sector",
        "name": "Salesians Sant Jordi - PES Navas",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Plaça Ferran Reyes, 2, Barcelona",
@@ -6036,6 +6655,7 @@
      "routes": [
       {
        "n": 51,
+       "tipus": "tercer-sector",
        "name": "TEB Estació",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Andana de la Estación, 56, Barcelona",
@@ -6044,6 +6664,7 @@
       },
       {
        "n": 52,
+       "tipus": "tercer-sector",
        "name": "TEB Sant Andreu",
        "info": "2,6 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer Fernando Pessoa, 54-64, Barcelona",
@@ -6052,6 +6673,7 @@
       },
       {
        "n": 53,
+       "tipus": "tercer-sector",
        "name": "Trinijove, Empresa d'Inserció, SL",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Turó de la Trinitat, 17, Barcelona",
@@ -6076,6 +6698,7 @@
      "routes": [
       {
        "n": 1,
+       "tipus": "tercer-sector",
        "name": "AEiG El Cau del Besòs",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Jaume Huguet, 22, Barcelona",
@@ -6084,6 +6707,7 @@
       },
       {
        "n": 2,
+       "tipus": "tercer-sector",
        "name": "AEiG K-2 (Godwin Austen)",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Muntanya, 16 bis, Barcelona",
@@ -6092,6 +6716,7 @@
       },
       {
        "n": 3,
+       "tipus": "tercer-sector",
        "name": "AEiG Rudyard Kipling",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Passatge Lluïsa Vidal, 16, Barcelona",
@@ -6100,6 +6725,7 @@
       },
       {
        "n": 4,
+       "tipus": "tercer-sector",
        "name": "Aprenem Autisme Associació",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Consell de Cent, 616, Barcelona",
@@ -6108,6 +6734,7 @@
       },
       {
        "n": 5,
+       "tipus": "tercer-sector",
        "name": "Asociación Uruguayo Catalana - Los Botijas",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Andrade, 176, Barcelona",
@@ -6116,6 +6743,7 @@
       },
       {
        "n": 6,
+       "tipus": "tercer-sector",
        "name": "Aspanias, Associació de Pares de Persones amb Retard Mental",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Enamorats, 109-115, Barcelona",
@@ -6124,6 +6752,7 @@
       },
       {
        "n": 7,
+       "tipus": "tercer-sector",
        "name": "Associació Casal Municipal de Gent Gran Paraguai Perú",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Paraguai, 11-15, Barcelona",
@@ -6132,6 +6761,7 @@
       },
       {
        "n": 8,
+       "tipus": "tercer-sector",
        "name": "Associació Catalana de Malalts d'Hepatitis",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Pere Vergés, 1, Barcelona",
@@ -6140,6 +6770,7 @@
       },
       {
        "n": 9,
+       "tipus": "tercer-sector",
        "name": "Associació Catalana per la Infància Maltractada",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Pere Vergés, 1, Barcelona",
@@ -6148,6 +6779,7 @@
       },
       {
        "n": 10,
+       "tipus": "tercer-sector",
        "name": "Associació Emilia Barcelona",
        "info": "2,6 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer Llull, 410, Barcelona",
@@ -6172,6 +6804,7 @@
      "routes": [
       {
        "n": 11,
+       "tipus": "tercer-sector",
        "name": "Associació Esportiva JOCVIU",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Monturiol, 27-29, Barcelona",
@@ -6180,6 +6813,7 @@
       },
       {
        "n": 12,
+       "tipus": "tercer-sector",
        "name": "Associació Foment Martinenc",
        "info": "2,6 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer Provença, 591-593, Barcelona",
@@ -6188,6 +6822,7 @@
       },
       {
        "n": 13,
+       "tipus": "tercer-sector",
        "name": "Associació Gent Gran la Verneda",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Binèfar, 16-20, Barcelona",
@@ -6196,6 +6831,7 @@
       },
       {
        "n": 14,
+       "tipus": "tercer-sector",
        "name": "Associació In Via",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer de l'Amistat, 15, Barcelona",
@@ -6204,6 +6840,7 @@
       },
       {
        "n": 15,
+       "tipus": "tercer-sector",
        "name": "Associació Institut Privat Integratiu de Barcelona",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Clot, 171, Barcelona",
@@ -6212,6 +6849,7 @@
       },
       {
        "n": 16,
+       "tipus": "tercer-sector",
        "name": "Associació Ratio de Lleure pro Persones amb Discapacitat Intel·lectual",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Ripollès, 54, Barcelona",
@@ -6220,6 +6858,7 @@
       },
       {
        "n": 17,
+       "tipus": "tercer-sector",
        "name": "Associació Social Forma 21",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Xifré, 54, Barcelona",
@@ -6228,6 +6867,7 @@
       },
       {
        "n": 18,
+       "tipus": "tercer-sector",
        "name": "Associació Veïns La Palmera",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Duoda, 6-22, Barcelona",
@@ -6236,6 +6876,7 @@
       },
       {
        "n": 19,
+       "tipus": "tercer-sector",
        "name": "Associació de Celíacs de Catalunya",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Independència, 257, Barcelona",
@@ -6244,6 +6885,7 @@
       },
       {
        "n": 20,
+       "tipus": "tercer-sector",
        "name": "Associació de Donants de Sang de Barcelona i Sant Pau",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Passeig del Taulat, 106-116, Barcelona",
@@ -6268,6 +6910,7 @@
      "routes": [
       {
        "n": 21,
+       "tipus": "tercer-sector",
        "name": "Associació de Gent Gran Bac de Roda",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Bac de Roda, 190, Barcelona",
@@ -6276,6 +6919,7 @@
       },
       {
        "n": 22,
+       "tipus": "tercer-sector",
        "name": "Associació de Gent Gran Ciberaula Poblenou",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Rambla del Poblenou, 75, Barcelona",
@@ -6284,6 +6928,7 @@
       },
       {
        "n": 23,
+       "tipus": "tercer-sector",
        "name": "Associació de Gent Gran Joan Casanelles",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Concili de Trento, 35, Barcelona",
@@ -6292,6 +6937,7 @@
       },
       {
        "n": 24,
+       "tipus": "tercer-sector",
        "name": "Associació de Veïns del Barri la Pau",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Concili de Trento, 320, Barcelona",
@@ -6300,6 +6946,7 @@
       },
       {
        "n": 25,
+       "tipus": "tercer-sector",
        "name": "Associació en defensa del dret de la Infància a la família",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Pere Vergés, 1, Barcelona",
@@ -6308,6 +6955,7 @@
       },
       {
        "n": 26,
+       "tipus": "tercer-sector",
        "name": "Associació per a la Recerca de Tractaments i Teràpies per Vèncer l'Autisme i Problemes de Desenvolupament (AVA)",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Independència, 289, Barcelona",
@@ -6316,6 +6964,7 @@
       },
       {
        "n": 27,
+       "tipus": "tercer-sector",
        "name": "Associació Àgora - Escola d'Adults La Verneda-Sant Martí",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Selva de Mar, 215, Barcelona",
@@ -6324,6 +6973,7 @@
       },
       {
        "n": 28,
+       "tipus": "tercer-sector",
        "name": "Aula d'Extensió Universitària Endavant Sant Marti",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Pallars, 277, Barcelona",
@@ -6332,6 +6982,7 @@
       },
       {
        "n": 29,
+       "tipus": "tercer-sector",
        "name": "Casal Ca l'Isidret",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Josep Pla, 184, Barcelona",
@@ -6340,6 +6991,7 @@
       },
       {
        "n": 30,
+       "tipus": "tercer-sector",
        "name": "Casal Cívic Sant Martí",
        "info": "2,6 km aprox. · 31–38 min caminant · circular",
        "address": "Carrer Xifré, 41-47, Barcelona",
@@ -6364,6 +7016,7 @@
      "routes": [
       {
        "n": 31,
+       "tipus": "tercer-sector",
        "name": "Casal Municipal de Gent Gran Quatre Cantons",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Camí Antic de València, 116, Barcelona",
@@ -6372,6 +7025,7 @@
       },
       {
        "n": 32,
+       "tipus": "tercer-sector",
        "name": "Casal d'Avis Joan Maragall",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Bermejo, 1, Barcelona",
@@ -6380,6 +7034,7 @@
       },
       {
        "n": 33,
+       "tipus": "tercer-sector",
        "name": "Casal de Gent Gran La Pau",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Plaça de la Pau, 2, Barcelona",
@@ -6388,6 +7043,7 @@
       },
       {
        "n": 34,
+       "tipus": "tercer-sector",
        "name": "Casal de Gent Gran Taulat - Can Saladrigas",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Llull, 214-216, Barcelona",
@@ -6396,6 +7052,7 @@
       },
       {
        "n": 35,
+       "tipus": "tercer-sector",
        "name": "Casal de Gent Gran de La Verneda",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Cantàbria, 28, Barcelona",
@@ -6404,6 +7061,7 @@
       },
       {
        "n": 36,
+       "tipus": "tercer-sector",
        "name": "Casal del Parc - Sandaru",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Buenaventura Muñoz, 21, Barcelona",
@@ -6412,6 +7070,7 @@
       },
       {
        "n": 37,
+       "tipus": "tercer-sector",
        "name": "Centre Recursos Autisme Barcelona",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Consell de Cent, 616, Barcelona",
@@ -6419,6 +7078,7 @@
       },
       {
        "n": 38,
+       "tipus": "tercer-sector",
        "name": "Centre Socioeducatiu Poblenou",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Pere IV, 398, Barcelona",
@@ -6427,6 +7087,7 @@
       },
       {
        "n": 39,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Grups Barat",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Lluís Borrassà, 12-18, Barcelona",
@@ -6435,6 +7096,7 @@
       },
       {
        "n": 40,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Joan Suñol",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de València, 680, Barcelona",
@@ -6459,6 +7121,7 @@
      "routes": [
       {
        "n": 41,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai MOVI de Poblenou",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Pujades, 210, Barcelona",
@@ -6467,6 +7130,7 @@
       },
       {
        "n": 42,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Pare Abraham",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Jaume Vicens Vives, 6, Barcelona",
@@ -6475,6 +7139,7 @@
       },
       {
        "n": 43,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Sagrat Cor",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Pere IV, 398, Barcelona",
@@ -6483,6 +7148,7 @@
       },
       {
        "n": 44,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Sant Josep de Calassanç",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Passatge Lluïsa Vidal, 16, Barcelona",
@@ -6491,6 +7157,7 @@
       },
       {
        "n": 45,
+       "tipus": "tercer-sector",
        "name": "Centre d'Esplai Sant Paulí",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Alfons el Magnànim, 125, Barcelona",
@@ -6499,6 +7166,7 @@
       },
       {
        "n": 46,
+       "tipus": "tercer-sector",
        "name": "Club Esportiu Esbonat i Amistat Barcelona",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer de Llull, 163, Barcelona",
@@ -6507,6 +7175,7 @@
       },
       {
        "n": 47,
+       "tipus": "tercer-sector",
        "name": "Cooperativa d'Iniciativa Social, Gestió i Disseny, SCCL",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Llull, 27, Barcelona",
@@ -6515,6 +7184,7 @@
       },
       {
        "n": 48,
+       "tipus": "tercer-sector",
        "name": "Coordinadora Síndrome de Down de Catalunya - Down Catalunya",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Pere Vergés, 1, Barcelona",
@@ -6523,6 +7193,7 @@
       },
       {
        "n": 49,
+       "tipus": "tercer-sector",
        "name": "Creu Roja Catalunya",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Joan d'Àustria, 118-120, Barcelona",
@@ -6531,6 +7202,7 @@
       },
       {
        "n": 50,
+       "tipus": "tercer-sector",
        "name": "Creu Roja Centre d'Atenció i Seguiment a les Drogodependències Lluis Comanys",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Joan d'Àustria, 118, Barcelona",
@@ -6555,6 +7227,7 @@
      "routes": [
       {
        "n": 51,
+       "tipus": "tercer-sector",
        "name": "DIOMCOOP SCCL",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Independència, 315, Barcelona",
@@ -6562,6 +7235,7 @@
       },
       {
        "n": 52,
+       "tipus": "tercer-sector",
        "name": "El Xop, SCCL",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer de Llull, 27-39, Barcelona",
@@ -6570,6 +7244,7 @@
       },
       {
        "n": 53,
+       "tipus": "tercer-sector",
        "name": "Enruta't ( entitat feminista i LGBTIQ+ )",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Llacuna, 2, Barcelona",
@@ -6578,6 +7253,7 @@
       },
       {
        "n": 54,
+       "tipus": "tercer-sector",
        "name": "Federació Catalana d'Entitats Contra el Càncer",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Pere Vergés, 1, Barcelona",
@@ -6586,6 +7262,7 @@
       },
       {
        "n": 55,
+       "tipus": "tercer-sector",
        "name": "Federació Catalana de Donants de Sang",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Passeig del Taulat, 106-116, Barcelona",
@@ -6594,6 +7271,7 @@
       },
       {
        "n": 56,
+       "tipus": "tercer-sector",
        "name": "Federació d'Entitats d'Assistència a l'Envelliment",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Pere Vergés, 1, Barcelona",
@@ -6602,6 +7280,7 @@
       },
       {
        "n": 57,
+       "tipus": "tercer-sector",
        "name": "Federació d'Entitats d'Atenció al'Envelliment",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Pere Vergés, 1, Barcelona",
@@ -6610,6 +7289,7 @@
       },
       {
        "n": 58,
+       "tipus": "tercer-sector",
        "name": "Federació de Centres Especials de Treball de Catalunya",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Pere Vergés, 1, Barcelona",
@@ -6618,6 +7298,7 @@
       },
       {
        "n": 59,
+       "tipus": "tercer-sector",
        "name": "Fundació ARED per a la reinserció de dones",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Zamora, 103-105, Barcelona",
@@ -6626,6 +7307,7 @@
       },
       {
        "n": 60,
+       "tipus": "tercer-sector",
        "name": "Fundació ARSIS",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Ramon Turró, 10, Barcelona",
@@ -6650,6 +7332,7 @@
      "routes": [
       {
        "n": 61,
+       "tipus": "tercer-sector",
        "name": "Fundació Gentis Barcelona",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Salvador Espriu, 85, Barcelona",
@@ -6658,6 +7341,7 @@
       },
       {
        "n": 62,
+       "tipus": "tercer-sector",
        "name": "Fundació Joia - Gran Via",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Gran Via de les Corts Catalanes, 997, Barcelona",
@@ -6666,6 +7350,7 @@
       },
       {
        "n": 63,
+       "tipus": "tercer-sector",
        "name": "Fundació Pere Mitjans",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Passeig del Taulat, 106-116, Barcelona",
@@ -6674,6 +7359,7 @@
       },
       {
        "n": 64,
+       "tipus": "tercer-sector",
        "name": "Fundació Pere Relats",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Venero, 4-6, Barcelona",
@@ -6682,6 +7368,7 @@
       },
       {
        "n": 65,
+       "tipus": "tercer-sector",
        "name": "Fundació Privada Casino l'Aliança del Poblenou",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Rambla del Poblenou, 42, Barcelona",
@@ -6690,6 +7377,7 @@
       },
       {
        "n": 66,
+       "tipus": "tercer-sector",
        "name": "Fundació privada Catalana per a la Paràlisi Cerebral. Jokin",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Llull, 163, Barcelona",
@@ -6698,6 +7386,7 @@
       },
       {
        "n": 67,
+       "tipus": "tercer-sector",
        "name": "INTEGRA MGSI CET S.L.",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Pamplona, 54, Barcelona",
@@ -6706,6 +7395,7 @@
       },
       {
        "n": 68,
+       "tipus": "tercer-sector",
        "name": "Icària Iniciatives Socials, S.A.L",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Pujades, 77-79, Barcelona",
@@ -6714,6 +7404,7 @@
       },
       {
        "n": 69,
+       "tipus": "tercer-sector",
        "name": "Jubilats Col·legi Oficial d'Infermeria",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Pujades, 350, Barcelona",
@@ -6722,6 +7413,7 @@
       },
       {
        "n": 70,
+       "tipus": "tercer-sector",
        "name": "ProHabitatge",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Concili de Trento, 42, Barcelona",
@@ -6746,6 +7438,7 @@
      "routes": [
       {
        "n": 71,
+       "tipus": "tercer-sector",
        "name": "Provivienda Catalunya",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Independència, 287, Barcelona",
@@ -6754,6 +7447,7 @@
       },
       {
        "n": 72,
+       "tipus": "tercer-sector",
        "name": "Residència i Centre de Dia per a la gent gran Jaume Batlle",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Carrer Fernando Poo, 45, Barcelona",
@@ -6762,6 +7456,7 @@
       },
       {
        "n": 73,
+       "tipus": "tercer-sector",
        "name": "Salta, Empresa d'Inserció, S.L.U.",
        "info": "2,5 km aprox. · 30–38 min caminant · circular",
        "address": "Carrer Zamora, 103-105, Barcelona",
@@ -6770,6 +7465,7 @@
       },
       {
        "n": 74,
+       "tipus": "tercer-sector",
        "name": "Suara Cooperativa",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Sancho de Ávila, 52-58, Barcelona",
@@ -6778,6 +7474,7 @@
       },
       {
        "n": 75,
+       "tipus": "tercer-sector",
        "name": "UDP Barcelona",
        "info": "2,5 km aprox. · 30–37 min caminant · circular",
        "address": "Carrer Doctor Zamenhof, 25, Barcelona",
@@ -6786,6 +7483,7 @@
       },
       {
        "n": 76,
+       "tipus": "tercer-sector",
        "name": "Xino-Xano Associació de Lleure",
        "info": "2,6 km aprox. · 31–39 min caminant · circular",
        "address": "Passatge Carmen de Burgos, 1, Barcelona",

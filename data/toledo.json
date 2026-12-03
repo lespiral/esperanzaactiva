@@ -35,6 +35,7 @@
        "routes": [
         {
          "n": 851,
+         "tipus": "miradors",
          "name": "Mirador sin nombre 1",
          "start": "Inicio y final: Mirador sin nombre 1",
          "info": "1,47 km · 18–23 min caminando · 30–45 min con pausas · circular",
@@ -42,6 +43,7 @@
         },
         {
          "n": 852,
+         "tipus": "miradors",
          "name": "Mirador del Alcázar",
          "start": "Inicio y final: Mirador del Alcázar",
          "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -49,6 +51,7 @@
         },
         {
          "n": 853,
+         "tipus": "miradors",
          "name": "Mirador del Azor",
          "start": "Inicio y final: Mirador del Azor",
          "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -56,6 +59,7 @@
         },
         {
          "n": 854,
+         "tipus": "miradors",
          "name": "Mirador del Puente San Martín",
          "start": "Inicio y final: Mirador del Puente San Martín",
          "info": "1,57 km · 19–24 min caminando · 30–45 min con pausas · circular",
@@ -63,6 +67,7 @@
         },
         {
          "n": 855,
+         "tipus": "miradors",
          "name": "Mirador sin nombre 2",
          "start": "Inicio y final: Mirador sin nombre 2",
          "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -70,6 +75,7 @@
         },
         {
          "n": 856,
+         "tipus": "miradors",
          "name": "Mirador de la Granja",
          "start": "Inicio y final: Mirador de la Granja",
          "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -77,6 +83,7 @@
         },
         {
          "n": 857,
+         "tipus": "miradors",
          "name": "Mirador Piedra del Rey Moro",
          "start": "Inicio y final: Mirador Piedra del Rey Moro",
          "info": "1,45 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -84,6 +91,7 @@
         },
         {
          "n": 858,
+         "tipus": "miradors",
          "name": "Mirador del Valle",
          "start": "Inicio y final: Mirador del Valle",
          "info": "1,49 km · 18–23 min caminando · 30–45 min con pausas · circular",
@@ -91,6 +99,7 @@
         },
         {
          "n": 859,
+         "tipus": "miradors",
          "name": "Mirador Paseo del Miradero",
          "start": "Inicio y final: Mirador Paseo del Miradero",
          "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -98,6 +107,7 @@
         },
         {
          "n": 860,
+         "tipus": "miradors",
          "name": "Mirador del Paseo del Tránsito",
          "start": "Inicio y final: Mirador del Paseo del Tránsito",
          "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · circular",

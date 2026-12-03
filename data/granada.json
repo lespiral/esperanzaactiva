@@ -35,6 +35,7 @@
        "routes": [
         {
          "n": 831,
+         "tipus": "miradors",
          "name": "Mirador del Torreón",
          "start": "Inicio y final: Mirador del Torreón",
          "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -42,6 +43,7 @@
         },
         {
          "n": 832,
+         "tipus": "miradors",
          "name": "Mirador de San Nicolás",
          "start": "Inicio y final: Mirador de San Nicolás",
          "info": "1,40 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -49,6 +51,7 @@
         },
         {
          "n": 833,
+         "tipus": "miradors",
          "name": "Mirador de la Cruz de Rauda",
          "start": "Inicio y final: Mirador de la Cruz de Rauda",
          "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -56,6 +59,7 @@
         },
         {
          "n": 834,
+         "tipus": "miradors",
          "name": "Mirador de San Miguel",
          "start": "Inicio y final: Mirador de San Miguel",
          "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -63,6 +67,7 @@
         },
         {
          "n": 835,
+         "tipus": "miradors",
          "name": "Mirador del Carmen de los Mártires",
          "start": "Inicio y final: Mirador del Carmen de los Mártires",
          "info": "1,31 km · 16–20 min caminando · 25–40 min con pausas · circular",
@@ -70,6 +75,7 @@
         },
         {
          "n": 836,
+         "tipus": "miradors",
          "name": "Mirador del Barranco del Abogado",
          "start": "Inicio y final: Mirador del Barranco del Abogado",
          "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -77,6 +83,7 @@
         },
         {
          "n": 837,
+         "tipus": "miradors",
          "name": "Mirador Alixares",
          "start": "Inicio y final: Mirador Alixares",
          "info": "1,45 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -84,6 +91,7 @@
         },
         {
          "n": 838,
+         "tipus": "miradors",
          "name": "Mirador de la Luna",
          "start": "Inicio y final: Mirador de la Luna",
          "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -91,6 +99,7 @@
         },
         {
          "n": 839,
+         "tipus": "miradors",
          "name": "Mirador de la Silla del Moro",
          "start": "Inicio y final: Mirador de la Silla del Moro",
          "info": "1,24 km · 15–19 min caminando · 25–40 min con pausas · circular",
@@ -98,6 +107,7 @@
         },
         {
          "n": 840,
+         "tipus": "miradors",
          "name": "Mirador de La Abadía",
          "start": "Inicio y final: Mirador de La Abadía",
          "info": "1,52 km · 19–23 min caminando · 30–45 min con pausas · circular",

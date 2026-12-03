@@ -35,6 +35,7 @@
        "routes": [
         {
          "n": 871,
+         "tipus": "miradors",
          "name": "Mirador del Monte de las Cenizas",
          "start": "Inicio y final: Mirador del Monte de las Cenizas",
          "info": "1,45 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -42,6 +43,7 @@
         },
         {
          "n": 872,
+         "tipus": "miradors",
          "name": "Mirador de Atamaría",
          "start": "Inicio y final: Mirador de Atamaría",
          "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -49,6 +51,7 @@
         },
         {
          "n": 873,
+         "tipus": "miradors",
          "name": "Mirador de San Fulgencio",
          "start": "Inicio y final: Mirador de San Fulgencio",
          "info": "1,15 km · 14–18 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -56,6 +59,7 @@
         },
         {
          "n": 874,
+         "tipus": "miradors",
          "name": "Mirador de Trincabotijas",
          "start": "Inicio y final: Mirador de Trincabotijas",
          "info": "1,40 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -63,6 +67,7 @@
         },
         {
          "n": 875,
+         "tipus": "miradors",
          "name": "Mirador de Tamara",
          "start": "Inicio y final: Mirador de Tamara",
          "info": "1,42 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -70,6 +75,7 @@
         },
         {
          "n": 877,
+         "tipus": "miradors",
          "name": "Mirador Parque Torres",
          "start": "Inicio y final: Mirador Parque Torres",
          "info": "1,73 km · 21–27 min caminando · 30–45 min con pausas · circular",
@@ -77,6 +83,7 @@
         },
         {
          "n": 878,
+         "tipus": "miradors",
          "name": "Mirador Muralla del Mar",
          "start": "Inicio y final: Mirador Muralla del Mar",
          "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -84,6 +91,7 @@
         },
         {
          "n": 879,
+         "tipus": "miradors",
          "name": "Mirador de Monte Blanco",
          "start": "Inicio y final: Mirador de Monte Blanco",
          "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",

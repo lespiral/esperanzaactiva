@@ -35,6 +35,7 @@
        "routes": [
         {
          "n": 961,
+         "tipus": "miradors",
          "name": "Mirador del Castro de Valcabo",
          "start": "Inicio y final: Mirador del Castro de Valcabo",
          "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -42,6 +43,7 @@
         },
         {
          "n": 962,
+         "tipus": "miradors",
          "name": "Mirador del Acebo",
          "start": "Inicio y final: Mirador del Acebo",
          "info": "1,20 km · 15–19 min caminando · 25–40 min con pausas · circular",
@@ -49,6 +51,7 @@
         },
         {
          "n": 963,
+         "tipus": "miradors",
          "name": "Mirador del Acebo 1",
          "start": "Inicio y final: Mirador del Acebo 1",
          "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -56,6 +59,7 @@
         },
         {
          "n": 964,
+         "tipus": "miradors",
          "name": "Mirador de Muniellos",
          "start": "Inicio y final: Mirador de Muniellos",
          "info": "1,31 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -63,6 +67,7 @@
         },
         {
          "n": 965,
+         "tipus": "miradors",
          "name": "Mirador del Acebo 3",
          "start": "Inicio y final: Mirador del Acebo 3",
          "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -70,6 +75,7 @@
         },
         {
          "n": 966,
+         "tipus": "miradors",
          "name": "Mirador del Acebo 2",
          "start": "Inicio y final: Mirador del Acebo 2",
          "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",

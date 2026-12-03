@@ -12,7 +12,7 @@ Els textos són a data/site.json. Les rutes de cada ciutat:
   del repositori de la web en català (python3 sync_cat.py), amb els textos traduïts a
   data/traducciones/<ciutat>.json.
 """
-import json, math, os, re, shutil, sys, time, unicodedata
+import collections, json, math, os, re, shutil, sys, time, unicodedata
 from pathlib import Path
 from urllib.parse import quote
 from jinja2 import Environment, FileSystemLoader, select_autoescape
@@ -466,6 +466,127 @@ def process_groups(groups, course):
 
 
 # Cities
+# ── Canvi 9 (3/12/2026): pàgines de ciutat amb una sola llista per curs (el tipus de cada ruta viu a data/ › routes[].tipus, ocult) ──
+_TY_CA = (r"CAP i hospitals|CAP i l'hospital|(?-i:CAPs?)|hospitals|entitats del Tercer Sector Social|biblioteques i centres cívics i culturals|biblioteques i centres|"
+          r"cooperatives i economia solidària|economia social i solidària|economia social|equipaments comunitaris|equipaments|parcs i jardins|parcs, camins i senders|parcs|"
+          r"miradors?|rutes saludables PAFES|rutes saludables|centres educatius|centre cívic i cultural")
+_TY_ES = (r"centros de salud|(?-i:CAPs?)|entidades de la economía social y solidaria|economía social y solidaria|economía social|equipamientos comunitarios|equipamientos|parques y jardines|parques y plazas|"
+          r"parques, caminos y senderos|parques|miradores?|centros educativos|cooperativas y economía solidaria|bibliotecas y centros cívicos y culturales|bibliotecas y centros|centro cívico y cultural|"
+          r"entidades del Tercer Sector Social|rutas saludables PAFES|rutas saludables")
+_TY = _TY_ES if LANG == "es" else _TY_CA
+_HAS_TYPE = re.compile(rf"(?<!\w)(?:{_TY})(?!\w)", re.I)
+_SEG_TYPE = re.compile(rf"^(?:mapa de |rut(?:es|as) (?:des|desde) (?:(?:dels?|de|d'|del)\s*|(?:la |las |los |el )?)|des (?:dels?|de|del|d')\s*|desde (?:la |las |los |el )?)?(?:{_TY})(?:\s*\((?P<par>[^)]*)\))?(?:,\s*(?P<rest>.*))?$", re.I)
+_SEG_COUNT = re.compile(r"^((?:(?:Les|Els|Las|Los) )?\d+ rut(?:es|as|a))\s+(?:des|desde)\b.*$", re.I)
+
+
+def strip_type(s, city_name):
+    """Treu el tipus de lloc de sortida d'un títol o etiqueta de mapa («Olot · entitats del Tercer Sector Social» → «Olot»)."""
+    if not isinstance(s, str) or not _HAS_TYPE.search(s):
+        return s
+    out = []
+    for seg in s.split(" · "):
+        t = seg.strip()
+        m = _SEG_TYPE.match(t)
+        if m:
+            keep = []
+            par = (m.group("par") or "").strip()
+            if par and not re.match(r"^(?:mapa|rut|\d)", par, re.I):
+                keep.append(par)
+            rest = (m.group("rest") or "").strip()
+            if rest and re.match(r"^mapa\b", rest, re.I):
+                keep.append(rest)
+            out += keep
+            continue
+        m = _SEG_COUNT.match(t)
+        if m and _HAS_TYPE.search(t):
+            t = m.group(1)
+        out.append(t)
+    res = " · ".join(x for x in out if x)
+    if not res:
+        return city_name
+    if re.match(r"^mapa\b", res, re.I):
+        res = f"{city_name} · {res}"
+    return res[0].upper() + res[1:] if res[:1].islower() and not res.startswith(city_name[:1].lower()) else res
+
+
+NOTE_FIX = [
+    (r"Els traçats estan reconstruïts sobre OpenStreetMap a partir de la ubicació de cada mirador i no s'han revisat a peu: són orientatius\.",
+     "Els traçats reconstruïts sobre OpenStreetMap a partir del punt de sortida no s'han revisat a peu: són orientatius."),
+    (r"El mirador és només el punt de referència del recorregut\.", "El punt de sortida és només el punt de referència del recorregut."),
+    (r"a partir de la ubicació de cada (?:cooperativa o entitat|entitat|equipament|centre)", "a partir del punt de sortida"),
+    (r"a partir de l'adreça de cada entitat", "a partir del punt de sortida"),
+    (r"El centre només és el punt de sortida de la ruta: no l'organitza ni la recomana\.", "El punt de sortida només és la referència de la ruta: no l'organitza ni la recomana."),
+] if LANG != "es" else [
+    (r"Los trazados están reconstruidos sobre OpenStreetMap a partir de la ubicación de cada mirador y no se han revisado a pie: son orientativos\.",
+     "Los trazados reconstruidos sobre OpenStreetMap a partir del punto de salida no se han revisado a pie: son orientativos."),
+    (r"El mirador es solo el punto de referencia del recorrido\.", "El punto de salida es solo el punto de referencia del recorrido."),
+    (r"a partir de la ubicación de cada (?:cooperativa o entidad|entidad|equipamiento|centro)", "a partir del punto de salida"),
+    (r"a partir de la dirección de cada entidad", "a partir del punto de salida"),
+    (r"El centro solo es el punto de salida de la ruta: no la organiza ni la recomienda\.", "El punto de salida solo es la referencia de la ruta: no la organiza ni la recomienda."),
+]
+
+
+def neutral_note(h):
+    s = str(h)
+    for pat, rep in NOTE_FIX:
+        s = re.sub(pat, rep, s)
+    return s
+
+
+def neutral_part(city, p):
+    """Títols i etiquetes sense el tipus de lloc de sortida (pàgines de ciutat)."""
+    nm = city["name"]
+    for g in p["groups"]:
+        for f in ("title", "head"):
+            if g.get(f):
+                g[f] = strip_type(g[f], nm)
+        for m in g["maps"]:
+            for f in ("title", "label", "zone"):
+                if m.get(f):
+                    m[f] = strip_type(m[f], nm)
+
+
+def flatten_city_block(b, parts):
+    """Una sola llista per curs: sense seccions, títols ni textos per tipus. Els avisos de cada part es conserven (sense repetir) al bloc;
+    l'id de cada part queda com a àncora buida perquè cap enllaç existent es trenqui."""
+    b["flat"] = True
+    seen = {(nk, b[nk]["title"], str(h)) for nk in ("notice", "notice_pafes") if b.get(nk) for h in b[nk]["html"]}
+    notes, by_title = [], {}
+    for p in parts:
+        for nk in ("notice", "notice_pafes"):
+            n = p.get(nk)
+            if not n:
+                continue
+            tgt = by_title.get((nk, n["title"]))
+            if tgt is None:
+                tgt = by_title[(nk, n["title"])] = dict(n, html=[])
+                notes.append(tgt)
+            for h in n["html"]:
+                if (nk, n["title"], str(h)) not in seen:
+                    seen.add((nk, n["title"], str(h)))
+                    tgt["html"].append(h)
+    notes = [n for n in notes if n["html"]]
+    b["part_notes"] = notes
+    maps = [m for p in parts for g in p["groups"] for m in g["maps"]]
+    cnt = collections.Counter(m.get("title") for m in maps)
+    done = {}
+    for m in maps:
+        t = m.get("title")
+        if t and cnt[t] > 1:
+            lab = m.get("label")
+            same = [x for x in maps if x.get("title") == t]
+            if lab and len({x.get("label") for x in same}) == len(same) and lab != t:
+                m["title"] = f"{t} · {lab[0].lower() + lab[1:] if lab[:1].isupper() and not lab[:2].isupper() else lab}"
+            else:
+                done[t] = done.get(t, 0) + 1
+                m["title"] = f"{t} · mapa {done[t]} de {cnt[t]}"
+
+
+def meta_total(city, total):
+    """Canvi 9 (3/12/2026): metadescripció només amb el total de rutes, sense recomptes per tipus ni per curs."""
+    return f"{city['name']}: {total} {'ruta' if total == 1 else 'rutas'} a pie para hacer el tiempo de reflexión de cada paso."
+
+
 # Ciutats i territoris. Un territori (p. ex. el Baix Llobregat) té la mateixa forma que
 # una ciutat, però agrupa les rutes per municipi i només mostra els cursos que hi tenen rutes.
 cities, territories = [], []
@@ -521,15 +642,19 @@ for c in site["cities"] + site.get("territories", []) + site.get("subpages", [])
             total += p["count"]
             for nk in ("notice", "notice_pafes"):
                 if p.get(nk):
-                    p[nk] = dict(p[nk], html=[Markup(h) for h in p[nk]["html"]])
+                    p[nk] = dict(p[nk], html=[Markup(neutral_note(h)) for h in p[nk]["html"]])
             # La primera part manté el desplegable del curs (#quan-la-vida-tria); les altres, el seu (#caminant-fem-salut-tria)
             cfg = dict(city.get("zones") or {}, **(b.get("zones") or {}), **(p.get("zones") or {}))
             friendly_part(city, p, course, cfg)
+            if city["kind"] == "city":
+                neutral_part(city, p)
             add_zones(p, p["groups"], course, cfg, pid=None if i == 0 else f"{p['id']}-tria")
         for nk in ("notice", "notice_pafes"):
             if b.get(nk):
-                b[nk] = dict(b[nk], html=[Markup(h) for h in b[nk]["html"]])
+                b[nk] = dict(b[nk], html=[Markup(neutral_note(h)) for h in b[nk]["html"]])
         b["parts"] = parts
+        if city["kind"] == "city":
+            flatten_city_block(b, parts)
         b["groups"] = [g for p in parts for g in p["groups"]]
         b["total"] = total
         BLOCK_TOTALS[(city["slug"], key)] = total
@@ -540,9 +665,8 @@ for c in site["cities"] + site.get("territories", []) + site.get("subpages", [])
             (territory_summaries if is_territory else course_summaries)[key][city["slug"]] = {"text": b["summary"] if total else "Todavía no hay rutas de este curso. Puedes caminar cerca de casa.", "has": bool(total)}
         blocks.append(b)
     # Meta descripción: número de rutas por curso (formato corto), calculado; el «summary» del JSON solo vale si no hay ninguna ruta
-    counts = [f"{b['course']['short']}: {b['total']}" for b in blocks if b["total"]]
-    if counts and not is_territory:   # las páginas de territorio ya llevan su meta telegráfica en el JSON
-        city["summary"] = "Rutas a pie por curso. " + " · ".join(counts) + "."
+    if sum(b["total"] for b in blocks) and not is_subpage:   # Canvi 9: solo el total de rutas (también en las páginas de territorio)
+        city["summary"] = meta_total(city, sum(b["total"] for b in blocks))
     # Todas las páginas de lugar llevan el resumen de uso + datos telegráficos; la frase de dónde salen es genérica por curso (data/site.json › origin_generic)
     city["tele"] = True
     # Primer els cursos que tenen rutes en aquesta ciutat; després, els que encara no en tenen
@@ -923,8 +1047,7 @@ for city in cities:
     b["tele"] = telegraph(b["groups"], st) if groups_total else telegraph([], st)
     b["summary"] = f"{b['total']} rutas" if b["total"] != 1 else "1 ruta"
     course_summaries[key][city["slug"]] = {"text": b["summary"], "has": True}
-    counts = [f"{x['course']['short']}: {x['total']}" for x in city["blocks"] if x["total"]]
-    city["summary"] = "Rutas a pie por curso. " + " · ".join(counts) + "."
+    city["summary"] = meta_total(city, sum(x["total"] for x in city["blocks"]))
     summaries[city["slug"]] = {"text": city["summary"], "has": True}
     city["blocks"] = [x for x in city["blocks"] if x["total"]] + [x for x in city["blocks"] if not x["total"]]
 render("home.html", "", section="inicio", page_description=site_t["home"]["meta_description"])

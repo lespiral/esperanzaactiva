@@ -1146,3 +1146,6 @@ strong.mk { color: var(--green-900); font-weight: 700; background: linear-gradie
   .towns > .group { margin-top: 0; }
   .towns > .group:has(> details[open]) { grid-column: 1 / -1; }
 }
+
+/* Canvi 9: àncora buida (id de les antigues seccions per tipus) */
+.anchor { display: block; height: 0; scroll-margin-top: calc(var(--topbar-h) + 12px); }

@@ -569,6 +569,7 @@
        "routes": [
         {
          "n": 20,
+         "tipus": "cap",
          "name": "Centro de Salud Cáceres",
          "start": "Distrito de Arganzuela",
          "info": "1,80 km · circular · 22–27 min caminando",
@@ -577,6 +578,7 @@
         },
         {
          "n": 35,
+         "tipus": "cap",
          "name": "Centro de Salud Delicias",
          "start": "Distrito de Arganzuela",
          "info": "1,93 km · circular · 23–29 min caminando",
@@ -585,6 +587,7 @@
         },
         {
          "n": 41,
+         "tipus": "cap",
          "name": "Centro de Salud Embajadores",
          "start": "Distrito de Arganzuela",
          "info": "2,01 km · circular · 24–30 min caminando",
@@ -593,6 +596,7 @@
         },
         {
          "n": 71,
+         "tipus": "cap",
          "name": "Centro de Salud Legazpi",
          "start": "Distrito de Arganzuela",
          "info": "2,70 km · circular · 32–40 min caminando",
@@ -601,6 +605,7 @@
         },
         {
          "n": 72,
+         "tipus": "cap",
          "name": "Centro de Salud Linneo",
          "start": "Distrito de Arganzuela",
          "info": "2,30 km · circular · 28–34 min caminando",
@@ -609,6 +614,7 @@
         },
         {
          "n": 83,
+         "tipus": "cap",
          "name": "Centro de Salud Martín de Vargas",
          "start": "Distrito de Arganzuela",
          "info": "2,81 km · circular · 34–42 min caminando",
@@ -617,6 +623,7 @@
         },
         {
          "n": 95,
+         "tipus": "cap",
          "name": "Centro de Salud Párroco Julio Morate",
          "start": "Distrito de Arganzuela",
          "info": "2,93 km · circular · 35–44 min caminando",
@@ -625,6 +632,7 @@
         },
         {
          "n": 96,
+         "tipus": "cap",
          "name": "Centro de Salud Paseo Imperial",
          "start": "Distrito de Arganzuela",
          "info": "2,76 km · circular · 33–41 min caminando",
@@ -649,6 +657,7 @@
        "routes": [
         {
          "n": 1,
+         "tipus": "cap",
          "name": "Centro de Salud Abrantes",
          "start": "Distrito de Carabanchel",
          "info": "2,07 km · circular · 25–31 min caminando",
@@ -657,6 +666,7 @@
         },
         {
          "n": 25,
+         "tipus": "cap",
          "name": "Centro de Salud Carabanchel Alto",
          "start": "Distrito de Carabanchel",
          "info": "1,92 km · circular · 23–29 min caminando",
@@ -665,6 +675,7 @@
         },
         {
          "n": 33,
+         "tipus": "cap",
          "name": "Centro de Salud Comillas",
          "start": "Distrito de Carabanchel",
          "info": "2,18 km · circular · 26–33 min caminando",
@@ -673,6 +684,7 @@
         },
         {
          "n": 52,
+         "tipus": "cap",
          "name": "Centro de Salud General Ricardos",
          "start": "Distrito de Carabanchel",
          "info": "2,19 km · circular · 26–33 min caminando",
@@ -681,6 +693,7 @@
         },
         {
          "n": 54,
+         "tipus": "cap",
          "name": "Centro de Salud Guayaba",
          "start": "Distrito de Carabanchel",
          "info": "2,87 km · circular · 34–43 min caminando",
@@ -689,6 +702,7 @@
         },
         {
          "n": 88,
+         "tipus": "cap",
          "name": "Centro de Salud Nuestra Señora de Fátima",
          "start": "Distrito de Carabanchel",
          "info": "2,13 km · circular · 26–32 min caminando",
@@ -697,6 +711,7 @@
         },
         {
          "n": 103,
+         "tipus": "cap",
          "name": "Centro de Salud Puerta Bonita",
          "start": "Distrito de Carabanchel",
          "info": "2,02 km · circular · 24–30 min caminando",
@@ -705,6 +720,7 @@
         },
         {
          "n": 105,
+         "tipus": "cap",
          "name": "Centro de Salud Quince de Mayo",
          "start": "Distrito de Carabanchel",
          "info": "2,70 km · circular · 32–40 min caminando",
@@ -728,6 +744,7 @@
        "routes": [
         {
          "n": 3,
+         "tipus": "cap",
          "name": "Centro de Salud Alameda",
          "start": "Distrito de Centro",
          "info": "2,56 km · circular · 31–38 min caminando",
@@ -735,6 +752,7 @@
         },
         {
          "n": 63,
+         "tipus": "cap",
          "name": "Centro de Salud Justicia",
          "start": "Distrito de Centro",
          "info": "2,43 km · circular · 29–36 min caminando",
@@ -743,6 +761,7 @@
         },
         {
          "n": 68,
+         "tipus": "cap",
          "name": "Centro de Salud Las Cortes",
          "start": "Distrito de Centro",
          "info": "2,33 km · circular · 28–35 min caminando",
@@ -751,6 +770,7 @@
         },
         {
          "n": 70,
+         "tipus": "cap",
          "name": "Centro de Salud Lavapiés",
          "start": "Distrito de Centro",
          "info": "2,29 km · circular · 27–34 min caminando",
@@ -758,6 +778,7 @@
         },
         {
          "n": 94,
+         "tipus": "cap",
          "name": "Centro de Salud Palma Norte",
          "start": "Distrito de Centro",
          "info": "2,28 km · circular · 27–34 min caminando",
@@ -765,6 +786,7 @@
         },
         {
          "n": 114,
+         "tipus": "cap",
          "name": "Centro de Salud Segovia",
          "start": "Distrito de Centro",
          "info": "2,22 km · circular · 27–33 min caminando",
@@ -788,6 +810,7 @@
        "routes": [
         {
          "n": 32,
+         "tipus": "cap",
          "name": "Centro de Salud Ciudad Jardín",
          "start": "Distrito de Chamartín",
          "info": "2,26 km · circular · 27–34 min caminando",
@@ -795,6 +818,7 @@
         },
         {
          "n": 90,
+         "tipus": "cap",
          "name": "Centro de Salud Núñez Morgado",
          "start": "Distrito de Chamartín",
          "info": "3,00 km · circular · 36–45 min caminando",
@@ -802,6 +826,7 @@
         },
         {
          "n": 100,
+         "tipus": "cap",
          "name": "Centro de Salud Potosí",
          "start": "Distrito de Chamartín",
          "info": "2,65 km · circular · 32–40 min caminando",
@@ -809,6 +834,7 @@
         },
         {
          "n": 102,
+         "tipus": "cap",
          "name": "Centro de Salud Prosperidad",
          "start": "Distrito de Chamartín",
          "info": "2,36 km · circular · 28–35 min caminando",
@@ -816,6 +842,7 @@
         },
         {
          "n": 113,
+         "tipus": "cap",
          "name": "Centro de Salud Santa Hortensia",
          "start": "Distrito de Chamartín",
          "info": "2,40 km · circular · 29–36 min caminando",
@@ -823,6 +850,7 @@
         },
         {
          "n": 115,
+         "tipus": "cap",
          "name": "Centro de Salud Segre",
          "start": "Distrito de Chamartín",
          "info": "2,27 km · circular · 27–34 min caminando",
@@ -846,6 +874,7 @@
        "routes": [
         {
          "n": 7,
+         "tipus": "cap",
          "name": "Centro de Salud Andrés Mellado",
          "start": "Distrito de Chamberí",
          "info": "2,56 km · circular · 31–38 min caminando",
@@ -853,6 +882,7 @@
         },
         {
          "n": 29,
+         "tipus": "cap",
          "name": "Centro de Salud Cea Bermúdez",
          "start": "Distrito de Chamberí",
          "info": "2,82 km · circular · 34–42 min caminando",
@@ -860,6 +890,7 @@
         },
         {
          "n": 40,
+         "tipus": "cap",
          "name": "Centro de Salud Eloy Gonzalo",
          "start": "Distrito de Chamberí",
          "info": "1,91 km · circular · 23–29 min caminando",
@@ -867,6 +898,7 @@
         },
         {
          "n": 44,
+         "tipus": "cap",
          "name": "Centro de Salud Espronceda",
          "start": "Distrito de Chamberí",
          "info": "2,35 km · circular · 28–35 min caminando",
@@ -874,6 +906,7 @@
         },
         {
          "n": 55,
+         "tipus": "cap",
          "name": "Centro de Salud Guzmán el Bueno",
          "start": "Distrito de Chamberí",
          "info": "2,44 km · circular · 29–37 min caminando",
@@ -897,6 +930,7 @@
        "routes": [
         {
          "n": 14,
+         "tipus": "cap",
          "name": "Centro de Salud Avenida de Aragón",
          "start": "Distrito de Ciudad Lineal",
          "info": "2,35 km · circular · 28–35 min caminando",
@@ -904,6 +938,7 @@
         },
         {
          "n": 17,
+         "tipus": "cap",
          "name": "Centro de Salud Benita Ávila",
          "start": "Distrito de Ciudad Lineal",
          "info": "2,08 km · circular · 25–31 min caminando",
@@ -911,6 +946,7 @@
         },
         {
          "n": 23,
+         "tipus": "cap",
          "name": "Centro de Salud Canal de Panamá",
          "start": "Distrito de Ciudad Lineal",
          "info": "2,36 km · circular · 28–35 min caminando",
@@ -918,6 +954,7 @@
         },
         {
          "n": 34,
+         "tipus": "cap",
          "name": "Centro de Salud Daroca",
          "start": "Distrito de Ciudad Lineal",
          "info": "2,42 km · circular · 29–36 min caminando",
@@ -925,6 +962,7 @@
         },
         {
          "n": 37,
+         "tipus": "cap",
          "name": "Centro de Salud Doctor Cirajas",
          "start": "Distrito de Ciudad Lineal",
          "info": "2,29 km · circular · 27–34 min caminando",
@@ -932,6 +970,7 @@
         },
         {
          "n": 45,
+         "tipus": "cap",
          "name": "Centro de Salud Estrecho de Corea",
          "start": "Distrito de Ciudad Lineal",
          "info": "2,67 km · circular · 32–40 min caminando",
@@ -940,6 +979,7 @@
         },
         {
          "n": 49,
+         "tipus": "cap",
          "name": "Centro de Salud Gandhi",
          "start": "Distrito de Ciudad Lineal",
          "info": "2,76 km · circular · 33–41 min caminando",
@@ -948,6 +988,7 @@
         },
         {
          "n": 122,
+         "tipus": "cap",
          "name": "Centro de Salud Vicente Muzas",
          "start": "Distrito de Ciudad Lineal",
          "info": "2,69 km · circular · 32–40 min caminando",
@@ -972,6 +1013,7 @@
        "routes": [
         {
          "n": 15,
+         "tipus": "cap",
          "name": "Centro de Salud Barrio del Pilar",
          "start": "Distrito de Fuencarral-El Pardo",
          "info": "2,93 km · circular · 35–44 min caminando",
@@ -979,6 +1021,7 @@
         },
         {
          "n": 31,
+         "tipus": "cap",
          "name": "Centro de Salud Ciudad de los Periodistas",
          "start": "Distrito de Fuencarral-El Pardo",
          "info": "2,79 km · circular · 33–42 min caminando",
@@ -986,6 +1029,7 @@
         },
         {
          "n": 36,
+         "tipus": "cap",
          "name": "Centro de Salud Doctor Castroviejo",
          "start": "Distrito de Fuencarral-El Pardo",
          "info": "2,36 km · circular · 28–35 min caminando",
@@ -993,6 +1037,7 @@
         },
         {
          "n": 39,
+         "tipus": "cap",
          "name": "Centro de Salud El Pardo",
          "start": "Distrito de Fuencarral-El Pardo",
          "info": "2,63 km · circular · 32–39 min caminando",
@@ -1000,6 +1045,7 @@
         },
         {
          "n": 47,
+         "tipus": "cap",
          "name": "Centro de Salud Fuencarral",
          "start": "Distrito de Fuencarral-El Pardo",
          "info": "2,60 km · circular · 31–39 min caminando",
@@ -1007,6 +1053,7 @@
         },
         {
          "n": 48,
+         "tipus": "cap",
          "name": "Centro de Salud Fuentelarreina",
          "start": "Distrito de Fuencarral-El Pardo",
          "info": "2,50 km · circular · 30–38 min caminando",
@@ -1014,6 +1061,7 @@
         },
         {
          "n": 69,
+         "tipus": "cap",
          "name": "Centro de Salud Las Tablas",
          "start": "Distrito de Fuencarral-El Pardo",
          "info": "2,29 km · circular · 27–34 min caminando",
@@ -1021,6 +1069,7 @@
         },
         {
          "n": 85,
+         "tipus": "cap",
          "name": "Centro de Salud Mirasierra",
          "start": "Distrito de Fuencarral-El Pardo",
          "info": "2,44 km · circular · 29–37 min caminando",
@@ -1028,6 +1077,7 @@
         },
         {
          "n": 127,
+         "tipus": "cap",
          "name": "Centro de Salud Virgen de Begoña",
          "start": "Distrito de Fuencarral-El Pardo",
          "info": "2,26 km · circular · 27–34 min caminando",
@@ -1051,6 +1101,7 @@
        "routes": [
         {
          "n": 59,
+         "tipus": "cap",
          "name": "Centro de Salud Jazmín",
          "start": "Distrito de Hortaleza",
          "info": "2,36 km · circular · 28–35 min caminando",
@@ -1058,6 +1109,7 @@
         },
         {
          "n": 81,
+         "tipus": "cap",
          "name": "Centro de Salud Mar Báltico",
          "start": "Distrito de Hortaleza",
          "info": "2,34 km · circular · 28–35 min caminando",
@@ -1065,6 +1117,7 @@
         },
         {
          "n": 86,
+         "tipus": "cap",
          "name": "Centro de Salud Monóvar",
          "start": "Distrito de Hortaleza",
          "info": "2,63 km · circular · 32–39 min caminando",
@@ -1072,6 +1125,7 @@
         },
         {
          "n": 112,
+         "tipus": "cap",
          "name": "Centro de Salud Sanchinarro",
          "start": "Distrito de Hortaleza",
          "info": "2,41 km · circular · 29–36 min caminando",
@@ -1079,6 +1133,7 @@
         },
         {
          "n": 116,
+         "tipus": "cap",
          "name": "Centro de Salud Silvano",
          "start": "Distrito de Hortaleza",
          "info": "2,24 km · circular · 27–34 min caminando",
@@ -1086,6 +1141,7 @@
         },
         {
          "n": 128,
+         "tipus": "cap",
          "name": "Centro de Salud Virgen del Cortijo",
          "start": "Distrito de Hortaleza",
          "info": "2,24 km · circular · 27–34 min caminando",
@@ -1109,6 +1165,7 @@
        "routes": [
         {
          "n": 21,
+         "tipus": "cap",
          "name": "Centro de Salud Campamento",
          "start": "Distrito de Latina",
          "info": "2,19 km · circular · 26–33 min caminando",
@@ -1116,6 +1173,7 @@
         },
         {
          "n": 26,
+         "tipus": "cap",
          "name": "Centro de Salud Caramuel",
          "start": "Distrito de Latina",
          "info": "2,70 km · circular · 32–40 min caminando",
@@ -1123,6 +1181,7 @@
         },
         {
          "n": 51,
+         "tipus": "cap",
          "name": "Centro de Salud General Fanjul",
          "start": "Distrito de Latina",
          "info": "2,91 km · circular · 35–44 min caminando",
@@ -1130,6 +1189,7 @@
         },
         {
          "n": 66,
+         "tipus": "cap",
          "name": "Centro de Salud Las Águilas",
          "start": "Distrito de Latina",
          "info": "2,24 km · circular · 27–34 min caminando",
@@ -1137,6 +1197,7 @@
         },
         {
          "n": 76,
+         "tipus": "cap",
          "name": "Centro de Salud Los Cármenes",
          "start": "Distrito de Latina",
          "info": "2,15 km · circular · 26–32 min caminando",
@@ -1144,6 +1205,7 @@
         },
         {
          "n": 78,
+         "tipus": "cap",
          "name": "Centro de Salud Los Yébenes",
          "start": "Distrito de Latina",
          "info": "2,64 km · circular · 32–40 min caminando",
@@ -1151,6 +1213,7 @@
         },
         {
          "n": 79,
+         "tipus": "cap",
          "name": "Centro de Salud Lucero",
          "start": "Distrito de Latina",
          "info": "2,14 km · circular · 26–32 min caminando",
@@ -1158,6 +1221,7 @@
         },
         {
          "n": 80,
+         "tipus": "cap",
          "name": "Centro de Salud Maqueda",
          "start": "Distrito de Latina",
          "info": "2,59 km · circular · 31–39 min caminando",
@@ -1165,6 +1229,7 @@
         },
         {
          "n": 104,
+         "tipus": "cap",
          "name": "Centro de Salud Puerta del Ángel",
          "start": "Distrito de Latina",
          "info": "2,33 km · circular · 28–35 min caminando",
@@ -1172,6 +1237,7 @@
         },
         {
          "n": 120,
+         "tipus": "cap",
          "name": "Centro de Salud Valle Inclán",
          "start": "Distrito de Latina",
          "info": "2,44 km · circular · 29–37 min caminando",
@@ -1195,6 +1261,7 @@
        "routes": [
         {
          "n": 10,
+         "tipus": "cap",
          "name": "Centro de Salud Aravaca",
          "start": "Distrito de Moncloa-Aravaca",
          "info": "2,34 km · circular · 28–35 min caminando",
@@ -1203,6 +1270,7 @@
         },
         {
          "n": 11,
+         "tipus": "cap",
          "name": "Centro de Salud Argüelles",
          "start": "Distrito de Moncloa-Aravaca",
          "info": "2,45 km · circular · 29–37 min caminando",
@@ -1211,6 +1279,7 @@
         },
         {
          "n": 27,
+         "tipus": "cap",
          "name": "Centro de Salud Casa de Campo",
          "start": "Distrito de Moncloa-Aravaca",
          "info": "2,60 km · circular · 31–39 min caminando",
@@ -1218,6 +1287,7 @@
         },
         {
          "n": 58,
+         "tipus": "cap",
          "name": "Centro de Salud Isla de Oza",
          "start": "Distrito de Moncloa-Aravaca",
          "info": "2,54 km · circular · 30–38 min caminando",
@@ -1225,6 +1295,7 @@
         },
         {
          "n": 82,
+         "tipus": "cap",
          "name": "Centro de Salud María Auxiliadora",
          "start": "Distrito de Moncloa-Aravaca",
          "info": "2,20 km · circular · 26–33 min caminando",
@@ -1232,6 +1303,7 @@
         },
         {
          "n": 121,
+         "tipus": "cap",
          "name": "Centro de Salud Ventura Rodríguez",
          "start": "Distrito de Moncloa-Aravaca",
          "info": "2,98 km · circular · 36–45 min caminando",
@@ -1255,6 +1327,7 @@
        "routes": [
         {
          "n": 4,
+         "tipus": "cap",
          "name": "Centro de Salud Alameda de Osuna",
          "start": "Distrito de Barajas",
          "info": "2,45 km · circular · 29–37 min caminando",
@@ -1262,6 +1335,7 @@
         },
         {
          "n": 12,
+         "tipus": "cap",
          "name": "Centro de Salud Arroyo Medialegua",
          "start": "Distrito de Moratalaz",
          "info": "1,90 km · circular · 23–28 min caminando",
@@ -1269,6 +1343,7 @@
         },
         {
          "n": 13,
+         "tipus": "cap",
          "name": "Centro de Salud Artilleros",
          "start": "Distrito de Vicálvaro",
          "info": "2,26 km · circular · 27–34 min caminando",
@@ -1276,6 +1351,7 @@
         },
         {
          "n": 97,
+         "tipus": "cap",
          "name": "Centro de Salud Pavones",
          "start": "Distrito de Moratalaz",
          "info": "2,47 km · circular · 30–37 min caminando",
@@ -1283,6 +1359,7 @@
         },
         {
          "n": 117,
+         "tipus": "cap",
          "name": "Centro de Salud Torito",
          "start": "Distrito de Moratalaz",
          "info": "2,97 km · circular · 36–45 min caminando",
@@ -1290,6 +1367,7 @@
         },
         {
          "n": 118,
+         "tipus": "cap",
          "name": "Centro de Salud Valdebernardo",
          "start": "Distrito de Moratalaz",
          "info": "1,87 km · circular · 22–28 min caminando",
@@ -1297,6 +1375,7 @@
         },
         {
          "n": 126,
+         "tipus": "cap",
          "name": "Centro de Salud Villablanca",
          "start": "Distrito de Vicálvaro",
          "info": "2,25 km · circular · 27–34 min caminando",
@@ -1320,6 +1399,7 @@
        "routes": [
         {
          "n": 2,
+         "tipus": "cap",
          "name": "Centro de Salud Adelfas",
          "start": "Distrito de Retiro",
          "info": "2,58 km · circular · 31–39 min caminando",
@@ -1328,6 +1408,7 @@
         },
         {
          "n": 53,
+         "tipus": "cap",
          "name": "Centro de Salud Goya",
          "start": "Distrito de Retiro",
          "info": "2,34 km · circular · 28–35 min caminando",
@@ -1335,6 +1416,7 @@
         },
         {
          "n": 56,
+         "tipus": "cap",
          "name": "Centro de Salud Ibiza",
          "start": "Distrito de Retiro",
          "info": "2,33 km · circular · 28–35 min caminando",
@@ -1343,6 +1425,7 @@
         },
         {
          "n": 93,
+         "tipus": "cap",
          "name": "Centro de Salud Pacífico",
          "start": "Distrito de Retiro",
          "info": "2,36 km · circular · 28–35 min caminando",
@@ -1367,6 +1450,7 @@
        "routes": [
         {
          "n": 16,
+         "tipus": "cap",
          "name": "Centro de Salud Baviera",
          "start": "Distrito de Salamanca",
          "info": "2,29 km · circular · 27–34 min caminando",
@@ -1374,6 +1458,7 @@
         },
         {
          "n": 28,
+         "tipus": "cap",
          "name": "Centro de Salud Castelló",
          "start": "Distrito de Salamanca",
          "info": "2,29 km · circular · 27–34 min caminando",
@@ -1383,6 +1468,7 @@
         },
         {
          "n": 65,
+         "tipus": "cap",
          "name": "Centro de Salud Lagasca",
          "start": "Distrito de Salamanca",
          "info": "2,82 km · circular · 34–42 min caminando",
@@ -1390,6 +1476,7 @@
         },
         {
          "n": 73,
+         "tipus": "cap",
          "name": "Centro de Salud Londres",
          "start": "Distrito de Salamanca",
          "info": "2,41 km · circular · 29–36 min caminando",
@@ -1397,6 +1484,7 @@
         },
         {
          "n": 87,
+         "tipus": "cap",
          "name": "Centro de Salud Montesa",
          "start": "Distrito de Salamanca",
          "info": "2,58 km · circular · 31–39 min caminando",
@@ -1404,6 +1492,7 @@
         },
         {
          "n": 101,
+         "tipus": "cap",
          "name": "Centro de Salud Príncipe de Vergara",
          "start": "Distrito de Salamanca",
          "info": "2,38 km · circular · 29–36 min caminando",
@@ -1427,6 +1516,7 @@
        "routes": [
         {
          "n": 9,
+         "tipus": "cap",
          "name": "Centro de Salud Aquitania",
          "start": "Distrito de San Blas-Canillejas",
          "info": "1,96 km · circular · 24–29 min caminando",
@@ -1434,6 +1524,7 @@
         },
         {
          "n": 24,
+         "tipus": "cap",
          "name": "Centro de Salud Canillejas",
          "start": "Distrito de San Blas-Canillejas",
          "info": "2,20 km · circular · 26–33 min caminando",
@@ -1442,6 +1533,7 @@
         },
         {
          "n": 50,
+         "tipus": "cap",
          "name": "Centro de Salud García Noblejas",
          "start": "Distrito de San Blas-Canillejas",
          "info": "1,94 km · circular · 23–29 min caminando",
@@ -1449,6 +1541,7 @@
         },
         {
          "n": 74,
+         "tipus": "cap",
          "name": "Centro de Salud Los Alpes",
          "start": "Distrito de San Blas-Canillejas",
          "info": "2,30 km · circular · 28–34 min caminando",
@@ -1456,6 +1549,7 @@
         },
         {
          "n": 108,
+         "tipus": "cap",
          "name": "Centro de Salud Rejas",
          "start": "Distrito de San Blas-Canillejas",
          "info": "1,87 km · circular · 22–28 min caminando",
@@ -1479,6 +1573,7 @@
        "routes": [
         {
          "n": 19,
+         "tipus": "cap",
          "name": "Centro de Salud Bustarviejo",
          "start": "Distrito de Tetuán",
          "info": "2,23 km · circular · 27–33 min caminando",
@@ -1486,6 +1581,7 @@
         },
         {
          "n": 57,
+         "tipus": "cap",
          "name": "Centro de Salud Infanta Mercedes",
          "start": "Distrito de Tetuán",
          "info": "2,26 km · circular · 27–34 min caminando",
@@ -1493,6 +1589,7 @@
         },
         {
          "n": 62,
+         "tipus": "cap",
          "name": "Centro de Salud José Marvá",
          "start": "Distrito de Tetuán",
          "info": "2,38 km · circular · 29–36 min caminando",
@@ -1500,6 +1597,7 @@
         },
         {
          "n": 64,
+         "tipus": "cap",
          "name": "Centro de Salud La Ventilla",
          "start": "Distrito de Tetuán",
          "info": "2,15 km · circular · 26–32 min caminando",
@@ -1507,6 +1605,7 @@
         },
         {
          "n": 107,
+         "tipus": "cap",
          "name": "Centro de Salud Reina Victoria",
          "start": "Distrito de Tetuán",
          "info": "2,40 km · circular · 29–36 min caminando",
@@ -1514,6 +1613,7 @@
         },
         {
          "n": 119,
+         "tipus": "cap",
          "name": "Centro de Salud Valdezarza-Sur",
          "start": "Distrito de Tetuán",
          "info": "2,47 km · circular · 30–37 min caminando",
@@ -1521,6 +1621,7 @@
         },
         {
          "n": 125,
+         "tipus": "cap",
          "name": "Centro de Salud Villaamil",
          "start": "Distrito de Tetuán",
          "info": "2,51 km · circular · 30–38 min caminando",
@@ -1544,6 +1645,7 @@
        "routes": [
         {
          "n": 6,
+         "tipus": "cap",
          "name": "Centro de Salud Almendrales",
          "start": "Distrito de Usera",
          "info": "2,21 km · circular · 27–33 min caminando",
@@ -1551,6 +1653,7 @@
         },
         {
          "n": 60,
+         "tipus": "cap",
          "name": "Centro de Salud Joaquín Rodrigo",
          "start": "Distrito de Usera",
          "info": "2,25 km · circular · 27–34 min caminando",
@@ -1558,6 +1661,7 @@
         },
         {
          "n": 67,
+         "tipus": "cap",
          "name": "Centro de Salud Las Calesas",
          "start": "Distrito de Usera",
          "info": "2,36 km · circular · 28–35 min caminando",
@@ -1565,6 +1669,7 @@
         },
         {
          "n": 91,
+         "tipus": "cap",
          "name": "Centro de Salud Orcasitas",
          "start": "Distrito de Usera",
          "info": "2,55 km · circular · 31–38 min caminando",
@@ -1572,6 +1677,7 @@
         },
         {
          "n": 92,
+         "tipus": "cap",
          "name": "Centro de Salud Orcasur",
          "start": "Distrito de Usera",
          "info": "2,35 km · circular · 28–35 min caminando",
@@ -1579,6 +1685,7 @@
         },
         {
          "n": 111,
+         "tipus": "cap",
          "name": "Centro de Salud San Fermín",
          "start": "Distrito de Usera",
          "info": "2,23 km · circular · 27–33 min caminando",
@@ -1602,6 +1709,7 @@
        "routes": [
         {
          "n": 30,
+         "tipus": "cap",
          "name": "Centro de Salud Cerro Almodóvar",
          "start": "Distrito de Villa de Vallecas",
          "info": "2,98 km · circular · 36–45 min caminando",
@@ -1609,6 +1717,7 @@
         },
         {
          "n": 42,
+         "tipus": "cap",
          "name": "Centro de Salud Ensanche de Vallecas",
          "start": "Distrito de Villa de Vallecas",
          "info": "2,37 km · circular · 28–36 min caminando",
@@ -1616,6 +1725,7 @@
         },
         {
          "n": 43,
+         "tipus": "cap",
          "name": "Centro de Salud Entrevías",
          "start": "Distrito de Puente de Vallecas",
          "info": "2,68 km · circular · 32–40 min caminando",
@@ -1623,6 +1733,7 @@
         },
         {
          "n": 61,
+         "tipus": "cap",
          "name": "Centro de Salud José María Llanos",
          "start": "Distrito de Puente de Vallecas",
          "info": "2,22 km · circular · 27–33 min caminando",
@@ -1630,6 +1741,7 @@
         },
         {
          "n": 84,
+         "tipus": "cap",
          "name": "Centro de Salud Martínez de la Riva",
          "start": "Distrito de Puente de Vallecas",
          "info": "2,32 km · circular · 28–35 min caminando",
@@ -1637,6 +1749,7 @@
         },
         {
          "n": 98,
+         "tipus": "cap",
          "name": "Centro de Salud Peña Prieta",
          "start": "Distrito de Puente de Vallecas",
          "info": "2,51 km · circular · 30–38 min caminando",
@@ -1644,6 +1757,7 @@
         },
         {
          "n": 123,
+         "tipus": "cap",
          "name": "Centro de Salud Vicente Soldevilla",
          "start": "Distrito de Puente de Vallecas",
          "info": "2,29 km · circular · 27–34 min caminando",
@@ -1651,6 +1765,7 @@
         },
         {
          "n": 124,
+         "tipus": "cap",
          "name": "Centro de Salud Villa de Vallecas",
          "start": "Distrito de Villa de Vallecas",
          "info": "2,32 km · circular · 28–35 min caminando",
@@ -1674,6 +1789,7 @@
        "routes": [
         {
          "n": 5,
+         "tipus": "cap",
          "name": "Centro de Salud Alcalá de Guadaira",
          "start": "Distrito de Puente de Vallecas",
          "info": "2,39 km · circular · 29–36 min caminando",
@@ -1681,6 +1797,7 @@
         },
         {
          "n": 8,
+         "tipus": "cap",
          "name": "Centro de Salud Ángela Uriarte",
          "start": "Distrito de Puente de Vallecas",
          "info": "2,97 km · circular · 36–45 min caminando",
@@ -1688,6 +1805,7 @@
         },
         {
          "n": 18,
+         "tipus": "cap",
          "name": "Centro de Salud Buenos Aires",
          "start": "Distrito de Puente de Vallecas",
          "info": "2,97 km · circular · 36–45 min caminando",
@@ -1695,6 +1813,7 @@
         },
         {
          "n": 22,
+         "tipus": "cap",
          "name": "Centro de Salud Campo de la Paloma",
          "start": "Distrito de Puente de Vallecas",
          "info": "2,21 km · circular · 27–33 min caminando",
@@ -1702,6 +1821,7 @@
         },
         {
          "n": 46,
+         "tipus": "cap",
          "name": "Centro de Salud Federica Montseny",
          "start": "Distrito de Puente de Vallecas",
          "info": "2,37 km · circular · 28–36 min caminando",
@@ -1709,6 +1829,7 @@
         },
         {
          "n": 89,
+         "tipus": "cap",
          "name": "Centro de Salud Numancia",
          "start": "Distrito de Puente de Vallecas",
          "info": "2,65 km · circular · 32–40 min caminando",
@@ -1716,6 +1837,7 @@
         },
         {
          "n": 106,
+         "tipus": "cap",
          "name": "Centro de Salud Rafael Alberti",
          "start": "Distrito de Puente de Vallecas",
          "info": "2,33 km · circular · 28–35 min caminando",
@@ -1739,6 +1861,7 @@
        "routes": [
         {
          "n": 38,
+         "tipus": "cap",
          "name": "Centro de Salud El Espinillo",
          "start": "Distrito de Villaverde",
          "info": "2,86 km · circular · 34–43 min caminando",
@@ -1747,6 +1870,7 @@
         },
         {
          "n": 75,
+         "tipus": "cap",
          "name": "Centro de Salud Los Ángeles",
          "start": "Distrito de Villaverde",
          "info": "1,81 km · circular · 22–27 min caminando",
@@ -1755,6 +1879,7 @@
         },
         {
          "n": 77,
+         "tipus": "cap",
          "name": "Centro de Salud Los Rosales",
          "start": "Distrito de Villaverde",
          "info": "2,51 km · circular · 30–38 min caminando",
@@ -1763,6 +1888,7 @@
         },
         {
          "n": 99,
+         "tipus": "cap",
          "name": "Centro de Salud Potes",
          "start": "Distrito de Villaverde",
          "info": "2,69 km · circular · 32–40 min caminando",
@@ -1771,6 +1897,7 @@
         },
         {
          "n": 109,
+         "tipus": "cap",
          "name": "Centro de Salud San Andrés",
          "start": "Distrito de Villaverde",
          "info": "2,45 km · circular · 29–37 min caminando",
@@ -1779,6 +1906,7 @@
         },
         {
          "n": 110,
+         "tipus": "cap",
          "name": "Centro de Salud San Cristóbal",
          "start": "Distrito de Villaverde",
          "info": "2,53 km · circular · 30–38 min caminando",
@@ -1828,6 +1956,7 @@
        "routes": [
         {
          "n": 401,
+         "tipus": "equipaments",
          "name": "Biblioteca Pío Baroja",
          "info": "2,31 km · circular · 28–35 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296871965",
@@ -1836,6 +1965,7 @@
         },
         {
          "n": 402,
+         "tipus": "equipaments",
          "name": "Centro Cultural Casa del Reloj",
          "info": "2,39 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872063",
@@ -1844,6 +1974,7 @@
         },
         {
          "n": 403,
+         "tipus": "equipaments",
          "name": "Centro Dotacional Integrado Ángel del Río",
          "info": "2,24 km · circular · 27–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872019",
@@ -1852,6 +1983,7 @@
         },
         {
          "n": 404,
+         "tipus": "equipaments",
          "name": "Centro Cultural Gloria Fuertes + Biblioteca Gloria Fuertes",
          "info": "2,39 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872143",
@@ -1860,6 +1992,7 @@
         },
         {
          "n": 405,
+         "tipus": "equipaments",
          "name": "Centro Cultural y Sociocultural Villa de Barajas",
          "info": "2,43 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872168",
@@ -1868,6 +2001,7 @@
         },
         {
          "n": 406,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Teresa de Calcuta",
          "info": "2,33 km · circular · 28–35 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872226",
@@ -1891,6 +2025,7 @@
        "routes": [
         {
          "n": 407,
+         "tipus": "equipaments",
          "name": "Biblioteca Ana María Matute",
          "info": "2,29 km · circular · 27–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872343",
@@ -1899,6 +2034,7 @@
         },
         {
          "n": 408,
+         "tipus": "equipaments",
          "name": "Biblioteca La Chata",
          "info": "2,28 km · circular · 27–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872351",
@@ -1907,6 +2043,7 @@
         },
         {
          "n": 409,
+         "tipus": "equipaments",
          "name": "Biblioteca Luis Rosales",
          "info": "2,89 km · circular · 35–43 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872375",
@@ -1915,6 +2052,7 @@
         },
         {
          "n": 410,
+         "tipus": "equipaments",
          "name": "Biblioteca Victoria Prego",
          "info": "2,56 km · circular · 31–38 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872384",
@@ -1923,6 +2061,7 @@
         },
         {
          "n": 411,
+         "tipus": "equipaments",
          "name": "Centro Cultural Fernando Lázaro Carreter",
          "info": "2,50 km · circular · 30–38 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872454",
@@ -1931,6 +2070,7 @@
         },
         {
          "n": 412,
+         "tipus": "equipaments",
          "name": "Centro Cultural San Francisco La Prensa",
          "info": "2,63 km · circular · 32–39 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872466",
@@ -1939,6 +2079,7 @@
         },
         {
          "n": 413,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Blasco Ibáñez",
          "info": "2,25 km · circular · 27–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872474",
@@ -1947,6 +2088,7 @@
         },
         {
          "n": 414,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural García Lorca",
          "info": "2,40 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872480",
@@ -1955,6 +2097,7 @@
         },
         {
          "n": 415,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Oporto",
          "info": "2,35 km · circular · 28–35 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872501",
@@ -1978,6 +2121,7 @@
        "routes": [
         {
          "n": 416,
+         "tipus": "equipaments",
          "name": "Biblioteca Benito Pérez Galdós",
          "info": "2,63 km · circular · 32–39 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872535",
@@ -1986,6 +2130,7 @@
         },
         {
          "n": 417,
+         "tipus": "equipaments",
          "name": "Biblioteca Iván de Vargas",
          "info": "2,23 km · circular · 27–33 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872549",
@@ -1994,6 +2139,7 @@
         },
         {
          "n": 418,
+         "tipus": "equipaments",
          "name": "Biblioteca Mario Vargas Llosa",
          "info": "2,12 km · circular · 25–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872556",
@@ -2002,6 +2148,7 @@
         },
         {
          "n": 419,
+         "tipus": "equipaments",
          "name": "Centro Cultural Clara del Rey",
          "info": "2,30 km · circular · 28–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872561",
@@ -2010,6 +2157,7 @@
         },
         {
          "n": 420,
+         "tipus": "equipaments",
          "name": "Centro Cultural Lavapiés",
          "info": "2,80 km · circular · 34–42 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872574",
@@ -2018,6 +2166,7 @@
         },
         {
          "n": 421,
+         "tipus": "equipaments",
          "name": "Centro Cultural Puerta de Toledo + Biblioteca Pedro Salinas",
          "info": "2,72 km · circular · 33–41 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872582",
@@ -2026,6 +2175,7 @@
         },
         {
          "n": 422,
+         "tipus": "equipaments",
          "name": "Espacio Cultural Serrería Belga",
          "info": "2,63 km · circular · 32–39 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872585",
@@ -2049,6 +2199,7 @@
        "routes": [
         {
          "n": 423,
+         "tipus": "equipaments",
          "name": "Biblioteca Dámaso Alonso",
          "info": "2,85 km · circular · 34–43 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872628",
@@ -2057,6 +2208,7 @@
         },
         {
          "n": 424,
+         "tipus": "equipaments",
          "name": "Centro Cultural Nicolás Salmerón + Biblioteca Francisco Ibáñez",
          "info": "2,89 km · circular · 35–43 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872642",
@@ -2065,6 +2217,7 @@
         },
         {
          "n": 425,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Luis Gonzaga",
          "info": "2,89 km · circular · 35–43 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872656",
@@ -2073,6 +2226,7 @@
         },
         {
          "n": 426,
+         "tipus": "equipaments",
          "name": "Espacio Cultural Antonio López",
          "info": "2,71 km · circular · 33–41 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872672",
@@ -2081,6 +2235,7 @@
         },
         {
          "n": 427,
+         "tipus": "equipaments",
          "name": "Biblioteca José Luis Sampedro",
          "info": "2,45 km · circular · 29–37 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872687",
@@ -2089,6 +2244,7 @@
         },
         {
          "n": 428,
+         "tipus": "equipaments",
          "name": "Biblioteca Ruiz Egea",
          "info": "2,66 km · circular · 32–40 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872710",
@@ -2097,6 +2253,7 @@
         },
         {
          "n": 429,
+         "tipus": "equipaments",
          "name": "Centro Cultural Galileo",
          "info": "2,24 km · circular · 27–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872720",
@@ -2120,6 +2277,7 @@
        "routes": [
         {
          "n": 430,
+         "tipus": "equipaments",
          "name": "Biblioteca La Elipa",
          "info": "2,51 km · circular · 30–38 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872730",
@@ -2128,6 +2286,7 @@
         },
         {
          "n": 431,
+         "tipus": "equipaments",
          "name": "Biblioteca Pablo Neruda",
          "info": "2,87 km · circular · 34–43 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872790",
@@ -2136,6 +2295,7 @@
         },
         {
          "n": 432,
+         "tipus": "equipaments",
          "name": "Centro Cultural La Elipa",
          "info": "2,41 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872817",
@@ -2144,6 +2304,7 @@
         },
         {
          "n": 433,
+         "tipus": "equipaments",
          "name": "Centro Cultural Príncipe de Asturias + Biblioteca Ciudad Lineal",
          "info": "2,38 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872835",
@@ -2152,6 +2313,7 @@
         },
         {
          "n": 434,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Ciudad Lineal",
          "info": "2,79 km · circular · 33–42 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872898",
@@ -2160,6 +2322,7 @@
         },
         {
          "n": 435,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Siena",
          "info": "2,46 km · circular · 30–37 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872903",
@@ -2183,6 +2346,7 @@
        "routes": [
         {
          "n": 436,
+         "tipus": "equipaments",
          "name": "Biblioteca Rafael Alberti",
          "info": "2,33 km · circular · 28–35 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872916",
@@ -2191,6 +2355,7 @@
         },
         {
          "n": 437,
+         "tipus": "equipaments",
          "name": "Centro Cultural Alfredo Kraus",
          "info": "2,16 km · circular · 26–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872922",
@@ -2199,6 +2364,7 @@
         },
         {
          "n": 438,
+         "tipus": "equipaments",
          "name": "Centro Cultural La Vaguada + Biblioteca José Saramago",
          "info": "2,65 km · circular · 32–40 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872932",
@@ -2207,6 +2373,7 @@
         },
         {
          "n": 439,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Alfonso XII (El Pardo)",
          "info": "2,47 km · circular · 30–37 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296872995",
@@ -2215,6 +2382,7 @@
         },
         {
          "n": 440,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Las Tablas",
          "info": "2,54 km · circular · 30–38 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873021",
@@ -2223,6 +2391,7 @@
         },
         {
          "n": 441,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Montecarmelo",
          "info": "2,73 km · circular · 33–41 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873038",
@@ -2231,6 +2400,7 @@
         },
         {
          "n": 442,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Rafael de León",
          "info": "2,18 km · circular · 26–33 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873050",
@@ -2239,6 +2409,7 @@
         },
         {
          "n": 443,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Valle Inclán",
          "info": "2,39 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873060",
@@ -2247,6 +2418,7 @@
         },
         {
          "n": 444,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Valverde",
          "info": "2,49 km · circular · 30–37 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873072",
@@ -2270,6 +2442,7 @@
        "routes": [
         {
          "n": 445,
+         "tipus": "equipaments",
          "name": "Biblioteca Hortaleza",
          "info": "2,24 km · circular · 27–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873076",
@@ -2278,6 +2451,7 @@
         },
         {
          "n": 446,
+         "tipus": "equipaments",
          "name": "Centro Cultural Alfonso Ussía-Valdebebas",
          "info": "2,28 km · circular · 27–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873083",
@@ -2286,6 +2460,7 @@
         },
         {
          "n": 447,
+         "tipus": "equipaments",
          "name": "Centro Cultural Carril del Conde",
          "info": "2,31 km · circular · 28–35 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873142",
@@ -2294,6 +2469,7 @@
         },
         {
          "n": 448,
+         "tipus": "equipaments",
          "name": "Centro Cultural Federico Chueca",
          "info": "2,45 km · circular · 29–37 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873147",
@@ -2302,6 +2478,7 @@
         },
         {
          "n": 449,
+         "tipus": "equipaments",
          "name": "Centro Cultural Hortaleza",
          "info": "2,13 km · circular · 26–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873162",
@@ -2310,6 +2487,7 @@
         },
         {
          "n": 450,
+         "tipus": "equipaments",
          "name": "Centro Cultural Huerta de la Salud + Biblioteca Huerta de la Salud",
          "info": "2,82 km · circular · 34–42 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873185",
@@ -2318,6 +2496,7 @@
         },
         {
          "n": 451,
+         "tipus": "equipaments",
          "name": "Centro Cultural Sanchinarro-Hispanidad + Biblioteca María Lejárraga",
          "info": "2,70 km · circular · 32–40 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873191",
@@ -2326,6 +2505,7 @@
         },
         {
          "n": 452,
+         "tipus": "equipaments",
          "name": "Centro Integrado Santiago Apóstol",
          "info": "2,34 km · circular · 28–35 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873204",
@@ -2349,6 +2529,7 @@
        "routes": [
         {
          "n": 453,
+         "tipus": "equipaments",
          "name": "Auditorio Paco de Lucía",
          "info": "2,55 km · circular · 31–38 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873211",
@@ -2357,6 +2538,7 @@
         },
         {
          "n": 454,
+         "tipus": "equipaments",
          "name": "Biblioteca Antonio Mingote",
          "info": "2,87 km · circular · 34–43 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873233",
@@ -2365,6 +2547,7 @@
         },
         {
          "n": 455,
+         "tipus": "equipaments",
          "name": "Biblioteca Ángel González",
          "info": "2,50 km · circular · 30–38 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873342",
@@ -2373,6 +2556,7 @@
         },
         {
          "n": 456,
+         "tipus": "equipaments",
          "name": "Centro Cultural Fernando de los Ríos + Biblioteca Aluche",
          "info": "2,48 km · circular · 30–37 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873351",
@@ -2381,6 +2565,7 @@
         },
         {
          "n": 457,
+         "tipus": "equipaments",
          "name": "Centro Cultural José Luis Sampedro",
          "info": "2,43 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873357",
@@ -2389,6 +2574,7 @@
         },
         {
          "n": 458,
+         "tipus": "equipaments",
          "name": "Centro Cultural Miguel Hernández",
          "info": "2,24 km · circular · 27–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873368",
@@ -2412,6 +2598,7 @@
        "routes": [
         {
          "n": 459,
+         "tipus": "equipaments",
          "name": "Centro Cultural Sara Montiel",
          "info": "2,15 km · circular · 26–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873391",
@@ -2420,6 +2607,7 @@
         },
         {
          "n": 460,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Almirante Churruca",
          "info": "2,32 km · circular · 28–35 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873401",
@@ -2428,6 +2616,7 @@
         },
         {
          "n": 461,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural El Greco",
          "info": "2,54 km · circular · 30–38 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873466",
@@ -2436,6 +2625,7 @@
         },
         {
          "n": 462,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Latina",
          "info": "2,16 km · circular · 26–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873471",
@@ -2444,6 +2634,7 @@
         },
         {
          "n": 463,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Rosario de Acuña",
          "info": "2,74 km · circular · 33–41 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873634",
@@ -2467,6 +2658,7 @@
        "routes": [
         {
          "n": 464,
+         "tipus": "equipaments",
          "name": "Biblioteca José Acuña",
          "info": "2,23 km · circular · 27–33 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873641",
@@ -2475,6 +2667,7 @@
         },
         {
          "n": 465,
+         "tipus": "equipaments",
          "name": "Centro Cultural Agustín Díaz",
          "info": "2,65 km · circular · 32–40 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873653",
@@ -2483,6 +2676,7 @@
         },
         {
          "n": 466,
+         "tipus": "equipaments",
          "name": "Centro Cultural El Plantío",
          "info": "2,59 km · circular · 31–39 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873672",
@@ -2491,6 +2685,7 @@
         },
         {
          "n": 467,
+         "tipus": "equipaments",
          "name": "Centro Cultural Juan Genovés",
          "info": "2,16 km · circular · 26–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873688",
@@ -2499,6 +2694,7 @@
         },
         {
          "n": 468,
+         "tipus": "equipaments",
          "name": "Centro Cultural Juan Gris",
          "info": "2,36 km · circular · 28–35 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873698",
@@ -2507,6 +2703,7 @@
         },
         {
          "n": 469,
+         "tipus": "equipaments",
          "name": "Centro Cultural Julio Cortázar",
          "info": "2,26 km · circular · 27–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873704",
@@ -2515,6 +2712,7 @@
         },
         {
          "n": 470,
+         "tipus": "equipaments",
          "name": "Biblioteca Javier Marías",
          "info": "2,47 km · circular · 30–37 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873730",
@@ -2523,6 +2721,7 @@
         },
         {
          "n": 471,
+         "tipus": "equipaments",
          "name": "Centro Cultural El Torito",
          "info": "2,44 km · circular · 29–37 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873774",
@@ -2531,6 +2730,7 @@
         },
         {
          "n": 472,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Eduardo Chillida + Biblioteca Miguel Delibes",
          "info": "2,85 km · circular · 34–43 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873797",
@@ -2539,6 +2739,7 @@
         },
         {
          "n": 473,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Juvenil de Moratalaz",
          "info": "2,30 km · circular · 28–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873803",
@@ -2562,6 +2763,7 @@
        "routes": [
         {
          "n": 474,
+         "tipus": "equipaments",
          "name": "Biblioteca Miguel Hernández",
          "info": "2,35 km · circular · 28–35 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873837",
@@ -2570,6 +2772,7 @@
         },
         {
          "n": 475,
+         "tipus": "equipaments",
          "name": "Biblioteca Portazgo",
          "info": "2,19 km · circular · 26–33 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873869",
@@ -2578,6 +2781,7 @@
         },
         {
          "n": 476,
+         "tipus": "equipaments",
          "name": "Biblioteca Vallecas",
          "info": "2,74 km · circular · 33–41 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873875",
@@ -2586,6 +2790,7 @@
         },
         {
          "n": 477,
+         "tipus": "equipaments",
          "name": "Centro Cultural El Pozo del Tío Raimundo + Biblioteca Pozo del Tío Raimundo",
          "info": "2,43 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873882",
@@ -2594,6 +2799,7 @@
         },
         {
          "n": 478,
+         "tipus": "equipaments",
          "name": "Centro Cultural Lope de Vega",
          "info": "2,13 km · circular · 26–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873902",
@@ -2602,6 +2808,7 @@
         },
         {
          "n": 479,
+         "tipus": "equipaments",
          "name": "Centro Cultural Paco Rabal + Biblioteca Paco Rabal",
          "info": "2,15 km · circular · 26–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873932",
@@ -2610,6 +2817,7 @@
         },
         {
          "n": 480,
+         "tipus": "equipaments",
          "name": "Centro Intergeneracional Río Esmeralda",
          "info": "2,18 km · circular · 26–33 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296873942",
@@ -2618,6 +2826,7 @@
         },
         {
          "n": 481,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Alberto Sánchez",
          "info": "2,52 km · circular · 30–38 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874049",
@@ -2626,6 +2835,7 @@
         },
         {
          "n": 482,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Aula de Aire Libre y Talleres de Creatividad",
          "info": "2,80 km · circular · 34–42 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874059",
@@ -2649,6 +2859,7 @@
        "routes": [
         {
          "n": 483,
+         "tipus": "equipaments",
          "name": "Biblioteca Elena Fortún",
          "info": "2,12 km · circular · 25–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874072",
@@ -2657,6 +2868,7 @@
         },
         {
          "n": 484,
+         "tipus": "equipaments",
          "name": "Biblioteca Eugenio Trías",
          "info": "2,58 km · circular · 31–39 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874078",
@@ -2665,6 +2877,7 @@
         },
         {
          "n": 485,
+         "tipus": "equipaments",
          "name": "Centro Cultural Las Californias",
          "info": "2,32 km · circular · 28–35 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874094",
@@ -2673,6 +2886,7 @@
         },
         {
          "n": 486,
+         "tipus": "equipaments",
          "name": "Centro Cultural Mercado de Ibiza",
          "info": "2,12 km · circular · 25–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874126",
@@ -2681,6 +2895,7 @@
         },
         {
          "n": 487,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Clara Campoamor",
          "info": "2,73 km · circular · 33–41 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874149",
@@ -2689,6 +2904,7 @@
         },
         {
          "n": 488,
+         "tipus": "equipaments",
          "name": "Centro Cultural Buenavista + Biblioteca David Gistau",
          "info": "2,45 km · circular · 29–37 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874159",
@@ -2697,6 +2913,7 @@
         },
         {
          "n": 489,
+         "tipus": "equipaments",
          "name": "Centro Cultural Emilia Pardo Bazán",
          "info": "2,67 km · circular · 32–40 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874174",
@@ -2705,6 +2922,7 @@
         },
         {
          "n": 490,
+         "tipus": "equipaments",
          "name": "Centro Cultural Quinta del Berro-Rafael Altamira",
          "info": "2,62 km · circular · 31–39 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874197",
@@ -2713,6 +2931,7 @@
         },
         {
          "n": 491,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Maestro Alonso",
          "info": "2,42 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874331",
@@ -2721,6 +2940,7 @@
         },
         {
          "n": 492,
+         "tipus": "equipaments",
          "name": "Espacio Cultural Núñez de Balboa 40",
          "info": "2,23 km · circular · 27–33 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874338",
@@ -2744,6 +2964,7 @@
        "routes": [
         {
          "n": 493,
+         "tipus": "equipaments",
          "name": "Biblioteca José Hierro",
          "info": "2,25 km · circular · 27–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874356",
@@ -2752,6 +2973,7 @@
         },
         {
          "n": 494,
+         "tipus": "equipaments",
          "name": "Centro Cultural Antonio Machado + Biblioteca San Blas",
          "info": "2,49 km · circular · 30–37 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874362",
@@ -2760,6 +2982,7 @@
         },
         {
          "n": 495,
+         "tipus": "equipaments",
          "name": "Centro Cultural Buero Vallejo + Biblioteca Canillejas",
          "info": "2,40 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874367",
@@ -2768,6 +2991,7 @@
         },
         {
          "n": 496,
+         "tipus": "equipaments",
          "name": "Centro Cultural Ciudad Pegaso",
          "info": "2,50 km · circular · 30–38 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874393",
@@ -2776,6 +3000,7 @@
         },
         {
          "n": 497,
+         "tipus": "equipaments",
          "name": "Centro Cultural José Luis López Vázquez",
          "info": "2,16 km · circular · 26–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874410",
@@ -2784,6 +3009,7 @@
         },
         {
          "n": 498,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Miguel de Cervantes",
          "info": "2,70 km · circular · 32–40 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874466",
@@ -2792,6 +3018,7 @@
         },
         {
          "n": 499,
+         "tipus": "equipaments",
          "name": "Espacio Abierto Quinta de los Molinos",
          "info": "2,20 km · circular · 26–33 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874495",
@@ -2815,6 +3042,7 @@
        "routes": [
         {
          "n": 500,
+         "tipus": "equipaments",
          "name": "Biblioteca Manuel Vázquez Montalbán",
          "info": "2,72 km · circular · 33–41 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874522",
@@ -2823,6 +3051,7 @@
         },
         {
          "n": 501,
+         "tipus": "equipaments",
          "name": "Centro Cultural Eduardo Úrculo + Biblioteca María Zambrano",
          "info": "2,50 km · circular · 30–38 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874601",
@@ -2831,6 +3060,7 @@
         },
         {
          "n": 502,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural José de Espronceda",
          "info": "2,37 km · circular · 28–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874631",
@@ -2839,6 +3069,7 @@
         },
         {
          "n": 503,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Tetuán",
          "info": "2,41 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874640",
@@ -2847,6 +3078,7 @@
         },
         {
          "n": 504,
+         "tipus": "equipaments",
          "name": "Biblioteca San Fermín",
          "info": "2,77 km · circular · 33–42 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874651",
@@ -2855,6 +3087,7 @@
         },
         {
          "n": 505,
+         "tipus": "equipaments",
          "name": "Centro Cultural Meseta de Orcasitas",
          "info": "2,18 km · circular · 26–33 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874668",
@@ -2863,6 +3096,7 @@
         },
         {
          "n": 506,
+         "tipus": "equipaments",
          "name": "Centro Cultural Orcasur + Biblioteca Gabriel García Márquez",
          "info": "2,44 km · circular · 29–37 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874674",
@@ -2871,6 +3105,7 @@
         },
         {
          "n": 507,
+         "tipus": "equipaments",
          "name": "Centro Cultural Usera 1 + Biblioteca José Hierro",
          "info": "2,64 km · circular · 32–40 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874684",
@@ -2879,6 +3114,7 @@
         },
         {
          "n": 508,
+         "tipus": "equipaments",
          "name": "Centro Cultural Usera 2",
          "info": "2,12 km · circular · 25–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874710",
@@ -2887,6 +3123,7 @@
         },
         {
          "n": 509,
+         "tipus": "equipaments",
          "name": "Centro de Educación Ambiental y Cultural Maris Stella",
          "info": "2,54 km · circular · 30–38 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874727",
@@ -2910,6 +3147,7 @@
        "routes": [
         {
          "n": 510,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Cánovas del Castillo",
          "info": "2,47 km · circular · 30–37 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874737",
@@ -2918,6 +3156,7 @@
         },
         {
          "n": 511,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Juvenil de Usera",
          "info": "2,25 km · circular · 27–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874861",
@@ -2926,6 +3165,7 @@
         },
         {
          "n": 512,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural San Fermín",
          "info": "2,65 km · circular · 32–40 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874872",
@@ -2934,6 +3174,7 @@
         },
         {
          "n": 513,
+         "tipus": "equipaments",
          "name": "Centro Cultural El Madroño + Biblioteca Vicálvaro",
          "info": "2,48 km · circular · 30–37 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874904",
@@ -2942,6 +3183,7 @@
         },
         {
          "n": 514,
+         "tipus": "equipaments",
          "name": "Centro Cultural Fuente de San Pedro-Valderrivas",
          "info": "2,15 km · circular · 26–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874912",
@@ -2950,6 +3192,7 @@
         },
         {
          "n": 515,
+         "tipus": "equipaments",
          "name": "Centro Cultural Valdebernardo + Biblioteca Francisco Ayala",
          "info": "2,12 km · circular · 25–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874935",
@@ -2958,6 +3201,7 @@
         },
         {
          "n": 516,
+         "tipus": "equipaments",
          "name": "Centro Social Polivalente de Vicálvaro",
          "info": "2,25 km · circular · 27–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874966",
@@ -2981,6 +3225,7 @@
        "routes": [
         {
          "n": 517,
+         "tipus": "equipaments",
          "name": "Biblioteca Gerardo Diego",
          "info": "2,56 km · circular · 31–38 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874977",
@@ -2989,6 +3234,7 @@
         },
         {
          "n": 518,
+         "tipus": "equipaments",
          "name": "Centro Cultural Benjamín Palencia + Biblioteca Benjamín Palencia",
          "info": "2,55 km · circular · 31–38 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296874991",
@@ -2997,6 +3243,7 @@
         },
         {
          "n": 519,
+         "tipus": "equipaments",
          "name": "Centro Cultural Pilar Miró + Biblioteca Luis Martín Santos",
          "info": "2,29 km · circular · 27–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296875001",
@@ -3005,6 +3252,7 @@
         },
         {
          "n": 520,
+         "tipus": "equipaments",
          "name": "Centro Cultural Zazuar",
          "info": "2,42 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296875007",
@@ -3013,6 +3261,7 @@
         },
         {
          "n": 521,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Francisco Fatou",
          "info": "2,21 km · circular · 27–33 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296875153",
@@ -3021,6 +3270,7 @@
         },
         {
          "n": 522,
+         "tipus": "equipaments",
          "name": "Biblioteca María Moliner",
          "info": "2,30 km · circular · 28–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296875172",
@@ -3029,6 +3279,7 @@
         },
         {
          "n": 523,
+         "tipus": "equipaments",
          "name": "Centro Cultural Los Rosales",
          "info": "2,40 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296875178",
@@ -3037,6 +3288,7 @@
         },
         {
          "n": 524,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Bohemios",
          "info": "2,34 km · circular · 28–35 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296875200",
@@ -3045,6 +3297,7 @@
         },
         {
          "n": 525,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Marconi",
          "info": "2,32 km · circular · 28–35 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296875212",
@@ -3053,6 +3306,7 @@
         },
         {
          "n": 526,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural San Cristóbal de los Ángeles",
          "info": "2,44 km · circular · 29–37 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296875227",
@@ -3076,6 +3330,7 @@
        "routes": [
         {
          "n": 527,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Santa Petronila",
          "info": "2,56 km · circular · 31–38 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296875237",
@@ -3084,6 +3339,7 @@
         },
         {
          "n": 528,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Ágata",
          "info": "2,63 km · circular · 32–39 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296875243",
@@ -3092,6 +3348,7 @@
         },
         {
          "n": 529,
+         "tipus": "equipaments",
          "name": "Edificio Sociocultural Marta Escudero Díaz-Tejeiro + Biblioteca Francisco Umbral",
          "info": "2,56 km · circular · 31–38 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296875255",
@@ -3140,6 +3397,7 @@
        "routes": [
         {
          "n": 600,
+         "tipus": "parcs",
          "name": "Parque de Atenas",
          "info": "1,93 km · circular · 23–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296944753",
@@ -3148,6 +3406,7 @@
         },
         {
          "n": 601,
+         "tipus": "parcs",
          "name": "Parque de la Cornisa",
          "info": "1,70 km · circular · 20–26 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296945041",
@@ -3155,6 +3414,7 @@
         },
         {
          "n": 602,
+         "tipus": "parcs",
          "name": "Jardines de las Vistillas",
          "info": "2,06 km · circular · 25–31 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296945076",
@@ -3163,6 +3423,7 @@
         },
         {
          "n": 603,
+         "tipus": "parcs",
          "name": "Jardines de Sabatini",
          "info": "2,09 km · circular · 25–31 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296945137",
@@ -3171,6 +3432,7 @@
         },
         {
          "n": 604,
+         "tipus": "parcs",
          "name": "Jardines del Príncipe de Anglona",
          "info": "1,99 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296945172",
@@ -3179,6 +3441,7 @@
         },
         {
          "n": 605,
+         "tipus": "parcs",
          "name": "Parque Enrique Tierno Galván",
          "info": "2,09 km · circular · 25–31 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296945190",
@@ -3187,6 +3450,7 @@
         },
         {
          "n": 606,
+         "tipus": "parcs",
          "name": "Parque de las Peñuelas",
          "info": "1,90 km · circular · 23–28 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296945242",
@@ -3195,6 +3459,7 @@
         },
         {
          "n": 607,
+         "tipus": "parcs",
          "name": "Parque del Bronce",
          "info": "1,85 km · circular · 22–28 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296945282",
@@ -3202,6 +3467,7 @@
         },
         {
          "n": 608,
+         "tipus": "parcs",
          "name": "Plaza de Luca de Tena",
          "info": "1,73 km · circular · 21–26 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296945341",
@@ -3209,6 +3475,7 @@
         },
         {
          "n": 609,
+         "tipus": "parcs",
          "name": "Madrid Río (tramo de Arganzuela)",
          "info": "1,90 km · circular · 23–28 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296945395",
@@ -3231,6 +3498,7 @@
        "routes": [
         {
          "n": 610,
+         "tipus": "parcs",
          "name": "Jardines del Buen Retiro",
          "info": "1,78 km · circular · 21–27 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296945446",
@@ -3239,6 +3507,7 @@
         },
         {
          "n": 611,
+         "tipus": "parcs",
          "name": "Parque Roma",
          "info": "2,00 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296945488",
@@ -3247,6 +3516,7 @@
         },
         {
          "n": 612,
+         "tipus": "parcs",
          "name": "Parque Martin Luther King",
          "info": "1,89 km · circular · 23–28 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296945504",
@@ -3255,6 +3525,7 @@
         },
         {
          "n": 615,
+         "tipus": "parcs",
          "name": "Quinta de la Fuente del Berro",
          "info": "1,92 km · circular · 23–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296945579",
@@ -3263,6 +3534,7 @@
         },
         {
          "n": 616,
+         "tipus": "parcs",
          "name": "Parque de Sancho Dávila",
          "info": "1,94 km · circular · 23–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296945609",
@@ -3271,6 +3543,7 @@
         },
         {
          "n": 617,
+         "tipus": "parcs",
          "name": "Parque de Las Avenidas",
          "info": "1,73 km · circular · 21–26 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296945698",
@@ -3279,6 +3552,7 @@
         },
         {
          "n": 618,
+         "tipus": "parcs",
          "name": "Parque María Eva Duarte de Perón",
          "info": "1,78 km · circular · 21–27 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296945739",
@@ -3287,6 +3561,7 @@
         },
         {
          "n": 619,
+         "tipus": "parcs",
          "name": "Jardines del Descubrimiento",
          "info": "2,00 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296945766",
@@ -3310,6 +3585,7 @@
        "routes": [
         {
          "n": 620,
+         "tipus": "parcs",
          "name": "Parque de Berlín",
          "info": "1,95 km · circular · 23–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296945823",
@@ -3318,6 +3594,7 @@
         },
         {
          "n": 621,
+         "tipus": "parcs",
          "name": "Pinar de Chamartín",
          "info": "1,73 km · circular · 21–26 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296945896",
@@ -3325,6 +3602,7 @@
         },
         {
          "n": 622,
+         "tipus": "parcs",
          "name": "Jardines de San Fernando",
          "info": "2,07 km · circular · 25–31 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296945941",
@@ -3332,6 +3610,7 @@
         },
         {
          "n": 624,
+         "tipus": "parcs",
          "name": "Paseo de los Cerezos",
          "info": "1,67 km · circular · 20–25 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296945984",
@@ -3339,6 +3618,7 @@
         },
         {
          "n": 625,
+         "tipus": "parcs",
          "name": "Parque Agustín Rodríguez Sahagún (Huerta del Obispo)",
          "info": "1,81 km · circular · 22–27 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296946014",
@@ -3347,6 +3627,7 @@
         },
         {
          "n": 626,
+         "tipus": "parcs",
          "name": "Parque Agustín Rodríguez Sahagún",
          "info": "1,68 km · circular · 20–25 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296946047",
@@ -3355,6 +3636,7 @@
         },
         {
          "n": 627,
+         "tipus": "parcs",
          "name": "Parque de La Ventilla",
          "info": "1,77 km · circular · 21–27 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296946096",
@@ -3378,6 +3660,7 @@
        "routes": [
         {
          "n": 629,
+         "tipus": "parcs",
          "name": "Jardines de Enrique Herreros",
          "info": "2,03 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296946174",
@@ -3385,6 +3668,7 @@
         },
         {
          "n": 630,
+         "tipus": "parcs",
          "name": "Plaza de Olavide",
          "info": "1,94 km · circular · 23–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296946193",
@@ -3392,6 +3676,7 @@
         },
         {
          "n": 631,
+         "tipus": "parcs",
          "name": "Plaza del Conde del Valle de Súchil",
          "info": "2,03 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296946242",
@@ -3399,6 +3684,7 @@
         },
         {
          "n": 632,
+         "tipus": "parcs",
          "name": "Parque de José Luis Sampedro",
          "info": "2,12 km · circular · 25–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296946368",
@@ -3406,6 +3692,7 @@
         },
         {
          "n": 633,
+         "tipus": "parcs",
          "name": "Parque de La Vaguada",
          "info": "1,87 km · circular · 22–28 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296946515",
@@ -3414,6 +3701,7 @@
         },
         {
          "n": 634,
+         "tipus": "parcs",
          "name": "Parque del Norte-Carmen Tagle",
          "info": "2,11 km · circular · 25–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296946542",
@@ -3422,6 +3710,7 @@
         },
         {
          "n": 635,
+         "tipus": "parcs",
          "name": "Parque de Alcazaba",
          "info": "1,72 km · circular · 21–26 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296946602",
@@ -3430,6 +3719,7 @@
         },
         {
          "n": 637,
+         "tipus": "parcs",
          "name": "Parque Gabriela Mistral",
          "info": "1,91 km · circular · 23–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296946652",
@@ -3452,6 +3742,7 @@
        "routes": [
         {
          "n": 638,
+         "tipus": "parcs",
          "name": "Parque del Oeste",
          "info": "2,07 km · circular · 25–31 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296946675",
@@ -3460,6 +3751,7 @@
         },
         {
          "n": 639,
+         "tipus": "parcs",
          "name": "Parque de la Bombilla",
          "info": "1,90 km · circular · 23–28 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296946708",
@@ -3468,6 +3760,7 @@
         },
         {
          "n": 640,
+         "tipus": "parcs",
          "name": "Parque de la Dehesa de la Villa",
          "info": "1,79 km · circular · 21–27 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296946734",
@@ -3476,6 +3769,7 @@
         },
         {
          "n": 641,
+         "tipus": "parcs",
          "name": "Casa de Campo",
          "info": "2,99 km · circular · 36–45 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296946746",
@@ -3483,6 +3777,7 @@
         },
         {
          "n": 642,
+         "tipus": "parcs",
          "name": "Parque de Arroyo Pozuelo",
          "info": "1,89 km · circular · 23–28 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296946772",
@@ -3491,6 +3786,7 @@
         },
         {
          "n": 643,
+         "tipus": "parcs",
          "name": "Parque de Las Cruces",
          "info": "1,85 km · circular · 22–28 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296946840",
@@ -3499,6 +3795,7 @@
         },
         {
          "n": 644,
+         "tipus": "parcs",
          "name": "Parque de Caramuel",
          "info": "1,66 km · circular · 20–25 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296946857",
@@ -3507,6 +3804,7 @@
         },
         {
          "n": 645,
+         "tipus": "parcs",
          "name": "Parque de Aluche",
          "info": "2,07 km · circular · 25–31 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296946874",
@@ -3515,6 +3813,7 @@
         },
         {
          "n": 646,
+         "tipus": "parcs",
          "name": "Parque del Cerro Almodóvar",
          "info": "1,71 km · circular · 21–26 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296946942",
@@ -3538,6 +3837,7 @@
        "routes": [
         {
          "n": 647,
+         "tipus": "parcs",
          "name": "Parque de San Isidro",
          "info": "1,60 km · circular · 19–24 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296946988",
@@ -3546,6 +3846,7 @@
         },
         {
          "n": 648,
+         "tipus": "parcs",
          "name": "Parque de la Volatería",
          "info": "1,99 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296947028",
@@ -3554,6 +3855,7 @@
         },
         {
          "n": 649,
+         "tipus": "parcs",
          "name": "Parque de Comillas",
          "info": "2,10 km · circular · 25–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296947073",
@@ -3562,6 +3864,7 @@
         },
         {
          "n": 650,
+         "tipus": "parcs",
          "name": "Parque de la Peseta (Salvador Allende)",
          "info": "1,97 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296947123",
@@ -3570,6 +3873,7 @@
         },
         {
          "n": 651,
+         "tipus": "parcs",
          "name": "Parque de Eugenia de Montijo",
          "info": "1,77 km · circular · 21–27 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296947228",
@@ -3578,6 +3882,7 @@
         },
         {
          "n": 652,
+         "tipus": "parcs",
          "name": "Parque de Pradolongo",
          "info": "1,97 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296947272",
@@ -3586,6 +3891,7 @@
         },
         {
          "n": 653,
+         "tipus": "parcs",
          "name": "Parque de Olof Palme",
          "info": "1,89 km · circular · 23–28 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296947329",
@@ -3594,6 +3900,7 @@
         },
         {
          "n": 654,
+         "tipus": "parcs",
          "name": "Parque de Mujeres de Orcasitas",
          "info": "1,93 km · circular · 23–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296947377",
@@ -3602,6 +3909,7 @@
         },
         {
          "n": 655,
+         "tipus": "parcs",
          "name": "Parque Lineal del Manzanares (tramo de Usera)",
          "info": "1,90 km · circular · 23–28 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296947427",
@@ -3609,6 +3917,7 @@
         },
         {
          "n": 656,
+         "tipus": "parcs",
          "name": "Madrid Río (tramo de Usera)",
          "info": "1,66 km · circular · 20–25 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296947457",
@@ -3631,6 +3940,7 @@
        "routes": [
         {
          "n": 657,
+         "tipus": "parcs",
          "name": "Parque Lineal de Palomeras",
          "info": "1,92 km · circular · 23–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296947500",
@@ -3639,6 +3949,7 @@
         },
         {
          "n": 658,
+         "tipus": "parcs",
          "name": "Parque del Cerro del Tío Pío",
          "info": "1,96 km · circular · 24–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296947538",
@@ -3647,6 +3958,7 @@
         },
         {
          "n": 659,
+         "tipus": "parcs",
          "name": "Parque de Azorín",
          "info": "1,96 km · circular · 24–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296947551",
@@ -3655,6 +3967,7 @@
         },
         {
          "n": 660,
+         "tipus": "parcs",
          "name": "Parque de Payaso Fofó",
          "info": "1,86 km · circular · 22–28 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296947602",
@@ -3663,6 +3976,7 @@
         },
         {
          "n": 661,
+         "tipus": "parcs",
          "name": "Jardines del Campo de la Paloma",
          "info": "1,99 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296947643",
@@ -3671,6 +3985,7 @@
         },
         {
          "n": 662,
+         "tipus": "parcs",
          "name": "Parque de Moratalaz",
          "info": "2,04 km · circular · 24–31 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296947663",
@@ -3679,6 +3994,7 @@
         },
         {
          "n": 663,
+         "tipus": "parcs",
          "name": "Parque de Martala (Dionisio Ridruejo)",
          "info": "1,99 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296947686",
@@ -3687,6 +4003,7 @@
         },
         {
          "n": 664,
+         "tipus": "parcs",
          "name": "Parque de Vandel-Pavones Este",
          "info": "1,96 km · circular · 24–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296947709",
@@ -3695,6 +4012,7 @@
         },
         {
          "n": 665,
+         "tipus": "parcs",
          "name": "Parque de Darwin",
          "info": "1,62 km · circular · 19–24 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296947748",
@@ -3703,6 +4021,7 @@
         },
         {
          "n": 666,
+         "tipus": "parcs",
          "name": "Parque de José Bergamín",
          "info": "1,64 km · circular · 20–25 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296947798",
@@ -3726,6 +4045,7 @@
        "routes": [
         {
          "n": 667,
+         "tipus": "parcs",
          "name": "Parque de El Calero",
          "info": "1,84 km · circular · 22–28 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296947843",
@@ -3734,6 +4054,7 @@
         },
         {
          "n": 668,
+         "tipus": "parcs",
          "name": "Parque de Arriaga",
          "info": "2,03 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296947862",
@@ -3742,6 +4063,7 @@
         },
         {
          "n": 669,
+         "tipus": "parcs",
          "name": "Parque Pinar de la Elipa",
          "info": "1,97 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296947912",
@@ -3750,6 +4072,7 @@
         },
         {
          "n": 670,
+         "tipus": "parcs",
          "name": "Parque Forestal de Valdebebas-Felipe VI",
          "info": "1,62 km · circular · 19–24 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296947939",
@@ -3758,6 +4081,7 @@
         },
         {
          "n": 671,
+         "tipus": "parcs",
          "name": "Parque de Juan Pablo II",
          "info": "1,63 km · circular · 20–24 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296947991",
@@ -3766,6 +4090,7 @@
         },
         {
          "n": 672,
+         "tipus": "parcs",
          "name": "Parque de Alfredo Kraus",
          "info": "1,91 km · circular · 23–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296948028",
@@ -3774,6 +4099,7 @@
         },
         {
          "n": 673,
+         "tipus": "parcs",
          "name": "Parque de Pinar del Rey",
          "info": "1,96 km · circular · 24–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296948074",
@@ -3782,6 +4108,7 @@
         },
         {
          "n": 674,
+         "tipus": "parcs",
          "name": "Parque de Villa Rosa-Paco Caño",
          "info": "2,01 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296948090",
@@ -3805,6 +4132,7 @@
        "routes": [
         {
          "n": 675,
+         "tipus": "parcs",
          "name": "Parque de Plata y Castañar",
          "info": "1,99 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296948123",
@@ -3813,6 +4141,7 @@
         },
         {
          "n": 676,
+         "tipus": "parcs",
          "name": "Parque de la Dehesa Boyal",
          "info": "1,60 km · circular · 19–24 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296948180",
@@ -3821,6 +4150,7 @@
         },
         {
          "n": 677,
+         "tipus": "parcs",
          "name": "Parque Forestal Julio Alguacil Gómez",
          "info": "1,88 km · circular · 23–28 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296948234",
@@ -3829,6 +4159,7 @@
         },
         {
          "n": 678,
+         "tipus": "parcs",
          "name": "Parque de Ciudad de los Ángeles",
          "info": "1,93 km · circular · 23–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296948287",
@@ -3837,6 +4168,7 @@
         },
         {
          "n": 679,
+         "tipus": "parcs",
          "name": "Parque de El Espinillo",
          "info": "1,86 km · circular · 22–28 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296948308",
@@ -3845,6 +4177,7 @@
         },
         {
          "n": 680,
+         "tipus": "parcs",
          "name": "Parque de Vallecas Villa-Cataratas",
          "info": "2,04 km · circular · 24–31 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296948346",
@@ -3853,6 +4186,7 @@
         },
         {
          "n": 681,
+         "tipus": "parcs",
          "name": "Parque de la Cañada",
          "info": "1,72 km · circular · 21–26 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296948410",
@@ -3861,6 +4195,7 @@
         },
         {
          "n": 683,
+         "tipus": "parcs",
          "name": "Entorno del Bulevar de la Naturaleza",
          "info": "1,85 km · circular · 22–28 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296948475",
@@ -3869,6 +4204,7 @@
         },
         {
          "n": 684,
+         "tipus": "parcs",
          "name": "Parque de Puerto Porzuna-La Granja de San Ildefonso",
          "info": "2,08 km · circular · 25–31 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296948521",
@@ -3892,6 +4228,7 @@
        "routes": [
         {
          "n": 685,
+         "tipus": "parcs",
          "name": "Parque de Cuña Verde de Vicálvaro",
          "info": "1,97 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296948571",
@@ -3900,6 +4237,7 @@
         },
         {
          "n": 686,
+         "tipus": "parcs",
          "name": "Parque de Vicalvarada",
          "info": "1,66 km · circular · 20–25 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296948638",
@@ -3908,6 +4246,7 @@
         },
         {
          "n": 687,
+         "tipus": "parcs",
          "name": "Parque de Valdebernardo Este",
          "info": "2,06 km · circular · 25–31 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296948694",
@@ -3916,6 +4255,7 @@
         },
         {
          "n": 688,
+         "tipus": "parcs",
          "name": "Parque Forestal de Vicálvaro",
          "info": "1,92 km · circular · 23–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296948756",
@@ -3924,6 +4264,7 @@
         },
         {
          "n": 689,
+         "tipus": "parcs",
          "name": "Pinar de Santa Eugenia",
          "info": "2,18 km · circular · 26–33 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296948785",
@@ -3932,6 +4273,7 @@
         },
         {
          "n": 690,
+         "tipus": "parcs",
          "name": "Parque de San Blas-El Paraíso",
          "info": "1,86 km · circular · 22–28 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296948821",
@@ -3940,6 +4282,7 @@
         },
         {
          "n": 691,
+         "tipus": "parcs",
          "name": "Quinta de los Molinos",
          "info": "1,99 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296948882",
@@ -3948,6 +4291,7 @@
         },
         {
          "n": 692,
+         "tipus": "parcs",
          "name": "Quinta de Torre Arias",
          "info": "2,03 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296948902",
@@ -3956,6 +4300,7 @@
         },
         {
          "n": 693,
+         "tipus": "parcs",
          "name": "Parque de Juan Carlos I",
          "info": "2,00 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296948934",
@@ -3964,6 +4309,7 @@
         },
         {
          "n": 694,
+         "tipus": "parcs",
          "name": "Parque de El Capricho de la Alameda de Osuna",
          "info": "1,80 km · circular · 22–27 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296948960",
@@ -4001,6 +4347,7 @@
        "routes": [
         {
          "n": 701,
+         "tipus": "miradors",
          "name": "Mirador del Palacio Real",
          "start": "Inicio y final: Mirador del Palacio Real",
          "info": "1,45 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -4009,6 +4356,7 @@
         },
         {
          "n": 702,
+         "tipus": "miradors",
          "name": "Mirador del Templo de Debod",
          "start": "Inicio y final: Mirador del Templo de Debod",
          "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -4016,6 +4364,7 @@
         },
         {
          "n": 703,
+         "tipus": "miradors",
          "name": "Mirador de Bailén",
          "start": "Inicio y final: Mirador de Bailén",
          "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -4023,6 +4372,7 @@
         },
         {
          "n": 704,
+         "tipus": "miradors",
          "name": "Mirador de la Huerta de la Partida",
          "start": "Inicio y final: Mirador de la Huerta de la Partida",
          "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -4030,6 +4380,7 @@
         },
         {
          "n": 705,
+         "tipus": "miradors",
          "name": "Mirador del Lago",
          "start": "Inicio y final: Mirador del Lago",
          "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -4037,6 +4388,7 @@
         },
         {
          "n": 706,
+         "tipus": "miradors",
          "name": "Mirador de los 3 Pinos",
          "start": "Inicio y final: Mirador de los 3 Pinos",
          "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -4045,6 +4397,7 @@
         },
         {
          "n": 707,
+         "tipus": "miradors",
          "name": "Mirador de las 6 Panorámicas",
          "start": "Inicio y final: Mirador de las 6 Panorámicas",
          "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -4053,6 +4406,7 @@
         },
         {
          "n": 708,
+         "tipus": "miradors",
          "name": "Mirador Norte del Parque Enrique Tierno Galván",
          "start": "Inicio y final: Mirador Norte del Parque Enrique Tierno Galván",
          "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -4060,6 +4414,7 @@
         },
         {
          "n": 709,
+         "tipus": "miradors",
          "name": "Mirador de Valdebernardo",
          "start": "Inicio y final: Mirador de Valdebernardo",
          "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -4067,6 +4422,7 @@
         },
         {
          "n": 710,
+         "tipus": "miradors",
          "name": "Mirador de Felipe VI",
          "start": "Inicio y final: Mirador de Felipe VI",
          "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -4089,6 +4445,7 @@
        "routes": [
         {
          "n": 5010,
+         "tipus": "miradors",
          "name": "Mirador Berrea",
          "start": "Inicio y final: Mirador Berrea",
          "info": "1,14 km · 14–18 min caminando · 25–40 min con pausas · circular",
@@ -4096,6 +4453,7 @@
         },
         {
          "n": 5012,
+         "tipus": "miradors",
          "name": "Mirador de la Montaña de Príncipe Pío",
          "start": "Inicio y final: Mirador de la Montaña de Príncipe Pío",
          "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -4103,6 +4461,7 @@
         },
         {
          "n": 5013,
+         "tipus": "miradors",
          "name": "Mirador de la Sartén",
          "start": "Inicio y final: Mirador de la Sartén",
          "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -4125,6 +4484,7 @@
        "routes": [
         {
          "n": 5037,
+         "tipus": "miradors",
          "name": "Mirador La Cabaña",
          "start": "Inicio y final: Mirador La Cabaña",
          "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -4132,6 +4492,7 @@
         },
         {
          "n": 5038,
+         "tipus": "miradors",
          "name": "Mirador Sur del Parque Enrique Tierno Galván",
          "start": "Inicio y final: Mirador Sur del Parque Enrique Tierno Galván",
          "info": "1,44 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -4139,6 +4500,7 @@
         },
         {
          "n": 5039,
+         "tipus": "miradors",
          "name": "Mirador del Cerro Almodóvar",
          "start": "Inicio y final: Mirador del Cerro Almodóvar",
          "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -4146,6 +4508,7 @@
         },
         {
          "n": 5040,
+         "tipus": "miradors",
          "name": "Mirador del Cerro Coyote",
          "start": "Inicio y final: Mirador del Cerro Coyote",
          "info": "1,46 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -4197,6 +4560,7 @@
        "routes": [
         {
          "n": 201,
+         "tipus": "economia-social",
          "name": "Adeia",
          "info": "2,08 km · circular · 25–31 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296832828",
@@ -4205,6 +4569,7 @@
         },
         {
          "n": 202,
+         "tipus": "economia-social",
          "name": "La Marea",
          "info": "1,62 km · circular · 19–24 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296832890",
@@ -4213,6 +4578,7 @@
         },
         {
          "n": 203,
+         "tipus": "economia-social",
          "name": "Formación Laburo",
          "info": "1,80 km · circular · 22–27 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296832958",
@@ -4221,6 +4587,7 @@
         },
         {
          "n": 204,
+         "tipus": "economia-social",
          "name": "Rebel Streaming",
          "info": "2,23 km · circular · 27–33 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833003",
@@ -4229,6 +4596,7 @@
         },
         {
          "n": 205,
+         "tipus": "economia-social",
          "name": "Calcetines Mestizaje",
          "info": "2,67 km · circular · 32–40 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833085",
@@ -4237,6 +4605,7 @@
         },
         {
          "n": 206,
+         "tipus": "economia-social",
          "name": "enRRRedando",
          "info": "2,03 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833116",
@@ -4245,6 +4614,7 @@
         },
         {
          "n": 207,
+         "tipus": "economia-social",
          "name": "QUINTA DEL SORDO",
          "info": "2,20 km · circular · 26–33 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833127",
@@ -4253,6 +4623,7 @@
         },
         {
          "n": 208,
+         "tipus": "economia-social",
          "name": "SolenCoop",
          "info": "1,96 km · circular · 24–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833193",
@@ -4261,6 +4632,7 @@
         },
         {
          "n": 209,
+         "tipus": "economia-social",
          "name": "404 Comunicación Popular",
          "info": "2,38 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833201",
@@ -4269,6 +4641,7 @@
         },
         {
          "n": 210,
+         "tipus": "economia-social",
          "name": "Agresta",
          "info": "2,30 km · circular · 28–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833226",
@@ -4292,6 +4665,7 @@
        "routes": [
         {
          "n": 211,
+         "tipus": "economia-social",
          "name": "BATÏQ Arquitectura",
          "info": "2,22 km · circular · 27–33 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833230",
@@ -4300,6 +4674,7 @@
         },
         {
          "n": 212,
+         "tipus": "economia-social",
          "name": "Coop57 SCCL",
          "info": "1,94 km · circular · 23–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833236",
@@ -4308,6 +4683,7 @@
         },
         {
          "n": 213,
+         "tipus": "economia-social",
          "name": "Corio Psicología",
          "info": "1,97 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833306",
@@ -4316,6 +4692,7 @@
         },
         {
          "n": 214,
+         "tipus": "economia-social",
          "name": "dinamia s. coop. mad",
          "info": "1,76 km · circular · 21–26 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833317",
@@ -4324,6 +4701,7 @@
         },
         {
          "n": 215,
+         "tipus": "economia-social",
          "name": "Ecooo",
          "info": "2,07 km · circular · 25–31 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833324",
@@ -4332,6 +4710,7 @@
         },
         {
          "n": 216,
+         "tipus": "economia-social",
          "name": "El Molino",
          "info": "2,37 km · circular · 28–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833355",
@@ -4340,6 +4719,7 @@
         },
         {
          "n": 217,
+         "tipus": "economia-social",
          "name": "Eleventh Floor",
          "info": "2,03 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833359",
@@ -4348,6 +4728,7 @@
         },
         {
          "n": 218,
+         "tipus": "economia-social",
          "name": "Espacio Dejando Huella",
          "info": "1,92 km · circular · 23–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833369",
@@ -4356,6 +4737,7 @@
         },
         {
          "n": 219,
+         "tipus": "economia-social",
          "name": "Fixi Dixi Bike Coop Lavapies",
          "info": "2,16 km · circular · 26–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833484",
@@ -4364,6 +4746,7 @@
         },
         {
          "n": 220,
+         "tipus": "economia-social",
          "name": "Germinando",
          "info": "2,02 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833488",
@@ -4387,6 +4770,7 @@
        "routes": [
         {
          "n": 221,
+         "tipus": "economia-social",
          "name": "Guacamayo Tropical",
          "info": "2,15 km · circular · 26–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833491",
@@ -4395,6 +4779,7 @@
         },
         {
          "n": 222,
+         "tipus": "economia-social",
          "name": "Implícate",
          "info": "1,98 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833503",
@@ -4403,6 +4788,7 @@
         },
         {
          "n": 223,
+         "tipus": "economia-social",
          "name": "Kinema",
          "info": "2,52 km · circular · 30–38 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833510",
@@ -4411,6 +4797,7 @@
         },
         {
          "n": 224,
+         "tipus": "economia-social",
          "name": "La Oveja Negra Taberna Vegana",
          "info": "2,04 km · circular · 24–31 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833530",
@@ -4419,6 +4806,7 @@
         },
         {
          "n": 225,
+         "tipus": "economia-social",
          "name": "Librecoop",
          "info": "2,75 km · circular · 33–41 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833606",
@@ -4427,6 +4815,7 @@
         },
         {
          "n": 226,
+         "tipus": "economia-social",
          "name": "Mayú Sociedad Cooperativa",
          "info": "2,68 km · circular · 32–40 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833620",
@@ -4435,6 +4824,7 @@
         },
         {
          "n": 227,
+         "tipus": "economia-social",
          "name": "NOEZ, Oficina de diseño para la innovación social",
          "info": "2,50 km · circular · 30–38 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833634",
@@ -4443,6 +4833,7 @@
         },
         {
          "n": 228,
+         "tipus": "economia-social",
          "name": "PANTERA. LA TIENDA DEL SINDICATO",
          "info": "1,82 km · circular · 22–27 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833638",
@@ -4451,6 +4842,7 @@
         },
         {
          "n": 229,
+         "tipus": "economia-social",
          "name": "Senda de Cuidados",
          "info": "2,03 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833667",
@@ -4459,6 +4851,7 @@
         },
         {
          "n": 230,
+         "tipus": "economia-social",
          "name": "Yoga Nosaltres.",
          "info": "2,28 km · circular · 27–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833680",
@@ -4482,6 +4875,7 @@
        "routes": [
         {
          "n": 231,
+         "tipus": "economia-social",
          "name": "Ánima Fisioterapia",
          "info": "2,10 km · circular · 25–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833713",
@@ -4490,6 +4884,7 @@
         },
         {
          "n": 232,
+         "tipus": "economia-social",
          "name": "Asociación Estivalia",
          "info": "2,26 km · circular · 27–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833720",
@@ -4497,6 +4892,7 @@
         },
         {
          "n": 233,
+         "tipus": "economia-social",
          "name": "La Imprenta",
          "info": "2,18 km · circular · 26–33 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833724",
@@ -4505,6 +4901,7 @@
         },
         {
          "n": 234,
+         "tipus": "economia-social",
          "name": "Red Jurídica Cooperativa",
          "info": "2,41 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833737",
@@ -4513,6 +4910,7 @@
         },
         {
          "n": 235,
+         "tipus": "economia-social",
          "name": "Sodepaz",
          "info": "1,91 km · circular · 23–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833742",
@@ -4521,6 +4919,7 @@
         },
         {
          "n": 236,
+         "tipus": "economia-social",
          "name": "ASOCIACIÓN EMPATIA",
          "info": "2,36 km · circular · 28–35 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833753",
@@ -4529,6 +4928,7 @@
         },
         {
          "n": 237,
+         "tipus": "economia-social",
          "name": "Anarres",
          "info": "2,26 km · circular · 27–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833814",
@@ -4537,6 +4937,7 @@
         },
         {
          "n": 238,
+         "tipus": "economia-social",
          "name": "Andaira",
          "info": "2,11 km · circular · 25–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833818",
@@ -4545,6 +4946,7 @@
         },
         {
          "n": 239,
+         "tipus": "economia-social",
          "name": "Cyclos",
          "info": "1,73 km · circular · 21–26 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833828",
@@ -4553,6 +4955,7 @@
         },
         {
          "n": 240,
+         "tipus": "economia-social",
          "name": "Slow Fashion Next",
          "info": "2,14 km · circular · 26–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833837",
@@ -4576,6 +4979,7 @@
        "routes": [
         {
          "n": 241,
+         "tipus": "economia-social",
          "name": "Albahaca Ecotienda",
          "info": "2,06 km · circular · 25–31 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833846",
@@ -4583,6 +4987,7 @@
         },
         {
          "n": 242,
+         "tipus": "economia-social",
          "name": "Altekio",
          "info": "2,10 km · circular · 25–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833884",
@@ -4591,6 +4996,7 @@
         },
         {
          "n": 243,
+         "tipus": "economia-social",
          "name": "Andecha",
          "info": "2,03 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296833969",
@@ -4599,6 +5005,7 @@
         },
         {
          "n": 244,
+         "tipus": "economia-social",
          "name": "Atención psicológica IDEALOGA",
          "info": "2,12 km · circular · 25–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834003",
@@ -4607,6 +5014,7 @@
         },
         {
          "n": 245,
+         "tipus": "economia-social",
          "name": "BELBURS ECONOMISTAS",
          "info": "2,19 km · circular · 26–33 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834018",
@@ -4615,6 +5023,7 @@
         },
         {
          "n": 246,
+         "tipus": "economia-social",
          "name": "CLINICA VETERINARIA LABRADOR",
          "info": "2,07 km · circular · 25–31 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834048",
@@ -4623,6 +5032,7 @@
         },
         {
          "n": 247,
+         "tipus": "economia-social",
          "name": "Dabne Soc. Coop. MAd.",
          "info": "2,47 km · circular · 30–37 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834055",
@@ -4631,6 +5041,7 @@
         },
         {
          "n": 248,
+         "tipus": "economia-social",
          "name": "Dicha&Hecho",
          "info": "2,43 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834058",
@@ -4654,6 +5065,7 @@
        "routes": [
         {
          "n": 249,
+         "tipus": "economia-social",
          "name": "DOCUMFY S.COOP.MAD.",
          "info": "1,70 km · circular · 20–26 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834109",
@@ -4662,6 +5074,7 @@
         },
         {
          "n": 250,
+         "tipus": "economia-social",
          "name": "EL ARENERO",
          "info": "1,99 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834136",
@@ -4670,6 +5083,7 @@
         },
         {
          "n": 251,
+         "tipus": "economia-social",
          "name": "El viejo hortelano",
          "info": "2,41 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834145",
@@ -4678,6 +5092,7 @@
         },
         {
          "n": 252,
+         "tipus": "economia-social",
          "name": "Freepress Coop",
          "info": "1,77 km · circular · 21–27 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834148",
@@ -4686,6 +5101,7 @@
         },
         {
          "n": 253,
+         "tipus": "economia-social",
          "name": "Fundació Periodisme Plural - El Diario de la Educación",
          "info": "1,92 km · circular · 23–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834169",
@@ -4694,6 +5110,7 @@
         },
         {
          "n": 254,
+         "tipus": "economia-social",
          "name": "Garúa, S. Coop. Mad.",
          "info": "2,46 km · circular · 30–37 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834175",
@@ -4702,6 +5119,7 @@
         },
         {
          "n": 255,
+         "tipus": "economia-social",
          "name": "Heliconia.coop.mad",
          "info": "2,18 km · circular · 26–33 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834220",
@@ -4710,6 +5128,7 @@
         },
         {
          "n": 256,
+         "tipus": "economia-social",
          "name": "IDEAS",
          "info": "2,16 km · circular · 26–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834248",
@@ -4733,6 +5152,7 @@
        "routes": [
         {
          "n": 257,
+         "tipus": "economia-social",
          "name": "Latitud 40º",
          "info": "1,72 km · circular · 21–26 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834256",
@@ -4741,6 +5161,7 @@
         },
         {
          "n": 258,
+         "tipus": "economia-social",
          "name": "Proyecto JAK",
          "info": "1,77 km · circular · 21–27 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834262",
@@ -4749,6 +5170,7 @@
         },
         {
          "n": 259,
+         "tipus": "economia-social",
          "name": "PUCHE 29 CONSULTORIA, ASESORIA Y FORMACIÓN",
          "info": "1,82 km · circular · 22–27 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834272",
@@ -4757,6 +5179,7 @@
         },
         {
          "n": 260,
+         "tipus": "economia-social",
          "name": "Rompeolas Locales y Aulas de Ensayo",
          "info": "1,90 km · circular · 23–28 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834279",
@@ -4765,6 +5188,7 @@
         },
         {
          "n": 261,
+         "tipus": "economia-social",
          "name": "Sepra",
          "info": "1,95 km · circular · 23–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834434",
@@ -4773,6 +5197,7 @@
         },
         {
          "n": 262,
+         "tipus": "economia-social",
          "name": "Tangente",
          "info": "1,94 km · circular · 23–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834469",
@@ -4781,6 +5206,7 @@
         },
         {
          "n": 263,
+         "tipus": "economia-social",
          "name": "Traza Consultoría",
          "info": "3,17 km · circular · 38–48 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834476",
@@ -4804,6 +5230,7 @@
        "routes": [
         {
          "n": 264,
+         "tipus": "economia-social",
          "name": "Anartic Soluciones Informáticas",
          "info": "2,13 km · circular · 26–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834482",
@@ -4812,6 +5239,7 @@
         },
         {
          "n": 265,
+         "tipus": "economia-social",
          "name": "Ecoelectricista",
          "info": "2,17 km · circular · 26–33 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834490",
@@ -4820,6 +5248,7 @@
         },
         {
          "n": 266,
+         "tipus": "economia-social",
          "name": "Endesys",
          "info": "2,24 km · circular · 27–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834499",
@@ -4828,6 +5257,7 @@
         },
         {
          "n": 267,
+         "tipus": "economia-social",
          "name": "Equivia Iniciativas Sociales de Prevencion y Transformacion Socail. S. Coop. Mad",
          "info": "2,45 km · circular · 29–37 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834548",
@@ -4836,6 +5266,7 @@
         },
         {
          "n": 268,
+         "tipus": "economia-social",
          "name": "GRIGRI Projects",
          "info": "2,16 km · circular · 26–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834550",
@@ -4844,6 +5275,7 @@
         },
         {
          "n": 269,
+         "tipus": "economia-social",
          "name": "La Pesada de Vallekas",
          "info": "2,16 km · circular · 26–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834553",
@@ -4867,6 +5299,7 @@
        "routes": [
         {
          "n": 270,
+         "tipus": "economia-social",
          "name": "SOCAIRE",
          "info": "2,67 km · circular · 32–40 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834559",
@@ -4875,6 +5308,7 @@
         },
         {
          "n": 271,
+         "tipus": "economia-social",
          "name": "SOCIAL MOUSE",
          "info": "2,49 km · circular · 30–37 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834563",
@@ -4883,6 +5317,7 @@
         },
         {
          "n": 272,
+         "tipus": "economia-social",
          "name": "Veguiterráneo",
          "info": "1,94 km · circular · 23–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834567",
@@ -4891,6 +5326,7 @@
         },
         {
          "n": 273,
+         "tipus": "economia-social",
          "name": "FAM Y LIAS. Recursos para la Diversidad",
          "info": "2,53 km · circular · 30–38 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834619",
@@ -4899,6 +5335,7 @@
         },
         {
          "n": 274,
+         "tipus": "economia-social",
          "name": "Afri Comportamiento Animal",
          "info": "1,97 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834622",
@@ -4907,6 +5344,7 @@
         },
         {
          "n": 275,
+         "tipus": "economia-social",
          "name": "FORET SERVICIOS INTEGRALES",
          "info": "2,60 km · circular · 31–39 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834659",
@@ -4930,6 +5368,7 @@
        "routes": [
         {
          "n": 276,
+         "tipus": "economia-social",
          "name": "AQUO S. COOP. MAD",
          "info": "2,41 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834672",
@@ -4938,6 +5377,7 @@
         },
         {
          "n": 277,
+         "tipus": "economia-social",
          "name": "Atención Psicológica Lugares Comunes",
          "info": "2,50 km · circular · 30–38 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834687",
@@ -4946,6 +5386,7 @@
         },
         {
          "n": 278,
+         "tipus": "economia-social",
          "name": "BEGRANEL",
          "info": "2,29 km · circular · 27–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834723",
@@ -4953,6 +5394,7 @@
         },
         {
          "n": 279,
+         "tipus": "economia-social",
          "name": "Economistas sin Fronteras",
          "info": "2,04 km · circular · 24–31 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834802",
@@ -4961,6 +5403,7 @@
         },
         {
          "n": 280,
+         "tipus": "economia-social",
          "name": "Granel de la villa",
          "info": "2,42 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834817",
@@ -4969,6 +5412,7 @@
         },
         {
          "n": 281,
+         "tipus": "economia-social",
          "name": "ROPEGUN Mountains Streetwear",
          "info": "2,40 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834820",
@@ -4977,6 +5421,7 @@
         },
         {
          "n": 282,
+         "tipus": "economia-social",
          "name": "SETEM MCM",
          "info": "2,50 km · circular · 30–38 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834823",
@@ -4985,6 +5430,7 @@
         },
         {
          "n": 283,
+         "tipus": "economia-social",
          "name": "Zentro Empatía",
          "info": "2,39 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834859",
@@ -4993,6 +5439,7 @@
         },
         {
          "n": 284,
+         "tipus": "economia-social",
          "name": "3 Letras PAN",
          "info": "2,02 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834870",
@@ -5016,6 +5463,7 @@
        "routes": [
         {
          "n": 285,
+         "tipus": "economia-social",
          "name": "Gato Sueco Editorial",
          "info": "2,58 km · circular · 31–39 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834921",
@@ -5024,6 +5472,7 @@
         },
         {
          "n": 286,
+         "tipus": "economia-social",
          "name": "Ocio Alternativo y Sostenible Medinat Mayrit",
          "info": "1,91 km · circular · 23–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834923",
@@ -5032,6 +5481,7 @@
         },
         {
          "n": 287,
+         "tipus": "economia-social",
          "name": "TASCA BAREA SLL",
          "info": "2,15 km · circular · 26–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834942",
@@ -5040,6 +5490,7 @@
         },
         {
          "n": 288,
+         "tipus": "economia-social",
          "name": "amoved",
          "info": "2,42 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834947",
@@ -5048,6 +5499,7 @@
         },
         {
          "n": 289,
+         "tipus": "economia-social",
          "name": "Barainca Servicios Fiscales",
          "info": "2,41 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834958",
@@ -5055,6 +5507,7 @@
         },
         {
          "n": 290,
+         "tipus": "economia-social",
          "name": "Madrid Active School",
          "info": "2,28 km · circular · 27–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296834988",
@@ -5063,6 +5516,7 @@
         },
         {
          "n": 291,
+         "tipus": "economia-social",
          "name": "PRÓXIMO A MADRID",
          "info": "2,17 km · circular · 26–33 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835025",
@@ -5071,6 +5525,7 @@
         },
         {
          "n": 292,
+         "tipus": "economia-social",
          "name": "Supermercado LA OSA S.Coop.Mad",
          "info": "2,12 km · circular · 25–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835029",
@@ -5094,6 +5549,7 @@
        "routes": [
         {
          "n": 293,
+         "tipus": "economia-social",
          "name": "ARCADUZ CERAMICA",
          "info": "2,12 km · circular · 25–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835032",
@@ -5102,6 +5558,7 @@
         },
         {
          "n": 294,
+         "tipus": "economia-social",
          "name": "Cocina Conversa",
          "info": "1,94 km · circular · 23–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835039",
@@ -5110,6 +5567,7 @@
         },
         {
          "n": 295,
+         "tipus": "economia-social",
          "name": "Codenta clínicasdentales",
          "info": "2,06 km · circular · 25–31 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835043",
@@ -5118,6 +5576,7 @@
         },
         {
          "n": 296,
+         "tipus": "economia-social",
          "name": "Hola Por Qué",
          "info": "2,04 km · circular · 24–31 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835060",
@@ -5126,6 +5585,7 @@
         },
         {
          "n": 297,
+         "tipus": "economia-social",
          "name": "Kambalache",
          "info": "2,17 km · circular · 26–33 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835090",
@@ -5134,6 +5594,7 @@
         },
         {
          "n": 298,
+         "tipus": "economia-social",
          "name": "Colegio Lourdes Fuhem",
          "info": "2,49 km · circular · 30–37 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835094",
@@ -5142,6 +5603,7 @@
         },
         {
          "n": 299,
+         "tipus": "economia-social",
          "name": "Vivir sin plástico",
          "info": "1,80 km · circular · 22–27 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835098",
@@ -5165,6 +5627,7 @@
        "routes": [
         {
          "n": 300,
+         "tipus": "economia-social",
          "name": "Observatorio Internacional de Ciudadanía y Medio Ambiente Sostenible (CIMAS)",
          "info": "1,91 km · circular · 23–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835102",
@@ -5173,6 +5636,7 @@
         },
         {
          "n": 301,
+         "tipus": "economia-social",
          "name": "Catering solidario",
          "info": "2,04 km · circular · 24–31 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835108",
@@ -5181,6 +5645,7 @@
         },
         {
          "n": 302,
+         "tipus": "economia-social",
          "name": "Espacio Danos Tiempo",
          "info": "2,47 km · circular · 30–37 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835142",
@@ -5189,6 +5654,7 @@
         },
         {
          "n": 303,
+         "tipus": "economia-social",
          "name": "Alkon",
          "info": "2,41 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835255",
@@ -5197,6 +5663,7 @@
         },
         {
          "n": 304,
+         "tipus": "economia-social",
          "name": "Cronopios Idiomas",
          "info": "2,51 km · circular · 30–38 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835264",
@@ -5205,6 +5672,7 @@
         },
         {
          "n": 305,
+         "tipus": "economia-social",
          "name": "Ruiz Salgado Abogados-Consultores. Especialidad administrativo y ambiental.",
          "info": "2,44 km · circular · 29–37 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835292",
@@ -5213,6 +5681,7 @@
         },
         {
          "n": 306,
+         "tipus": "economia-social",
          "name": "Seryes",
          "info": "2,40 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835300",
@@ -5221,6 +5690,7 @@
         },
         {
          "n": 307,
+         "tipus": "economia-social",
          "name": "Provivienda",
          "info": "2,04 km · circular · 24–31 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835304",
@@ -5229,6 +5699,7 @@
         },
         {
          "n": 308,
+         "tipus": "economia-social",
          "name": "sAtt ecoarquitectura; SATÉLITE ARQUITECTURA S.L.P.",
          "info": "2,73 km · circular · 33–41 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835320",
@@ -5237,6 +5708,7 @@
         },
         {
          "n": 309,
+         "tipus": "economia-social",
          "name": "TALLER SOCIAL CICLISTA GUINDALERA",
          "info": "2,04 km · circular · 24–31 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835388",
@@ -5260,6 +5732,7 @@
        "routes": [
         {
          "n": 310,
+         "tipus": "economia-social",
          "name": "Agencia Contentos",
          "info": "2,29 km · circular · 27–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835395",
@@ -5268,6 +5741,7 @@
         },
         {
          "n": 311,
+         "tipus": "economia-social",
          "name": "Batucada Bloco Virado",
          "info": "2,13 km · circular · 26–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835398",
@@ -5276,6 +5750,7 @@
         },
         {
          "n": 312,
+         "tipus": "economia-social",
          "name": "Simbiótica",
          "info": "2,01 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835429",
@@ -5284,6 +5759,7 @@
         },
         {
          "n": 313,
+         "tipus": "economia-social",
          "name": "Triskel Apps",
          "info": "2,22 km · circular · 27–33 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835440",
@@ -5292,6 +5768,7 @@
         },
         {
          "n": 314,
+         "tipus": "economia-social",
          "name": "Ínsula Coworking",
          "info": "2,01 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835448",
@@ -5300,6 +5777,7 @@
         },
         {
          "n": 315,
+         "tipus": "economia-social",
          "name": "Centro de Fisioterapia Lucía Villafañe",
          "info": "1,74 km · circular · 21–26 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835479",
@@ -5308,6 +5786,7 @@
         },
         {
          "n": 316,
+         "tipus": "economia-social",
          "name": "Biolibere Supermercado Cooperativo",
          "info": "2,04 km · circular · 24–31 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835485",
@@ -5316,6 +5795,7 @@
         },
         {
          "n": 317,
+         "tipus": "economia-social",
          "name": "BOOOOOO. Creatividad y Género.",
          "info": "1,92 km · circular · 23–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835490",
@@ -5324,6 +5804,7 @@
         },
         {
          "n": 318,
+         "tipus": "economia-social",
          "name": "Lasgaya",
          "info": "1,95 km · circular · 23–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296835497",

@@ -35,6 +35,7 @@
        "routes": [
         {
          "n": 981,
+         "tipus": "miradors",
          "name": "Mirador del Buen Duque",
          "start": "Inicio y final: Mirador del Buen Duque",
          "info": "1,44 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -42,6 +43,7 @@
         },
         {
          "n": 982,
+         "tipus": "miradors",
          "name": "Mirador de Olivillas",
          "start": "Inicio y final: Mirador de Olivillas",
          "info": "1,48 km · 18–23 min caminando · 30–45 min con pausas · circular",
@@ -49,6 +51,7 @@
         },
         {
          "n": 983,
+         "tipus": "miradors",
          "name": "Mirador de la Virgen",
          "start": "Inicio y final: Mirador de la Virgen",
          "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -56,6 +59,7 @@
         },
         {
          "n": 984,
+         "tipus": "miradors",
          "name": "Mirador Fuente del Lobo",
          "start": "Inicio y final: Mirador Fuente del Lobo",
          "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -78,6 +82,7 @@
        "routes": [
         {
          "n": 2101,
+         "tipus": "miradors",
          "name": "Mirador de Navarejos",
          "start": "Inicio y final: Mirador de Navarejos",
          "info": "1,48 km · 18–23 min caminando · 30–45 min con pausas · ida y vuelta",

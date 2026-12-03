@@ -35,6 +35,7 @@
        "routes": [
         {
          "n": 941,
+         "tipus": "miradors",
          "name": "Miradoiro de Punta Mexillosa",
          "start": "Inicio y final: Miradoiro de Punta Mexillosa",
          "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -42,6 +43,7 @@
         },
         {
          "n": 942,
+         "tipus": "miradors",
          "name": "Miradoiro Ventana al Atlántico",
          "start": "Inicio y final: Miradoiro Ventana al Atlántico",
          "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -49,6 +51,7 @@
         },
         {
          "n": 943,
+         "tipus": "miradors",
          "name": "Miradoiro do Parrote",
          "start": "Inicio y final: Miradoiro do Parrote",
          "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -56,6 +59,7 @@
         },
         {
          "n": 944,
+         "tipus": "miradors",
          "name": "Miradoiro do Aquarium Finisterrae",
          "start": "Inicio y final: Miradoiro do Aquarium Finisterrae",
          "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -63,6 +67,7 @@
         },
         {
          "n": 945,
+         "tipus": "miradors",
          "name": "Miradoiro Coraza del Orzán",
          "start": "Inicio y final: Miradoiro Coraza del Orzán",
          "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -70,6 +75,7 @@
         },
         {
          "n": 946,
+         "tipus": "miradors",
          "name": "Miradoiro de San Pedro",
          "start": "Inicio y final: Miradoiro de San Pedro",
          "info": "1,53 km · 19–23 min caminando · 30–45 min con pausas · circular",

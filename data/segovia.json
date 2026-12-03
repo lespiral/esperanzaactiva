@@ -35,6 +35,7 @@
        "routes": [
         {
          "n": 501,
+         "tipus": "miradors",
          "name": "Mirador del Acueducto",
          "start": "Inicio y final: Mirador del Acueducto",
          "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -42,6 +43,7 @@
         },
         {
          "n": 502,
+         "tipus": "miradors",
          "name": "Mirador de la Muralla",
          "start": "Inicio y final: Mirador de la Muralla",
          "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -49,6 +51,7 @@
         },
         {
          "n": 503,
+         "tipus": "miradors",
          "name": "Mirador de la Piedad",
          "start": "Inicio y final: Mirador de la Piedad",
          "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -56,6 +59,7 @@
         },
         {
          "n": 504,
+         "tipus": "miradors",
          "name": "Mirador del Valle del Clamores",
          "start": "Inicio y final: Mirador del Valle del Clamores",
          "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -64,6 +68,7 @@
         },
         {
          "n": 505,
+         "tipus": "miradors",
          "name": "Mirador de la Plaza de la Reina Victoria Eugenia",
          "start": "Inicio y final: Mirador de la Plaza de la Reina Victoria Eugenia",
          "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -72,6 +77,7 @@
         },
         {
          "n": 506,
+         "tipus": "miradors",
          "name": "Mirador del Alcázar y los Dos Valles",
          "start": "Inicio y final: Mirador del Alcázar y los Dos Valles",
          "info": "1,44 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -79,6 +85,7 @@
         },
         {
          "n": 507,
+         "tipus": "miradors",
          "name": "Mirador de la Veracruz",
          "start": "Inicio y final: Mirador de la Veracruz",
          "info": "1,45 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -86,6 +93,7 @@
         },
         {
          "n": 508,
+         "tipus": "miradors",
          "name": "Mirador de la Pradera de San Marcos",
          "start": "Inicio y final: Mirador de la Pradera de San Marcos",
          "info": "1,33 km · 16–20 min caminando · 25–40 min con pausas · circular",
@@ -93,6 +101,7 @@
         },
         {
          "n": 509,
+         "tipus": "miradors",
          "name": "Mirador Altos de la Fuencisla",
          "start": "Inicio y final: Mirador Altos de la Fuencisla",
          "info": "1,44 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -100,6 +109,7 @@
         },
         {
          "n": 510,
+         "tipus": "miradors",
          "name": "Mirador del Terminillo",
          "start": "Inicio y final: Mirador del Terminillo",
          "info": "1,48 km · 18–23 min caminando · 30–45 min con pausas · circular",
@@ -122,6 +132,7 @@
        "routes": [
         {
          "n": 2113,
+         "tipus": "miradors",
          "name": "Mirador Las Lastras",
          "start": "Inicio y final: Mirador Las Lastras",
          "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -129,6 +140,7 @@
         },
         {
          "n": 2114,
+         "tipus": "miradors",
          "name": "Mirador San Marcos",
          "start": "Inicio y final: Mirador San Marcos",
          "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -136,6 +148,7 @@
         },
         {
          "n": 2115,
+         "tipus": "miradors",
          "name": "Mirador de la Canaleja",
          "start": "Inicio y final: Mirador de la Canaleja",
          "info": "1,51 km · 19–23 min caminando · 30–45 min con pausas · circular",
@@ -143,6 +156,7 @@
         },
         {
          "n": 2116,
+         "tipus": "miradors",
          "name": "Mirador de la Hontanilla",
          "start": "Inicio y final: Mirador de la Hontanilla",
          "info": "1,66 km · 20–25 min caminando · 30–45 min con pausas · circular",
@@ -150,6 +164,7 @@
         },
         {
          "n": 2117,
+         "tipus": "miradors",
          "name": "Mirador del Azud del Eresma",
          "start": "Inicio y final: Mirador del Azud del Eresma",
          "info": "1,45 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -157,6 +172,7 @@
         },
         {
          "n": 2118,
+         "tipus": "miradors",
          "name": "Mirador del Último Pino",
          "start": "Inicio y final: Mirador del Último Pino",
          "info": "1,35 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -179,6 +195,7 @@
        "routes": [
         {
          "n": 2126,
+         "tipus": "miradors",
          "name": "Mirador de Cosme Cañas",
          "start": "Inicio y final: Mirador de Cosme Cañas",
          "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -201,6 +218,7 @@
        "routes": [
         {
          "n": 2132,
+         "tipus": "miradors",
          "name": "Mirador Altos de San Marcos",
          "start": "Inicio y final: Mirador Altos de San Marcos",
          "info": "1,50 km · 19–23 min caminando · 30–45 min con pausas · circular",
@@ -208,6 +226,7 @@
         },
         {
          "n": 2133,
+         "tipus": "miradors",
          "name": "Mirador San Juan de la Cruz",
          "start": "Inicio y final: Mirador San Juan de la Cruz",
          "info": "1,20 km · 15–19 min caminando · 25–40 min con pausas · circular",
@@ -215,6 +234,7 @@
         },
         {
          "n": 2134,
+         "tipus": "miradors",
          "name": "Mirador Zamarramala",
          "start": "Inicio y final: Mirador Zamarramala",
          "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",

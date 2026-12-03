@@ -35,6 +35,7 @@
        "routes": [
         {
          "n": 991,
+         "tipus": "miradors",
          "name": "Miradoiro de San Roque",
          "start": "Inicio y final: Miradoiro de San Roque",
          "info": "1,15 km · 14–18 min caminando · 25–40 min con pausas · circular",
@@ -42,6 +43,7 @@
         },
         {
          "n": 992,
+         "tipus": "miradors",
          "name": "Miradoiro de Covas",
          "start": "Inicio y final: Miradoiro de Covas",
          "info": "1,18 km · 15–18 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -49,6 +51,7 @@
         },
         {
          "n": 993,
+         "tipus": "miradors",
          "name": "Miradoiro Playa de Seiramar",
          "start": "Inicio y final: Miradoiro Playa de Seiramar",
          "info": "1,40 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -56,6 +59,7 @@
         },
         {
          "n": 994,
+         "tipus": "miradors",
          "name": "Miradoiro da Insua",
          "start": "Inicio y final: Miradoiro da Insua",
          "info": "1,35 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -78,6 +82,7 @@
        "routes": [
         {
          "n": 1523,
+         "tipus": "miradors",
          "name": "Miradoiro do Monte Faro",
          "start": "Inicio y final: Miradoiro do Monte Faro",
          "info": "1,89 km · 23–29 min caminando · 35–50 min con pausas · ida y vuelta",

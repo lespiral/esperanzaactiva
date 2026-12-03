@@ -35,6 +35,7 @@
        "routes": [
         {
          "n": 931,
+         "tipus": "miradors",
          "name": "Mirador Puerto de las Palomas",
          "start": "Inicio y final: Mirador Puerto de las Palomas",
          "info": "1,20 km · 15–18 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -42,6 +43,7 @@
         },
         {
          "n": 932,
+         "tipus": "miradors",
          "name": "Mirador Estrecho de los Perales",
          "start": "Inicio y final: Mirador Estrecho de los Perales",
          "info": "1,34 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -49,6 +51,7 @@
         },
         {
          "n": 933,
+         "tipus": "miradors",
          "name": "Mirador Poyos de la Presa",
          "start": "Inicio y final: Mirador Poyos de la Presa",
          "info": "1,29 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -56,6 +59,7 @@
         },
         {
          "n": 934,
+         "tipus": "miradors",
          "name": "Mirador de Guadalentín",
          "start": "Inicio y final: Mirador de Guadalentín",
          "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -63,6 +67,7 @@
         },
         {
          "n": 935,
+         "tipus": "miradors",
          "name": "Mirador Nava de San Pedro",
          "start": "Inicio y final: Mirador Nava de San Pedro",
          "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -70,6 +75,7 @@
         },
         {
          "n": 936,
+         "tipus": "miradors",
          "name": "Mirador de Riogazas",
          "start": "Inicio y final: Mirador de Riogazas",
          "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -77,6 +83,7 @@
         },
         {
          "n": 937,
+         "tipus": "miradors",
          "name": "Mirador Linarejos",
          "start": "Inicio y final: Mirador Linarejos",
          "info": "1,31 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",

@@ -35,6 +35,7 @@
        "routes": [
         {
          "n": 811,
+         "tipus": "miradors",
          "name": "Mirador Mendelín",
          "start": "Inicio y final: Mirador Mendelín",
          "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -42,6 +43,7 @@
         },
         {
          "n": 812,
+         "tipus": "miradors",
          "name": "Mirador del Garlerna y el Abrego",
          "start": "Inicio y final: Mirador del Garlerna y el Abrego",
          "info": "1,46 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -49,6 +51,7 @@
         },
         {
          "n": 813,
+         "tipus": "miradors",
          "name": "Mirador de Gibralfaro",
          "start": "Inicio y final: Mirador de Gibralfaro",
          "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -56,6 +59,7 @@
         },
         {
          "n": 814,
+         "tipus": "miradors",
          "name": "Mirador de Pocopán",
          "start": "Inicio y final: Mirador de Pocopán",
          "info": "1,67 km · 21–26 min caminando · 30–45 min con pausas · circular",
@@ -63,6 +67,7 @@
         },
         {
          "n": 815,
+         "tipus": "miradors",
          "name": "Mirador de El Morlaco",
          "start": "Inicio y final: Mirador de El Morlaco",
          "info": "1,44 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -70,6 +75,7 @@
         },
         {
          "n": 816,
+         "tipus": "miradors",
          "name": "Mirador del Cochino",
          "start": "Inicio y final: Mirador del Cochino",
          "info": "1,47 km · 18–23 min caminando · 30–45 min con pausas · circular",
@@ -77,6 +83,7 @@
         },
         {
          "n": 817,
+         "tipus": "miradors",
          "name": "Mirador de La Unidad",
          "start": "Inicio y final: Mirador de La Unidad",
          "info": "1,44 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -84,6 +91,7 @@
         },
         {
          "n": 818,
+         "tipus": "miradors",
          "name": "Mirador del Palomar",
          "start": "Inicio y final: Mirador del Palomar",
          "info": "1,28 km · 16–20 min caminando · 25–40 min con pausas · circular",
@@ -91,6 +99,7 @@
         },
         {
          "n": 819,
+         "tipus": "miradors",
          "name": "Mirador Oeste San Antón",
          "start": "Inicio y final: Mirador Oeste San Antón",
          "info": "1,71 km · 21–26 min caminando · 30–45 min con pausas · circular",
@@ -98,6 +107,7 @@
         },
         {
          "n": 820,
+         "tipus": "miradors",
          "name": "Mirador la Araña",
          "start": "Inicio y final: Mirador la Araña",
          "info": "1,73 km · 21–26 min caminando · 30–45 min con pausas · circular",
@@ -120,6 +130,7 @@
        "routes": [
         {
          "n": 5487,
+         "tipus": "miradors",
          "name": "Mirador Martínez Falero",
          "start": "Inicio y final: Mirador Martínez Falero",
          "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -127,6 +138,7 @@
         },
         {
          "n": 5488,
+         "tipus": "miradors",
          "name": "Mirador de Vazquez Sell",
          "start": "Inicio y final: Mirador de Vazquez Sell",
          "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",

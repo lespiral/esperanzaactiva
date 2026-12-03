@@ -37,6 +37,7 @@
               "routes": [
                 {
                   "n": 5,
+                  "tipus": "cap",
                   "name": "CAP Barceloneta",
                   "info": "2,21 km · 26–33 min caminant · 40–50 min amb pauses · circular",
                   "address": "Passeig Marítim de la Barceloneta - Oriol Bohigas i Guardiola, 25, Barcelona",
@@ -44,6 +45,7 @@
                 },
                 {
                   "n": 6,
+                  "tipus": "cap",
                   "name": "CAP Casc Antic",
                   "info": "2,14 km · 26–32 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer del Rec Comtal, 24, Barcelona",
@@ -51,6 +53,7 @@
                 },
                 {
                   "n": 7,
+                  "tipus": "cap",
                   "name": "CAP Doctor Lluís Sayé",
                   "info": "2,18 km · 26–33 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer de Torres i Amat, 8, Barcelona",
@@ -58,6 +61,7 @@
                 },
                 {
                   "n": 8,
+                  "tipus": "cap",
                   "name": "CAP Drassanes",
                   "info": "2,18 km · 26–33 min caminant · 40–50 min amb pauses · circular",
                   "address": "Avinguda de les Drassanes, 17, Barcelona",
@@ -65,6 +69,7 @@
                 },
                 {
                   "n": 9,
+                  "tipus": "cap",
                   "name": "CAP Gòtic",
                   "info": "2,21 km · 27–33 min caminant · 40–50 min amb pauses · circular",
                   "address": "Passatge de la Pau, 1, Barcelona",
@@ -87,6 +92,7 @@
               "routes": [
                 {
                   "n": 6,
+                  "tipus": "cap",
                   "name": "CAP Casanova",
                   "info": "2,12 km · 25–32 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer del Rosselló, 161, Barcelona",
@@ -94,6 +100,7 @@
                 },
                 {
                   "n": 7,
+                  "tipus": "cap",
                   "name": "CAP Comte Borrell",
                   "info": "2,18 km · 26–33 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer del Comte Borrell, 305, Barcelona",
@@ -101,6 +108,7 @@
                 },
                 {
                   "n": 8,
+                  "tipus": "cap",
                   "name": "CAP Manso",
                   "info": "2,27 km · 27–34 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer de Manso, 19, Barcelona",
@@ -108,6 +116,7 @@
                 },
                 {
                   "n": 9,
+                  "tipus": "cap",
                   "name": "CAP Passeig de Sant Joan",
                   "info": "2,2 km · 26–33 min caminant · 40–50 min amb pauses · circular",
                   "address": "Passeig de Sant Joan, 20, Barcelona",
@@ -115,6 +124,7 @@
                 },
                 {
                   "n": 10,
+                  "tipus": "cap",
                   "name": "CAP Roger de Flor",
                   "info": "2,23 km · 27–33 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer de Roger de Flor, 194, Barcelona",
@@ -122,6 +132,7 @@
                 },
                 {
                   "n": 11,
+                  "tipus": "cap",
                   "name": "CAP Sagrada Família",
                   "info": "2,23 km · 27–33 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer de Còrsega, 643, Barcelona",
@@ -144,6 +155,7 @@
               "routes": [
                 {
                   "n": 7,
+                  "tipus": "cap",
                   "name": "CAP Bordeta-Magòria",
                   "info": "2,25 km · 27–34 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer del Corral, 41, Barcelona",
@@ -151,6 +163,7 @@
                 },
                 {
                   "n": 8,
+                  "tipus": "cap",
                   "name": "CAP Doctor Carles Ribas",
                   "info": "2,28 km · 27–34 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer del Foc, 112, Barcelona",
@@ -158,6 +171,7 @@
                 },
                 {
                   "n": 9,
+                  "tipus": "cap",
                   "name": "CAP La Marina",
                   "info": "2,22 km · 27–33 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer de l'Amnistia Internacional, 8, Barcelona",
@@ -165,6 +179,7 @@
                 },
                 {
                   "n": 10,
+                  "tipus": "cap",
                   "name": "CAP Les Hortes",
                   "info": "2,1 km · 25–31 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer Nou de la Rambla, 169, Barcelona",
@@ -172,6 +187,7 @@
                 },
                 {
                   "n": 11,
+                  "tipus": "cap",
                   "name": "CAP Numància",
                   "info": "2,15 km · 26–32 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer de Numància, 15, Barcelona",
@@ -179,6 +195,7 @@
                 },
                 {
                   "n": 12,
+                  "tipus": "cap",
                   "name": "CAP Roger",
                   "info": "2,26 km · 27–34 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer de Roger, 48, Barcelona",
@@ -186,6 +203,7 @@
                 },
                 {
                   "n": 13,
+                  "tipus": "cap",
                   "name": "CAP Sants",
                   "info": "2,12 km · 25–32 min caminant · 35–50 min amb pauses · circular",
                   "address": "Passatge del Vapor Vell, 6, Barcelona",
@@ -208,6 +226,7 @@
               "routes": [
                 {
                   "n": 4,
+                  "tipus": "cap",
                   "name": "CAP Les Corts",
                   "info": "2,08 km · 25–31 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer de Mejía Lequerica, 1, Barcelona",
@@ -215,6 +234,7 @@
                 },
                 {
                   "n": 5,
+                  "tipus": "cap",
                   "name": "CAP Montnegre",
                   "info": "2,09 km · 25–31 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer del Montnegre, 21, Barcelona",
@@ -237,6 +257,7 @@
               "routes": [
                 {
                   "n": 6,
+                  "tipus": "cap",
                   "name": "CAP Adrià",
                   "info": "2,25 km · 27–34 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer de Vallmajor, 34, Barcelona",
@@ -244,6 +265,7 @@
                 },
                 {
                   "n": 7,
+                  "tipus": "cap",
                   "name": "CAP Les Planes",
                   "info": "2,16 km · 26–32 min caminant · 40–50 min amb pauses · circular",
                   "address": "Passeig de Solé i Pla, 16, Barcelona",
@@ -252,6 +274,7 @@
                 },
                 {
                   "n": 8,
+                  "tipus": "cap",
                   "name": "CAP Sarrià",
                   "info": "2,17 km · 26–32 min caminant · 40–50 min amb pauses · circular",
                   "address": "Via Augusta, 366, Barcelona",
@@ -259,6 +282,7 @@
                 },
                 {
                   "n": 9,
+                  "tipus": "cap",
                   "name": "CAP Vallvidrera",
                   "info": "2,17 km · 26–33 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer d'Elisa Moragas i Badia, 2, Barcelona",
@@ -282,6 +306,7 @@
               "routes": [
                 {
                   "n": 5,
+                  "tipus": "cap",
                   "name": "CAP Larrard",
                   "info": "2,18 km · 26–33 min caminant · 40–50 min amb pauses · circular",
                   "address": "Travessera de Dalt, 79, Barcelona",
@@ -289,6 +314,7 @@
                 },
                 {
                   "n": 6,
+                  "tipus": "cap",
                   "name": "CAP Pare Claret",
                   "info": "2,13 km · 26–32 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer de Sant Antoni Maria Claret, 19, Barcelona",
@@ -296,6 +322,7 @@
                 },
                 {
                   "n": 7,
+                  "tipus": "cap",
                   "name": "CAP Sanllehy",
                   "info": "2,31 km · 28–35 min caminant · 40–55 min amb pauses · circular",
                   "address": "Avinguda de la Mare de Déu de Montserrat, 16, Barcelona",
@@ -303,6 +330,7 @@
                 },
                 {
                   "n": 8,
+                  "tipus": "cap",
                   "name": "CAP Vallcarca-Sant Gervasi",
                   "info": "2,29 km · 27–34 min caminant · 40–50 min amb pauses · circular",
                   "address": "Avinguda de Vallcarca, 169, Barcelona",
@@ -310,6 +338,7 @@
                 },
                 {
                   "n": 9,
+                  "tipus": "cap",
                   "name": "CAP Vila de Gràcia – Cibeles",
                   "info": "2,14 km · 26–32 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer de Còrsega, 363, Barcelona",
@@ -332,6 +361,7 @@
               "routes": [
                 {
                   "n": 5,
+                  "tipus": "cap",
                   "name": "CAP El Carmel",
                   "info": "2,24 km · 27–34 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer de la Murtra, 130, Barcelona",
@@ -340,6 +370,7 @@
                 },
                 {
                   "n": 6,
+                  "tipus": "cap",
                   "name": "CAP Guinardó",
                   "info": "2,24 km · 27–34 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer de Teodor Llorente, 26, Barcelona",
@@ -347,6 +378,7 @@
                 },
                 {
                   "n": 7,
+                  "tipus": "cap",
                   "name": "CAP Horta",
                   "info": "2,28 km · 27–34 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer de Lisboa, 35, Barcelona",
@@ -354,6 +386,7 @@
                 },
                 {
                   "n": 8,
+                  "tipus": "cap",
                   "name": "CAP Sant Rafael",
                   "info": "2,16 km · 26–32 min caminant · 40–50 min amb pauses · circular",
                   "address": "Passeig de la Vall d'Hebron, 107, Barcelona",
@@ -361,6 +394,7 @@
                 },
                 {
                   "n": 9,
+                  "tipus": "cap",
                   "name": "CAP Sardenya",
                   "info": "2,17 km · 26–33 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer de Sardenya, 466, Barcelona",
@@ -383,6 +417,7 @@
               "routes": [
                 {
                   "n": 5,
+                  "tipus": "cap",
                   "name": "CAP Chafarinas",
                   "info": "2,08 km · 25–31 min caminant · 35–50 min amb pauses · circular",
                   "address": "Via Favència, 297, Barcelona",
@@ -390,6 +425,7 @@
                 },
                 {
                   "n": 6,
+                  "tipus": "cap",
                   "name": "CAP Ciutat Meridiana",
                   "info": "2,23 km · 27–33 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer de Sant Feliu de Codines, 2, Barcelona",
@@ -398,6 +434,7 @@
                 },
                 {
                   "n": 7,
+                  "tipus": "cap",
                   "name": "CAP Guineueta",
                   "info": "2,19 km · 26–33 min caminant · 40–50 min amb pauses · circular",
                   "address": "Passeig de Valldaura, 135, Barcelona",
@@ -405,6 +442,7 @@
                 },
                 {
                   "n": 8,
+                  "tipus": "cap",
                   "name": "CAP Rio de Janeiro",
                   "info": "2,31 km · 28–35 min caminant · 40–55 min amb pauses · circular",
                   "address": "Avinguda de Rio de Janeiro, 83, Barcelona",
@@ -412,6 +450,7 @@
                 },
                 {
                   "n": 9,
+                  "tipus": "cap",
                   "name": "CAP Roquetes",
                   "info": "2,13 km · 26–32 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer de Garigliano, 23, Barcelona",
@@ -419,6 +458,7 @@
                 },
                 {
                   "n": 10,
+                  "tipus": "cap",
                   "name": "CAP Turó de la Peira",
                   "info": "2,16 km · 26–32 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer del Cadí, 58, Barcelona",
@@ -426,6 +466,7 @@
                 },
                 {
                   "n": 11,
+                  "tipus": "cap",
                   "name": "Centre Integral de Salut Cotxeres",
                   "info": "2,21 km · 26–33 min caminant · 40–50 min amb pauses · circular",
                   "address": "Avinguda dels Quinze, 18, Barcelona",
@@ -448,6 +489,7 @@
               "routes": [
                 {
                   "n": 4,
+                  "tipus": "cap",
                   "name": "CAP Bon Pastor",
                   "info": "2,12 km · 25–32 min caminant · 35–50 min amb pauses · circular",
                   "address": "Passeig de Mollerussa, 67, Barcelona",
@@ -455,6 +497,7 @@
                 },
                 {
                   "n": 5,
+                  "tipus": "cap",
                   "name": "CAP Casernes",
                   "info": "2,26 km · 27–34 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer de Fernando Pessoa, 47, Barcelona",
@@ -462,6 +505,7 @@
                 },
                 {
                   "n": 6,
+                  "tipus": "cap",
                   "name": "CAP La Sagrera",
                   "info": "2,23 km · 27–33 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer de Garcilaso, 1, Barcelona",
@@ -469,6 +513,7 @@
                 },
                 {
                   "n": 7,
+                  "tipus": "cap",
                   "name": "CAP Sant Andreu",
                   "info": "2,16 km · 26–32 min caminant · 40–50 min amb pauses · circular",
                   "address": "Avinguda Meridiana, 426, Barcelona",
@@ -476,6 +521,7 @@
                 },
                 {
                   "n": 8,
+                  "tipus": "cap",
                   "name": "CAP Trinitat Vella",
                   "info": "2,19 km · 26–33 min caminant · 40–50 min amb pauses · circular",
                   "address": "Via de Bàrcino, 88, Barcelona",
@@ -499,6 +545,7 @@
               "routes": [
                 {
                   "n": 5,
+                  "tipus": "cap",
                   "name": "CAP Besòs",
                   "info": "2,24 km · 27–34 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer d'Alfons el Magnànim, 57, Barcelona",
@@ -507,6 +554,7 @@
                 },
                 {
                   "n": 6,
+                  "tipus": "cap",
                   "name": "CAP El Clot",
                   "info": "2,19 km · 26–33 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer del Concili de Trento, 25, Barcelona",
@@ -514,6 +562,7 @@
                 },
                 {
                   "n": 7,
+                  "tipus": "cap",
                   "name": "CAP La Pau",
                   "info": "2,11 km · 25–32 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer de Pere Vergés, 3, Barcelona",
@@ -521,6 +570,7 @@
                 },
                 {
                   "n": 8,
+                  "tipus": "cap",
                   "name": "CAP Passeig Maragall",
                   "info": "2,18 km · 26–33 min caminant · 40–50 min amb pauses · circular",
                   "address": "Passeig de Maragall, 52, Barcelona",
@@ -528,6 +578,7 @@
                 },
                 {
                   "n": 9,
+                  "tipus": "cap",
                   "name": "CAP Poblenou",
                   "info": "2,31 km · 28–35 min caminant · 40–55 min amb pauses · circular",
                   "address": "Carrer de Lope de Vega, 138, Barcelona",
@@ -535,6 +586,7 @@
                 },
                 {
                   "n": 10,
+                  "tipus": "cap",
                   "name": "CAP Ramon Turró",
                   "info": "2,2 km · 26–33 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer de Ramon Turró, 337, Barcelona",
@@ -542,6 +594,7 @@
                 },
                 {
                   "n": 11,
+                  "tipus": "cap",
                   "name": "CAP Sant Martí",
                   "info": "2,31 km · 28–35 min caminant · 40–55 min amb pauses · circular",
                   "address": "Carrer de Fluvià, 211, Barcelona",
@@ -549,6 +602,7 @@
                 },
                 {
                   "n": 12,
+                  "tipus": "cap",
                   "name": "CAP Vila Olímpica",
                   "info": "2,28 km · 27–34 min caminant · 40–50 min amb pauses · circular",
                   "address": "Carrer de Joan Miró, 17, Barcelona",
@@ -587,6 +641,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "caminant-fem-salut",
                       "name": "Parc de la Ciutadella",
                       "info": "3,45 km · 41–52 min caminant · 55–70 min amb pauses · circular",
                       "dest": "Parc de la Ciutadella, Barcelona",
@@ -594,6 +649,7 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça de Pau Vila",
                       "info": "4,4 km · 53–66 min caminant · 65–85 min amb pauses · circular",
                       "dest": "Plaça de Pau Vila, Barcelona",
@@ -601,6 +657,7 @@
                     },
                     {
                       "n": 3,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça de Catalunya",
                       "info": "3,75 km · 45–56 min caminant · 55–75 min amb pauses · circular",
                       "dest": "Plaça de Catalunya, Barcelona",
@@ -608,6 +665,7 @@
                     },
                     {
                       "n": 4,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça del Portal de la Pau",
                       "info": "5,04 km · 60–76 min caminant · 70–95 min amb pauses · circular",
                       "dest": "Plaça del Portal de la Pau, Barcelona",
@@ -620,6 +678,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça de la Universitat",
                       "info": "3,61 km · 43–54 min caminant · 55–70 min amb pauses · circular",
                       "dest": "Plaça de la Universitat, Barcelona",
@@ -627,6 +686,7 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "caminant-fem-salut",
                       "name": "Parc de Joan Miró",
                       "info": "4,47 km · 54–67 min caminant · 65–85 min amb pauses · circular",
                       "dest": "Parc de Joan Miró, Barcelona",
@@ -634,6 +694,7 @@
                     },
                     {
                       "n": 3,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça del Cinc d'Oros",
                       "info": "4,44 km · 53–67 min caminant · 65–85 min amb pauses · circular",
                       "dest": "Plaça del Cinc d'Oros, Barcelona",
@@ -641,6 +702,7 @@
                     },
                     {
                       "n": 4,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça d'Urquinaona",
                       "info": "3,9 km · 47–59 min caminant · 60–75 min amb pauses · circular",
                       "dest": "Plaça d'Urquinaona, Barcelona",
@@ -648,6 +710,7 @@
                     },
                     {
                       "n": 5,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça de la Sagrada Família",
                       "info": "5,52 km · 66–83 min caminant · 80–100 min amb pauses · circular",
                       "dest": "Plaça de la Sagrada Família, Barcelona",
@@ -673,6 +736,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "caminant-fem-salut",
                       "name": "Castell de Montjuïc",
                       "info": "2,97 km · 36–45 min caminant · 50–60 min amb pauses · circular",
                       "dest": "Castell de Montjuïc, Barcelona",
@@ -680,6 +744,7 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "caminant-fem-salut",
                       "name": "Estació superior del funicular de Montjuïc",
                       "info": "3,15 km · 38–47 min caminant · 50–65 min amb pauses · circular",
                       "dest": "Estació superior del funicular de Montjuïc, Barcelona",
@@ -687,6 +752,7 @@
                     },
                     {
                       "n": 3,
+                      "tipus": "caminant-fem-salut",
                       "name": "Avinguda de l'Estadi",
                       "info": "2,77 km · 33–41 min caminant · 45–60 min amb pauses · circular",
                       "dest": "Avinguda de l'Estadi, Barcelona",
@@ -694,6 +760,7 @@
                     },
                     {
                       "n": 4,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça de Carles Buïgas",
                       "info": "3,4 km · 41–51 min caminant · 55–70 min amb pauses · circular",
                       "dest": "Plaça de Carles Buïgas, Barcelona",
@@ -701,6 +768,7 @@
                     },
                     {
                       "n": 5,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça d'Espanya",
                       "info": "5 km · 60–75 min caminant · 70–90 min amb pauses · circular",
                       "dest": "Plaça d'Espanya, Barcelona",
@@ -708,6 +776,7 @@
                     },
                     {
                       "n": 6,
+                      "tipus": "caminant-fem-salut",
                       "name": "Parc de l'Espanya Industrial",
                       "info": "4,13 km · 50–62 min caminant · 60–80 min amb pauses · circular",
                       "dest": "Parc de l'Espanya Industrial, Barcelona",
@@ -720,6 +789,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "caminant-fem-salut",
                       "name": "Parc i Roserar de Cervantes",
                       "info": "6,38 km · 77–96 min caminant · 90–115 min amb pauses · circular",
                       "dest": "Parc i Roserar de Cervantes, Barcelona",
@@ -727,6 +797,7 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "caminant-fem-salut",
                       "name": "Facultat d'Economia i Empresa",
                       "info": "4,03 km · 48–60 min caminant · 60–75 min amb pauses · circular",
                       "dest": "Facultat d'Economia i Empresa, Barcelona",
@@ -734,6 +805,7 @@
                     },
                     {
                       "n": 3,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça de la Reina Maria Cristina",
                       "info": "4,92 km · 59–74 min caminant · 70–90 min amb pauses · circular",
                       "dest": "Plaça de la Reina Maria Cristina, Barcelona",
@@ -759,6 +831,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça de Borràs",
                       "info": "6,03 km · 72–91 min caminant · 85–110 min amb pauses · circular",
                       "dest": "Plaça de Borràs, Barcelona",
@@ -766,6 +839,7 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça del Xiprer",
                       "info": "4,11 km · 49–62 min caminant · 60–80 min amb pauses · circular",
                       "dest": "Plaça del Xiprer, Barcelona",
@@ -773,6 +847,7 @@
                     },
                     {
                       "n": 3,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça de Molina",
                       "info": "6,19 km · 74–93 min caminant · 85–110 min amb pauses · circular",
                       "dest": "Plaça de Molina, Barcelona",
@@ -780,6 +855,7 @@
                     },
                     {
                       "n": 4,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça de John F. Kennedy",
                       "info": "5,19 km · 62–78 min caminant · 75–95 min amb pauses · circular",
                       "dest": "Plaça de John F. Kennedy, Barcelona",
@@ -787,6 +863,7 @@
                     },
                     {
                       "n": 5,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça del Carril",
                       "info": "6,02 km · 72–90 min caminant · 85–105 min amb pauses · circular",
                       "dest": "Plaça del Carril, Barcelona",
@@ -799,6 +876,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça del Cinc d'Oros",
                       "info": "4,82 km · 58–72 min caminant · 70–90 min amb pauses · circular",
                       "dest": "Plaça del Cinc d'Oros, Barcelona",
@@ -806,6 +884,7 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça de Joanic",
                       "info": "3,25 km · 39–49 min caminant · 50–65 min amb pauses · circular",
                       "dest": "Plaça de Joanic, Barcelona",
@@ -813,6 +892,7 @@
                     },
                     {
                       "n": 3,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça de Lesseps",
                       "info": "3,22 km · 39–48 min caminant · 50–65 min amb pauses · circular",
                       "dest": "Plaça de Lesseps, Barcelona",
@@ -820,6 +900,7 @@
                     },
                     {
                       "n": 4,
+                      "tipus": "caminant-fem-salut",
                       "name": "Viaducte de Vallcarca",
                       "info": "3,49 km · 42–52 min caminant · 55–70 min amb pauses · circular",
                       "dest": "Viaducte de Vallcarca, Barcelona",
@@ -845,6 +926,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "caminant-fem-salut",
                       "name": "Parc del Laberint d'Horta",
                       "info": "7,11 km · 85–107 min caminant · 95–125 min amb pauses · circular",
                       "dest": "Parc del Laberint d'Horta, Barcelona",
@@ -852,6 +934,7 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça d'Eivissa",
                       "info": "5,24 km · 63–79 min caminant · 75–95 min amb pauses · circular",
                       "dest": "Plaça d'Eivissa, Barcelona",
@@ -859,6 +942,7 @@
                     },
                     {
                       "n": 3,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça d'Eivissa",
                       "info": "4,11 km · 49–62 min caminant · 60–80 min amb pauses · circular",
                       "dest": "Plaça d'Eivissa, Barcelona",
@@ -866,6 +950,7 @@
                     },
                     {
                       "n": 4,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça d'Alfons el Savi",
                       "info": "5,32 km · 64–80 min caminant · 75–95 min amb pauses · circular",
                       "dest": "Plaça d'Alfons el Savi, Barcelona",
@@ -878,6 +963,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "caminant-fem-salut",
                       "name": "Estació de Sant Andreu Arenal",
                       "info": "6,93 km · 83–104 min caminant · 95–120 min amb pauses · circular",
                       "dest": "Estació de Sant Andreu Arenal, Barcelona",
@@ -885,6 +971,7 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça de Llucmajor",
                       "info": "2,81 km · 34–42 min caminant · 45–60 min amb pauses · circular",
                       "dest": "Plaça de Llucmajor, Barcelona",
@@ -892,6 +979,7 @@
                     },
                     {
                       "n": 3,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça de Llucmajor",
                       "info": "4,06 km · 49–61 min caminant · 60–80 min amb pauses · circular",
                       "dest": "Plaça de Llucmajor, Barcelona",
@@ -899,6 +987,7 @@
                     },
                     {
                       "n": 4,
+                      "tipus": "caminant-fem-salut",
                       "name": "Via Favència",
                       "info": "5,79 km · 69–87 min caminant · 80–105 min amb pauses · circular",
                       "dest": "Via Favència, Barcelona",
@@ -924,6 +1013,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça d'Orfila",
                       "info": "6,83 km · 82–102 min caminant · 95–120 min amb pauses · circular",
                       "dest": "Plaça d'Orfila, Barcelona",
@@ -931,6 +1021,7 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "caminant-fem-salut",
                       "name": "Parc de la Pegaso",
                       "info": "5,58 km · 67–84 min caminant · 80–100 min amb pauses · circular",
                       "dest": "Parc de la Pegaso, Barcelona",
@@ -938,6 +1029,7 @@
                     },
                     {
                       "n": 3,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça dels Indians",
                       "info": "4,93 km · 59–74 min caminant · 70–90 min amb pauses · circular",
                       "dest": "Plaça dels Indians, Barcelona",
@@ -950,6 +1042,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça dels Voluntaris",
                       "info": "4,07 km · 49–61 min caminant · 60–80 min amb pauses · lineal",
                       "dest": "Plaça dels Voluntaris, Barcelona",
@@ -958,6 +1051,7 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "caminant-fem-salut",
                       "name": "Parc de Carles I",
                       "info": "5,7 km · 68–85 min caminant · 80–100 min amb pauses · circular",
                       "dest": "Parc de Carles I, Barcelona",
@@ -965,6 +1059,7 @@
                     },
                     {
                       "n": 3,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça de les Glòries Catalanes",
                       "info": "5,7 km · 68–86 min caminant · 80–105 min amb pauses · circular",
                       "dest": "Plaça de les Glòries Catalanes, Barcelona",
@@ -972,6 +1067,7 @@
                     },
                     {
                       "n": 4,
+                      "tipus": "caminant-fem-salut",
                       "name": "Plaça d'Artur Martorell",
                       "info": "6,74 km · 81–101 min caminant · 95–120 min amb pauses · circular",
                       "dest": "Plaça d'Artur Martorell, Barcelona",
@@ -1019,6 +1115,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Biblioteca Francesca Bonnemaison",
                   "info": "1,95 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer Sant Pere Més Baix, 7, Barcelona",
@@ -1027,6 +1124,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri Pou de la Figuera",
                   "info": "1,85 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                   "address": "Carrer Sant Pere Més Baix, 70, Barcelona",
@@ -1040,6 +1138,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri Raval",
                   "info": "1,78 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Reina Amàlia, 31, Barcelona",
@@ -1047,6 +1146,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "equipaments",
                   "name": "Casal de Gent Gran Josep Tarradellas",
                   "info": "1,86 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                   "address": "Carrer Caramelles, 3, Barcelona",
@@ -1054,6 +1154,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "equipaments",
                   "name": "Centre Cívic Drassanes",
                   "info": "1,83 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Nou de la Rambla, 43, Barcelona",
@@ -1083,6 +1184,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Biblioteca Sant Antoni – Joan Oliver",
                   "info": "1,75 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Comte Borrell, 44-46, Barcelona",
@@ -1090,6 +1192,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri Espai Veïnal Calàbria 66",
                   "info": "1,84 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                   "address": "Carrer Calàbria, 66, Barcelona",
@@ -1103,6 +1206,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri Espai 210",
                   "info": "1,78 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Padilla, 210, Barcelona",
@@ -1110,6 +1214,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "equipaments",
                   "name": "Centre Cívic Sagrada Família",
                   "info": "1,87 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                   "address": "Carrer Provença, 480, Barcelona",
@@ -1123,6 +1228,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri Transformadors",
                   "info": "1,81 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Ausiàs Marc, 60, Barcelona",
@@ -1130,6 +1236,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "equipaments",
                   "name": "Centre Cívic Ateneu Fort Pienc",
                   "info": "1,92 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                   "address": "Plaça Fort Pienc, 4-5, Barcelona",
@@ -1160,6 +1267,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Biblioteca El Poble-sec – Francesc Boix",
                   "info": "1,81 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Blai, 34, Barcelona",
@@ -1174,6 +1282,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Biblioteca Vapor Vell",
                   "info": "1,82 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Passatge del Vapor Vell, 1, Barcelona",
@@ -1181,6 +1290,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri Lleialtat Santsenca",
                   "info": "1,94 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer Olzinelles, 31, Barcelona",
@@ -1195,6 +1305,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri La Vinya",
                   "info": "1,91 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer Alts Forns, 87, Barcelona",
@@ -1225,6 +1336,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Biblioteca Les Corts – Miquel Llongueras",
                   "info": "1,76 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                   "address": "Travessera de les Corts, 58, Barcelona",
@@ -1232,6 +1344,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "equipaments",
                   "name": "Centre Cívic Joan Oliver – Pere Quart",
                   "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Comandant Benítez, 6, Barcelona",
@@ -1261,6 +1374,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Biblioteca Collserola – Josep Miracle",
                   "info": "1,89 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer Elisa Moragas i Badia, 16-34, Barcelona",
@@ -1269,6 +1383,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri Can Rectoret",
                   "info": "1,88 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer Via Làctia, 4, Barcelona",
@@ -1277,6 +1392,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri Mercat Cultural de Vallvidrera",
                   "info": "1,86 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                   "address": "Carrer Elisa Moragas i Badia, 2, Barcelona",
@@ -1291,6 +1407,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri Espai Putxet",
                   "info": "1,88 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer Marmellà, 13-21, Barcelona",
@@ -1299,6 +1416,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "equipaments",
                   "name": "Centre Cívic Vil·la Urània",
                   "info": "1,82 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Saragossa, 29, Barcelona",
@@ -1312,6 +1430,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal de Gent Gran Can Fàbregas",
                   "info": "1,74 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Pere Figuera i Serra, 1, Barcelona",
@@ -1342,6 +1461,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Biblioteca Jaume Fuster",
                   "info": "1,81 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Plaça Lesseps, 20-22, Barcelona",
@@ -1350,6 +1470,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri Can Carol",
                   "info": "1,70 km · 20–26 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Cambrils, 26-28, Barcelona",
@@ -1358,6 +1479,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "equipaments",
                   "name": "Casal d'Avis de Penitents",
                   "info": "1,89 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                   "address": "Passeig Vall d'Hebron, 76-78, Barcelona",
@@ -1372,6 +1494,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri Cardener",
                   "info": "1,74 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Cardener, 45, Barcelona",
@@ -1385,6 +1508,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Centre Cívic El Coll – La Bruguera",
                   "info": "1,77 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Aldea, 15, Barcelona",
@@ -1399,6 +1523,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Centre Cívic La Sedeta",
                   "info": "1,91 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer Sicília, 321, Barcelona",
@@ -1429,6 +1554,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Biblioteca Guinardó – Mercè Rodoreda",
                   "info": "1,82 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Camèlies, 76-80, Barcelona",
@@ -1442,6 +1568,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri Can Baró – El Pirineu",
                   "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Josep Serrano, 59-71, Barcelona",
@@ -1456,6 +1583,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri de la Vall d'Hebron Can Travi",
                   "info": "1,90 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                   "address": "Avinguda Cardenal Vidal i Barraquer, 45, Barcelona",
@@ -1470,6 +1598,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri La Barraca del Carmel",
                   "info": "1,79 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Llobregós, 107-113, Barcelona",
@@ -1478,6 +1607,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "equipaments",
                   "name": "Centre Cívic El Carmel",
                   "info": "1,97 km · 24–29 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer Santuari, 27-29, Barcelona",
@@ -1492,6 +1622,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal d'Entitats Mas Guinardó",
                   "info": "1,86 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                   "address": "Plaça Salvador Riera, 2, Barcelona",
@@ -1522,6 +1653,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Biblioteca Nou Barris – Aurora Díaz Plaja",
                   "info": "1,93 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                   "address": "Plaça Major de Nou Barris, 2, Barcelona",
@@ -1535,6 +1667,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri Ateneu La Bòbila",
                   "info": "1,85 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                   "address": "Carrer Estudiant, 1, Barcelona",
@@ -1549,6 +1682,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri La Cosa Nostra",
                   "info": "1,73 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Beret, 83, Barcelona",
@@ -1563,6 +1697,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri Prosperitat",
                   "info": "1,86 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                   "address": "Plaça d'Àngel Pestaña, 1, Barcelona",
@@ -1576,6 +1711,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Centre Ton i Guida",
                   "info": "1,86 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                   "address": "Carrer Romaní, 6, Barcelona",
@@ -1583,6 +1719,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "equipaments",
                   "name": "Casal de Gent Gran Roquetes",
                   "info": "1,75 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Titellaires, 1, Barcelona",
@@ -1597,6 +1734,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri Trinitat Nova – Som la Pera",
                   "info": "1,79 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Garbí, 3, Barcelona",
@@ -1610,6 +1748,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri Verdum",
                   "info": "1,81 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Luz Casanova, 4, Barcelona",
@@ -1624,6 +1763,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal de Gent Gran Turó de la Peira",
                   "info": "1,86 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                   "address": "Carrer Doctor Pi i Molist, 39-63, Barcelona",
@@ -1637,6 +1777,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal de Gent Gran Vilapicina i la Torre Llobeta",
                   "info": "1,87 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                   "address": "Carrer Carmen Laforet, 11, Barcelona",
@@ -1666,6 +1807,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Biblioteca El Bon Pastor – Josefina Castellví",
                   "info": "1,84 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                   "address": "Carrer Estadella, 64, Barcelona",
@@ -1673,6 +1815,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "equipaments",
                   "name": "Casal de Gent Gran Bon Pastor",
                   "info": "2,01 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer Alfarràs, 30-38, Barcelona",
@@ -1680,6 +1823,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "equipaments",
                   "name": "Centre Cívic del Bon Pastor",
                   "info": "1,72 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                   "address": "Plaça Robert Gerhard, 3-4, Barcelona",
@@ -1693,6 +1837,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Biblioteca Ignasi Iglésias – Can Fabra",
                   "info": "1,79 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Segre, 24-32, Barcelona",
@@ -1700,6 +1845,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri Ateneu L'Harmonia",
                   "info": "1,94 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer Sant Adrià, 20, Barcelona",
@@ -1707,6 +1853,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri Can Portabella",
                   "info": "2,06 km · 25–31 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer Virgili, 18, Barcelona",
@@ -1720,6 +1867,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri Congrés Indians",
                   "info": "1,91 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer Manigua, 25-35, Barcelona",
@@ -1733,6 +1881,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal de Gent Gran Baró de Viver",
                   "info": "1,73 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Quito, 8-10, Barcelona",
@@ -1763,6 +1912,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Biblioteca El Poblenou – Manuel Arranz",
                   "info": "1,79 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Joncar, 35, Barcelona",
@@ -1770,6 +1920,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri Bac de Roda – Poblenou",
                   "info": "1,83 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Camí Antic de València, 106, Barcelona",
@@ -1777,6 +1928,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri Poblenou",
                   "info": "1,97 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                   "address": "Rambla del Poblenou, 49, Barcelona",
@@ -1790,6 +1942,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri La Llacuna",
                   "info": "1,72 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Bolívia, 49, Barcelona",
@@ -1797,6 +1950,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "equipaments",
                   "name": "Casal de Gent Gran Parc Sandaru",
                   "info": "1,91 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer Buenaventura Muñoz, 21, Barcelona",
@@ -1811,6 +1965,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri Diagonal Mar",
                   "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Selva de Mar, 22-32, Barcelona",
@@ -1840,6 +1995,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal de Gent Gran Parc del Clot",
                   "info": "1,93 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer Joan Casanelles, 1, Barcelona",
@@ -1853,6 +2009,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri Espai Antoni Miró Peris",
                   "info": "1,95 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                   "address": "Plaça Carme Montoriol, 10, Barcelona",
@@ -1866,6 +2023,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri Ca l'Isidret",
                   "info": "1,96 km · 24–29 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer Josep Pla, 174, Barcelona",
@@ -1879,6 +2037,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri Verneda",
                   "info": "1,89 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer Santander, 6, Barcelona",
@@ -1887,6 +2046,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri La Pau",
                   "info": "1,83 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                   "address": "Carrer Pere Vergés, 1, Barcelona",
@@ -1900,6 +2060,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Casal de Barri del Besòs",
                   "info": "1,79 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Cristóbal de Moura, 230-232, Barcelona",
@@ -1944,6 +2105,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Jardins de Rubió i Lluch",
                       "info": "1,83 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "address": "Carrer de l'Hospital, 56, Barcelona",
@@ -1952,6 +2114,7 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Jardins de Sant Pau del Camp",
                       "info": "1,94 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "address": "Carrer de Sant Pau, 99, Barcelona",
@@ -1960,6 +2123,7 @@
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Plaça de Josep M. Folch i Torres",
                       "info": "1,74 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "note": "Passa pels jardins de Sant Pau del Camp, que tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -1973,6 +2137,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Jardí de la Casa d'Ignasi de Puig",
                       "info": "1,79 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "note": "El jardí té horari d'obertura: consulta'l abans d'anar-hi.",
@@ -1980,6 +2145,7 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Plaça Carme Simó",
                       "info": "1,84 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "address": "Carrer del Sots-tinent Navarro, 12, Barcelona",
@@ -1994,12 +2160,14 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc de la Barceloneta",
                       "info": "1,85 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959646"
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Parc de les Cascades",
                       "info": "1,89 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959672"
@@ -2012,6 +2180,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc de la Ciutadella",
                       "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "address": "Entrada pel passeig de Picasso, Barcelona",
@@ -2020,6 +2189,7 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Plaça del Pou de la Figuera",
                       "info": "1,77 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                       "address": "Carrer de Jaume Giralt, Barcelona",
@@ -2049,6 +2219,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc de l'Estació del Nord",
                       "info": "1,92 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "note": "El parc té horari d'obertura: consulta'l abans d'anar-hi.",
@@ -2056,6 +2227,7 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Jardins de la Carretera Antiga d'Horta",
                       "info": "1,82 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "address": "Carretera Antiga d'Horta, Barcelona",
@@ -2063,12 +2235,14 @@
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Plaça de Tetuan",
                       "info": "1,82 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959747"
                     },
                     {
                       "n": 4,
+                      "tipus": "parcs",
                       "name": "Plaça del Fort Pienc",
                       "info": "1,79 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "note": "Passa pel parc de l'Estació del Nord, que té horari d'obertura: consulta'l abans d'anar-hi.",
@@ -2076,24 +2250,28 @@
                     },
                     {
                       "n": 5,
+                      "tipus": "parcs",
                       "name": "Jardins del Carlit",
                       "info": "1,70 km · 20–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959773"
                     },
                     {
                       "n": 6,
+                      "tipus": "parcs",
                       "name": "Jardins de Manuel de Pedrolo",
                       "info": "1,86 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959781"
                     },
                     {
                       "n": 7,
+                      "tipus": "parcs",
                       "name": "Jardins de Clotilde Cerdà",
                       "info": "1,81 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959786"
                     },
                     {
                       "n": 8,
+                      "tipus": "parcs",
                       "name": "Jardins de Lina Òdena",
                       "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "note": "Passa pel parc de l'Estació del Nord, que té horari d'obertura: consulta'l abans d'anar-hi.",
@@ -2101,6 +2279,7 @@
                     },
                     {
                       "n": 9,
+                      "tipus": "parcs",
                       "name": "Jardins de Constança d'Aragó",
                       "info": "1,98 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                       "address": "Carrer de Roger de Flor, 194, Barcelona",
@@ -2130,6 +2309,7 @@
                   "routes": [
                     {
                       "n": 10,
+                      "tipus": "parcs",
                       "name": "Jardins d'Anaïs Napoleon",
                       "info": "1,93 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "note": "Passa pel parc de l'Estació del Nord, que té horari d'obertura: consulta'l abans d'anar-hi.",
@@ -2137,12 +2317,14 @@
                     },
                     {
                       "n": 11,
+                      "tipus": "parcs",
                       "name": "Parc de les Glòries",
                       "info": "1,74 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959847"
                     },
                     {
                       "n": 12,
+                      "tipus": "parcs",
                       "name": "Jardins d'Agustí Centelles",
                       "info": "1,98 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959850"
@@ -2156,36 +2338,42 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Plaça de la Sagrada Família",
                       "info": "1,77 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959854"
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Plaça de Pablo Neruda",
                       "info": "1,72 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959856"
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Plaça de Gaudí",
                       "info": "1,84 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959859"
                     },
                     {
                       "n": 4,
+                      "tipus": "parcs",
                       "name": "Jardins de Montserrat Roig",
                       "info": "1,96 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959862"
                     },
                     {
                       "n": 5,
+                      "tipus": "parcs",
                       "name": "Plaça d'Henry Dunant",
                       "info": "1,82 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959865"
                     },
                     {
                       "n": 6,
+                      "tipus": "parcs",
                       "name": "Jardins de Flora Tristan",
                       "info": "1,78 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959867"
@@ -2214,18 +2402,21 @@
                   "routes": [
                     {
                       "n": 7,
+                      "tipus": "parcs",
                       "name": "Jardins d'Enriqueta Sèculi",
                       "info": "1,88 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959911"
                     },
                     {
                       "n": 8,
+                      "tipus": "parcs",
                       "name": "Jardins de Beatriu de Provença",
                       "info": "1,92 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959914"
                     },
                     {
                       "n": 9,
+                      "tipus": "parcs",
                       "name": "Jardins de la Indústria",
                       "info": "1,93 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959923"
@@ -2239,6 +2430,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Jardins del Palau Robert",
                       "info": "2,00 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                       "note": "Els jardins tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -2246,12 +2438,14 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Jardins de Laura Albéniz",
                       "info": "1,73 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959873"
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Jardins de la Torre de les Aigües",
                       "info": "1,99 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                       "note": "Els jardins tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -2259,18 +2453,21 @@
                     },
                     {
                       "n": 4,
+                      "tipus": "parcs",
                       "name": "Jardins de la Casa Elizalde",
                       "info": "1,90 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959896"
                     },
                     {
                       "n": 5,
+                      "tipus": "parcs",
                       "name": "Jardins de Jaume Perich",
                       "info": "1,94 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959900"
                     },
                     {
                       "n": 6,
+                      "tipus": "parcs",
                       "name": "Jardins del Rector Oliveras",
                       "info": "1,75 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959903"
@@ -2299,12 +2496,14 @@
                   "routes": [
                     {
                       "n": 7,
+                      "tipus": "parcs",
                       "name": "Jardins de Sofia Barat",
                       "info": "1,88 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959929"
                     },
                     {
                       "n": 8,
+                      "tipus": "parcs",
                       "name": "Placeta de Joan Brossa",
                       "info": "1,95 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "note": "Passa pels jardins del Palau Robert, que tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -2312,12 +2511,14 @@
                     },
                     {
                       "n": 9,
+                      "tipus": "parcs",
                       "name": "Jardins de Carme Biada",
                       "info": "1,95 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959934"
                     },
                     {
                       "n": 10,
+                      "tipus": "parcs",
                       "name": "Jardins de Maria Manonelles",
                       "info": "1,71 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "address": "Carrer de Calàbria, 38, Barcelona",
@@ -2332,6 +2533,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Jardins de Ferran Soldevila",
                       "info": "1,85 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "address": "Gran Via de les Corts Catalanes, 585, Barcelona",
@@ -2340,18 +2542,21 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Plaça del Doctor Letamendi",
                       "info": "1,76 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959963"
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Jardins d'Ermessenda de Carcassona",
                       "info": "1,87 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959965"
                     },
                     {
                       "n": 4,
+                      "tipus": "parcs",
                       "name": "Jardins de Montserrat Figueras",
                       "info": "1,71 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959969"
@@ -2380,6 +2585,7 @@
                   "routes": [
                     {
                       "n": 5,
+                      "tipus": "parcs",
                       "name": "Jardí d'Assumpció Català",
                       "info": "1,84 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "note": "Passa pels jardins de Rosa Deulofeu, que tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -2394,6 +2600,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc de Joan Miró",
                       "info": "1,93 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "note": "Passa pel parc de l'Espanya Industrial, que té horari d'obertura: consulta'l abans d'anar-hi.",
@@ -2401,6 +2608,7 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Jardins de Rosa Deulofeu",
                       "info": "1,94 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "note": "Els jardins tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -2408,12 +2616,14 @@
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Jardins de Safo",
                       "info": "1,79 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959979"
                     },
                     {
                       "n": 4,
+                      "tipus": "parcs",
                       "name": "Jardins d'Emma de Barcelona",
                       "info": "1,86 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "note": "Els jardins tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -2421,24 +2631,28 @@
                     },
                     {
                       "n": 5,
+                      "tipus": "parcs",
                       "name": "Jardins de Maria Mercè Marçal",
                       "info": "1,96 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959986"
                     },
                     {
                       "n": 6,
+                      "tipus": "parcs",
                       "name": "Jardins de Paula Montal",
                       "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959988"
                     },
                     {
                       "n": 7,
+                      "tipus": "parcs",
                       "name": "Jardins d'Elena Maseras",
                       "info": "1,91 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959994"
                     },
                     {
                       "n": 8,
+                      "tipus": "parcs",
                       "name": "Jardins de Beatriu Pinós-Milany",
                       "info": "1,96 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296959998"
@@ -2467,6 +2681,7 @@
                   "routes": [
                     {
                       "n": 9,
+                      "tipus": "parcs",
                       "name": "Jardins de Montserrat",
                       "info": "1,75 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "note": "Passa pels jardins de Rosa Deulofeu, que tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -2481,48 +2696,56 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Jardins de Càndida Pérez",
                       "info": "1,74 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960005"
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Jardins de Sebastià Gasch",
                       "info": "1,88 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960007"
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Jardins de Cèsar Martinell",
                       "info": "1,78 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960011"
                     },
                     {
                       "n": 4,
+                      "tipus": "parcs",
                       "name": "Jardins dels Tres Tombs",
                       "info": "1,89 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960013"
                     },
                     {
                       "n": 5,
+                      "tipus": "parcs",
                       "name": "Jardins de Tete Montoliu",
                       "info": "1,83 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960017"
                     },
                     {
                       "n": 6,
+                      "tipus": "parcs",
                       "name": "Jardins de Mercè Vilaret",
                       "info": "1,94 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960048"
                     },
                     {
                       "n": 7,
+                      "tipus": "parcs",
                       "name": "Jardins de Maria Matilde Almendros",
                       "info": "1,91 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960050"
                     },
                     {
                       "n": 8,
+                      "tipus": "parcs",
                       "name": "Jardins de l'antic Cinema Urgell",
                       "info": "1,92 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "address": "Carrer del Comte Borrell, 82, Barcelona",
@@ -2552,6 +2775,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Jardí Botànic de Barcelona",
                       "info": "1,88 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                       "note": "L'entrada al jardí botànic és de pagament: la ruta comença a l'entrada i en fa la volta per fora.",
@@ -2559,6 +2783,7 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Mirador de l'Alcalde",
                       "info": "1,98 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 83 m de desnivell entre el punt més baix i el més alt). Passa pels jardins de Joan Brossa, que tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -2566,6 +2791,7 @@
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Jardí Botànic Històric de Barcelona",
                       "info": "1,92 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "note": "El jardí té horari d'obertura: consulta'l abans d'anar-hi.",
@@ -2573,6 +2799,7 @@
                     },
                     {
                       "n": 4,
+                      "tipus": "parcs",
                       "name": "Jardins de Joan Maragall",
                       "info": "1,90 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                       "note": "Els jardins només obren alguns dies i hores: la ruta comença a l'entrada; consulta'n l'horari si hi vols entrar.",
@@ -2580,6 +2807,7 @@
                     },
                     {
                       "n": 5,
+                      "tipus": "parcs",
                       "name": "Jardins de Mossèn Cinto Verdaguer",
                       "info": "1,86 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 67 m de desnivell entre el punt més baix i el més alt). Passa pels jardins de Joan Brossa, que tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -2587,6 +2815,7 @@
                     },
                     {
                       "n": 6,
+                      "tipus": "parcs",
                       "name": "Jardins de Mossèn Costa i Llobera",
                       "info": "1,78 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 45 m de desnivell entre el punt més baix i el més alt).",
@@ -2594,6 +2823,7 @@
                     },
                     {
                       "n": 7,
+                      "tipus": "parcs",
                       "name": "Jardins de Laribal",
                       "info": "1,84 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 46 m de desnivell entre el punt més baix i el més alt). Passa pels jardins de Joan Maragall, que tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -2601,6 +2831,7 @@
                     },
                     {
                       "n": 8,
+                      "tipus": "parcs",
                       "name": "Jardins del Teatre Grec",
                       "info": "1,91 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "note": "Passa pels jardins de Joan Maragall, que tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -2608,6 +2839,7 @@
                     },
                     {
                       "n": 9,
+                      "tipus": "parcs",
                       "name": "Jardins Ramon Margalef i López",
                       "info": "1,76 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "address": "Avinguda de l'Estadi, 42-48, Barcelona",
@@ -2615,6 +2847,7 @@
                     },
                     {
                       "n": 10,
+                      "tipus": "parcs",
                       "name": "Mirador del Poble-sec",
                       "info": "1,87 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960064"
@@ -2643,6 +2876,7 @@
                   "routes": [
                     {
                       "n": 11,
+                      "tipus": "parcs",
                       "name": "Jardí de Petra Kelly",
                       "info": "1,87 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 77 m de desnivell entre el punt més baix i el més alt). El viver és un espai de treball i no tot és de lliure accés: la ruta comença a l'entrada.",
@@ -2650,6 +2884,7 @@
                     },
                     {
                       "n": 12,
+                      "tipus": "parcs",
                       "name": "Jardins de Joan Brossa",
                       "info": "1,75 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 64 m de desnivell entre el punt més baix i el més alt). Passa pels jardins del Mirador de l'Alcalde, que tenen horari d'obertura: consulta'l abans d'anar-hi. Els jardins tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -2657,6 +2892,7 @@
                     },
                     {
                       "n": 13,
+                      "tipus": "parcs",
                       "name": "Parc de la Primavera",
                       "info": "1,73 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 66 m de desnivell entre el punt més baix i el més alt). Passa pels jardins de Joan Brossa, que tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -2664,6 +2900,7 @@
                     },
                     {
                       "n": 14,
+                      "tipus": "parcs",
                       "name": "Mirador del Migdia",
                       "info": "1,87 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 80 m de desnivell entre el punt més baix i el més alt).",
@@ -2671,12 +2908,14 @@
                     },
                     {
                       "n": 15,
+                      "tipus": "parcs",
                       "name": "Jardins de les Hortes de Sant Bertran",
                       "info": "1,92 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960186"
                     },
                     {
                       "n": 16,
+                      "tipus": "parcs",
                       "name": "Jardins de les Escultures",
                       "info": "1,95 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 52 m de desnivell entre el punt més baix i el més alt). Passa pels jardins de Laribal i els jardins de Joan Maragall, que tenen horari d'obertura: consulta'l abans d'anar-hi. El jardí té horari d'obertura: consulta'l abans d'anar-hi.",
@@ -2684,12 +2923,14 @@
                     },
                     {
                       "n": 17,
+                      "tipus": "parcs",
                       "name": "Jardins de Walter Benjamin",
                       "info": "1,89 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960216"
                     },
                     {
                       "n": 18,
+                      "tipus": "parcs",
                       "name": "Jardins de les Tres Xemeneies",
                       "info": "1,99 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                       "note": "Passa pels jardins de Sant Pau del Camp, que tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -2697,6 +2938,7 @@
                     },
                     {
                       "n": 19,
+                      "tipus": "parcs",
                       "name": "Jardins de Miramar",
                       "info": "1,94 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960222"
@@ -2710,6 +2952,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Jardins de Sant Cristòfol",
                       "info": "1,82 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960226"
@@ -2738,6 +2981,7 @@
                   "routes": [
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Parc de les Tretze Roses",
                       "info": "1,97 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960259"
@@ -2751,30 +2995,35 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc de Can Sabaté",
                       "info": "1,96 km · 24–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960245"
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Jardins de Cal Sèbio",
                       "info": "1,91 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960248"
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Jardins de Ca l'Alena",
                       "info": "1,77 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960250"
                     },
                     {
                       "n": 4,
+                      "tipus": "parcs",
                       "name": "Jardins de la Mediterrània",
                       "info": "1,75 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960252"
                     },
                     {
                       "n": 5,
+                      "tipus": "parcs",
                       "name": "Jardins dels Drets Humans",
                       "info": "1,76 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960257"
@@ -2787,6 +3036,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc de la Font Florida",
                       "info": "1,73 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "note": "Passa pel parc de Can Batlló, que té horari d'obertura: consulta'l abans d'anar-hi.",
@@ -2800,12 +3050,14 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Jardins de Màlaga",
                       "info": "1,85 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960238"
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Jardins de Ramon Aramon i Serra",
                       "info": "1,85 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960240"
@@ -2834,6 +3086,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Jardins de Celestina Vigneaux",
                       "info": "2,00 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                       "note": "Passa pel parc de Can Batlló, que té horari d'obertura: consulta'l abans d'anar-hi.",
@@ -2841,6 +3094,7 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Parc de Can Batlló",
                       "info": "1,86 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "note": "El parc té horari d'obertura: consulta'l abans d'anar-hi.",
@@ -2854,12 +3108,14 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Jardins del Valent Petit",
                       "info": "1,83 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960307"
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Jardins del Priorat",
                       "info": "1,91 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "address": "Carrer del Priorat, 1, Barcelona",
@@ -2873,12 +3129,14 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Jardins de la Rambla de Sants",
                       "info": "1,79 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960262"
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Parc de l'Espanya Industrial",
                       "info": "1,78 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                       "note": "El parc té horari d'obertura: consulta'l abans d'anar-hi.",
@@ -2886,18 +3144,21 @@
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Jardins de Can Mantega",
                       "info": "1,77 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960267"
                     },
                     {
                       "n": 4,
+                      "tipus": "parcs",
                       "name": "Jardins d'Elisard Sala",
                       "info": "1,82 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960271"
                     },
                     {
                       "n": 5,
+                      "tipus": "parcs",
                       "name": "Jardins del Tenor Masini",
                       "info": "1,83 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960298"
@@ -2926,6 +3187,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Jardins de William Shakespeare",
                       "info": "1,82 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "note": "Passa pels jardins del Palau de Pedralbes, que tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -2933,18 +3195,21 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Plaça de les Corts",
                       "info": "1,72 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960356"
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Jardins de Clara Campoamor",
                       "info": "1,96 km · 24–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960359"
                     },
                     {
                       "n": 4,
+                      "tipus": "parcs",
                       "name": "Jardins d'Olga Sacharoff",
                       "info": "1,85 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "note": "Passa pels jardins de Piscines i Esports, que tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -2952,24 +3217,28 @@
                     },
                     {
                       "n": 5,
+                      "tipus": "parcs",
                       "name": "Jardins de Josep Goday i Casals",
                       "info": "1,97 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960372"
                     },
                     {
                       "n": 6,
+                      "tipus": "parcs",
                       "name": "Plaça del Doctor Ignasi Barraquer",
                       "info": "1,99 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960382"
                     },
                     {
                       "n": 8,
+                      "tipus": "parcs",
                       "name": "Jardí de Maria Teresa Vernet i Real",
                       "info": "1,83 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960416"
                     },
                     {
                       "n": 9,
+                      "tipus": "parcs",
                       "name": "Jardins dels Doctors Dolsa",
                       "info": "1,81 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960418"
@@ -2998,36 +3267,42 @@
                   "routes": [
                     {
                       "n": 10,
+                      "tipus": "parcs",
                       "name": "Plaça del Sòl de Baix",
                       "info": "1,92 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960423"
                     },
                     {
                       "n": 11,
+                      "tipus": "parcs",
                       "name": "Jardins de Can Bruixa",
                       "info": "1,83 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960438"
                     },
                     {
                       "n": 13,
+                      "tipus": "parcs",
                       "name": "Jardins de Joaquim Ruyra",
                       "info": "1,75 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960440"
                     },
                     {
                       "n": 14,
+                      "tipus": "parcs",
                       "name": "Jardins de Sant Joan de Déu",
                       "info": "2,02 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960442"
                     },
                     {
                       "n": 15,
+                      "tipus": "parcs",
                       "name": "Jardins de Can Batllori",
                       "info": "1,95 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960455"
                     },
                     {
                       "n": 16,
+                      "tipus": "parcs",
                       "name": "Jardins d'Emília Miret i Soler",
                       "info": "1,83 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "address": "Passatge de Rosa Leveroni, 2, Barcelona",
@@ -3035,6 +3310,7 @@
                     },
                     {
                       "n": 17,
+                      "tipus": "parcs",
                       "name": "Jardins de Gaietà Renom",
                       "info": "1,99 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                       "note": "Els jardins tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -3042,6 +3318,7 @@
                     },
                     {
                       "n": 18,
+                      "tipus": "parcs",
                       "name": "Parc de la Colònia Castells",
                       "info": "1,83 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960463"
@@ -3071,6 +3348,7 @@
                   "routes": [
                     {
                       "n": 19,
+                      "tipus": "parcs",
                       "name": "Jardins d'Àurea Cuadrado",
                       "info": "1,93 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960510"
@@ -3084,6 +3362,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Jardins de la Maternitat",
                       "info": "1,85 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "note": "Els jardins tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -3091,12 +3370,14 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Parc de Can Rigal",
                       "info": "1,85 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960468"
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Jardins de Bacardí",
                       "info": "1,90 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                       "note": "Passa pels jardins de la Maternitat, que tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -3104,30 +3385,35 @@
                     },
                     {
                       "n": 4,
+                      "tipus": "parcs",
                       "name": "Jardins de Josep Munté",
                       "info": "1,83 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960472"
                     },
                     {
                       "n": 5,
+                      "tipus": "parcs",
                       "name": "Jardins de Clot d'en Salvi",
                       "info": "1,76 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960475"
                     },
                     {
                       "n": 6,
+                      "tipus": "parcs",
                       "name": "Jardins d'Ernest Lluch",
                       "info": "1,87 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960499"
                     },
                     {
                       "n": 7,
+                      "tipus": "parcs",
                       "name": "Jardins de Torre Melina",
                       "info": "2,17 km · 26–32 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960502"
                     },
                     {
                       "n": 8,
+                      "tipus": "parcs",
                       "name": "Jardins de Can Feu",
                       "info": "1,88 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960507"
@@ -3156,6 +3442,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Jardins del Palau de Pedralbes",
                       "info": "1,88 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                       "note": "Els jardins tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -3163,12 +3450,14 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Parc del Roserar de Cervantes",
                       "info": "1,86 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960517"
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Jardins de Rubió i Tudurí",
                       "info": "1,95 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "note": "Passa pels jardins del Palau de Pedralbes, que tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -3176,18 +3465,21 @@
                     },
                     {
                       "n": 4,
+                      "tipus": "parcs",
                       "name": "Jardins de la Font dels Ocellets",
                       "info": "2,01 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960521"
                     },
                     {
                       "n": 5,
+                      "tipus": "parcs",
                       "name": "Jardins de Jaume Vicens Vives",
                       "info": "1,74 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960523"
                     },
                     {
                       "n": 6,
+                      "tipus": "parcs",
                       "name": "Parc de Cervantes",
                       "info": "2,03 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 53 m de desnivell entre el punt més baix i el més alt).",
@@ -3195,12 +3487,14 @@
                     },
                     {
                       "n": 7,
+                      "tipus": "parcs",
                       "name": "Jardins de la Creu de Pedralbes",
                       "info": "1,79 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960532"
                     },
                     {
                       "n": 8,
+                      "tipus": "parcs",
                       "name": "Jardins de Can Cuiàs",
                       "info": "1,71 km · 20–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960536"
@@ -3229,6 +3523,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Jardins de Can Sentmenat",
                       "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 65 m de desnivell entre el punt més baix i el més alt).",
@@ -3236,6 +3531,7 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Parc de Joan Reventós",
                       "info": "1,81 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "address": "Carrer de Ràfols, 17, Barcelona",
@@ -3244,6 +3540,7 @@
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Parc del Castell de l'Oreneta",
                       "info": "1,83 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 99 m de desnivell entre el punt més baix i el més alt).",
@@ -3251,18 +3548,21 @@
                     },
                     {
                       "n": 4,
+                      "tipus": "parcs",
                       "name": "Jardins de la Vil·la Amèlia",
                       "info": "1,76 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960564"
                     },
                     {
                       "n": 5,
+                      "tipus": "parcs",
                       "name": "Jardins de la Vil·la Cecília",
                       "info": "1,79 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960566"
                     },
                     {
                       "n": 6,
+                      "tipus": "parcs",
                       "name": "Jardins del Doctor Castelló",
                       "info": "1,96 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "note": "Passa pels jardins de Piscines i Esports, que tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -3270,18 +3570,21 @@
                     },
                     {
                       "n": 7,
+                      "tipus": "parcs",
                       "name": "Jardins de Joan Vinyoli",
                       "info": "1,81 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960589"
                     },
                     {
                       "n": 8,
+                      "tipus": "parcs",
                       "name": "Jardins de Mercè Rodoreda",
                       "info": "1,77 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960591"
                     },
                     {
                       "n": 9,
+                      "tipus": "parcs",
                       "name": "Jardins del Camp de Sarrià",
                       "info": "1,92 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "note": "Passa pels jardins de Piscines i Esports, que tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -3311,12 +3614,14 @@
                   "routes": [
                     {
                       "n": 10,
+                      "tipus": "parcs",
                       "name": "Jardins de Can Senillosa",
                       "info": "1,69 km · 20–25 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960601"
                     },
                     {
                       "n": 11,
+                      "tipus": "parcs",
                       "name": "Parc de Can Ponsic",
                       "info": "1,93 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "address": "Carrer de Domínguez i Miralles, 1, Barcelona",
@@ -3324,12 +3629,14 @@
                     },
                     {
                       "n": 12,
+                      "tipus": "parcs",
                       "name": "Jardins del Dr. Roig i Raventós",
                       "info": "1,74 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960651"
                     },
                     {
                       "n": 13,
+                      "tipus": "parcs",
                       "name": "Jardins de Maria Manent",
                       "info": "1,91 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 50 m de desnivell entre el punt més baix i el més alt).",
@@ -3344,18 +3651,21 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Plaça de Manuel Corachan",
                       "info": "1,87 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960658"
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Plaça de Rosa Sabater",
                       "info": "2,00 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960661"
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Jardins d'Elvira Farreras Valentí",
                       "info": "1,96 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 54 m de desnivell entre el punt més baix i el més alt).",
@@ -3369,12 +3679,14 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Jardins de Ca n'Altimira",
                       "info": "1,91 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960597"
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Parc de la Font del Racó",
                       "info": "1,73 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960599"
@@ -3403,6 +3715,7 @@
                   "routes": [
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Jardins de la Tamarita",
                       "info": "1,92 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "note": "Els jardins tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -3410,18 +3723,21 @@
                     },
                     {
                       "n": 4,
+                      "tipus": "parcs",
                       "name": "Plaça de Ferran Casablancas",
                       "info": "1,85 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960720"
                     },
                     {
                       "n": 5,
+                      "tipus": "parcs",
                       "name": "Jardins de Vil·la Florida",
                       "info": "1,83 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960723"
                     },
                     {
                       "n": 6,
+                      "tipus": "parcs",
                       "name": "Parc de Teodor Roviralta",
                       "info": "1,79 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960725"
@@ -3435,6 +3751,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Jardins de Piscines i Esports",
                       "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "note": "Els jardins tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -3442,6 +3759,7 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Jardins de Moragas",
                       "info": "1,92 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "note": "Els jardins tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -3449,6 +3767,7 @@
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Parc del Turó",
                       "info": "1,75 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "address": "Avinguda de Pau Casals, 19, Barcelona",
@@ -3457,12 +3776,14 @@
                     },
                     {
                       "n": 4,
+                      "tipus": "parcs",
                       "name": "Parc de Monterols",
                       "info": "1,86 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960705"
                     },
                     {
                       "n": 5,
+                      "tipus": "parcs",
                       "name": "Jardins de Can Castelló",
                       "info": "1,78 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                       "note": "Els jardins tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -3492,6 +3813,7 @@
                   "routes": [
                     {
                       "n": 6,
+                      "tipus": "parcs",
                       "name": "Jardí de la Fundació Julio Muñoz Ramonet",
                       "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "note": "Passa pels jardins de Moragas, que tenen horari d'obertura: consulta'l abans d'anar-hi. Els jardins tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -3499,6 +3821,7 @@
                     },
                     {
                       "n": 7,
+                      "tipus": "parcs",
                       "name": "Jardins de Maluquer",
                       "info": "1,90 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "address": "Passatge de Maluquer, Barcelona",
@@ -3506,6 +3829,7 @@
                     },
                     {
                       "n": 8,
+                      "tipus": "parcs",
                       "name": "Jardins del Doctor Samuel Hahnemann",
                       "info": "1,92 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "note": "Passa pels jardins de Piscines i Esports, que tenen horari d'obertura: consulta'l abans d'anar-hi. Els jardins tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -3520,6 +3844,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc del Turó del Putxet",
                       "info": "1,86 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 54 m de desnivell entre el punt més baix i el més alt).",
@@ -3527,6 +3852,7 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Jardins de Portolà",
                       "info": "1,86 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 48 m de desnivell entre el punt més baix i el més alt).",
@@ -3534,6 +3860,7 @@
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Jardins d'Enric Sagnier",
                       "info": "1,87 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "note": "Passa pels jardins de Moragas, que tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -3541,12 +3868,14 @@
                     },
                     {
                       "n": 4,
+                      "tipus": "parcs",
                       "name": "Parc del Torrent Maduixers",
                       "info": "1,97 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960770"
                     },
                     {
                       "n": 5,
+                      "tipus": "parcs",
                       "name": "Jardins de Can Ferrer",
                       "info": "1,88 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960772"
@@ -3575,12 +3904,14 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Jardins de Manuel Blancafort",
                       "info": "1,95 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960777"
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Plaça d'Alfons Comín",
                       "info": "1,73 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "address": "Plaça d'Alfons Comín, 11, Barcelona",
@@ -3588,12 +3919,14 @@
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Plaça de Lesseps",
                       "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960783"
                     },
                     {
                       "n": 4,
+                      "tipus": "parcs",
                       "name": "Jardins de Maria Baldó",
                       "info": "1,84 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960787"
@@ -3606,6 +3939,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc de la Creueta del Coll",
                       "info": "1,90 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 68 m de desnivell entre el punt més baix i el més alt).",
@@ -3613,6 +3947,7 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Jardins del Doctor Comas i Llaberia",
                       "info": "1,83 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "address": "Avinguda de Vallcarca, 218, Barcelona",
@@ -3626,6 +3961,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Park Güell",
                       "info": "1,95 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 62 m de desnivell entre el punt més baix i el més alt). L'accés a l'interior del parc està regulat: consulta'n les condicions abans d'anar-hi. La ruta comença a l'entrada del carrer d'Olot i fa la volta pels carrers del voltant, sense entrar-hi.",
@@ -3639,6 +3975,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Jardins del Mestre Balcells",
                       "info": "1,77 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 46 m de desnivell entre el punt més baix i el més alt).",
@@ -3646,12 +3983,14 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Plaça de Gal·la Placídia",
                       "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960803"
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Plaça d'en Joanic",
                       "info": "1,87 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960806"
@@ -3680,6 +4019,7 @@
                   "routes": [
                     {
                       "n": 4,
+                      "tipus": "parcs",
                       "name": "Jardinets de Gràcia",
                       "info": "1,76 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "address": "Passeig de Gràcia, 114, Barcelona",
@@ -3687,12 +4027,14 @@
                     },
                     {
                       "n": 5,
+                      "tipus": "parcs",
                       "name": "Jardins de Menéndez y Pelayo",
                       "info": "1,93 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960840"
                     },
                     {
                       "n": 6,
+                      "tipus": "parcs",
                       "name": "Jardins de Salvador Espriu",
                       "info": "1,79 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "note": "Passa pels jardins del Palau Robert, que tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -3700,24 +4042,28 @@
                     },
                     {
                       "n": 7,
+                      "tipus": "parcs",
                       "name": "Plaça del Sol",
                       "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960844"
                     },
                     {
                       "n": 8,
+                      "tipus": "parcs",
                       "name": "Plaça de la Virreina",
                       "info": "1,74 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960850"
                     },
                     {
                       "n": 9,
+                      "tipus": "parcs",
                       "name": "Plaça del Diamant",
                       "info": "1,97 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960854"
                     },
                     {
                       "n": 10,
+                      "tipus": "parcs",
                       "name": "Plaça de la Vila de Gràcia",
                       "info": "1,90 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960818"
@@ -3731,18 +4077,21 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Jardí de la Sedeta",
                       "info": "1,85 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960809"
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Jardí de Caterina Albert",
                       "info": "1,73 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960811"
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Jardins d'Antoni Puigvert",
                       "info": "1,86 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960814"
@@ -3771,6 +4120,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc de les Aigües",
                       "info": "1,85 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 64 m de desnivell entre el punt més baix i el més alt). El parc té horari d'obertura: consulta'l abans d'anar-hi.",
@@ -3778,12 +4128,14 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Jardins del Baix Guinardó",
                       "info": "1,75 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960861"
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Jardins del Doctor Pla i Armengol",
                       "info": "1,74 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 77 m de desnivell entre el punt més baix i el més alt).",
@@ -3791,6 +4143,7 @@
                     },
                     {
                       "n": 4,
+                      "tipus": "parcs",
                       "name": "Jardins d'Hiroshima",
                       "info": "1,76 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960873"
@@ -3803,6 +4156,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc del Guinardó",
                       "info": "1,83 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 84 m de desnivell entre el punt més baix i el més alt).",
@@ -3816,6 +4170,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Jardins de Can Fargues",
                       "info": "1,89 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 55 m de desnivell entre el punt més baix i el més alt).",
@@ -3829,6 +4184,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc del Carmel",
                       "info": "1,85 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 89 m de desnivell entre el punt més baix i el més alt). El parc té horari d'obertura: consulta'l abans d'anar-hi.",
@@ -3836,6 +4192,7 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Jardins de Juan Ponce",
                       "info": "1,78 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 73 m de desnivell entre el punt més baix i el més alt). Passa pel parc del Carmel, que té horari d'obertura: consulta'l abans d'anar-hi.",
@@ -3843,6 +4200,7 @@
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Jardins de Jaume Planas i Alemany",
                       "info": "1,74 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 48 m de desnivell entre el punt més baix i el més alt).",
@@ -3872,6 +4230,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Jardins del Palau de les Heures",
                       "info": "1,95 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 61 m de desnivell entre el punt més baix i el més alt). La ruta comença al carrer de l'Harmonia, a uns 90 m dels jardins, i fa la volta pels carrers de Montbau. Els jardins tenen horari d'obertura: consulta'l abans d'anar-hi.",
@@ -3879,6 +4238,7 @@
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Parc del Laberint d'Horta",
                       "info": "1,95 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960913"
@@ -3891,12 +4251,14 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc de la Vall d'Hebron",
                       "info": "1,72 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960927"
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Parc de Xavier Montsalvatge",
                       "info": "2,12 km · 25–32 min caminant · 35–50 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 50 m de desnivell entre el punt més baix i el més alt). El parc té horari d'obertura: consulta'l abans d'anar-hi.",
@@ -3904,12 +4266,14 @@
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Jardins de Frida Kahlo",
                       "info": "1,84 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960937"
                     },
                     {
                       "n": 4,
+                      "tipus": "parcs",
                       "name": "Jardins de Rosa Luxemburg",
                       "info": "2,00 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 46 m de desnivell entre el punt més baix i el més alt).",
@@ -3923,12 +4287,14 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc de la Unitat",
                       "info": "1,90 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960902"
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Parc de les Rieres d'Horta",
                       "info": "1,69 km · 20–25 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960906"
@@ -3957,12 +4323,14 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc de Can Dragó",
                       "info": "1,86 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960941"
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Plaça de Sóller",
                       "info": "1,74 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960946"
@@ -3975,12 +4343,14 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc del Turó de la Peira",
                       "info": "1,71 km · 20–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960949"
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Plaça de les Basses de la Peira",
                       "info": "1,93 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960951"
@@ -3993,12 +4363,14 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc de la Guineueta",
                       "info": "1,90 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960955"
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Parc Central de Nou Barris",
                       "info": "1,93 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960970"
@@ -4027,6 +4399,7 @@
                   "routes": [
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Plaça de la República",
                       "info": "1,72 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960982"
@@ -4040,6 +4413,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc de Josep Maria Serra Martí",
                       "info": "1,89 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960974"
@@ -4052,6 +4426,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc del Pla de Fornells",
                       "info": "1,79 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 70 m de desnivell entre el punt més baix i el més alt).",
@@ -4065,6 +4440,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Jardins de Rodrigo Caro",
                       "info": "1,88 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                       "note": "Recorregut amb pujades i baixades (uns 71 m de desnivell entre el punt més baix i el més alt).",
@@ -4078,6 +4454,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc de la Trinitat Nova",
                       "info": "1,81 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960990"
@@ -4090,6 +4467,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc de l'Aqüeducte",
                       "info": "1,70 km · 20–26 min caminant · 30–45 min amb pauses · circular",
                       "address": "Avinguda dels Rasos de Peguera, Barcelona",
@@ -4119,6 +4497,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc de la Trinitat",
                       "info": "1,86 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961016"
@@ -4131,6 +4510,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Plaça del Baró de Viver",
                       "info": "1,87 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296960997"
@@ -4143,6 +4523,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc de la Maquinista",
                       "info": "1,90 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                       "address": "Passeig de l'Havana, 2, Barcelona",
@@ -4156,18 +4537,21 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Jardins de Pepa Colomer",
                       "info": "1,96 km · 24–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961000"
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Plaça de Can Fabra",
                       "info": "1,98 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961007"
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Jardins de la Casa Bloc",
                       "info": "1,83 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961011"
@@ -4196,12 +4580,14 @@
                   "routes": [
                     {
                       "n": 4,
+                      "tipus": "parcs",
                       "name": "Jardins del GATCPAC",
                       "info": "1,88 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961021"
                     },
                     {
                       "n": 5,
+                      "tipus": "parcs",
                       "name": "Parc d'Antoni Santiburcio",
                       "info": "1,81 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961023"
@@ -4215,6 +4601,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc de la Pegaso",
                       "info": "1,79 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961082"
@@ -4227,6 +4614,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Jardins de Massana",
                       "info": "1,88 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961053"
@@ -4239,6 +4627,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Plaça de Ferran Reyes",
                       "info": "1,99 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961019"
@@ -4267,6 +4656,7 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Jardins de Can Miralletes",
                       "info": "1,77 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961085"
@@ -4279,18 +4669,21 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc del Clot",
                       "info": "2,00 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961087"
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Jardins del Clot de la Mel",
                       "info": "1,90 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961090"
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Jardins de Joana Tomàs",
                       "info": "1,84 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961095"
@@ -4303,18 +4696,21 @@
                   "routes": [
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Jardins d'Ada Byron",
                       "info": "1,74 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961097"
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Jardins de Tecla Sala",
                       "info": "1,88 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961099"
                     },
                     {
                       "n": 4,
+                      "tipus": "parcs",
                       "name": "Jardins de l'Illa Sancho de Ávila-Pamplona",
                       "info": "1,85 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "address": "Carrer de Sancho de Ávila, 19, Barcelona",
@@ -4344,12 +4740,14 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc de la Nova Icària",
                       "info": "1,75 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961133"
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Parc de Carles I",
                       "info": "1,85 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "note": "El parc té horari d'obertura: consulta'l abans d'anar-hi.",
@@ -4357,18 +4755,21 @@
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Jardins de Mercè Plantada",
                       "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961142"
                     },
                     {
                       "n": 4,
+                      "tipus": "parcs",
                       "name": "Jardins de Margarida Comas",
                       "info": "1,84 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961145"
                     },
                     {
                       "n": 5,
+                      "tipus": "parcs",
                       "name": "Parc del Port Olímpic",
                       "info": "1,76 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961147"
@@ -4381,24 +4782,28 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc del Poblenou",
                       "info": "1,75 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961104"
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Jardins de Creu Casas",
                       "info": "1,87 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961107"
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Jardins de Gandhi",
                       "info": "1,83 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961111"
                     },
                     {
                       "n": 4,
+                      "tipus": "parcs",
                       "name": "Jardins de Josep Trueta",
                       "info": "1,78 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961117"
@@ -4427,6 +4832,7 @@
                   "routes": [
                     {
                       "n": 5,
+                      "tipus": "parcs",
                       "name": "Jardins de Simone de Beauvoir",
                       "info": "1,75 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961176"
@@ -4440,48 +4846,56 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc de Diagonal Mar",
                       "info": "1,78 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961150"
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Parc Maresme",
                       "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961154"
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Plaça de Ramon Calsina",
                       "info": "1,96 km · 24–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961156"
                     },
                     {
                       "n": 4,
+                      "tipus": "parcs",
                       "name": "Jardins de J. M. Sostres",
                       "info": "1,77 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961160"
                     },
                     {
                       "n": 5,
+                      "tipus": "parcs",
                       "name": "Jardins de Joan Fuster i Ortells",
                       "info": "1,90 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961164"
                     },
                     {
                       "n": 6,
+                      "tipus": "parcs",
                       "name": "Jardins de Carles Barral",
                       "info": "1,90 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961168"
                     },
                     {
                       "n": 7,
+                      "tipus": "parcs",
                       "name": "Jardins de Manuel Sacristán",
                       "info": "1,87 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961171"
                     },
                     {
                       "n": 8,
+                      "tipus": "parcs",
                       "name": "Jardins de Jaime Gil de Biedma",
                       "info": "1,72 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961173"
@@ -4510,24 +4924,28 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Rambla de Prim",
                       "info": "1,83 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961197"
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Jardins d'Alícia de Larrocha",
                       "info": "1,81 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961224"
                     },
                     {
                       "n": 3,
+                      "tipus": "parcs",
                       "name": "Parc Lineal de la Gran Via",
                       "info": "1,86 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961228"
                     },
                     {
                       "n": 4,
+                      "tipus": "parcs",
                       "name": "Plaça de Dolors Piera",
                       "info": "1,82 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961232"
@@ -4540,12 +4958,14 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc del Centre del Poblenou",
                       "info": "1,97 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961179"
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Jardins d'Irene Polo",
                       "info": "1,83 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961181"
@@ -4558,12 +4978,14 @@
                   "routes": [
                     {
                       "n": 1,
+                      "tipus": "parcs",
                       "name": "Parc de Sant Martí",
                       "info": "1,92 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961184"
                     },
                     {
                       "n": 2,
+                      "tipus": "parcs",
                       "name": "Jardins de Miquel Martí i Pol",
                       "info": "1,89 km · 23–28 min caminant · 35–50 min amb pauses · circular",
                       "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961193"
@@ -4602,6 +5024,7 @@
               "routes": [
                 {
                   "n": 301,
+                  "tipus": "miradors",
                   "name": "Mirador de Montjuïc",
                   "start": "Inici i final: Mirador de Montjuïc",
                   "info": "1,44 km · 18–22 min caminant · 30–40 min amb pauses · circular",
@@ -4611,6 +5034,7 @@
                 },
                 {
                   "n": 302,
+                  "tipus": "miradors",
                   "name": "Mirador del Palau Nacional",
                   "start": "Inici i final: Mirador del Palau Nacional",
                   "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
@@ -4620,6 +5044,7 @@
                 },
                 {
                   "n": 303,
+                  "tipus": "miradors",
                   "name": "Mirador de Miramar",
                   "start": "Inici i final: Mirador de Miramar",
                   "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
@@ -4629,6 +5054,7 @@
                 },
                 {
                   "n": 304,
+                  "tipus": "miradors",
                   "name": "Mirador de l'Alcalde",
                   "start": "Inici i final: Mirador de l'Alcalde",
                   "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
@@ -4638,6 +5064,7 @@
                 },
                 {
                   "n": 305,
+                  "tipus": "miradors",
                   "name": "Mirador d'Ocell de Mar",
                   "start": "Inici i final: Mirador d'Ocell de Mar",
                   "info": "1,41 km · 17–22 min caminant · 25–40 min amb pauses · circular",
@@ -4647,6 +5074,7 @@
                 },
                 {
                   "n": 307,
+                  "tipus": "miradors",
                   "name": "Mirador de Sarrià",
                   "start": "Inici i final: Mirador de Sarrià",
                   "info": "1,13 km · 14–17 min caminant · 25–35 min amb pauses · circular",
@@ -4656,6 +5084,7 @@
                 },
                 {
                   "n": 308,
+                  "tipus": "miradors",
                   "name": "Mirador en Colors",
                   "start": "Inici i final: Mirador en Colors",
                   "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
@@ -4665,6 +5094,7 @@
                 },
                 {
                   "n": 309,
+                  "tipus": "miradors",
                   "name": "Mirador dels Xiprers",
                   "start": "Inici i final: Mirador dels Xiprers",
                   "info": "1,43 km · 18–22 min caminant · 30–40 min amb pauses · circular",
@@ -4674,6 +5104,7 @@
                 },
                 {
                   "n": 310,
+                  "tipus": "miradors",
                   "name": "Mirador M",
                   "start": "Inici i final: Mirador M",
                   "info": "1,42 km · 18–22 min caminant · 30–40 min amb pauses · circular",
@@ -4715,6 +5146,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Facto SCCL",
                   "info": "1,89 km · 22–29 min caminant · circular",
                   "address": "Carrer del Comerç, 33, entresol 1a, Barcelona",
@@ -4723,6 +5155,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "economia-social",
                   "name": "Col·lectiu Ronda",
                   "info": "1,79 km · 21–27 min caminant · circular",
                   "address": "Carrer de Trafalgar, 50-52, baixos, Barcelona",
@@ -4737,6 +5170,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "GEDI SCCL",
                   "info": "1,82 km · 21–28 min caminant · circular",
                   "address": "Carrer de Llull, 27–39, 2n 9a, Barcelona",
@@ -4745,6 +5179,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "economia-social",
                   "name": "La Fàbrica Cooperativa",
                   "info": "2,08 km · 24–32 min caminant · circular",
                   "address": "Carrer d'Emília Coranty, 5–9 (Perquartu), Barcelona",
@@ -4774,6 +5209,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "femProcomuns",
                   "info": "2,01 km · 24–31 min caminant · circular",
                   "address": "Carrer de la Providència, 42, Barcelona",
@@ -4788,6 +5224,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Travinae",
                   "info": "1,75 km · 21–27 min caminant · circular",
                   "address": "Ronda del General Mitre, 239, Barcelona",
@@ -4817,6 +5254,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Assemblea de Cooperació per la Pau (ACPP)",
                   "info": "1,99 km · 23–30 min caminant · circular",
                   "address": "Carrer d'Aragó, 186, 2n 4a, Barcelona",
@@ -4825,6 +5263,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "economia-social",
                   "name": "Fundació Roca Galès",
                   "info": "1,89 km · 22–29 min caminant · circular",
                   "address": "Carrer d'Aragó, 281, 1r 1a, Barcelona",
@@ -4833,6 +5272,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "economia-social",
                   "name": "Xarxa d'Economia Solidària (XES), Calidoscoop SCCL, Sostre Cívic, Opcions SCCL i Espai Ambiental",
                   "info": "1,80 km · 21–28 min caminant · circular",
                   "address": "Carrer de Casp, 43, baixos, Barcelona",
@@ -4841,6 +5281,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "economia-social",
                   "name": "COS Salut",
                   "info": "1,80 km · 21–28 min caminant · circular",
                   "address": "Carrer de la Indústria, 93, Barcelona",
@@ -4849,6 +5290,7 @@
                 },
                 {
                   "n": 5,
+                  "tipus": "economia-social",
                   "name": "Fundació ECOM",
                   "info": "1,91 km · 23–29 min caminant · circular",
                   "address": "Carrer de Llançà, 42, baixos, Barcelona",
@@ -4857,6 +5299,7 @@
                 },
                 {
                   "n": 6,
+                  "tipus": "economia-social",
                   "name": "FCP Associats SCCL",
                   "info": "1,95 km · 23–29 min caminant · circular",
                   "address": "Carrer de Mallorca, 214, Barcelona",
@@ -4865,6 +5308,7 @@
                 },
                 {
                   "n": 7,
+                  "tipus": "economia-social",
                   "name": "Aiguasol",
                   "info": "1,75 km · 21–27 min caminant · circular",
                   "address": "Carrer de Roger de Llúria, 29, 3r 2a, Barcelona",
@@ -4873,6 +5317,7 @@
                 },
                 {
                   "n": 8,
+                  "tipus": "economia-social",
                   "name": "La Formigueta Treballadora",
                   "info": "1,68 km · 20–26 min caminant · circular",
                   "address": "Rambla de Catalunya, 133, principal, Barcelona",
@@ -4881,6 +5326,7 @@
                 },
                 {
                   "n": 9,
+                  "tipus": "economia-social",
                   "name": "Set-C SCCL",
                   "info": "2,17 km · 26–33 min caminant · circular",
                   "address": "Ronda de Sant Pere, 19–21, 5è 5a, Barcelona",
@@ -4910,6 +5356,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "La Tregua",
                   "info": "1,61 km · 19–25 min caminant · circular",
                   "address": "Carrer de Béjar, 43, Barcelona",
@@ -4918,6 +5365,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "economia-social",
                   "name": "Raons Públiques SCCL",
                   "info": "1,93 km · 23–29 min caminant · circular",
                   "address": "Carrer de la Concòrdia, 30, baixos, Barcelona",
@@ -4926,6 +5374,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "economia-social",
                   "name": "Associació Coòpolis i Holon",
                   "info": "1,94 km · 23–30 min caminant · circular",
                   "address": "Carrer de la Constitució, 19–25, Bloc 4 (Can Batlló), Barcelona",
@@ -4934,6 +5383,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "economia-social",
                   "name": "Reflexes, MigrESS i Abarka Cooperativa",
                   "info": "1,85 km · 22–28 min caminant · circular",
                   "address": "Carrer de la Constitució, 19, Bloc 8, nau 54, Barcelona",
@@ -4942,6 +5392,7 @@
                 },
                 {
                   "n": 5,
+                  "tipus": "economia-social",
                   "name": "La Ciutat Invisible",
                   "info": "1,90 km · 22–29 min caminant · circular",
                   "address": "Carrer de la Riera d'Escuder, 38, baixos, Barcelona",
@@ -4950,6 +5401,7 @@
                 },
                 {
                   "n": 6,
+                  "tipus": "economia-social",
                   "name": "Almena Feminista",
                   "info": "1,81 km · 21–28 min caminant · circular",
                   "address": "Carrer de Mir Geribert, 8, tercera planta, Barcelona",
@@ -4958,6 +5410,7 @@
                 },
                 {
                   "n": 7,
+                  "tipus": "economia-social",
                   "name": "La Dinamo Fundació",
                   "info": "1,83 km · 21–28 min caminant · circular",
                   "address": "Carrer d'en Blanco, 73, baixos, Barcelona",
@@ -4966,6 +5419,7 @@
                 },
                 {
                   "n": 8,
+                  "tipus": "economia-social",
                   "name": "Confederació de Cooperatives de Catalunya",
                   "info": "1,67 km · 20–26 min caminant · circular",
                   "address": "Carrer de Premià, 15, 2a planta, Barcelona",
@@ -4974,6 +5428,7 @@
                 },
                 {
                   "n": 9,
+                  "tipus": "economia-social",
                   "name": "La Pera Comunicació i Trama SCCL",
                   "info": "1,64 km · 19–25 min caminant · circular",
                   "address": "Carrer d'Olzinelles, 63, baixos (Espai Cultural La Hormigonera), Barcelona",
@@ -4982,6 +5437,7 @@
                 },
                 {
                   "n": 10,
+                  "tipus": "economia-social",
                   "name": "Escola Popular Keras Buti SCCL",
                   "info": "1,71 km · 20–26 min caminant · circular",
                   "address": "Carrer d'Ulldecona, 24, Barcelona",

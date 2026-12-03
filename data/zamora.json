@@ -35,6 +35,7 @@
        "routes": [
         {
          "n": 951,
+         "tipus": "miradors",
          "name": "Mirador del Castillo",
          "start": "Inicio y final: Mirador del Castillo",
          "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -42,6 +43,7 @@
         },
         {
          "n": 952,
+         "tipus": "miradors",
          "name": "Mirador Ramos Carrión",
          "start": "Inicio y final: Mirador Ramos Carrión",
          "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -49,6 +51,7 @@
         },
         {
          "n": 953,
+         "tipus": "miradors",
          "name": "Mirador de San Cipriano",
          "start": "Inicio y final: Mirador de San Cipriano",
          "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -56,6 +59,7 @@
         },
         {
          "n": 954,
+         "tipus": "miradors",
          "name": "Mirador de Puente Viejo",
          "start": "Inicio y final: Mirador de Puente Viejo",
          "info": "1,45 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -63,6 +67,7 @@
         },
         {
          "n": 955,
+         "tipus": "miradors",
          "name": "Mirador del Duero al Poniente",
          "start": "Inicio y final: Mirador del Duero al Poniente",
          "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -70,6 +75,7 @@
         },
         {
          "n": 956,
+         "tipus": "miradors",
          "name": "Mirador del Troncoso",
          "start": "Inicio y final: Mirador del Troncoso",
          "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · circular",

@@ -35,6 +35,7 @@
        "routes": [
         {
          "n": 861,
+         "tipus": "miradors",
          "name": "Mirador del Río Gállego",
          "start": "Inicio y final: Mirador del Río Gállego",
          "info": "1,16 km · 14–18 min caminando · 25–40 min con pausas · circular",
@@ -42,6 +43,7 @@
         },
         {
          "n": 862,
+         "tipus": "miradors",
          "name": "Mirador del Galacho de Juslibol",
          "start": "Inicio y final: Mirador del Galacho de Juslibol",
          "info": "1,35 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -49,6 +51,7 @@
         },
         {
          "n": 863,
+         "tipus": "miradors",
          "name": "Mirador del Rincón de Goya",
          "start": "Inicio y final: Mirador del Rincón de Goya",
          "info": "1,45 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -56,6 +59,7 @@
         },
         {
          "n": 864,
+         "tipus": "miradors",
          "name": "Mirador del Pilar",
          "start": "Inicio y final: Mirador del Pilar",
          "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -63,6 +67,7 @@
         },
         {
          "n": 865,
+         "tipus": "miradors",
          "name": "Balcón de San Lázaro",
          "start": "Inicio y final: Balcón de San Lázaro",
          "info": "1,42 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -70,6 +75,7 @@
         },
         {
          "n": 866,
+         "tipus": "miradors",
          "name": "Mirador del Cabezo de Buenavista",
          "start": "Inicio y final: Mirador del Cabezo de Buenavista",
          "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -77,6 +83,7 @@
         },
         {
          "n": 867,
+         "tipus": "miradors",
          "name": "Mirador Puerto Venecia",
          "start": "Inicio y final: Mirador Puerto Venecia",
          "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -84,6 +91,7 @@
         },
         {
          "n": 868,
+         "tipus": "miradors",
          "name": "Atalaya",
          "start": "Inicio y final: Atalaya",
          "info": "1,28 km · 16–20 min caminando · 25–40 min con pausas · circular",
@@ -91,6 +99,7 @@
         },
         {
          "n": 869,
+         "tipus": "miradors",
          "name": "Mirador de las Aves del Ebro",
          "start": "Inicio y final: Mirador de las Aves del Ebro",
          "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -98,6 +107,7 @@
         },
         {
          "n": 870,
+         "tipus": "miradors",
          "name": "Mirador de Torrecilla",
          "start": "Inicio y final: Mirador de Torrecilla",
          "info": "1,46 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",

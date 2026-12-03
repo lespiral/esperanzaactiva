@@ -26,6 +26,7 @@
           "routes": [
             {
               "n": 1,
+              "tipus": "pafes",
               "name": "CAP Ramona Via",
               "info": "2,56 km · 31–38 min caminant · 40–55 min amb pauses · circular",
               "address": "Avinguda de la Verge de Montserrat, 24, el Prat de Llobregat",
@@ -35,6 +36,7 @@
             },
             {
               "n": 2,
+              "tipus": "pafes",
               "name": "CAP Dr. Pujol i Capsada",
               "info": "2,80 km · 34–42 min caminant · 45–60 min amb pauses · circular",
               "address": "Plaça de l'Aigua, 3, el Prat de Llobregat",
@@ -44,6 +46,7 @@
             },
             {
               "n": 3,
+              "tipus": "pafes",
               "name": "CAP Disset de Setembre",
               "info": "2,30 km · 28–35 min caminant · 35–50 min amb pauses · circular",
               "address": "Carrer d'Empúries, 1-3, el Prat de Llobregat",
@@ -53,6 +56,7 @@
             },
             {
               "n": 4,
+              "tipus": "pafes",
               "name": "Circuit del riu",
               "start": "Inici i final: font pública d'aigua potable, a l'accés al camí del riu (ronda de Llevant)",
               "info": "2,80 km · 34–42 min caminant · 45–60 min amb pauses · circular",
@@ -62,6 +66,7 @@
             },
             {
               "n": 5,
+              "tipus": "pafes",
               "name": "Platja curta",
               "start": "Inici i final: carretera de la Bunyola amb l'avinguda de l'Onze de Setembre",
               "info": "2,10 km · 25–32 min caminant · 30–45 min amb pauses · circular",
@@ -71,6 +76,7 @@
             },
             {
               "n": 6,
+              "tipus": "pafes",
               "name": "Platja llarga",
               "start": "Inici i final: carretera de la Bunyola amb l'avinguda de l'Onze de Setembre",
               "info": "3,60 km · 43–54 min caminant · 55–75 min amb pauses · circular",
@@ -80,6 +86,7 @@
             },
             {
               "n": 7,
+              "tipus": "cap",
               "name": "Ajuntament · Cases de la Seda",
               "start": "Inici i final: Ajuntament del Prat de Llobregat",
               "info": "2,92 km · 35–44 min caminant · 45–65 min amb pauses · circular",
@@ -121,6 +128,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Centre Cívic Palmira Domènech",
                   "info": "3,37 km · 40–51 min caminant · 55–70 min amb pauses · circular",
                   "address": "Carrer de Lo Gaiter del Llobregat, 112, el Prat de Llobregat",
@@ -129,6 +137,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "equipaments",
                   "name": "Centre Cívic Jardins de la Pau",
                   "info": "1,92 km · 23–29 min caminant · 35–45 min amb pauses · circular",
                   "address": "Jardins de la Pau, 1",
@@ -137,6 +146,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "equipaments",
                   "name": "Centre Cívic Sant Jordi – Ribera Baixa",
                   "info": "2,46 km · 30–37 min caminant · 40–55 min amb pauses · circular",
                   "address": "Carrer de Dolores Ibárruri, 45",
@@ -145,6 +155,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "equipaments",
                   "name": "Equipament Cívic Delta del Llobregat",
                   "info": "1,62 km · 19–24 min caminant · 30–40 min amb pauses · circular",
                   "address": "Carrer del Riu Llobregat, 94",
@@ -153,6 +164,7 @@
                 },
                 {
                   "n": 5,
+                  "tipus": "equipaments",
                   "name": "Cases d'en Puig – Serveis de Ciutadania",
                   "info": "2,41 km · 29–36 min caminant · 40–55 min amb pauses · circular",
                   "address": "Plaça de l'Agricultura, 4",
@@ -161,6 +173,7 @@
                 },
                 {
                   "n": 6,
+                  "tipus": "equipaments",
                   "name": "El Lloro – Serveis de Joventut",
                   "info": "1,57 km · 19–24 min caminant · 30–40 min amb pauses · circular",
                   "address": "Carrer del Mariscal Joffre, 3",
@@ -169,6 +182,7 @@
                 },
                 {
                   "n": 7,
+                  "tipus": "equipaments",
                   "name": "Cèntric Espai Cultural",
                   "info": "2,03 km · 24–31 min caminant · 35–50 min amb pauses · circular",
                   "address": "Plaça de Catalunya, 39–41",
@@ -232,6 +246,7 @@
               "routes": [
                 {
                   "n": 8,
+                  "tipus": "tercer-sector",
                   "name": "AEiG Anton Vilà",
                   "info": "4,1 km aprox. · 49–61 min caminant · circular",
                   "address": "Carrer Cadaqués, 7, el Prat de Llobregat",
@@ -240,6 +255,7 @@
                 },
                 {
                   "n": 9,
+                  "tipus": "tercer-sector",
                   "name": "AEiG Conxita Busquets",
                   "info": "3,7 km aprox. · 44–56 min caminant · circular",
                   "address": "Carrer Santiago Rusiñol, 8 bis, el Prat de Llobregat",
@@ -248,6 +264,7 @@
                 },
                 {
                   "n": 10,
+                  "tipus": "tercer-sector",
                   "name": "Associació Envera",
                   "info": "4,3 km aprox. · 52–64 min caminant · circular",
                   "address": "Carrer Begues, 29-31, el Prat de Llobregat",
@@ -256,6 +273,7 @@
                 },
                 {
                   "n": 11,
+                  "tipus": "tercer-sector",
                   "name": "Associació de Familiars d'Alzheimer del Baix Llobregat",
                   "info": "4,2 km aprox. · 50–63 min caminant · circular",
                   "address": "Carrer Eusebi Soler, 1, el Prat de Llobregat",
@@ -264,6 +282,7 @@
                 },
                 {
                   "n": 12,
+                  "tipus": "tercer-sector",
                   "name": "Associació de Gent Gran del Prat de Llobregat – Esplai",
                   "info": "3,7 km aprox. · 44–56 min caminant · circular",
                   "address": "Passatge Fermí Marimon, 13, el Prat de Llobregat",
@@ -272,6 +291,7 @@
                 },
                 {
                   "n": 13,
+                  "tipus": "tercer-sector",
                   "name": "Disprat-Lleure",
                   "info": "3,8 km aprox. · 46–57 min caminant · circular",
                   "address": "Passeig de Lluís Serra i Giribert, 5, el Prat de Llobregat",
@@ -281,6 +301,7 @@
                 },
                 {
                   "n": 14,
+                  "tipus": "tercer-sector",
                   "name": "Centre d'Esplai El Globus",
                   "info": "4,1 km aprox. · 49–61 min caminant · circular",
                   "address": "Passatge Arús, 12, el Prat de Llobregat",
@@ -289,6 +310,7 @@
                 },
                 {
                   "n": 15,
+                  "tipus": "tercer-sector",
                   "name": "Centre de Promoció Social Francesc Palau",
                   "info": "3,7 km aprox. · 44–56 min caminant · circular",
                   "address": "Carrer Cadaqués, 2-16, el Prat de Llobregat",
@@ -297,6 +319,7 @@
                 },
                 {
                   "n": 16,
+                  "tipus": "tercer-sector",
                   "name": "Creu Roja – Oficina Local del Prat de Llobregat",
                   "info": "3,7 km aprox. · 44–56 min caminant · circular",
                   "address": "Carrer Eusebi Soler, 12, el Prat de Llobregat",
@@ -305,6 +328,7 @@
                 },
                 {
                   "n": 17,
+                  "tipus": "tercer-sector",
                   "name": "Federació Catalana de l'Esplai",
                   "info": "3,9 km aprox. · 47–58 min caminant · circular",
                   "address": "Carrer Riu Anoia, 42-54, el Prat de Llobregat",
@@ -313,6 +337,7 @@
                 },
                 {
                   "n": 18,
+                  "tipus": "tercer-sector",
                   "name": "Fundació Catalana de l'Esplai",
                   "info": "4,3 km aprox. · 52–64 min caminant · circular",
                   "address": "Carrer Riu Anoia, 42-54, el Prat de Llobregat",
@@ -321,6 +346,7 @@
                 },
                 {
                   "n": 19,
+                  "tipus": "tercer-sector",
                   "name": "Fundació Rubricatus",
                   "info": "3,8 km aprox. · 46–57 min caminant · circular",
                   "address": "Carrer Girona, 10-12, el Prat de Llobregat",
@@ -329,6 +355,7 @@
                 },
                 {
                   "n": 20,
+                  "tipus": "tercer-sector",
                   "name": "Fundación Esplai",
                   "info": "4,6 km aprox. · 55–69 min caminant · circular",
                   "address": "Carrer Riu Anoia, 42-54, el Prat de Llobregat",
@@ -367,6 +394,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "delta",
                   "name": "Riu – Cal Tet",
                   "start": "Inici i final: Punt d'informació dels Espais Naturals del Riu",
                   "info": "3,01 km · 36–45 min caminant · 45–65 min amb pauses · circular",
@@ -375,6 +403,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "delta",
                   "name": "Riu – Ca l'Arana – Cal Tet",
                   "start": "Inici i final: Punt d'informació dels Espais Naturals del Riu",
                   "info": "5,17 km · 62–78 min caminant · 70–100 min amb pauses · circular",
@@ -383,6 +412,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "delta",
                   "name": "La Bunyola – Carrabiners – Semàfor",
                   "start": "Inici i final: Punt d'informació dels Espais Naturals del Riu",
                   "info": "5,77 km · 69–87 min caminant · 80–105 min amb pauses · circular",
@@ -391,6 +421,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "delta",
                   "name": "Maresma de les Filipines",
                   "start": "Inici i final: Centre d'informació de l'Espai Natural del Remolar-Filipines",
                   "info": "1,47 km · 18–22 min caminant · 30–40 min amb pauses · circular",
@@ -399,6 +430,7 @@
                 },
                 {
                   "n": 5,
+                  "tipus": "delta",
                   "name": "Basses de Can Dimoni",
                   "start": "Inici i final: Entrada de les basses de Can Dimoni",
                   "info": "0,69 km · 8–10 min caminant · 20–30 min amb pauses · circular",
@@ -407,6 +439,7 @@
                 },
                 {
                   "n": 6,
+                  "tipus": "delta",
                   "name": "Litoral Prat – Remolar",
                   "start": "Inici: Aparcament de l'inici de la platja del Prat · Final: Centre d'informació de l'Espai Natural del Remolar-Filipines",
                   "info": "3,98 km · 48–60 min caminant · 60–80 min amb pauses · lineal",
@@ -415,6 +448,7 @@
                 },
                 {
                   "n": 7,
+                  "tipus": "delta",
                   "name": "Tomb pel camp",
                   "start": "Inici: Pas de vianants del carrer de Tarragona amb la Ronda de Llevant · Final: Masia de Can Comes, seu del Parc Agrari del Baix Llobregat",
                   "info": "3,91 km · 47–59 min caminant · 55–80 min amb pauses · lineal",
@@ -423,6 +457,7 @@
                 },
                 {
                   "n": 8,
+                  "tipus": "delta",
                   "name": "Cor del Delta",
                   "start": "Inici: Aparcament de Cal Gana · Final: Punt d'informació dels Espais Naturals del Riu",
                   "info": "3,07 km · 37–46 min caminant · 45–65 min amb pauses · lineal",
@@ -431,6 +466,7 @@
                 },
                 {
                   "n": 9,
+                  "tipus": "delta",
                   "name": "Ruta dels Carrabiners",
                   "start": "Inici: Aparcament de Cal Gana · Final: Edifici del Semàfor",
                   "info": "4,95 km · 59–74 min caminant · 70–95 min amb pauses · lineal",
@@ -489,6 +525,7 @@
               "routes": [
                 {
                   "n": 10,
+                  "tipus": "circuits-urbans",
                   "name": "Plaça de Catalunya",
                   "info": "0,87 km · 10–13 min caminant · 20–35 min amb pauses · circular",
                   "dest": "41.32256,2.09237",
@@ -496,6 +533,7 @@
                 },
                 {
                   "n": 11,
+                  "tipus": "circuits-urbans",
                   "name": "Parc del Fondo d'en Peixo",
                   "info": "0,83 km · 10–13 min caminant · 20–35 min amb pauses · circular",
                   "dest": "41.32775,2.09089",
@@ -503,6 +541,7 @@
                 },
                 {
                   "n": 12,
+                  "tipus": "circuits-urbans",
                   "name": "Parc Nou",
                   "info": "0,86 km · 10–13 min caminant · 20–35 min amb pauses · circular",
                   "dest": "41.31413,2.0903",
@@ -510,6 +549,7 @@
                 },
                 {
                   "n": 13,
+                  "tipus": "circuits-urbans",
                   "name": "Plaça del Disset de Setembre",
                   "info": "0,79 km · 9–12 min caminant · 20–30 min amb pauses · circular",
                   "dest": "41.32141,2.09614",
@@ -517,6 +557,7 @@
                 },
                 {
                   "n": 14,
+                  "tipus": "circuits-urbans",
                   "name": "Jardins del Cruz",
                   "info": "0,73 km · 9–11 min caminant · 20–30 min amb pauses · circular",
                   "dest": "41.32203,2.09856",
@@ -524,6 +565,7 @@
                 },
                 {
                   "n": 15,
+                  "tipus": "circuits-urbans",
                   "name": "Plaça de Blanes",
                   "info": "0,80 km · 10–12 min caminant · 20–30 min amb pauses · circular",
                   "dest": "41.32421,2.09907",
@@ -531,6 +573,7 @@
                 },
                 {
                   "n": 16,
+                  "tipus": "circuits-urbans",
                   "name": "Plaça de Louis Braille",
                   "info": "0,86 km · 10–13 min caminant · 20–35 min amb pauses · circular",
                   "dest": "41.32571,2.10242",
@@ -538,6 +581,7 @@
                 },
                 {
                   "n": 17,
+                  "tipus": "circuits-urbans",
                   "name": "La Capsa",
                   "info": "0,88 km · 11–13 min caminant · 20–35 min amb pauses · circular",
                   "dest": "41.32979,2.10338",
@@ -545,6 +589,7 @@
                 },
                 {
                   "n": 18,
+                  "tipus": "circuits-urbans",
                   "name": "Parc Yolanda Ramos",
                   "info": "0,91 km · 11–14 min caminant · 20–35 min amb pauses · circular",
                   "dest": "41.33092,2.10054",
@@ -552,6 +597,7 @@
                 },
                 {
                   "n": 19,
+                  "tipus": "circuits-urbans",
                   "name": "Jardins d'Àngel Guimerà",
                   "info": "0,91 km · 11–14 min caminant · 20–35 min amb pauses · circular",
                   "dest": "41.32974,2.0945",
@@ -559,6 +605,7 @@
                 },
                 {
                   "n": 20,
+                  "tipus": "circuits-urbans",
                   "name": "Jardins de l'Hort de la Virtudes",
                   "info": "0,86 km · 10–13 min caminant · 20–35 min amb pauses · circular",
                   "dest": "41.33027,2.09603",
@@ -566,6 +613,7 @@
                 },
                 {
                   "n": 21,
+                  "tipus": "circuits-urbans",
                   "name": "Plaça de l'Església",
                   "info": "0,88 km · 11–13 min caminant · 20–35 min amb pauses · circular",
                   "dest": "41.33086,2.09248",
@@ -573,6 +621,7 @@
                 },
                 {
                   "n": 22,
+                  "tipus": "circuits-urbans",
                   "name": "Plaça de Pau Casals",
                   "info": "0,90 km · 11–14 min caminant · 20–35 min amb pauses · circular",
                   "dest": "41.32584,2.09388",
@@ -580,6 +629,7 @@
                 },
                 {
                   "n": 23,
+                  "tipus": "circuits-urbans",
                   "name": "Plaça de Sant Jordi",
                   "info": "0,91 km · 11–14 min caminant · 20–35 min amb pauses · circular",
                   "dest": "41.32057,2.08706",
@@ -587,6 +637,7 @@
                 },
                 {
                   "n": 24,
+                  "tipus": "circuits-urbans",
                   "name": "Parc de la Solidaritat",
                   "info": "0,71 km · 9–11 min caminant · 20–30 min amb pauses · circular",
                   "dest": "41.32229,2.0845",
@@ -594,6 +645,7 @@
                 },
                 {
                   "n": 25,
+                  "tipus": "circuits-urbans",
                   "name": "Jardins d'Andalusia",
                   "info": "0,92 km · 11–14 min caminant · 20–35 min amb pauses · circular",
                   "dest": "41.32691,2.10522",
@@ -601,6 +653,7 @@
                 },
                 {
                   "n": 26,
+                  "tipus": "circuits-urbans",
                   "name": "Plaça d'Ovidi Montllor",
                   "info": "0,92 km · 11–14 min caminant · 20–35 min amb pauses · circular",
                   "dest": "41.32637,2.10385",
@@ -631,6 +684,7 @@
               "routes": [
                 {
                   "n": 10,
+                  "tipus": "miradors",
                   "name": "Mirador de la Platja",
                   "start": "Inici i final: Mirador de la Platja",
                   "info": "1,32 km · 16–20 min caminant · 25–40 min amb pauses · circular",
@@ -641,6 +695,7 @@
                 },
                 {
                   "n": 11,
+                  "tipus": "miradors",
                   "name": "Mirador de la Roberta",
                   "start": "Inici i final: Mirador de la Roberta",
                   "info": "1,32 km · 16–20 min caminant · 25–40 min amb pauses · anada i tornada",
@@ -651,6 +706,7 @@
                 },
                 {
                   "n": 12,
+                  "tipus": "miradors",
                   "name": "Mirador de l'Estany de l'Illa",
                   "start": "Inici i final: Mirador de l'Estany de l'Illa",
                   "info": "0,39 km · 5–6 min caminant · 15–25 min amb pauses · anada i tornada",
@@ -661,6 +717,7 @@
                 },
                 {
                   "n": 13,
+                  "tipus": "miradors",
                   "name": "Mirador del Semàfor",
                   "start": "Inici i final: Mirador del Semàfor",
                   "info": "1,09 km · 14–17 min caminant · 25–35 min amb pauses · anada i tornada",
@@ -671,6 +728,7 @@
                 },
                 {
                   "n": 14,
+                  "tipus": "miradors",
                   "name": "Mirador d'Avions",
                   "start": "Inici i final: Mirador d'Avions",
                   "info": "0,97 km · 12–15 min caminant · 20–35 min amb pauses · anada i tornada",
@@ -681,6 +739,7 @@
                 },
                 {
                   "n": 15,
+                  "tipus": "miradors",
                   "name": "Mirador de Cal Lluquer",
                   "start": "Inici i final: Mirador de Cal Lluquer",
                   "info": "1,18 km · 15–18 min caminant · 25–40 min amb pauses · anada i tornada",
@@ -705,6 +764,7 @@
               "routes": [
                 {
                   "n": 16,
+                  "tipus": "miradors",
                   "name": "Mirador de la Fillola de les Quatre Hores",
                   "start": "Inici i final: Mirador de la Fillola de les Quatre Hores",
                   "info": "1,32 km · 16–20 min caminant · 25–40 min amb pauses · anada i tornada",
@@ -715,6 +775,7 @@
                 },
                 {
                   "n": 17,
+                  "tipus": "miradors",
                   "name": "Mirador de Cal Tet",
                   "start": "Inici i final: Mirador de Cal Tet",
                   "info": "1,23 km · 15–19 min caminant · 25–40 min amb pauses · anada i tornada",
@@ -725,6 +786,7 @@
                 },
                 {
                   "n": 18,
+                  "tipus": "miradors",
                   "name": "Mirador de Cal Malet",
                   "start": "Inici i final: Mirador de Cal Malet",
                   "info": "1,66 km · 20–25 min caminant · 30–45 min amb pauses · circular",
@@ -735,6 +797,7 @@
                 },
                 {
                   "n": 19,
+                  "tipus": "miradors",
                   "name": "Mirador de Cal Beitas",
                   "start": "Inici i final: Mirador de Cal Beitas",
                   "info": "1,67 km · 21–26 min caminant · 30–45 min amb pauses · circular",
@@ -745,6 +808,7 @@
                 },
                 {
                   "n": 20,
+                  "tipus": "miradors",
                   "name": "Mirador de la Desembocadura",
                   "start": "Inici i final: Mirador de la Desembocadura",
                   "info": "1,25 km · 16–19 min caminant · 25–40 min amb pauses · anada i tornada",
@@ -815,6 +879,7 @@
           "routes": [
             {
               "n": 1,
+              "tipus": "economia-social",
               "name": "Saó Prat SLU i Associació Saó",
               "info": "1,80 km · 22–27 min caminant · circular",
               "address": "Avinguda del Canal, 110, el Prat de Llobregat",
@@ -823,6 +888,7 @@
             },
             {
               "n": 2,
+              "tipus": "economia-social",
               "name": "La Claqueta Social",
               "info": "1,73 km · 21–26 min caminant · circular",
               "address": "Carrer de les Moreres, 119, el Prat de Llobregat",
@@ -831,6 +897,7 @@
             },
             {
               "n": 3,
+              "tipus": "economia-social",
               "name": "Illa SCCL",
               "info": "1,79 km · 21–27 min caminant · circular",
               "address": "Carrer de les Moreres, 119 (La Claqueta Social), el Prat de Llobregat",
@@ -839,6 +906,7 @@
             },
             {
               "n": 4,
+              "tipus": "economia-social",
               "name": "La Llançadora",
               "info": "1,82 km · 22–27 min caminant · circular",
               "address": "Carrer de les Moreres, 119 (La Claqueta Social), el Prat de Llobregat",
@@ -847,6 +915,7 @@
             },
             {
               "n": 5,
+              "tipus": "economia-social",
               "name": "Domingo Recreativos SCCL",
               "info": "1,61 km · 19–24 min caminant · circular",
               "address": "Carrer del Primer de Maig, 16, baixos, el Prat de Llobregat",
@@ -855,6 +924,7 @@
             },
             {
               "n": 6,
+              "tipus": "economia-social",
               "name": "Som Gestió SCCL",
               "info": "1,63 km · 20–24 min caminant · circular",
               "address": "Carrer del Riu Llobregat, 47, el Prat de Llobregat",
@@ -863,6 +933,7 @@
             },
             {
               "n": 7,
+              "tipus": "economia-social",
               "name": "GATS — Grups Associats pel Treball Sociocultural",
               "info": "1,87 km · 22–28 min caminant · circular",
               "address": "Carrer del Riu Llobregat, 47 (Som Gestió SCCL), el Prat de Llobregat",
@@ -871,6 +942,7 @@
             },
             {
               "n": 8,
+              "tipus": "economia-social",
               "name": "PLEGATS",
               "info": "1,71 km · 21–26 min caminant · circular",
               "address": "Carrer del Riu Llobregat, 47 (Som Gestió SCCL), el Prat de Llobregat",
@@ -879,6 +951,7 @@
             },
             {
               "n": 9,
+              "tipus": "economia-social",
               "name": "Eh! Coop SCCL",
               "info": "1,78 km · 21–27 min caminant · circular",
               "address": "Carrer del Riu Llobregat, 47 (Som Gestió SCCL), el Prat de Llobregat",
@@ -887,6 +960,7 @@
             },
             {
               "n": 10,
+              "tipus": "economia-social",
               "name": "Fundació Cívica Esperanzah",
               "info": "1,71 km · 21–26 min caminant · circular",
               "address": "Carrer del Riu Llobregat, 47 (Som Gestió SCCL), el Prat de Llobregat",
@@ -895,6 +969,7 @@
             },
             {
               "n": 11,
+              "tipus": "economia-social",
               "name": "Correu Comunitari",
               "info": "1,72 km · 21–26 min caminant · circular",
               "address": "Carrer del Riu Llobregat, 47 (Som Gestió SCCL), el Prat de Llobregat",
@@ -903,6 +978,7 @@
             },
             {
               "n": 12,
+              "tipus": "economia-social",
               "name": "Fundació Espigoladors",
               "info": "1,73 km · 21–26 min caminant · circular",
               "address": "Carrer del Vallès, 57–59 (obrador es im-perfect), el Prat de Llobregat",
@@ -911,6 +987,7 @@
             },
             {
               "n": 13,
+              "tipus": "economia-social",
               "name": "Cooperativa Obrera de Viviendas SCCL",
               "info": "1,77 km · 21–27 min caminant · circular",
               "address": "Plaça de Ramon Roigé i Badia, 3, el Prat de Llobregat",
@@ -919,6 +996,7 @@
             },
             {
               "n": 14,
+              "tipus": "economia-social",
               "name": "Heres Social SCCL",
               "info": "2,13 km · 26–32 min caminant · circular",
               "address": "Carrer del Primer de Maig, 16, baixos, el Prat de Llobregat",
@@ -927,6 +1005,7 @@
             },
             {
               "n": 15,
+              "tipus": "economia-social",
               "name": "La Rachola SCCL",
               "info": "2,02 km · 24–30 min caminant · circular",
               "address": "Carrer del Primer de Maig, 16, baixos, el Prat de Llobregat",

@@ -35,6 +35,7 @@
        "routes": [
         {
          "n": 1011,
+         "tipus": "miradors",
          "name": "Mirador San Telmo",
          "start": "Inicio y final: Mirador San Telmo",
          "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -42,6 +43,7 @@
         },
         {
          "n": 1012,
+         "tipus": "miradors",
          "name": "Mirador La Marquesina",
          "start": "Inicio y final: Mirador La Marquesina",
          "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -49,6 +51,7 @@
         },
         {
          "n": 1013,
+         "tipus": "miradors",
          "name": "Mirador La Puntilla",
          "start": "Inicio y final: Mirador La Puntilla",
          "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -56,6 +59,7 @@
         },
         {
          "n": 1014,
+         "tipus": "miradors",
          "name": "Mirador del Sendero Azúl",
          "start": "Inicio y final: Mirador del Sendero Azúl",
          "info": "1,25 km · 16–19 min caminando · 25–40 min con pausas · ida y vuelta",

@@ -44,6 +44,7 @@
        "routes": [
         {
          "n": 1,
+         "tipus": "cap",
          "name": "Centro de Saúde Concepción Arenal",
          "info": "1,93 km · circular · 23–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296802341",
@@ -51,6 +52,7 @@
         },
         {
          "n": 2,
+         "tipus": "cap",
          "name": "Centro de Saúde de Conxo",
          "info": "2,43 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296802587",
@@ -58,6 +60,7 @@
         },
         {
          "n": 3,
+         "tipus": "cap",
          "name": "Centro de Saúde das Fontiñas",
          "info": "2,27 km · circular · 27–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296802752",
@@ -65,6 +68,7 @@
         },
         {
          "n": 4,
+         "tipus": "cap",
          "name": "Centro de Saúde das Galeras",
          "info": "2,25 km · circular · 27–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296802817",
@@ -72,6 +76,7 @@
         },
         {
          "n": 5,
+         "tipus": "cap",
          "name": "Centro de Saúde de Vite",
          "info": "2,29 km · circular · 27–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296802871",
@@ -137,6 +142,7 @@
        "routes": [
         {
          "n": 6,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural da Trisca",
          "info": "2,31 km · circular · 28–35 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296777695",
@@ -144,6 +150,7 @@
         },
         {
          "n": 7,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural das Fontiñas",
          "info": "2,31 km · circular · 28–35 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296777965",
@@ -151,6 +158,7 @@
         },
         {
          "n": 8,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Aurelio Aguirre de Conxo",
          "info": "2,36 km · circular · 28–35 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296778009",
@@ -158,6 +166,7 @@
         },
         {
          "n": 9,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural José Saramago de Vite",
          "info": "2,34 km · circular · 28–35 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296778012",
@@ -165,6 +174,7 @@
         },
         {
          "n": 10,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural e Xuvenil Municipal O Ensanche",
          "info": "2,36 km · circular · 28–35 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296778472",
@@ -172,6 +182,7 @@
         },
         {
          "n": 11,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural de Santa Marta",
          "info": "2,32 km · circular · 28–35 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296778641",
@@ -179,6 +190,7 @@
         },
         {
          "n": 12,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural do Romaño-Vista Alegre",
          "info": "2,24 km · circular · 27–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296778758",
@@ -186,6 +198,7 @@
         },
         {
          "n": 13,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural da Pontepedriña",
          "info": "2,36 km · circular · 28–35 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296778880",
@@ -193,6 +206,7 @@
         },
         {
          "n": 14,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural do Castiñeiriño Agustín Bueno",
          "info": "2,40 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296786810",
@@ -200,6 +214,7 @@
         },
         {
          "n": 15,
+         "tipus": "equipaments",
          "name": "Centro Sociocultural Maruxa e Coralia",
          "info": "2,38 km · circular · 29–36 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296786867",
@@ -207,6 +222,7 @@
         },
         {
          "n": 16,
+         "tipus": "equipaments",
          "name": "Centro Cívico da Casa Agraria",
          "info": "2,25 km · circular · 27–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296786958",
@@ -214,6 +230,7 @@
         },
         {
          "n": 17,
+         "tipus": "equipaments",
          "name": "Biblioteca Pública Ánxel Casal",
          "info": "2,10 km · circular · 25–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296787130",
@@ -283,96 +300,112 @@
        "routes": [
         {
          "n": 101,
+         "tipus": "parcs",
          "name": "Parque da Alameda",
          "info": "2,08 km · circular · 25–31 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296793614"
         },
         {
          "n": 102,
+         "tipus": "parcs",
          "name": "Campus Universitario Sur",
          "info": "2,22 km · circular · 27–33 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296793854"
         },
         {
          "n": 103,
+         "tipus": "parcs",
          "name": "Carballeira de San Lourenzo",
          "info": "2,08 km · circular · 25–31 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296793861"
         },
         {
          "n": 104,
+         "tipus": "parcs",
          "name": "Parque das Galeras",
          "info": "1,84 km · circular · 22–28 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296793863"
         },
         {
          "n": 105,
+         "tipus": "parcs",
          "name": "Parque de Vista Alegre",
          "info": "2,13 km · circular · 26–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296794062"
         },
         {
          "n": 106,
+         "tipus": "parcs",
          "name": "Parque de San Domingos de Bonaval",
          "info": "2,05 km · circular · 25–31 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296794064"
         },
         {
          "n": 107,
+         "tipus": "parcs",
          "name": "Parque de Belvís",
          "info": "1,98 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296794194"
         },
         {
          "n": 108,
+         "tipus": "parcs",
          "name": "Praza de Mazarelos",
          "info": "1,96 km · circular · 24–29 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296794196"
         },
         {
          "n": 109,
+         "tipus": "parcs",
          "name": "Parque de Xixón",
          "info": "1,97 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296794328"
         },
         {
          "n": 110,
+         "tipus": "parcs",
          "name": "Parque de Fermín Bouza Brey",
          "info": "2,03 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296794333"
         },
         {
          "n": 111,
+         "tipus": "parcs",
          "name": "Parque de Pablo Iglesias",
          "info": "2,09 km · circular · 25–31 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296794512"
         },
         {
          "n": 112,
+         "tipus": "parcs",
          "name": "Monte da Almáciga",
          "info": "2,14 km · circular · 26–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296794517"
         },
         {
          "n": 113,
+         "tipus": "parcs",
          "name": "Parque Brañas do río Sar",
          "info": "2,25 km · circular · 27–34 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296794626"
         },
         {
          "n": 114,
+         "tipus": "parcs",
          "name": "Parque de Carlomagno",
          "info": "2,16 km · circular · 26–32 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296794630"
         },
         {
          "n": 115,
+         "tipus": "parcs",
          "name": "Parque de Eugenio Granell",
          "info": "2,02 km · circular · 24–30 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296794749"
         },
         {
          "n": 116,
+         "tipus": "parcs",
          "name": "Praza Roxa",
          "info": "2,09 km · circular · 25–31 min caminando",
          "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296794777"
@@ -411,6 +444,7 @@
        "routes": [
         {
          "n": 201,
+         "tipus": "miradors",
          "name": "Miradoiro das Fontiñas",
          "start": "Inicio y final: Miradoiro das Fontiñas",
          "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -420,6 +454,7 @@
         },
         {
          "n": 202,
+         "tipus": "miradors",
          "name": "Miradoiro de Santiago de Compostela",
          "start": "Inicio y final: Miradoiro de Santiago de Compostela",
          "info": "1,47 km · 18–23 min caminando · 30–45 min con pausas · circular",
@@ -429,6 +464,7 @@
         },
         {
          "n": 203,
+         "tipus": "miradors",
          "name": "Miradoiro do Pedroso",
          "start": "Inicio y final: Miradoiro do Pedroso",
          "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -438,6 +474,7 @@
         },
         {
          "n": 204,
+         "tipus": "miradors",
          "name": "Miradoiro da Espiñeira",
          "start": "Inicio y final: Miradoiro da Espiñeira",
          "info": "0,99 km · 12–15 min caminando · 20–35 min con pausas · ida y vuelta",

@@ -128,6 +128,12 @@
       {% for h in b.notice.html %}<p class="note__p">{{ h }}</p>{% endfor %}
     </aside>
     {% endif %}
+    {% for n in b.part_notes or [] %}
+    <aside class="note note--care note--part" aria-label="{{ n.title }}">
+      <p class="note__title">{{ icon('lifebuoy') }}{{ n.title }}</p>
+      {% for h in n.html %}<p class="note__p">{{ h }}</p>{% endfor %}
+    </aside>
+    {% endfor %}
     {% if b.filter %}
     <div class="rfilter" data-rfilter data-empty="{{ b.filter.empty }}" data-count="{{ b.filter.count }}">
       <label class="rfilter__label" for="rf-{{ b.course.anchor }}">{{ icon('pin') }}{{ b.filter.label }}</label>
@@ -139,15 +145,16 @@
 
     {# Un bloc amb diverses parts (Barcelona «Quan la vida»): enllaços a cada part #}
     {% set titled = b.parts|selectattr('title')|list %}
-    {% if titled|length > 1 %}
+    {% if titled|length > 1 and not b.flat %}
     <nav class="partnav" aria-label="Tipos de rutas">
       {% for p in titled %}<a class="partnav__a" href="#{{ p.id }}">{{ icon('arrow', 'i--down') }}<span><strong>{{ p.nav or p.title }}</strong><small>{{ p.count }} {{ 'ruta' if p.count == 1 else 'rutas' }}</small></span></a>{% endfor %}
     </nav>
     {% endif %}
 
     {% for p in b.parts %}
-    {% set hl = 4 if p.title else 3 %}
-    {% if p.title %}
+    {% set hl = 4 if (p.title and not b.flat) else 3 %}
+    {% if b.flat and p.title and p.id %}<span class="anchor" id="{{ p.id }}"></span>{% endif %}
+    {% if p.title and not b.flat %}
     <div class="part" id="{{ p.id }}">
       <h3 class="part__title">{{ p.title }}</h3>
       {% if p.tele is string %}<p><strong>{{ p.tele }}</strong></p>{% endif %}
@@ -209,7 +216,7 @@
     {% endif %}
     {% endfor %}
     {% if is_territory %}</div>{% endif %}
-    {% if p.title %}</div>{% endif %}
+    {% if p.title and not b.flat %}</div>{% endif %}
     {% endfor %}
   </section>
   {% endfor %}

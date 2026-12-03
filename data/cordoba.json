@@ -35,6 +35,7 @@
        "routes": [
         {
          "n": 841,
+         "tipus": "miradors",
          "name": "Mirador Natural de Córdoba",
          "start": "Inicio y final: Mirador Natural de Córdoba",
          "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -42,6 +43,7 @@
         },
         {
          "n": 842,
+         "tipus": "miradors",
          "name": "Mirador la Silla del Obispo",
          "start": "Inicio y final: Mirador la Silla del Obispo",
          "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -49,6 +51,7 @@
         },
         {
          "n": 843,
+         "tipus": "miradors",
          "name": "Mirador de las Niñas",
          "start": "Inicio y final: Mirador de las Niñas",
          "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -56,6 +59,7 @@
         },
         {
          "n": 844,
+         "tipus": "miradors",
          "name": "Mirador de Córdoba",
          "start": "Inicio y final: Mirador de Córdoba",
          "info": "1,34 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -63,6 +67,7 @@
         },
         {
          "n": 845,
+         "tipus": "miradors",
          "name": "Mirador Sendero Cuesta del Reventón",
          "start": "Inicio y final: Mirador Sendero Cuesta del Reventón",
          "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -70,6 +75,7 @@
         },
         {
          "n": 846,
+         "tipus": "miradors",
          "name": "Mirador de los Villares",
          "start": "Inicio y final: Mirador de los Villares",
          "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -77,6 +83,7 @@
         },
         {
          "n": 847,
+         "tipus": "miradors",
          "name": "Mirador de San José",
          "start": "Inicio y final: Mirador de San José",
          "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -84,6 +91,7 @@
         },
         {
          "n": 848,
+         "tipus": "miradors",
          "name": "Mirador de la Umbría",
          "start": "Inicio y final: Mirador de la Umbría",
          "info": "1,35 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -91,6 +99,7 @@
         },
         {
          "n": 849,
+         "tipus": "miradors",
          "name": "Mirador María José Moros Molina",
          "start": "Inicio y final: Mirador María José Moros Molina",
          "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -98,6 +107,7 @@
         },
         {
          "n": 850,
+         "tipus": "miradors",
          "name": "Mirador del Cerro de la Coja",
          "start": "Inicio y final: Mirador del Cerro de la Coja",
          "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",

@@ -35,6 +35,7 @@
        "routes": [
         {
          "n": 971,
+         "tipus": "miradors",
          "name": "Mirador de la Duquesa",
          "start": "Inicio y final: Mirador de la Duquesa",
          "info": "1,59 km · 20–24 min caminando · 30–45 min con pausas · circular",
@@ -42,6 +43,7 @@
         },
         {
          "n": 972,
+         "tipus": "miradors",
          "name": "Mirador de la Sevillana",
          "start": "Inicio y final: Mirador de la Sevillana",
          "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -49,6 +51,7 @@
         },
         {
          "n": 973,
+         "tipus": "miradors",
          "name": "Mirador del Puente Nuevo",
          "start": "Inicio y final: Mirador del Puente Nuevo",
          "info": "1,63 km · 20–25 min caminando · 30–45 min con pausas · circular",
@@ -56,6 +59,7 @@
         },
         {
          "n": 974,
+         "tipus": "miradors",
          "name": "Mirador del Cristo",
          "start": "Inicio y final: Mirador del Cristo",
          "info": "1,33 km · 16–20 min caminando · 25–40 min con pausas · circular",
@@ -63,6 +67,7 @@
         },
         {
          "n": 975,
+         "tipus": "miradors",
          "name": "Mirador del Viento",
          "start": "Inicio y final: Mirador del Viento",
          "info": "1,29 km · 16–20 min caminando · 25–40 min con pausas · circular",

@@ -42,6 +42,7 @@
           "routes": [
             {
               "n": 1,
+              "tipus": "cap",
               "name": "CAP Berguedà",
               "info": "2,41 km · 29–36 min caminant · 40–55 min amb pauses · circular",
               "address": "Carrer de Quim Serra, 1, Berga",
@@ -49,6 +50,7 @@
             },
             {
               "n": 2,
+              "tipus": "cap",
               "name": "Hospital Sant Bernabé",
               "info": "1,96 km · 24–29 min caminant · 35–50 min amb pauses · circular",
               "address": "Carretera de Ribes, Berga",
@@ -56,6 +58,7 @@
             },
             {
               "n": 3,
+              "tipus": "cap",
               "name": "CSMA Berguedà",
               "info": "2,45 km · 29–37 min caminant · 40–55 min amb pauses · circular",
               "address": "Plaça dels Països Catalans, Berga",
@@ -63,6 +66,7 @@
             },
             {
               "n": 4,
+              "tipus": "pafes",
               "name": "Camí de Sant Bartomeu · la Valldan",
               "info": "2,81 km · 34–42 min caminant · 45–60 min amb pauses · circular",
               "address": "Camí de Sant Bartomeu, Berga",
@@ -72,6 +76,7 @@
             },
             {
               "n": 5,
+              "tipus": "pafes",
               "name": "Teatre Municipal · passeig de les Estaselles",
               "info": "2,41 km · 29–36 min caminant · 40–55 min amb pauses · circular",
               "note": "Desnivell d'uns 30 m, entre els 683 i els 713 m d'altitud.",
@@ -80,6 +85,7 @@
             },
             {
               "n": 6,
+              "tipus": "pafes",
               "name": "Passeig de la Indústria · la Gran Via",
               "info": "2,89 km · 35–43 min caminant · 45–65 min amb pauses · circular",
               "address": "Passeig de la Indústria, Berga",
@@ -89,6 +95,7 @@
             },
             {
               "n": 7,
+              "tipus": "pafes",
               "name": "CAP Berguedà · passeig de la Indústria",
               "info": "3,06 km · 37–46 min caminant · 45–65 min amb pauses · circular",
               "address": "Carrer de Quim Serra, 1, Berga",
@@ -148,6 +155,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "tercer-sector",
                   "name": "AEiG Santa Maria de Queralt i Geralda de Portella",
                   "info": "2,5 km aprox. · 29–37 min caminant · circular",
                   "address": "Carrer Castellar del Riu, 1, Berga",
@@ -156,6 +164,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "tercer-sector",
                   "name": "Associació Pro Disminuïts Psíquics del Berguedà",
                   "info": "2,5 km aprox. · 30–38 min caminant · circular",
                   "address": "Carrer Elois, 1, Berga",
@@ -164,6 +173,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "tercer-sector",
                   "name": "Associació de Donants de Sang del Berguedà",
                   "info": "2,5 km aprox. · 30–38 min caminant · circular",
                   "address": "Carrer Barcelona, 26, Berga",
@@ -172,6 +182,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "tercer-sector",
                   "name": "Associació de Gent Gran Berga Tagast",
                   "info": "2,5 km aprox. · 30–38 min caminant · circular",
                   "address": "Plaça Sant Joan, s/n, Berga",
@@ -180,6 +191,7 @@
                 },
                 {
                   "n": 5,
+                  "tipus": "tercer-sector",
                   "name": "Creu Roja SAIER (Servei d'Atenció a Immigrants, Estrangers i Refugiats)",
                   "info": "2,5 km aprox. · 30–37 min caminant · circular",
                   "address": "Plaça Europa, 10, Berga",
@@ -188,6 +200,7 @@
                 },
                 {
                   "n": 6,
+                  "tipus": "tercer-sector",
                   "name": "Càritas Parroquial de Berga",
                   "info": "2,6 km aprox. · 31–38 min caminant · circular",
                   "address": "Carrer Anselm Clavé, 30, Berga",
@@ -196,6 +209,7 @@
                 },
                 {
                   "n": 7,
+                  "tipus": "tercer-sector",
                   "name": "Grup Colònies a Borredà",
                   "info": "2,5 km aprox. · 30–37 min caminant · circular",
                   "address": "Carrer de Cervantes, 25, Berga",
@@ -240,6 +254,7 @@
               "routes": [
                 {
                   "n": 8,
+                  "tipus": "biblioteques-i-centres",
                   "name": "Biblioteca Ramon Vinyes i Cluet",
                   "info": "1,23 km · 15–18 min caminant · 25–40 min amb pauses · circular",
                   "address": "Plaça d'Europa, 1, Berga",
@@ -247,6 +262,7 @@
                 },
                 {
                   "n": 9,
+                  "tipus": "biblioteques-i-centres",
                   "name": "Centre Cívic Santa Eulàlia",
                   "info": "1,36 km · 16–20 min caminant · 25–40 min amb pauses · circular",
                   "address": "Carrer de Santa Eulàlia, 60, Berga",
@@ -254,6 +270,7 @@
                 },
                 {
                   "n": 10,
+                  "tipus": "biblioteques-i-centres",
                   "name": "Casal Cívic i Comunitari de Berga",
                   "info": "1,28 km · 15–19 min caminant · 25–40 min amb pauses · circular",
                   "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=297216214"
@@ -300,6 +317,7 @@
               "routes": [
                 {
                   "n": 11,
+                  "tipus": "centres-educatius",
                   "name": "Escola Santa Eulàlia",
                   "info": "1,70 km · 20–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Olvan, s/n, Berga",
@@ -308,6 +326,7 @@
                 },
                 {
                   "n": 12,
+                  "tipus": "centres-educatius",
                   "name": "Institut Guillem de Berguedà",
                   "info": "1,09 km · 13–16 min caminant · 25–35 min amb pauses · circular",
                   "address": "Camí de Pedret, 2, Berga",
@@ -316,6 +335,7 @@
                 },
                 {
                   "n": 13,
+                  "tipus": "centres-educatius",
                   "name": "EOI del Berguedà",
                   "info": "1,69 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Camí de Pedret, 2, Berga",
@@ -324,6 +344,7 @@
                 },
                 {
                   "n": 14,
+                  "tipus": "centres-educatius",
                   "name": "CFA Berguedà",
                   "info": "1,26 km · 15–19 min caminant · 25–40 min amb pauses · circular",
                   "address": "Camí de Pedret, 2, Berga",
@@ -332,6 +353,7 @@
                 },
                 {
                   "n": 15,
+                  "tipus": "centres-educatius",
                   "name": "Escola de la Valldan",
                   "info": "1,24 km · 15–19 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Plaça Major, s/n, Berga",
@@ -340,6 +362,7 @@
                 },
                 {
                   "n": 16,
+                  "tipus": "centres-educatius",
                   "name": "Institut Serra de Noet",
                   "info": "1,61 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Pla de l'Alemany, 40, Berga",
@@ -348,6 +371,7 @@
                 },
                 {
                   "n": 17,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Flor de Neu",
                   "info": "1,34 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Sardana, 28, Berga",
@@ -376,6 +400,7 @@
               "routes": [
                 {
                   "n": 18,
+                  "tipus": "centres-educatius",
                   "name": "Esc. de Música Municipal",
                   "info": "1,84 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                   "address": "Carrer Mestre de Pedret, 2, Berga",
@@ -384,6 +409,7 @@
                 },
                 {
                   "n": 19,
+                  "tipus": "centres-educatius",
                   "name": "Cons. de Música dels Pirineus",
                   "info": "1,28 km · 15–19 min caminant · 25–40 min amb pauses · circular",
                   "desc": "Conservatori públic de música.",
@@ -391,6 +417,7 @@
                 },
                 {
                   "n": 20,
+                  "tipus": "centres-educatius",
                   "name": "Escola Sant Joan",
                   "info": "1,46 km · 17–22 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Roca de la Pila, s/n, Berga",
@@ -430,6 +457,7 @@
           "routes": [
             {
               "n": 1,
+              "tipus": "cooperatives",
               "name": "Cal Blanxart",
               "info": "1,36 km · 16–20 min caminant · 25–40 min amb pauses · circular",
               "address": "Carrer de M. Buxadé, 18, Berga",
@@ -439,6 +467,7 @@
             },
             {
               "n": 2,
+              "tipus": "cooperatives",
               "name": "Fundació Horitzó",
               "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
               "address": "Plaça d'Europa, 3, Berga",
@@ -448,6 +477,7 @@
             },
             {
               "n": 3,
+              "tipus": "cooperatives",
               "name": "Vidàlia (Cal Vidal, Puig-reig)",
               "info": "1,14 km · 14–17 min caminant · 25–35 min amb pauses · circular",
               "address": "Cal Vidal, s/n, Puig-reig",
@@ -485,6 +515,7 @@
           "routes": [
             {
               "n": 1,
+              "tipus": "parcs",
               "name": "A Queralt per les capelles",
               "info": "7,50 km · 90–112 min caminant · 100–130 min amb pauses · circular",
               "address": "Plaça de Sant Francesc, Berga",
@@ -493,6 +524,7 @@
             },
             {
               "n": 2,
+              "tipus": "parcs",
               "name": "Parc del Pla de l'Alemany",
               "info": "1,94 km · 23–29 min caminant · 35–50 min amb pauses · circular",
               "address": "Parc del Pla de l'Alemany, Berga",
@@ -516,6 +548,7 @@
           "routes": [
             {
               "n": 3,
+              "tipus": "miradors",
               "name": "Mirador de la Figuerassa",
               "start": "Inici i final: Mirador de la Figuerassa",
               "info": "1,43 km · 18–22 min caminant · 30–40 min amb pauses · anada i tornada",
@@ -523,6 +556,7 @@
             },
             {
               "n": 4,
+              "tipus": "miradors",
               "name": "Mirador Balcó del Garreta",
               "start": "Inici i final: Mirador Balcó del Garreta",
               "info": "1,32 km · 16–20 min caminant · 25–40 min amb pauses · circular",
@@ -530,6 +564,7 @@
             },
             {
               "n": 5,
+              "tipus": "miradors",
               "name": "Mirador de Queralt",
               "start": "Inici i final: Mirador de Queralt",
               "info": "1,43 km · 18–22 min caminant · 30–40 min amb pauses · anada i tornada",
