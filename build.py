@@ -298,6 +298,21 @@ def presentacio(city, blocks, is_territory):
                     if m.get("label") == g["title"]:
                         m["label"] = g["head"]
         b["_per_key"] = per_key
+    # Canvi 4 (3/12/2026): a les pàgines de territori, un desplegable per poble; si un poble surt en més d'un tipus de ruta, el títol porta el tipus.
+    if is_territory:
+        TAGS = {'dia': 'economía social', 'cuidar': 'centros educativos', 'mon': 'miradores', 'vida': 'vida'}
+        kinds = {}
+        for b in blocks:
+            for g in b["groups"]:
+                for s in g.get("sections") or []:
+                    kinds.setdefault(s["title"], set()).add(b["course"]["key"])
+        for b in blocks:
+            for g in b["groups"]:
+                secs = g.get("sections") or []
+                g["split"] = len(secs) > 1
+                for s in secs:
+                    s["tag"] = TAGS.get(b["course"]["key"]) if len(kinds[s["title"]]) > 1 else None
+                g["tag"] = secs[0]["tag"] if len(secs) == 1 else None
     for b in blocks:
         done = set()
         for g in b["groups"]:

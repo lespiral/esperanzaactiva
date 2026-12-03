@@ -19,9 +19,9 @@
 </li>
 {%- endmacro %}
 
-{% macro map_box(m) -%}
-<figure class="map"{% if m.id %} id="{{ m.id }}"{% endif %}>
-  {% if m.label %}<div class="map__head"><p class="map__label">{{ icon('map') }}{{ m.label }}</p>{% if m.back %}<a class="map__back" href="#{{ m.back.href }}">{{ icon('caret', 'i--up') }}{{ m.back.text }}</a>{% endif %}</div>{% endif %}
+{% macro map_box(m, part=0) -%}
+<figure class="map"{% if m.id and part != 2 %} id="{{ m.id }}"{% endif %}>
+  {% if m.label %}<div class="map__head"><p class="map__label">{{ icon('map') }}{{ m.title if part else m.label }}</p>{% if m.back %}<a class="map__back" href="#{{ m.back.href }}">{{ icon('caret', 'i--up') }}{{ m.back.text }}</a>{% endif %}</div>{% endif %}
   <div class="map__frame">
     <iframe data-src="https://www.google.com/maps/d/embed?mid={{ m.mid }}&amp;ehbc=2E312F&amp;ll={{ m.ll }}&amp;z={{ m.z }}" title="Mapa: {{ m.title }}" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe><div class="map__consent"><p>{{ site.consent.placeholder }}</p><button type="button" class="btn btn--primary" data-consent="accept">{{ site.consent.show }}</button></div>
   </div>
@@ -169,9 +169,22 @@
     {% if p.zones %}{{ picker(p.zones.id, p.zones.label, p.zones.placeholder, p.zones.options, 'nav', 'picker--zones') }}{% endif %}
 
     {% for g in p.groups %}
+    {% if g.split %}
+    <div class="group" id="{{ g.id }}">
+      {% for s in g.sections %}
+      <details class="routes{% if not loop.first %} routes--next{% endif %}">
+        <summary><span class="routes__ic" aria-hidden="true">{{ icon('pin') }}</span><span class="routes__t"><strong>{{ s.title }}{% if s.tag %} · {{ s.tag }}{% endif %}</strong><small>{{ s.routes|length }} {{ 'ruta' if s.routes|length == 1 else 'rutas' }}</small></span>{{ icon('caret', 'faq__caret') }}</summary>
+        {% set pf = loop.first %}{% for m in g.maps %}{{ map_box(m, 1 if pf else 2) }}{% endfor %}
+        <h{{ hl }} class="routes__district" id="{{ s.id }}">{{ s.title }}</h{{ hl }}>
+        {% if s.town_sum %}<p class="routes__town"><strong>{{ s.town_sum.head }}</strong>{% for t in s.town_sum.parts %} · {% if t.href %}<a href="#{{ t.href }}">{{ t.text }}</a>{% else %}{{ t.text }}{% endif %}{% endfor %}</p>{% endif %}
+        <ol class="routes__list">{% for r in s.routes %}{{ route_item(r, hl + 1) }}{% endfor %}</ol>
+      </details>
+      {% endfor %}
+    </div>
+    {% else %}
     <div class="group" id="{{ g.id }}">
       <details class="routes"{% if g.open %} open{% endif %}>
-        <summary><span class="routes__ic" aria-hidden="true">{{ icon('pin') }}</span><span class="routes__t"><strong>{{ g.head or g.title }}</strong>{% if g.count|string not in g.title %}<small>{{ g.count }} {{ 'ruta' if g.count == 1 else 'rutas' }}</small>{% endif %}</span>{{ icon('caret', 'faq__caret') }}</summary>
+        <summary><span class="routes__ic" aria-hidden="true">{{ icon('pin') }}</span><span class="routes__t"><strong>{{ g.head or g.title }}{% if g.tag %} · {{ g.tag }}{% endif %}</strong>{% if g.count|string not in g.title %}<small>{{ g.count }} {{ 'ruta' if g.count == 1 else 'rutas' }}</small>{% endif %}</span>{{ icon('caret', 'faq__caret') }}</summary>
         {# Paquet A: el mapa, dins del desplegable (es carrega quan s'obre) #}
         {% for m in g.maps %}{{ map_box(m) }}{% endfor %}
         {% if not g.maps and g.map_pending %}
@@ -188,6 +201,7 @@
         {% endif %}
       </details>
     </div>
+    {% endif %}
     {% endfor %}
     {% if p.title %}</div>{% endif %}
     {% endfor %}

@@ -20,6 +20,8 @@
     var el = document.getElementById(id);
     if (!el) return;
     var d = el.closest('details');
+    // Enllaç a un grup de pobles (p. ex. /baix-llobregat/#collbato-esparreguera-i-1-municipi-mes): obre el primer poble
+    if (!d && el.classList && el.classList.contains('group')) d = el.querySelector('details.routes');
     var opened = false;
     while (d) { if (!d.open) { d.open = true; opened = true; } d = d.parentElement && d.parentElement.closest('details'); }
     if (el.tagName === 'DETAILS' && !el.open) { el.open = true; opened = true; }

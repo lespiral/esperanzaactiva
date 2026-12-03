@@ -1130,3 +1130,6 @@ strong.mk { color: var(--green-900); font-weight: 700; background: linear-gradie
 .therapy__crisis .therapy__tel { min-height: 56px; padding: 6px 8px; }
 .therapy__crisis .therapy__num { font-size: clamp(1.15rem, 4vw, 1.4rem); }
 .therapy__crisis .therapy__lbl { font-size: .8rem; }
+
+/* Canvi 4 (3/12/2026): un desplegable per poble dins del mateix grup */
+.group > .routes + .routes { margin-top: 10px; }
