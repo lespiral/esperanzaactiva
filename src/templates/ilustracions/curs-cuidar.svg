@@ -1,0 +1,12 @@
+<svg viewBox="0 0 260 160" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+<rect width="260" height="160" fill="#f8efd2"/>
+<ellipse cx="130" cy="112" rx="112" ry="38" fill="#f1e3b0"/>
+<circle cx="130" cy="78" r="46" fill="#e2c668" opacity=".22"/><circle cx="130" cy="78" r="30" fill="#e2c668" opacity=".4"/><circle cx="130" cy="78" r="17" fill="#e2c668"/>
+<g>
+<g transform="translate(86 72) scale(.82)"><circle cx="0" cy="-26" r="8" fill="#22604f"/><path d="M-11 22V-10a11 11 0 0 1 22 0V22Z" fill="#22604f"/></g>
+<g transform="translate(174 72) scale(.82)"><circle cx="0" cy="-26" r="8" fill="#1a4d40"/><path d="M-11 22V-10a11 11 0 0 1 22 0V22Z" fill="#1a4d40"/></g>
+<g transform="translate(46 110)"><circle cx="0" cy="-26" r="8" fill="#2e7561"/><path d="M-11 22V-10a11 11 0 0 1 22 0V22Z" fill="#2e7561"/></g>
+<g transform="translate(214 110)"><circle cx="0" cy="-26" r="8" fill="#22604f"/><path d="M-11 22V-10a11 11 0 0 1 22 0V22Z" fill="#22604f"/></g>
+<g transform="translate(130 128)"><circle cx="0" cy="-26" r="8" fill="#11352c"/><path d="M-11 22V-10a11 11 0 0 1 22 0V22Z" fill="#11352c"/></g>
+</g>
+</svg>

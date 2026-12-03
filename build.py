@@ -688,9 +688,25 @@ def _marca(o):
 
 
 site_t = _marca(site)
+# Etiqueta d'exemple del mapa il·lustrat de la portada: dades REALS (km i temps caminant) de la primera ruta amb dades,
+# tal com surten publicades (res escrit a mà). Es pot apagar amb data/site.json › visuals › map_label = false.
+def _example_route():
+    if (site.get("visuals") or {}).get("map_label") is False:
+        return ""
+    for city in cities:
+        for b in city["blocks"]:
+            for g in b["groups"]:
+                for sec in g.get("sections") or [g]:
+                    for r in sec["routes"]:
+                        info = [x.strip() for x in (r.get("info") or "").split("·")]
+                        if len(info) >= 2 and info[0] and info[1]:
+                            return " · ".join(info[:2])
+    return ""
+EXAMPLE_ROUTE = _example_route()
+
 env.globals.update(icon=icon, school_privacy_url=json.loads((DATA / "legal.json").read_text(encoding="utf-8")).get("school_privacy_url", ""), site=site_t, noindex=NOINDEX, version=str(int(time.time())),
                    logo=(SRC / "img" / "logo.png").exists(),
-                   partners_logo=(SRC / "img" / "lespiral-elara.png").exists(),
+                   partners_logo=(SRC / "img" / "lespiral-elara.png").exists(), example_route=EXAMPLE_ROUTE,
                    facilitator_photo=(SRC / "img" / "aleix-boronat.jpg").exists(),
                    summaries=summaries, course_summaries=course_summaries,
                    territory_summaries=territory_summaries, places_for=places_for, place_tree=place_tree, course_reach=course_reach,

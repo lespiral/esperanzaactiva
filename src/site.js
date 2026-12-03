@@ -444,3 +444,42 @@
   }
   input.addEventListener('input', run);
 })();
+
+// Carrusel de les targetes de curs de la portada (mòbil): punts indicadors, amb teclat i amb «reduir moviment»
+(function () {
+  Array.prototype.forEach.call(document.querySelectorAll('[data-carousel]'), function (c) {
+    var list = c.querySelector('.carousel__track');
+    var cards = Array.prototype.slice.call(c.querySelectorAll('[data-card]'));
+    if (!list || cards.length < 2) return;
+    var dots = document.createElement('div');
+    dots.className = 'carousel__dots';
+    var btns = cards.map(function (card, i) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'carousel__dot';
+      b.setAttribute('aria-label', card.getAttribute('data-title') || String(i + 1));
+      b.addEventListener('click', function () {
+        var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        card.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', inline: 'start', block: 'nearest' });
+      });
+      dots.appendChild(b);
+      return b;
+    });
+    c.appendChild(dots);
+    var raf = 0;
+    function update() {
+      raf = 0;
+      var pad = parseFloat(getComputedStyle(list.querySelector('ul')).paddingLeft) || 0;
+      var best = 0, dist = Infinity;
+      cards.forEach(function (card, i) {
+        var d = Math.abs(card.offsetLeft - pad - list.scrollLeft);
+        if (d < dist) { dist = d; best = i; }
+      });
+      if (list.scrollLeft + list.clientWidth >= list.scrollWidth - 4) best = cards.length - 1;
+      btns.forEach(function (b, i) { b.setAttribute('aria-current', i === best ? 'true' : 'false'); });
+    }
+    list.addEventListener('scroll', function () { if (!raf) raf = requestAnimationFrame(update); }, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  });
+})();

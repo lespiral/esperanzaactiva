@@ -373,6 +373,17 @@
     ]
   },
 
+  "visuals": {
+    "_nota": "Imatges de la portada. Ara són il·lustracions SVG. Per posar-hi una foto: copia-la a src/img/ i escriu aquí 'src' (nom del fitxer, webp o jpg, idealment menys de 200 KB) i 'alt' (text alternatiu). Sense 'src', surt la il·lustració. Claus: hero, vida, cuidar, mon, dia, mapa, entitats.",
+    "map_label": true,
+    "hero": {"src": "", "alt": ""},
+    "vida": {"src": "", "alt": ""},
+    "cuidar": {"src": "", "alt": ""},
+    "mon": {"src": "", "alt": ""},
+    "dia": {"src": "", "alt": ""},
+    "mapa": {"src": "", "alt": ""},
+    "entitats": {"src": "", "alt": ""}
+  },
   "home": {
     "title": "Caminos de Esperanza [Activa] · Cursos gratuitos y rutas a pie para cuidarte",
     "kicker": "Una práctica, una caminata, un pequeño paso.",

@@ -1,11 +1,12 @@
 {% extends "base.html" %}
-{% from "parts.html" import course_cards, faq_item, place_nav, nearby, waitlist, therapy_box %}
+{% from "parts.html" import course_cards, art, course_cards_art, num, stat_icon, faq_item, place_nav, nearby, waitlist, therapy_box %}
 {% block content %}
 {# Mientras algún curso sea «Próximamente» (soon), el primer botón lleva a las rutas y el segundo a la lista de espera; si ninguno lo es, vuelven los textos de siempre (h.hero_actions.open) #}
 {% set soon = site.courses|selectattr('soon')|list|length > 0 %}
 {% set pt = place_tree() if site.cities else none %}
-<section class="hero">
+<section class="hero hero--arc">
   <div class="wrap hero__in">
+    <div class="hero__text">
     <p class="hero__kicker">{{ h.kicker }}</p>
     <h1 class="hero__title">{{ site.brand[0] }} <span>{{ site.brand[1] }}</span></h1>
     <p class="hero__lead">{{ h.lead }}</p>
@@ -18,6 +19,8 @@
       <a class="btn btn--ghost-light" href="#donde-quieres-caminar">{{ h.hero_actions.open[1] }}</a>
       {% endif %}
     </div>
+    </div>
+    {% call art('hero', root, 'arc--hero') %}{% include "ilustracions/hero.svg" %}{% endcall %}
   </div>
 </section>
 
@@ -27,10 +30,10 @@
 <section class="stats" aria-label="{{ h.stats.label }}">
   <div class="wrap">
     <ul class="stats__list">
-      <li><span class="stats__n">{{ pt.n }}</span><span class="stats__l">{{ h.stats.places }}</span></li>
-      <li><span class="stats__n">{{ areas }}</span><span class="stats__l">{{ h.stats.areas }}</span></li>
-      <li><span class="stats__n">{{ site.courses|length }}</span><span class="stats__l">{{ h.stats.courses_soon if soon else h.stats.courses }}</span></li>
-      <li><span class="stats__n">{{ cc.passes|length }}</span><span class="stats__l">{{ h.stats.steps }}</span></li>
+      <li>{{ stat_icon('pin') }}<span class="stats__t"><span class="stats__n">{{ num(pt.n) }}</span><span class="stats__l">{{ h.stats.places }}</span></span></li>
+      <li>{{ stat_icon('map') }}<span class="stats__t"><span class="stats__n">{{ num(areas) }}</span><span class="stats__l">{{ h.stats.areas }}</span></span></li>
+      <li>{{ stat_icon('course') }}<span class="stats__t"><span class="stats__n">{{ num(site.courses|length) }}</span><span class="stats__l">{{ h.stats.courses_soon if soon else h.stats.courses }}</span></span></li>
+      <li>{{ stat_icon('steps') }}<span class="stats__t"><span class="stats__n">{{ num(cc.passes|length) }}</span><span class="stats__l">{{ h.stats.steps }}</span></span></li>
     </ul>
   </div>
 </section>
@@ -53,21 +56,27 @@
   </div>
 </section>
 
-<section class="band" id="que-te-trae-aqui" aria-labelledby="h-q1">
+<section class="band band--white band--wave band--wave-cream" id="que-te-trae-aqui" aria-labelledby="h-q1">
   <div class="wrap">
     <h2 class="band__title" id="h-q1">{{ h.q1 }}</h2>
-    {{ course_cards(site.courses, root) }}
+    {{ course_cards_art(site.courses, root, label=h.q1) }}
     {% if h.reach %}{% set reach = course_reach() %}{% if reach %}<p class="band__after"><strong>{{ h.reach.title }}</strong>{% for line in reach %}<br>{{ line }}{% endfor %}</p>{% endif %}{% endif %}
     {% if soon and site.waitlist %}{{ waitlist(site.waitlist, site.waitlist.subject) }}{% endif %}
   </div>
 </section>
 
-<section class="band band--white" id="donde-quieres-caminar" aria-labelledby="h-q2">
+<section class="band" id="donde-quieres-caminar" aria-labelledby="h-q2">
   <div class="wrap">
     <h2 class="band__title" id="h-q2">{{ h.q2 }}</h2>
-    <div class="band__intro">
+    <div class="walk">
+      <div class="band__intro">
       <p>{{ h.q2_text }}</p>
       <p>{{ h.q2_cities.replace('{ciudades}', cities_with_a) if site.cities else h.q2_none }}</p>
+      </div>
+      <div class="walk__art">
+        {% call art('mapa', root, 'arc--map') %}{% include "ilustracions/mapa.svg" %}{% endcall %}
+        {% if example_route %}<p class="walk__tag" aria-hidden="true">{{ icon('pin') }}<span>{{ example_route }}</span></p>{% endif %}
+      </div>
     </div>
     {% if site.cities %}
     {{ place_nav('elige-lugar', pt, root, site.place_nav, cls='placenav--center') }}
@@ -77,7 +86,7 @@
   </div>
 </section>
 
-<section class="band band--green" id="cada-curso-7-pasos" aria-labelledby="h-seven">
+<section class="band band--green band--wave band--wave-cream" id="cada-curso-7-pasos" aria-labelledby="h-seven">
   <div class="wrap">
     <div class="seven__text seven__text--top">
       <h2 class="band__title band__title--left" id="h-seven">{{ h.seven_title }}</h2>
@@ -89,9 +98,10 @@
 </section>
 
 {% if h.entities %}
-<section class="band band--deep" id="para-entidades" aria-labelledby="entidades-h">
+<section class="band band--deep band--wave band--wave-green" id="para-entidades" aria-labelledby="entidades-h">
   <div class="wrap">
-    <div class="entities">
+    <div class="entities entities--art">
+      <div class="entities__body">
       <p class="entities__kicker">{{ h.entities.kicker }}</p>
       <h2 class="entities__title" id="entidades-h">{{ h.entities.title }}</h2>
       <p>{{ h.entities.text }}</p>
@@ -100,6 +110,8 @@
         {% for b in h.entities.buttons %}{% set label = b[0] %}{% set url = b[1] %}{% if b[2] %}<a class="btn {{ 'btn--light' if loop.first else 'btn--ghost-light' }}" href="{{ url }}" target="_blank" rel="noopener">{{ label }}{{ icon('external', 'ext__i') }}<span class="ext__note ext__note--on">{{ h.entities.external_note }}</span></a>{% else %}<a class="btn {{ 'btn--light' if loop.first else 'btn--ghost-light' }}" href="{{ root }}{{ url }}">{{ label }}</a>{% endif %}{% endfor %}
         {% if h.entities.mail %}<a class="btn btn--ghost-light" href="mailto:{{ site.contact.email }}">{{ icon('mail') }}{{ h.entities.mail }}</a>{% endif %}
       </div>
+      </div>
+      {% call art('entitats', root, 'arc--scene') %}{% include "ilustracions/entitats.svg" %}{% endcall %}
     </div>
   </div>
 </section>
