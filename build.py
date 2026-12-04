@@ -19,7 +19,8 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup
 
 ROOT = Path(__file__).resolve().parent
-DATA, SRC, OUT = ROOT / "data", ROOT / "src", ROOT / "docs"
+# BUILD_OUT permet generar a una altra carpeta (renders de prova) sense tocar docs/
+DATA, SRC, OUT = ROOT / "data", ROOT / "src", Path(os.environ.get("BUILD_OUT") or ROOT / "docs")
 
 from urllib.parse import urlparse
 
@@ -984,7 +985,8 @@ def render(template, path, **ctx):
     root = ctx.pop("root", "../" * depth)
     redirect_to = ctx.get("redirect_to")
     canonical = None if path.endswith(".html") else SITE_URL + (path + "/" if path else "")
-    if canonical and not redirect_to:
+    nositemap = ctx.pop("nositemap", False)   # páginas de ejemplo: no salen en el sitemap
+    if canonical and not redirect_to and not nositemap:
         PAGES.append(canonical)
     if redirect_to:   # página de redirección: el canonical es la página nueva y no sale en el sitemap
         canonical = redirect_to
@@ -1050,6 +1052,107 @@ for city in cities:
     city["summary"] = meta_total(city, sum(x["total"] for x in city["blocks"]))
     summaries[city["slug"]] = {"text": city["summary"], "has": True}
     city["blocks"] = [x for x in city["blocks"] if x["total"]] + [x for x in city["blocks"] if not x["total"]]
+# ---- Pàgines de centre: data/centros/<slug>.json → /centros/<slug>/ (mateixa lògica que la .cat; aquí sense pàgina de llista) ----
+# Un centre real porta "consentiment": true (acord per escrit del centre); sense això, el build s'atura.
+# Un exemple ("exemple": true) no porta mai consentiment: només pot ser fictiu (slug «ejemplo-…», nom amb «Ejemplo», cap logo),
+# surt amb el rètol d'exemple, noindex, fora del sitemap i fora de la llista de centres col·laboradors, i només es publica quan
+# tots els cursos que enllaça són oberts (data/site.json › courses › disponible). CENTRES_EXEMPLES=1 el compila igualment
+# (renders de prova amb BUILD_OUT). La ruta es treu de les dades ja publicades (res escrit a mà): "origen": "ciutat" (una ruta d'una
+# pàgina de ciutat, per id) o "espai" (un espai promotor de data/site.json › afins_page › espais, per id).
+CENTRE_REQUIRED = ("nom", "etiqueta", "subtitol", "escena", "missatge", "cursos", "limits", "peu")
+CENTRE_EX_PREFIX, CENTRE_EX_WORD = "ejemplo-", "Ejemplo"
+PENDING_RE = re.compile(r"\[(?:PENDENT|PENDIENTE|PER CONFIRMAR|POR CONFIRMAR|PER DECIDIR|POR DECIDIR)", re.I)
+
+
+def _centre_ruta(f, c):
+    """Resol c["ruta"] i deixa a c: ruta_r (dades per a route_item), ruta_mapa (mapa incrustable o None), ruta_path (adreça a Camins o None), ruta_etiqueta."""
+    r = c["ruta"]
+    ce_ = site_t["centre_page"]
+    if r["origen"] == "ciutat":
+        city = next((x for x in cities if x["slug"] == r["ciutat"]), None)
+        hit = None
+        for b in (city or {"blocks": []})["blocks"]:
+            for g in b["groups"]:
+                for rr in _route_list([g]):
+                    if rr.get("id") == r["id"]:
+                        hit = (g, rr)
+        if not hit:
+            sys.exit(f"{f.name}: no trobo la ruta «{r['id']}» a la pàgina «{r['ciutat']}»")
+        g, rr = hit
+        rt = dict(rr, id="ruta-exemple", n=1)
+        m = g["maps"][0] if len(g.get("maps") or []) == 1 else None
+        c["ruta_mapa"] = {"mid": m["mid"], "ll": rr.get("dest") or m["ll"], "z": 15, "title": m["title"]} if m else None
+        c["ruta_path"] = f"{city['slug']}/#{rr['id']}"
+        shown = ("Ruta PAFES " if rr.get("pafes") else "") + rr["name"]
+    elif r["origen"] == "espai":
+        e = next((x for x in site_t["afins_page"]["espais"] if x["id"] == r["id"]), None)
+        if not e:
+            sys.exit(f"{f.name}: no trobo l'espai «{r['id']}»")
+        rt = {"n": 1, "id": "ruta-exemple", "name": e["name"], "start": e["start"], "info": e["info"], "address": e["address"], "wikiloc": e.get("wikiloc"), "note": e.get("note")}
+        c["ruta_mapa"], c["ruta_path"] = None, None   # el mapa compartit dels espais pot mostrar altres entitats: no s'incrusta
+        shown = e["start"]
+    else:
+        sys.exit(f"{f.name}: ruta.origen ha de ser «ciutat» o «espai»")
+    c["ruta_r"] = rt
+    c["ruta_etiqueta"] = f"{ce_['route_label']} · {shown}, {r['lloc']}"
+
+
+CENTRES, EXEMPLES = [], []
+_cfiles = sorted((DATA / "centros").glob("*.json")) if (DATA / "centros").exists() else []
+for _f in _cfiles:
+    _c = json.loads(_f.read_text(encoding="utf-8"))
+    _ex = _c.get("exemple") is True
+    _c["slug"] = _f.stem
+    if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", _c["slug"]):
+        sys.exit(f"{_f.name}: el nom del fitxer (slug) només pot dur minúscules, xifres i guions")
+    _miss = [k for k in CENTRE_REQUIRED if not _c.get(k)]
+    if _miss:
+        sys.exit(f"{_f.name}: falten camps: {', '.join(_miss)}")
+    if _ex:
+        if "consentiment" in _c:
+            sys.exit(f"{_f.name}: un exemple no porta «consentiment» (només els centres reals)")
+        if not _c["slug"].startswith(CENTRE_EX_PREFIX) or CENTRE_EX_WORD not in _c["nom"] or _c.get("logo"):
+            sys.exit(f"{_f.name}: un exemple ha de ser fictici: slug «{CENTRE_EX_PREFIX}…», nom amb «{CENTRE_EX_WORD}» i sense logo")
+        for k in ("retol", "ruta"):
+            if not _c.get(k):
+                sys.exit(f"{_f.name}: un exemple necessita «{k}»")
+        if not _c["missatge"].get("nota"):
+            sys.exit(f"{_f.name}: el missatge d'un exemple ha de dur la nota «Text d'exemple…»")
+    else:
+        if _c.get("consentiment") is not True:
+            sys.exit(f"{_f.name}: falta \"consentiment\": true (acord per escrit del centre). Cap centre ni logo es publica sense consentiment.")
+        if not _c.get("ciutat"):
+            sys.exit(f"{_f.name}: falta «ciutat»")
+        if _c.get("logo") and not (SRC / "img" / "centres" / _c["logo"]).exists():
+            sys.exit(f"{_f.name}: el logo src/img/centres/{_c['logo']} no existeix")
+    if not (SRC / "templates" / "ilustracions" / f"centre-{_c['escena']}.svg").exists():
+        sys.exit(f"{_f.name}: no existeix l'escena src/templates/ilustracions/centre-{_c['escena']}.svg")
+    _bad = [k for k in _c["cursos"] if k not in courses]
+    if _bad:
+        sys.exit(f"{_f.name}: cursos desconeguts: {_bad}")
+    _c["cursos_l"] = [next(x for x in site_t["courses"] if x["key"] == k) for k in _c["cursos"]]
+    _badph = [n for n in _c["limits"]["telefons"] if n not in site_t["centre_page"]["phones"]]
+    if _badph:
+        sys.exit(f"{_f.name}: telèfons sense etiqueta a data/site.json › centre_page › phones: {_badph}")
+    if _c.get("ruta"):
+        _centre_ruta(_f, _c)
+    if _ex:
+        if os.environ.get("CENTRES_EXEMPLES") == "1" or all(courses[k].get("disponible") for k in _c["cursos"]):
+            EXEMPLES.append(_c)
+        else:
+            print(f"Exemple {_c['slug']}: no es publica (algun dels seus cursos encara no és obert; CENTRES_EXEMPLES=1 el compila igualment)")
+    else:
+        CENTRES.append(_c)
+_dup = {c["slug"] for c in CENTRES + EXEMPLES if [x["slug"] for x in CENTRES + EXEMPLES].count(c["slug"]) > 1}
+assert not _dup, f"centres repetits: {_dup}"
+CENTRES.sort(key=lambda c: sort_key(c["nom"]))
+
+for _c in CENTRES + EXEMPLES:
+    _p = f"centros/{_c['slug']}"
+    render("centro.html", _p, section="entitats", page_title=_c["etiqueta"], page_description=_c["subtitol"], centre=_c, ce=site_t["centre_page"],
+           centre_prova=bool(_c.get("exemple")), nositemap=bool(_c.get("exemple")))
+    if PENDING_RE.search((OUT / _p / "index.html").read_text(encoding="utf-8")):
+        sys.exit(f"{_p}: hi ha un [PENDENT] / [PER CONFIRMAR] visible a la pàgina")
 render("home.html", "", section="inicio", page_description=site_t["home"]["meta_description"])
 render("courses.html", "cursos", section="cursos", page_title="Los cursos", cp=site_t["courses_page"])
 render("cities.html", "ciudades", section="ciudades", page_title=site_t["cities_page"]["title"], cp=site_t["cities_page"])

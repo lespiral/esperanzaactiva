@@ -833,6 +833,19 @@
     "contact_html": "Escríbenos a <a href=\"mailto:esperanza.activa@elarasocial.com\">esperanza.activa@elarasocial.com</a> o envíanos un mensaje por Instagram, <a href=\"https://www.instagram.com/esperanzaactiva_org/\">@esperanzaactiva_org</a>."
   }
 ,
+  "centre_page": {
+    "titular": "Una práctica, una caminata, un pequeño paso",
+    "route_label": "Ruta de ejemplo",
+    "route_btn": "Ver la ruta",
+    "route_note": "El punto de salida solo es la referencia de la ruta: no la organiza ni la recomienda.",
+    "courses_title": "Cursos gratuitos para hacer en casa",
+    "limits_title": "Si lo necesitas",
+    "phones": {
+      "024": "si piensas en hacerte daño",
+      "112": "emergencias"
+    },
+    "contact_title": "Contacto del centro"
+  },
   "redirects": {
     "active": true,
     "title": "Esta página se ha movido",

@@ -6,7 +6,7 @@
   <script>document.documentElement.className += ' js';</script>
   <title>{% if page_title %}{{ page_title }} · {{ site.name }}{% else %}{{ h.title or site.name }}{% endif %}</title>
   <meta name="description" content="{{ page_description or site.description }}">
-  {% if noindex %}<meta name="robots" content="noindex">{% endif %}
+  {% if noindex or centre_prova %}<meta name="robots" content="noindex">{% endif %}
   {% if redirect_to %}<meta http-equiv="refresh" content="0; url={{ redirect_to }}">{% endif %}
   {% if canonical %}<link rel="canonical" href="{{ canonical }}">
   <meta property="og:url" content="{{ canonical }}">{% endif %}

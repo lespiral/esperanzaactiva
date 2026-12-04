@@ -310,3 +310,32 @@
 {%- else %}<circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h6.5a3.5 3.5 0 0 0 0-7h-5a3.5 3.5 0 0 1 0-7H16"/>
 {%- endif %}</svg>
 {%- endmacro %}
+
+{# Components compartits (abans eren a city.html): una ruta amb les seves dades i enllaços, i el mapa incrustat amb el bàner de consentiment. Els fa servir city.html i la pàgina de centre. #}
+{% macro route_item(r, hl=4) -%}
+<li class="route" id="{{ r.id }}">
+  <span class="route__n" aria-hidden="true">{{ r.n }}</span>
+  <div class="route__body">
+    <h{{ hl }} class="route__name"><span class="sr">Ruta {{ r.n }}: </span>{% if r.pafes %}<span class="route__tag" title="Ruta saludable del programa PAFES (Plan de Actividad Física, Deporte y Salud)">Ruta PAFES</span> {% endif %}{{ r.name }}</h{{ hl }}>
+    {% if r.start %}<p class="route__start">{{ r.start }}</p>{% endif %}
+    <p class="route__info">{% for t in (r.info|string).split(' · ') %}{% if t|trim %}<span class="route__chip">{{ t }}</span>{% if not loop.last %}<span class="sr"> · </span>{% endif %}{% endif %}{% endfor %}</p>
+    {% if r.address %}<p class="route__addr">{{ icon('pin') }}<span{% if '[' in r.address %} class="pending"{% endif %}>{{ r.address }}</span></p>{% endif %}
+    {% if r.note %}<p class="route__note{% if '[' in r.note %} pending{% endif %}">{{ r.note }}</p>{% endif %}
+    {% if r.desc %}<p class="route__desc">{{ r.desc }}</p>{% endif %}
+    {% if r.map_url or r.wikiloc %}<div class="route__links">
+      {%- if r.map_url %}<a class="route__go" href="{{ r.map_url }}" target="_blank" rel="noopener" aria-label="Abrir el mapa de la ruta {{ r.n }}">{{ icon('map') }}Abrir el mapa</a>{% endif %}
+      {%- if r.wikiloc %}<a class="route__wl" href="{{ r.wikiloc }}" target="_blank" rel="noopener" aria-label="Abrir la ruta {{ r.n }} en Wikiloc (pestaña nueva)">{{ icon('external') }}Ábrela en Wikiloc</a>{% endif -%}
+    </div>{% endif %}
+  </div>
+</li>
+{%- endmacro %}
+
+{% macro map_box(m, part=0, cap='') -%}
+<figure class="map"{% if m.id and part != 2 %} id="{{ m.id }}"{% endif %}>
+  {% if m.label %}<div class="map__head"><p class="map__label">{{ icon('map') }}{{ cap or (m.title if part else m.label) }}</p>{% if m.back %}<a class="map__back" href="#{{ m.back.href }}">{{ icon('caret', 'i--up') }}{{ m.back.text }}</a>{% endif %}</div>{% endif %}
+  <div class="map__frame">
+    <iframe data-src="https://www.google.com/maps/d/embed?mid={{ m.mid }}&amp;ehbc=2E312F&amp;ll={{ m.ll }}&amp;z={{ m.z }}" title="Mapa: {{ cap or m.title }}" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe><div class="map__consent"><p>{{ site.consent.placeholder }}</p><button type="button" class="btn btn--primary" data-consent="accept">{{ site.consent.show }}</button></div>
+  </div>
+  <figcaption><a href="https://www.google.com/maps/d/viewer?mid={{ m.mid }}" target="_blank" rel="noopener">{{ icon('external') }}Abrir el mapa a pantalla completa</a></figcaption>
+</figure>
+{%- endmacro %}

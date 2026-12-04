@@ -1,0 +1,33 @@
+{
+  "exemple": true,
+  "nom": "Centro de Salud de Ejemplo",
+  "escena": "salut",
+  "retol": "Ejemplo de formato: es la página que vería una persona a quien el centro le comparte el enlace. Ninguna entidad colabora todavía.",
+  "etiqueta": "Una propuesta del Centro de Salud de Ejemplo",
+  "subtitol": "Escucha una práctica guiada, camina una ruta cerca y da un pequeño paso posible. Gratis y a tu ritmo. No es terapia ni sustituye la atención sanitaria.",
+  "missatge": {
+    "titol": "Un mensaje del Centro de Salud de Ejemplo",
+    "nota": "Texto de ejemplo: cada centro escribe el suyo",
+    "text": "Sabemos que hay días en que todo pesa un poco más. Además de la atención que recibes aquí, queremos compartir contigo un recurso gratuito: una práctica guiada y una caminata que sale de la puerta del centro. Puedes hacerlo a tu ritmo y sin ningún compromiso. No es terapia ni sustituye la atención que ya tienes. Cuando te apetezca, aquí lo tienes.",
+    "signatura": "El equipo del Centro de Salud de Ejemplo"
+  },
+  "ruta": {
+    "origen": "ciutat",
+    "ciutat": "el-prat",
+    "id": "cuando-la-vida-ruta-3",
+    "titol": "Una caminata que sale del Centro de Salud de Ejemplo",
+    "lloc": "en El Prat"
+  },
+  "cursos": [
+    "vida",
+    "cuidar"
+  ],
+  "limits": {
+    "frase": "Si estás pasando un momento muy difícil, habla con tu centro de salud o llama:",
+    "telefons": [
+      "024",
+      "112"
+    ]
+  },
+  "peu": "El Centro de Salud de Ejemplo comparte este recurso. Caminos de Esperanza [Activa] es una iniciativa de L'Espiral y Elara Social. El centro no avala resultados de salud."
+}

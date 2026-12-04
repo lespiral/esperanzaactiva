@@ -1140,3 +1140,20 @@ strong.mk { color: var(--green-900); font-weight: 700; background: linear-gradie
 
 /* Canvi 9: àncora buida (id de les antigues seccions per tipus) */
 .anchor { display: block; height: 0; scroll-margin-top: calc(var(--topbar-h) + 12px); }
+
+/* ---------- Pàgines de centre (4/12/2026, docs 66 i 67) ---------- */
+.centre__band-msg { padding-top: clamp(36px, 6vw, 56px); padding-bottom: clamp(20px, 4vw, 36px); }
+.centre__msg { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); padding: clamp(22px, 4vw, 38px); }
+.centre__msg--exemple { background: var(--sun-50); border: 3px dashed var(--sun); box-shadow: none; }
+.centre__msg-note { display: inline-block; margin: 0 0 14px; padding: 4px 12px; border-radius: 999px; background: var(--sun-100); color: var(--sun-ink); font: 700 .875rem/1.4 var(--font-head); }
+.centre__msg-text { margin: 14px 0 0; max-width: 62ch; font-size: 1.1rem; line-height: 1.6; }
+.centre__msg-sign { margin: 16px 0 0; font: 700 1rem/1.4 var(--font-head); color: var(--green-800); }
+.centre__eyebrow { margin: 0 0 8px; font: 700 .875rem/1.4 var(--font-head); letter-spacing: .03em; color: var(--green-700); }
+.centre__route { margin-top: 20px; }
+.centre__map { margin-top: 20px; }
+.centre__map .map { margin: 0; }
+.centre__map .map__frame { height: clamp(300px, 52vh, 440px); }
+.centre__go { margin: 18px 0 0; }
+.centre__go .btn { min-height: 48px; }
+.therapy--solo { margin-bottom: 0; }
+.therapy__crisis--solo { margin-top: 0; padding-top: 0; border-top: 0; }
