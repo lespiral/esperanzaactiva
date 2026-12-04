@@ -377,16 +377,14 @@
   },
 
   "mosaic_close": "Empiezas escuchando y sigues caminando: el camino se hace poco a poco, a tu ritmo.",
-  "mosaic_lead": "Cada ruta empieza en un lugar de tu barrio: un parque, un centro de salud, una entidad o una cooperativa.",
   "visuals": {
-    "_nota": "Imatges de la portada. Cada clau té una il·lustració SVG com a reserva. Per posar-hi una foto: copia-la a src/img/ i escriu 'src' (webp o jpg, menys de 200 KB), 'alt', i si cal 'src_m' (versió de mòbil), 'w' i 'h', 'pos' (object-position) i 'caption' (peu, només al mosaic). Hero: 'foto': false torna a la il·lustració (la foto es manté a la configuració). Claus: hero, vida, cuidar, mon, dia, mapa, entitats, carrer, jardi, cami, mans.",
-    "map_label": true,
+    "_nota": "Imatges de la portada. Cada clau té una il·lustració SVG com a reserva. Per posar-hi una foto: copia-la a src/img/ i escriu 'src' (webp o jpg, menys de 200 KB), 'alt', i si cal 'src_m' (versió de mòbil), 'w' i 'h', 'pos' (object-position) i 'caption' (peu, només al mosaic). Hero: 'foto': false torna a la il·lustració (la foto es manté a la configuració). Claus: hero, vida, cuidar, mon, dia, entitats, carrer, jardi, cami, mans.",
     "hero": {"src": "ambient/parc-hero.webp", "src_m": "ambient/parc-hero-m.webp", "w": 840, "h": 1046, "pos": "50% 55%", "foto": true, "alt": "Camino de grava por un parque de ciudad con árboles y bancos"},
     "vida": {"src": "", "alt": ""},
     "cuidar": {"src": "", "alt": ""},
     "mon": {"src": "", "alt": ""},
     "dia": {"src": "", "alt": ""},
-    "mapa": {"src": "", "alt": ""},
+   
     "carrer": {"src": "ambient/carrer.webp", "src_m": "ambient/carrer-480.webp", "w": 960, "h": 640, "alt": "Calle empedrada con plátanos", "caption": "Por las calles"},
     "jardi": {"src": "ambient/jardi.webp", "src_m": "ambient/jardi-480.webp", "w": 960, "h": 600, "alt": "Jardín con una fuente de piedra y un banco", "caption": "Por parques y jardines"},
     "cami": {"src": "ambient/cami.webp", "src_m": "ambient/cami-480.webp", "w": 960, "h": 640, "alt": "Camino de tierra junto a un campo", "caption": "Hacia miradores y caminos"},
@@ -401,8 +399,10 @@
     "q1": "¿Qué te trae aquí?",
     "q2": "¿Dónde quieres caminar?",
     "q2_text": "Cada ciudad, pueblo o comarca tiene su **mapa y sus rutas**. **Cerca de casa**. Las hay muy cortas, de unos 10 minutos, y más largas, de más de una hora.",
-    "q2_cities": "Ahora hay rutas {ciudades}, y en pueblos de muchas comarcas. Se irán añadiendo más.",
-    "q2_none": "Pronto habrá rutas en las primeras ciudades. Mientras tanto, puedes hacer la caminata cerca de casa o en un lugar tranquilo.",
+    "how_after": "Elige un curso y, para cada paso, una ruta cerca de ti.",
+    "course_btn": "Ver el curso",
+    "rest_title": "¿No tienes ganas, o no puedes andar?",
+    "rest_text": "No pasa nada. Haz la reflexión sentado/a con un té o un café, en el lugar que prefieras.",
     "each_course": "Cada curso tiene sus rutas en cada lugar: el curso te da la práctica, y la ruta, el tiempo para caminarla. ¿No encuentras tu pueblo o tu ciudad? Haz la caminata cerca de casa o en un lugar tranquilo.",
     "neighbourhood": "Cada ruta empieza en un lugar de tu barrio: un parque, un centro de salud, una entidad o una cooperativa que trabaja lo que te preocupa.",
     "how_title": "Cómo funciona",
@@ -429,9 +429,9 @@
       ["Soy de una entidad: ¿podemos hacerlo con nuestro equipo?", "Sí. Podéis orientar a las personas hacia estos cursos y rutas sin ningún acuerdo, haceros centro colaborador o encargarnos un curso a medida. Lo explicamos en Elara Social.</p><p><a class=\"btn btn--soft\" href=\"https://elarasocial.com/es/entidades/caminos/\" target=\"_blank\" rel=\"noopener\">Ver qué os proponemos <span class=\"ext__note ext__note--on\">(se abre en Elara Social)</span></a>"]
     ],
     "nus_title": "¿Qué es la Esperanza Activa?",
-    "nus_lead": "No es optimismo ni esperar que todo vaya bien. Es mirar de frente lo que nos preocupa y elegir, con otras personas, un paso concreto.",
+    "nus_lead": "**La Esperanza Activa** es mirar de frente lo que nos preocupa y elegir un paso concreto. No es optimismo ni esperar que todo vaya bien.",
     "hero_actions": {
-      "soon": ["Encuentra una ruta cerca de ti", "Avísame cuando se abra el primer curso"],
+      "soon": ["Encuentra una ruta cerca de ti"],
       "open": ["Descubre los cursos", "Elige dónde quieres caminar"]
     },
     "stats": {

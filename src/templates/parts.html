@@ -260,12 +260,11 @@
 </div>{% endif %}
 {%- endmacro %}
 
-{# Mosaic de fotos (sense peus; frase curta a sobre) (portada, «On vols caminar?»): items = claus de site.visuals; cada una amb src, srcset (opcional), alt i peu #}
+{# Mosaic de fotos (sense peus) (portada, «On vols caminar?»): items = claus de site.visuals; cada una amb src, srcset (opcional), alt i peu #}
 {% macro mosaic(keys, root) -%}
 {% set vs = site.visuals or {} %}
 {% set ns = namespace(ok=true) %}{% for k in keys %}{% if not (vs.get(k) or {}).get('src') %}{% set ns.ok = false %}{% endif %}{% endfor %}
 {% if ns.ok %}
-{% if site.mosaic_lead %}<p class="mosaic__lead">{{ site.mosaic_lead }}</p>{% endif %}
 <div class="carousel carousel--mosaic" data-carousel>
 <div class="carousel__track" role="region" aria-labelledby="h-q2" tabindex="0">
 <ul class="mosaic" role="list">
@@ -289,10 +288,9 @@
     {% for c in courses %}
     <li class="card card--course card--art" data-card data-title="{{ c.title }}">
       {% call art(c.key, root, 'card__art') %}{% include "ilustracions/curs-" ~ c.key ~ ".svg" %}{% endcall %}
-      {% if c.soon or c.badge_soon %}<span class="card__badge">{{ cc.soon_label }}</span>{% endif %}
       <h{{ heading_level }} class="card__title">{{ c.title }}</h{{ heading_level }}>
       {% if c.subtitle %}<p class="card__sub"><span>{{ c.subtitle }}</span></p>{% endif %}
-      <a class="btn btn--soft btn--block" href="{{ root }}{{ c.slug }}/">{{ btn or 'Es mi caso' }}</a>
+      <a class="btn btn--soft btn--block" href="{{ root }}{{ c.slug }}/" aria-label="{{ btn or 'Es mi caso' }}: {{ c.title }}">{{ btn or 'Es mi caso' }}</a>
     </li>
     {% endfor %}
   </ul>

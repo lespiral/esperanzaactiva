@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% from "parts.html" import course_cards, art, mosaic, course_cards_art, num, stat_icon, faq_item, place_nav, nearby, waitlist, therapy_box %}
 {% block content %}
-{# Mientras algún curso sea «Próximamente» (soon), el primer botón lleva a las rutas y el segundo a la lista de espera; si ninguno lo es, vuelven los textos de siempre (h.hero_actions.open) #}
+{# Mientras algún curso sea «Próximamente» (soon), el hero solo tiene el botón que lleva a las rutas (la lista de espera tiene su banda más abajo); si ninguno lo es, vuelven los textos de siempre (h.hero_actions.open) #}
 {% set soon = site.courses|selectattr('soon')|list|length > 0 %}
 {% set pt = place_tree() if site.cities else none %}
 <section class="hero hero--arc">
@@ -13,7 +13,6 @@
     <div class="hero__actions">
       {% if soon %}
       <a class="btn btn--light" href="#donde-quieres-caminar">{{ h.hero_actions.soon[0] }}</a>
-      <a class="btn btn--ghost-light" href="#t-avisem">{{ h.hero_actions.soon[1] }}</a>
       {% else %}
       <a class="btn btn--light" href="#que-te-trae-aqui">{{ h.hero_actions.open[0] }}</a>
       <a class="btn btn--ghost-light" href="#donde-quieres-caminar">{{ h.hero_actions.open[1] }}</a>
@@ -52,14 +51,14 @@
     <h2 class="band__title" id="h-how">{{ h.how_title }}</h2>
     {# Abans hi havia la llista dels 4 passos (h.how a data/site.json): ara la infografia en fa les vegades #}
     {% include "infografies/infografia-com-funciona.html" %}
-    <p class="band__after">{{ h.neighbourhood }}</p>
+    <p class="band__after">{{ h.how_after }}</p>
   </div>
 </section>
 
 <section class="band band--white band--wave band--wave-cream" id="que-te-trae-aqui" aria-labelledby="h-q1">
   <div class="wrap">
     <h2 class="band__title" id="h-q1">{{ h.q1 }}</h2>
-    {{ course_cards_art(site.courses, root, label=h.q1) }}
+    {{ course_cards_art(site.courses, root, label=h.q1, btn=h.course_btn) }}
     {% if soon and site.waitlist %}{{ waitlist(site.waitlist, site.waitlist.subject) }}{% endif %}
   </div>
 </section>
@@ -67,26 +66,26 @@
 <section class="band" id="donde-quieres-caminar" aria-labelledby="h-q2">
   <div class="wrap">
     <h2 class="band__title" id="h-q2">{{ h.q2 }}</h2>
-    <div class="walk">
-      <div class="band__intro">
+    <div class="band__intro">
       <p>{{ h.q2_text }}</p>
-      <p>{{ h.q2_cities.replace('{ciudades}', cities_with_a) if site.cities else h.q2_none }}</p>
-      </div>
-      <div class="walk__art">
-        {% call art('mapa', root, 'arc--map') %}{% include "ilustracions/mapa.svg" %}{% endcall %}
-        {% if example_route %}<p class="walk__tag" aria-hidden="true">{{ icon('pin') }}<span>{{ example_route }}</span></p>{% endif %}
-      </div>
     </div>
     {{ mosaic(['carrer','jardi','cami'], root) }}
     {% if site.cities %}
     {{ place_nav('elige-lugar', pt, root, site.place_nav, cls='placenav--center') }}
     {{ nearby(site.nearby, root) }}
-    <p class="band__after">{{ h.each_course }}</p>
     {% endif %}
   </div>
 </section>
 
-<section class="band band--green band--wave band--wave-cream" id="cada-curso-7-pasos" aria-labelledby="h-seven">
+{# «¿No tienes ganas, o no puedes andar?»: va en la misma franja verde que la foto de las manos con la taza (la sección de abajo), justo encima, para que texto y foto se lean juntos #}
+<section class="band band--green band--wave band--wave-cream band--rest" aria-labelledby="rest-h">
+  <div class="wrap">
+    <h2 class="rest__title" id="rest-h">{{ h.rest_title }}</h2>
+    <p class="rest__text">{{ h.rest_text }}</p>
+  </div>
+</section>
+
+<section class="band band--green band--after-rest" id="cada-curso-7-pasos" aria-labelledby="h-seven">
   <div class="wrap">
     <div class="seven__head">
       <div class="seven__text seven__text--top">
