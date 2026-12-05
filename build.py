@@ -1187,7 +1187,7 @@ _school = _legal.get("school_privacy_url", "")
 _school_html = (f'<a href="{_school}" target="_blank" rel="noopener">política de privacidad de la escuela en línea</a>' if _school
                 else "[Por confirmar: enlace de la política de privacidad de la escuela en línea]")
 for _slug, _p in _legal["pages"].items():
-    _body = _p["html"].replace("{{root}}", "../").replace("{{updated}}", _legal["updated"]).replace("{{school}}", _school_html)
+    _body = _p["html"].replace("{{root}}", "../").replace("{{updated}}", _p.get("updated", _legal["updated"])).replace("{{school}}", _school_html)
     render("legal.html", _slug, section="legal", page_title=_p["title"], page_description=_p["desc"], lp={"title": _p["title"], "body": Markup(_body)})
 render("404.html", "404.html", page_title="Página no encontrada", root=BASE, base=BASE)
 
