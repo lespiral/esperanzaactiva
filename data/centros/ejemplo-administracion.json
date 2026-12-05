@@ -16,8 +16,9 @@
     "signatura": "El equipo del Servicio Municipal"
   },
   "ruta": {
-    "origen": "espai",
-    "id": "pra-cui-001",
+    "origen": "ciutat",
+    "ciutat": "el-prat",
+    "id": "cuando-la-vida-ruta-7",
     "titol": "Una caminata que sale del Servicio Municipal",
     "lloc": "en El Prat"
   },

@@ -1188,7 +1188,7 @@ def _centre_ruta(f, c):
         g, rr = hit
         rt = dict(rr, id="ruta-exemple", n=1)
         m = g["maps"][0] if len(g.get("maps") or []) == 1 else None
-        c["ruta_mapa"] = {"mid": m["mid"], "ll": rr.get("dest") or m["ll"], "z": 15, "title": m["title"]} if m else None
+        c["ruta_mapa"] = {"mid": m["mid"], "ll": r.get("ll") or rr.get("dest") or m["ll"], "z": 15, "title": m["title"]} if m else None
         c["ruta_path"] = f"{city['slug']}/#{rr['id']}"
         shown = ("Ruta PAFES " if rr.get("pafes") else "") + rr["name"]
     elif r["origen"] == "espai":
