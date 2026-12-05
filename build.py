@@ -1054,12 +1054,12 @@ for city in cities:
     city["blocks"] = [x for x in city["blocks"] if x["total"]] + [x for x in city["blocks"] if not x["total"]]
 # ---- Pàgines de centre: data/centros/<slug>.json → /centros/<slug>/ (mateixa lògica que la .cat; aquí sense pàgina de llista) ----
 # Un centre real porta "consentiment": true (acord per escrit del centre); sense això, el build s'atura.
-# Un exemple ("exemple": true) no porta mai consentiment: només pot ser fictiu (slug «ejemplo-…», nom amb «Ejemplo», cap logo),
+# Un exemple ("exemple": true) no porta mai consentiment: només pot ser fictiu (slug «ejemplo-…», sense nom real, cap logo),
 # surt amb el rètol d'exemple, noindex, fora del sitemap i fora de la llista de centres col·laboradors, i es publica sempre
 # (decisió de l'Aleix del 5/12/2026: ja no depèn que els cursos siguin oberts). La ruta es treu de les dades ja publicades (res escrit a mà): "origen": "ciutat" (una ruta d'una
 # pàgina de ciutat, per id) o "espai" (un espai promotor de data/site.json › afins_page › espais, per id).
 CENTRE_REQUIRED = ("nom", "etiqueta", "subtitol", "escena", "missatge", "cursos", "limits", "peu")
-CENTRE_EX_PREFIX, CENTRE_EX_WORD = "ejemplo-", "Ejemplo"
+CENTRE_EX_PREFIX = "ejemplo-"
 PENDING_RE = re.compile(r"\[(?:PENDENT|PENDIENTE|PER CONFIRMAR|POR CONFIRMAR|PER DECIDIR|POR DECIDIR)", re.I)
 
 
@@ -1107,11 +1107,16 @@ for _f in _cfiles:
     _miss = [k for k in CENTRE_REQUIRED if not _c.get(k)]
     if _miss:
         sys.exit(f"{_f.name}: falten camps: {', '.join(_miss)}")
+    # El text de sota el títol va en tres nivells (principal, linia2, linia3); es manté també tot junt per a la descripció de la pàgina.
+    _sub = _c["subtitol"]
+    if not (isinstance(_sub, dict) and all(_sub.get(k) for k in ("principal", "linia2", "linia3"))):
+        sys.exit(f"{_f.name}: «subtitol» ha de dur principal, linia2 i linia3")
+    _c["subtitol_text"] = " ".join((_sub["principal"], _sub["linia2"], _sub["linia3"]))
     if _ex:
         if "consentiment" in _c:
             sys.exit(f"{_f.name}: un exemple no porta «consentiment» (només els centres reals)")
-        if not _c["slug"].startswith(CENTRE_EX_PREFIX) or CENTRE_EX_WORD not in _c["nom"] or _c.get("logo"):
-            sys.exit(f"{_f.name}: un exemple ha de ser fictici: slug «{CENTRE_EX_PREFIX}…», nom amb «{CENTRE_EX_WORD}» i sense logo")
+        if not _c["slug"].startswith(CENTRE_EX_PREFIX) or _c.get("logo"):
+            sys.exit(f"{_f.name}: un exemple ha de ser fictici: slug «{CENTRE_EX_PREFIX}…» i sense logo")
         for k in ("retol", "ruta"):
             if not _c.get(k):
                 sys.exit(f"{_f.name}: un exemple necessita «{k}»")
@@ -1147,7 +1152,7 @@ CENTRES.sort(key=lambda c: sort_key(c["nom"]))
 
 for _c in CENTRES + EXEMPLES:
     _p = f"centros/{_c['slug']}"
-    render("centro.html", _p, section="entitats", page_title=_c["etiqueta"], page_description=_c["subtitol"], centre=_c, ce=site_t["centre_page"],
+    render("centro.html", _p, section="entitats", page_title=_c["etiqueta"], page_description=_c["subtitol_text"], centre=_c, ce=site_t["centre_page"],
            centre_prova=bool(_c.get("exemple")), nositemap=bool(_c.get("exemple")))
     if PENDING_RE.search((OUT / _p / "index.html").read_text(encoding="utf-8")):
         sys.exit(f"{_p}: hi ha un [PENDENT] / [PER CONFIRMAR] visible a la pàgina")

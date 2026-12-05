@@ -1,20 +1,24 @@
 {
   "exemple": true,
-  "nom": "Espacio de Ejemplo",
+  "nom": "Espacio",
   "escena": "entitat",
-  "retol": "Ejemplo de formato: es la página que vería una persona a quien el espacio le comparte el enlace. Ninguna entidad colabora todavía.",
-  "etiqueta": "Una propuesta del Espacio de Ejemplo",
-  "subtitol": "Escucha una práctica guiada, camina una ruta cerca y da un pequeño paso posible. Gratis y a tu ritmo. No es terapia ni sustituye ninguna atención.",
+  "retol": "Ejemplo de formato: es la página que vería una persona a quien el espacio le comparte el enlace.",
+  "etiqueta": "Una propuesta del Espacio",
+  "subtitol": {
+    "principal": "Escucha una práctica guiada, camina una ruta cerca y da un pequeño paso posible.",
+    "linia2": "Gratis y a tu ritmo.",
+    "linia3": "No es terapia ni sustituye ninguna atención."
+  },
   "missatge": {
-    "titol": "Un mensaje del Espacio de Ejemplo",
+    "titol": "Un mensaje del Espacio",
     "nota": "Texto de ejemplo: cada espacio escribe el suyo",
     "text": "Muchas personas pasan por aquí en momentos distintos de la vida. Si te apetece, te proponemos un camino gratuito: una práctica guiada y una caminata que sale de la puerta del espacio. A tu ritmo y sin ningún compromiso. No es terapia ni sustituye ninguna atención.",
-    "signatura": "El equipo del Espacio de Ejemplo"
+    "signatura": "El equipo del Espacio"
   },
   "ruta": {
     "origen": "espai",
     "id": "pra-cui-001",
-    "titol": "Una caminata que sale del Espacio de Ejemplo",
+    "titol": "Una caminata que sale del Espacio",
     "lloc": "en El Prat"
   },
   "cursos": [
@@ -28,5 +32,5 @@
       "112"
     ]
   },
-  "peu": "El Espacio de Ejemplo comparte este recurso. Caminos de Esperanza [Activa] es una iniciativa de L'Espiral y Elara Social. El espacio no avala ningún resultado."
+  "peu": "El Espacio comparte este recurso. Caminos de Esperanza [Activa] es una iniciativa de L'Espiral y Elara Social."
 }

@@ -1157,3 +1157,13 @@ strong.mk { color: var(--green-900); font-weight: 700; background: linear-gradie
 .centre__go .btn { min-height: 48px; }
 .therapy--solo { margin-bottom: 0; }
 .therapy__crisis--solo { margin-top: 0; padding-top: 0; border-top: 0; }
+
+/* Retocs 5/12/2026 (doc 69): text de la capçalera de pàgines de centre en tres nivells */
+.hero--centre .hero__sub { max-width: 680px; margin: 0 0 30px; }
+.hero--centre .hero__lead { font-size: clamp(1.25rem, 2.6vw, 1.6rem); line-height: 1.4; margin: 0 0 16px; text-wrap: balance; }
+.hero--centre .hero__l2 { font-size: clamp(1.05rem, 2vw, 1.2rem); font-weight: 600; line-height: 1.45; color: #fff; margin: 0 0 10px; text-wrap: balance; }
+.hero--centre .hero__l3 { font-size: .95rem; line-height: 1.5; color: #d3e3dc; margin: 0; text-wrap: balance; }
+@media (max-width: 899px) {
+  .hero--centre .hero__sub { margin: 0 auto 20px; }
+  .hero--centre .hero__lead { margin: 0 auto 14px; }
+}

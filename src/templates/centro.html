@@ -12,7 +12,11 @@
     <div class="hero__text">
       <p class="hero__kicker">{% if centre.logo %}<img class="centre__logo" src="{{ root }}assets/img/centres/{{ centre.logo }}" alt="" width="44" height="44">{% endif %}{{ centre.etiqueta }}</p>
       <h1 class="hero__title">{{ ce.titular }}</h1>
-      <p class="hero__lead">{{ centre.subtitol }}</p>
+      <div class="hero__sub">
+        <p class="hero__lead">{{ centre.subtitol.principal }}</p>
+        <p class="hero__l2">{{ centre.subtitol.linia2 }}</p>
+        <p class="hero__l3">{{ centre.subtitol.linia3 }}</p>
+      </div>
     </div>
     {% call art('centre-' ~ centre.escena, root, 'arc--hero', eager=True) %}{% include "ilustracions/centre-" ~ centre.escena ~ ".svg" %}{% endcall %}
   </div>
@@ -55,7 +59,7 @@
     <div class="routes centre__route"><ol class="routes__list">{{ route_item(centre.ruta_r, 3) }}</ol></div>
     {% if centre.ruta_mapa %}<div class="centre__map">{{ map_box(centre.ruta_mapa) }}</div>{% endif %}
     {% if centre.ruta_path %}<p class="centre__go"><a class="btn btn--soft" href="{{ root }}{{ centre.ruta_path }}">{{ ce.route_btn }}</a></p>{% endif %}
-    <p class="health__more centre__route-note">{{ ce.route_note }}</p>
+    {% if centre.ruta.sortida_fora_del_centre %}<p class="health__more centre__route-note">{{ ce.route_note }}</p>{% endif %}
   </div>
 </section>
 {% endif %}

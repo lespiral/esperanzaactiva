@@ -1,20 +1,24 @@
 {
   "exemple": true,
-  "nom": "Escuela de Ejemplo",
+  "nom": "Escuela",
   "escena": "escola",
-  "retol": "Ejemplo de formato: es la página que vería una persona a quien la escuela le comparte el enlace. Ninguna entidad colabora todavía.",
-  "etiqueta": "Una propuesta de la Escuela de Ejemplo",
-  "subtitol": "Escucha una práctica guiada, camina una ruta cerca y da un pequeño paso posible. Para maestros, educadores y familias. Gratis y a tu ritmo. No es terapia.",
+  "retol": "Ejemplo de formato: es la página que vería una persona a quien la escuela le comparte el enlace.",
+  "etiqueta": "Una propuesta de la Escuela",
+  "subtitol": {
+    "principal": "Escucha una práctica guiada, camina una ruta cerca y da un pequeño paso posible.",
+    "linia2": "Para maestros, educadores y familias. Gratis y a tu ritmo.",
+    "linia3": "No es terapia."
+  },
   "missatge": {
-    "titol": "Un mensaje de la Escuela de Ejemplo",
+    "titol": "Un mensaje de la Escuela",
     "nota": "Texto de ejemplo: cada escuela escribe el suyo",
     "text": "Sabemos que cuidar de los demás deja poco tiempo para uno mismo. Desde la escuela queremos compartir contigo un recurso gratuito para personas adultas: una práctica guiada y una caminata que sale de la puerta de la escuela. Puedes hacerlo a tu ritmo y sin ningún compromiso. No es terapia. Cuando te apetezca, aquí lo tienes.",
-    "signatura": "El equipo de la Escuela de Ejemplo"
+    "signatura": "El equipo de la Escuela"
   },
   "ruta": {
     "origen": "espai",
     "id": "pra-cui-001",
-    "titol": "Una caminata que sale de la Escuela de Ejemplo",
+    "titol": "Una caminata que sale de la Escuela",
     "lloc": "en El Prat"
   },
   "cursos": [
@@ -28,5 +32,5 @@
       "112"
     ]
   },
-  "peu": "La Escuela de Ejemplo comparte este recurso. Caminos de Esperanza [Activa] es una iniciativa de L'Espiral y Elara Social. La escuela no avala ningún resultado. De momento es un recurso para personas adultas."
+  "peu": "La Escuela comparte este recurso. Caminos de Esperanza [Activa] es una iniciativa de L'Espiral y Elara Social. De momento es un recurso para personas adultas."
 }

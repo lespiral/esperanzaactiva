@@ -1,20 +1,24 @@
 {
   "exemple": true,
-  "nom": "Servicio Municipal de Ejemplo",
+  "nom": "Servicio Municipal",
   "escena": "administracio",
-  "retol": "Ejemplo de formato: es la página que vería una persona a quien el servicio le comparte el enlace. Ninguna entidad colabora todavía.",
-  "etiqueta": "Una propuesta del Servicio Municipal de Ejemplo",
-  "subtitol": "Escucha una práctica guiada, camina una ruta cerca y da un pequeño paso posible. Gratis y sin lista de espera. No es terapia ni sustituye ningún servicio público.",
+  "retol": "Ejemplo de formato: es la página que vería una persona a quien el servicio le comparte el enlace.",
+  "etiqueta": "Una propuesta del Servicio Municipal",
+  "subtitol": {
+    "principal": "Escucha una práctica guiada, camina una ruta cerca y da un pequeño paso posible.",
+    "linia2": "Gratis y sin lista de espera.",
+    "linia3": "No es terapia ni sustituye ningún servicio público."
+  },
   "missatge": {
-    "titol": "Un mensaje del Servicio Municipal de Ejemplo",
+    "titol": "Un mensaje del Servicio Municipal",
     "nota": "Texto de ejemplo: cada servicio escribe el suyo",
     "text": "Sabemos que hay momentos de cansancio, soledad o incertidumbre que no siempre es fácil explicar. Desde el servicio queremos compartir contigo un recurso gratuito y sin lista de espera: una práctica guiada y una caminata que sale de la puerta del servicio. Puedes hacerlo a tu ritmo, sin ningún trámite. No es terapia ni sustituye ningún servicio público.",
-    "signatura": "El equipo del Servicio Municipal de Ejemplo"
+    "signatura": "El equipo del Servicio Municipal"
   },
   "ruta": {
     "origen": "espai",
     "id": "pra-cui-001",
-    "titol": "Una caminata que sale del Servicio Municipal de Ejemplo",
+    "titol": "Una caminata que sale del Servicio Municipal",
     "lloc": "en El Prat"
   },
   "cursos": [
@@ -28,5 +32,5 @@
       "112"
     ]
   },
-  "peu": "El Servicio Municipal de Ejemplo comparte este recurso. Caminos de Esperanza [Activa] es una iniciativa de L'Espiral y Elara Social. El servicio no avala ningún resultado."
+  "peu": "El Servicio Municipal comparte este recurso. Caminos de Esperanza [Activa] es una iniciativa de L'Espiral y Elara Social."
 }
