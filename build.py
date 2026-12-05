@@ -1055,9 +1055,8 @@ for city in cities:
 # ---- Pàgines de centre: data/centros/<slug>.json → /centros/<slug>/ (mateixa lògica que la .cat; aquí sense pàgina de llista) ----
 # Un centre real porta "consentiment": true (acord per escrit del centre); sense això, el build s'atura.
 # Un exemple ("exemple": true) no porta mai consentiment: només pot ser fictiu (slug «ejemplo-…», nom amb «Ejemplo», cap logo),
-# surt amb el rètol d'exemple, noindex, fora del sitemap i fora de la llista de centres col·laboradors, i només es publica quan
-# tots els cursos que enllaça són oberts (data/site.json › courses › disponible). CENTRES_EXEMPLES=1 el compila igualment
-# (renders de prova amb BUILD_OUT). La ruta es treu de les dades ja publicades (res escrit a mà): "origen": "ciutat" (una ruta d'una
+# surt amb el rètol d'exemple, noindex, fora del sitemap i fora de la llista de centres col·laboradors, i es publica sempre
+# (decisió de l'Aleix del 5/12/2026: ja no depèn que els cursos siguin oberts). La ruta es treu de les dades ja publicades (res escrit a mà): "origen": "ciutat" (una ruta d'una
 # pàgina de ciutat, per id) o "espai" (un espai promotor de data/site.json › afins_page › espais, per id).
 CENTRE_REQUIRED = ("nom", "etiqueta", "subtitol", "escena", "missatge", "cursos", "limits", "peu")
 CENTRE_EX_PREFIX, CENTRE_EX_WORD = "ejemplo-", "Ejemplo"
@@ -1137,10 +1136,9 @@ for _f in _cfiles:
     if _c.get("ruta"):
         _centre_ruta(_f, _c)
     if _ex:
-        if os.environ.get("CENTRES_EXEMPLES") == "1" or all(courses[k].get("disponible") for k in _c["cursos"]):
-            EXEMPLES.append(_c)
-        else:
-            print(f"Exemple {_c['slug']}: no es publica (algun dels seus cursos encara no és obert; CENTRES_EXEMPLES=1 el compila igualment)")
+        # Decisió de l'Aleix (5/12/2026): les pàgines d'exemple es publiquen encara que els cursos no siguin oberts
+        # (els botons «Veure el curs» van a les pàgines de curs, que ja existeixen). Cap curs es marca com a obert.
+        EXEMPLES.append(_c)
     else:
         CENTRES.append(_c)
 _dup = {c["slug"] for c in CENTRES + EXEMPLES if [x["slug"] for x in CENTRES + EXEMPLES].count(c["slug"]) > 1}
