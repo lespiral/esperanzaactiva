@@ -297,7 +297,7 @@
           var ep = el('p', 'nearby__far', L.tipus_none + ' ' + L.tipus_try);
           es.appendChild(ep);
           var eb = el('button', 'btn btn--outline', L.tipus_btn); eb.type = 'button';
-          eb.addEventListener('click', function () { tipusSel.value = ''; tipusSel.dispatchEvent(new Event('change')); tipusSel.focus(); });
+          eb.addEventListener('click', function () { tipusSel.value = ''; tipusSel.dispatchEvent(new Event('change')); var tb = box.querySelector('.tsel__btn'); (tb || tipusSel).focus(); });
           es.appendChild(eb);
           out.appendChild(es);
           return;
@@ -373,6 +373,57 @@
         show(parseFloat(res[0].lat), parseFloat(res[0].lon), where, res[0].address || null);
       })
       .catch(function () { busy(false); say(L.network); });
+  });
+})();
+
+// Canvi 17: menú propi del «Tipus de lloc de sortida» (rol listbox; teclat: fletxes, Inici/Fi, Retorn/Espai, Escape; tàctil: toc)
+(function () {
+  Array.prototype.forEach.call(document.querySelectorAll('[data-tsel]'), function (box) {
+    var sel = box.querySelector('select'), btn = box.querySelector('.tsel__btn'), panel = box.querySelector('.tsel__panel');
+    var val = box.querySelector('.tsel__val'), ic = btn.querySelector('.tsel__ic');
+    var opts = Array.prototype.slice.call(panel.querySelectorAll('[role=option]')), cur = 0;
+    function mark() {
+      opts.forEach(function (o, i) { o.classList.toggle('is-cur', i === cur); });
+      panel.setAttribute('aria-activedescendant', opts[cur].id);
+      opts[cur].scrollIntoView({ block: 'nearest' });
+    }
+    function sync() {   // etiqueta, icona i marca de la triada segons el valor del <select> amagat
+      var v = sel.value; opts.forEach(function (o, i) { var on = o.getAttribute('data-value') === v; o.setAttribute('aria-selected', on ? 'true' : 'false'); if (on) { val.textContent = o.querySelector('.tsel__t').textContent; ic.innerHTML = o.querySelector('.tsel__ic').innerHTML; cur = i; } });
+    }
+    function open() {
+      panel.hidden = false; btn.setAttribute('aria-expanded', 'true'); box.classList.add('is-open');
+      sync(); mark(); panel.focus({ preventScroll: true });
+      // Que el panell quedi sencer a la vista: per sota de la barra de dalt i per sobre del bàner de consentiment (fix al peu), si hi és
+      var tb = document.querySelector('.topbar'), cb = document.querySelector('.consent:not([hidden])');
+      var topL = (tb ? tb.offsetHeight : 0) + 8, botL = window.innerHeight - (cb ? cb.offsetHeight + 24 : 12);
+      panel.style.maxHeight = '';
+      var r = panel.getBoundingClientRect(), br = btn.getBoundingClientRect();
+      if (r.bottom > botL) { var d = Math.max(0, Math.min(r.bottom - botL, br.top - topL)); if (d) window.scrollBy({ top: d, left: 0, behavior: 'instant' }); }
+      r = panel.getBoundingClientRect();
+      if (r.bottom > botL) panel.style.maxHeight = Math.max(160, botL - r.top) + 'px';
+    }
+    function close(back) { panel.hidden = true; btn.setAttribute('aria-expanded', 'false'); box.classList.remove('is-open'); if (back) btn.focus(); }
+    function choose(i) { var v = opts[i].getAttribute('data-value'); if (sel.value !== v) { sel.value = v; sel.dispatchEvent(new Event('change')); } sync(); close(true); }
+    btn.addEventListener('click', function () { if (panel.hidden) open(); else close(true); });
+    btn.addEventListener('keydown', function (e) { if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (panel.hidden) open(); } });
+    panel.addEventListener('keydown', function (e) {
+      var k = e.key;
+      if (k === 'ArrowDown') { e.preventDefault(); cur = Math.min(opts.length - 1, cur + 1); mark(); }
+      else if (k === 'ArrowUp') { e.preventDefault(); cur = Math.max(0, cur - 1); mark(); }
+      else if (k === 'Home') { e.preventDefault(); cur = 0; mark(); }
+      else if (k === 'End') { e.preventDefault(); cur = opts.length - 1; mark(); }
+      else if (k === 'Enter' || k === ' ') { e.preventDefault(); choose(cur); }
+      else if (k === 'Escape') { e.preventDefault(); close(true); }
+      else if (k === 'Tab') { close(false); }
+    });
+    opts.forEach(function (o, i) {
+      o.addEventListener('click', function () { choose(i); });
+      o.addEventListener('mousemove', function () { if (cur !== i) { cur = i; mark(); } });
+    });
+    document.addEventListener('click', function (e) { if (!panel.hidden && !box.contains(e.target)) close(false); });
+    document.addEventListener('focusin', function (e) { if (!panel.hidden && !box.contains(e.target)) close(false); });
+    sel.addEventListener('change', sync);
+    sync();
   });
 })();
 

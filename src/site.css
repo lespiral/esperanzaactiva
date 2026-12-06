@@ -1242,3 +1242,28 @@ a.tpill:hover { border-color: var(--green-800); background: var(--sun-50); }
 @media (min-width: 561px) {
   .nearby--c15 .nearby__links { flex-direction: row; flex-wrap: wrap; justify-content: flex-end; max-width: 340px; gap: 0 16px; }
 }
+
+/* Canvi 17 · menú propi del «Tipus de lloc de sortida» (substitueix el <select> natiu) */
+.tsel { position: relative; }
+.tsel__btn { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; min-height: 48px; }
+.tsel__val { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tsel__ic { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 50%; background: var(--green-50); color: var(--green-700); }
+.tsel__ic .i { width: 17px; height: 17px; }
+.tsel__caret { transition: transform .2s; }
+.tsel.is-open .tsel__caret { transform: translateY(-50%) rotate(180deg); }
+.tsel.is-open .tsel__btn { border-color: var(--green-600); }
+.tsel__panel { position: absolute; z-index: 40; top: calc(100% + 6px); left: 0; right: 0; margin: 0; padding: 6px; list-style: none; background: #fff; border: 1.5px solid var(--green-200); border-radius: 16px; box-shadow: 0 14px 34px rgba(20, 56, 46, .18); max-height: min(62vh, 360px); overflow-y: auto; overscroll-behavior: contain; }
+.tsel__panel[hidden] { display: none; }
+.tsel__panel:focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; }
+.tsel__opt { display: flex; align-items: center; gap: 12px; padding: 9px 10px; min-height: 48px; border-radius: 12px; cursor: pointer; color: var(--ink); -webkit-tap-highlight-color: transparent; }
+.tsel__opt.is-cur { background: var(--green-50); }
+.tsel__opt[aria-selected="true"] { font-weight: 700; color: var(--green-900); }
+.tsel__opt[aria-selected="true"] .tsel__ic { background: var(--green-700); color: #fff; }
+.tsel__t { flex: 1 1 auto; min-width: 0; line-height: 1.3; }
+.tsel__ck { flex: none; width: 20px; height: 20px; color: var(--green-700); visibility: hidden; }
+.tsel__ck .i { width: 20px; height: 20px; }
+.tsel__opt[aria-selected="true"] .tsel__ck { visibility: visible; }
+.picker--tipus .picker__box.tsel { flex: 1 1 280px; max-width: 420px; }
+/* Al mòbil el .picker és una columna: el «flex: 1 1 280px» feia el quadre 280 px d'ALT (espai en blanc sota el camp); aquí cal flex: none */
+@media (max-width: 560px) { .picker--tipus .picker__box, .picker--tipus .picker__box.tsel { flex: none; max-width: none; } }
+@media (prefers-reduced-motion: reduce) { .tsel__caret { transition: none; } }

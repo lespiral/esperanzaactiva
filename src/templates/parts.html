@@ -243,14 +243,20 @@
   {% if tipus %}{# Canvi 15: tipus de lloc de sortida (només els que la ciutat té de debò); afecta els resultats i els blocs de cada curs #}
   <div class="tipus">
     <p class="tipus__q">{{ ui.tipus_question }}</p>
+    {% set tic = {'': 'map', 'parcs': 'tree', 'naturals': 'plant', 'miradors': 'sun', 'salut': 'heart', 'equip': 'users-three', 'edu': 'bank', 'ent': 'buildings', 'programa': 'footprints'} %}
+    {# Canvi 17: menú propi (rol listbox) en lloc del <select> natiu; el <select> amagat guarda el valor i continua rebent l'esdeveniment «change» #}
     <div class="picker picker--tipus">
-      <label class="picker__label" for="tipus-{{ nid }}">{{ icon('pin') }}<span>{{ ui.tipus_label }}</span></label>
-      <div class="picker__box">
-        <select id="tipus-{{ nid }}" class="picker__select" data-tipus>
+      <span class="picker__label" id="tipus-l-{{ nid }}">{{ icon('pin') }}<span>{{ ui.tipus_label }}</span></span>
+      <div class="picker__box tsel" data-tsel>
+        <select id="tipus-{{ nid }}" data-tipus hidden tabindex="-1" aria-hidden="true">
           <option value="">{{ ui.tipus_all }}</option>
           {% for c in tipus %}<option value="{{ c.k }}">{{ c.label }}</option>{% endfor %}
         </select>
-        {{ icon('caret', 'picker__caret') }}
+        <button type="button" class="picker__select tsel__btn" id="tipus-b-{{ nid }}" aria-haspopup="listbox" aria-expanded="false" aria-controls="tipus-p-{{ nid }}" aria-labelledby="tipus-l-{{ nid }} tipus-v-{{ nid }}"><span class="tsel__ic" aria-hidden="true">{{ icon('map') }}</span><span class="tsel__val" id="tipus-v-{{ nid }}">{{ ui.tipus_all }}</span>{{ icon('caret', 'picker__caret tsel__caret') }}</button>
+        <ul class="tsel__panel" id="tipus-p-{{ nid }}" role="listbox" tabindex="-1" aria-labelledby="tipus-l-{{ nid }}" hidden>
+          <li class="tsel__opt" role="option" id="tipus-o-{{ nid }}-all" data-value="" aria-selected="true"><span class="tsel__ic" aria-hidden="true">{{ icon('map') }}</span><span class="tsel__t">{{ ui.tipus_all }}</span><span class="tsel__ck" aria-hidden="true">{{ icon('check') }}</span></li>
+          {% for c in tipus %}<li class="tsel__opt" role="option" id="tipus-o-{{ nid }}-{{ c.k }}" data-value="{{ c.k }}" aria-selected="false"><span class="tsel__ic" aria-hidden="true">{{ icon(tic[c.k]) }}</span><span class="tsel__t">{{ c.label }}</span><span class="tsel__ck" aria-hidden="true">{{ icon('check') }}</span></li>{% endfor %}
+        </ul>
       </div>
     </div>
     <p class="tipus__status" role="status" aria-live="polite" data-text="{{ ui.tipus_status }}" hidden></p>
