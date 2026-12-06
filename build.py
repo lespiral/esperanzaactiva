@@ -1134,6 +1134,9 @@ CF_STATS = centros_fuera.build(render, ROOT, DATA, OUT, site_t, "es")
 # (sin repetir las rutas: el botón lleva al municipio en la página de su comunidad)
 _cf = site_t.get("centros_fuera") or {}
 _cities_cf = json.loads((DATA / "centros-fuera.json").read_text(encoding="utf-8")).get("cities", {})
+for city in cities:   # Canvi 16: la xifra de la targeta i del bloc és la de les rutes que es veuen en aquesta pàgina (sense les dels centres educatius, que són a una altra)
+    for b in city["blocks"]:
+        b["page_total"], b["page_tele"] = b["total"], b["tele"]
 for city in cities:
     ref = _cities_cf.get(city["slug"])
     st = ref and _cf.get("muni", {}).get(tuple(ref))

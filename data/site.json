@@ -648,7 +648,8 @@
       "empty_try": "Prueba con «Todos los lugares» o con otro tipo.",
       "empty_btn": "Ver todos los lugares",
       "more_close": "Ver menos",
-      "no_routes_card": "Todavía no hay rutas de este curso"
+      "no_routes_card": "Todavía no hay rutas de este curso",
+      "other_page": "En {name}, las rutas de este curso salen de centros educativos y están en otra página."
     },
     "js": {
       "near_n": [
