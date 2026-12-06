@@ -39,7 +39,7 @@
 {# Canvi 15 · Fase A: cercador per ubicació i adreça (només les rutes d'aquesta ciutat), desplegable de tipus de lloc de sortida i targetes de curs #}
 <div class="band band--white tband tband--c15"><div class="wrap wrap--mid stack">
   {{ nearby(c15_L, root, src='assets/rutas-' ~ city.slug ~ '.json', nid='ciutat', hl=2, tipus=city.c15.cats, ui=site.c15.ui, max=3) }}
-  {{ c15_cards(city, site.c15.ui, top_notes()) }}
+  {{ c15_cards(city, site.c15.ui, top_notes(), root) }}
 </div></div>
 {% endif %}
 {% set has_jump = city.blocks|length > 1 and not city.c15 %}
@@ -78,7 +78,8 @@
     {% if city.tele and b.total %}
     {% if is_territory and b.course.soon %}<p class="soon-note"><span class="btn btn--soon">{{ cc.soon_label }}</span> {{ cc.soon_text }} <a class="soon-note__btn" href="mailto:{{ site.contact.email }}?subject={{ ("Avísame cuando se abra el curso: " ~ b.course.title)|urlencode }}">{{ cc.notify_label }}</a></p>{% endif %}
     <p>{{ b.course.use }}</p>
-    <p><strong>{{ b.tele }}</strong></p>
+    {% set line = b.tele if b.page_total is not defined else (b.page_tele if b.page_total else site.c15.ui.other_page|replace('{name}', city.name)) %}
+    <p><strong>{{ line }}</strong></p>
     {% set gen = b.course.origin_generic_walks if (b.walks and b.course.origin_generic_walks) else b.course.origin_generic %}<p>{% if not city.c15 %}{{ gen }} {% endif %}{{ cc.origin_tail }}</p>
     <p><small>{{ cc.origin_note }}</small></p>
     {% if b.credit %}<p><small>{{ b.credit }}</small></p>{% endif %}

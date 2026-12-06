@@ -359,7 +359,7 @@
 {%- endmacro %}
 
 {# Canvi 15 · Fase A: targetes dels cursos d'una pàgina de ciutat (en verd fosc): icona, títol, per a què serveix, rutes · km · minuts de la ciutat, «Surten de…» i botó #}
-{% macro c15_cards(city, ui, notes='') -%}
+{% macro c15_cards(city, ui, notes='', root='') -%}
 <nav class="c15cards" aria-labelledby="c15-cards-h">
   <h2 class="c15cards__h" id="c15-cards-h">{{ ui.cards_title }}</h2>
   <ul class="c15cards__list">
@@ -368,10 +368,13 @@
       <span class="c15card__art" aria-hidden="true">{% include "ilustracions/curs-" ~ b.course.key ~ ".svg" %}</span>
       <h3 class="c15card__title">{{ b.course.title }}</h3>
       <p class="c15card__sub">{{ b.course.subtitle }}</p>
-      {% if b.total %}
-      <p class="c15card__chips">{% for t in (b.tele|string).split(' · ') %}<span class="jump__chip">{{ t }}</span>{% if not loop.last %}<span class="sr"> · </span>{% endif %}{% endfor %}</p>
+      {% if b.page_total %}
+      <p class="c15card__chips">{% for t in (b.page_tele|string).split(' · ') %}<span class="jump__chip">{{ t }}</span>{% if not loop.last %}<span class="sr"> · </span>{% endif %}{% endfor %}</p>
       <p class="c15card__origin">{{ b.c15_origin }}</p>
-      <a class="btn btn--light c15card__go" href="#{{ b.course.anchor }}">{{ ui.see_n[0] if b.total == 1 else ui.see_n[1]|replace('{n}', b.total|string) }}</a>
+      <a class="btn btn--light c15card__go" href="#{{ b.course.anchor }}">{{ ui.see_n[0] if b.page_total == 1 else ui.see_n[1]|replace('{n}', b.page_total|string) }}</a>
+      {% elif b.school %}{# Canvi 16: sin rutas en esta página; las del curso están en otra página #}
+      <p class="c15card__origin">{{ ui.other_page|replace('{name}', city.name) }}</p>
+      <a class="btn btn--light c15card__go" href="{{ root }}{{ site.centros_fuera.base }}/{{ b.school.href.split('/',1)[1] if b.school.href.startswith(site.centros_fuera.base ~ '/') else b.school.href }}">{{ site.centros_fuera.T.city_btn.replace('{n}', b.school.n|string).replace('{name}', city.name) }}</a>
       {% else %}<p class="c15card__origin">{{ ui.no_routes_card }}</p>{% endif %}
     </li>
     {% endfor %}
