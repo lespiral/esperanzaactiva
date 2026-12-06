@@ -261,6 +261,11 @@
 {%- endmacro %}
 
 {# Mosaic de fotos (sense peus) (portada, «On vols caminar?»): items = claus de site.visuals; cada una amb src, srcset (opcional), alt i peu #}
+{# Canvi 14 (6/12/2026): resum del poble («3 rutas en 2 cursos» + una pastilla per curs) i avís de les rutes d'altres cursos; tot ve de build.py › presentacio() #}
+{% macro town_sum(s) -%}{% if s.town_sum %}{% if s.town_sum.pills %}<div class="routes__sum"><p class="routes__sum-head"><strong>{{ s.town_sum.head }}</strong></p><ul class="tpills" role="list" aria-label="{{ s.town_sum.label }}">{% for p in s.town_sum.pills %}<li>{% if p.href %}<a class="tpill" href="#{{ p.href }}">{% if p.dir == 'up' %}<span aria-hidden="true">←</span>{% endif %}<span>{{ p.text }}</span>{% if p.dir == 'down' %}<span aria-hidden="true">→</span>{% endif %}</a>{% else %}<span class="tpill tpill--cur" aria-current="true">{{ p.text }}</span>{% endif %}</li>{% endfor %}</ul></div>{% else %}<p class="routes__town"><strong>{{ s.town_sum.head }}</strong>{% for t in s.town_sum.parts %} · {% if t.href %}<a href="#{{ t.href }}">{{ t.text }}</a>{% else %}{{ t.text }}{% endif %}{% endfor %}</p>{% endif %}{% endif %}{%- endmacro %}
+
+{% macro town_note(s) -%}{% if s.town_note %}<div class="routes__note" role="note"><p>{{ s.town_note.text }}</p><div class="routes__note-actions">{% for b in s.town_note.buttons %}<a class="btn btn--primary" href="#{{ b.href }}"><span>{{ b.label }}</span><span aria-hidden="true">{{ '↑' if b.dir == 'up' else '↓' }}</span></a>{% endfor %}</div></div>{% endif %}{%- endmacro %}
+
 {% macro mosaic(keys, root) -%}
 {% set vs = site.visuals or {} %}
 {% set ns = namespace(ok=true) %}{% for k in keys %}{% if not (vs.get(k) or {}).get('src') %}{% set ns.ok = false %}{% endif %}{% endfor %}

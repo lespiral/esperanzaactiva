@@ -539,6 +539,7 @@
     "centros_name": "Rutas desde centros educativos",
     "routes_centros": ["1 ruta desde centros educativos", "{n} rutas desde centros educativos"],
     "foot_centros": "Las rutas que salen de centros educativos públicos suman {n} y están repartidas por toda España.",
+    "courses": ["1 curso", "{n} cursos"],
     "routes": ["1 ruta", "{n} rutas"],
     "towns": ["1 pueblo o ciudad", "{n} pueblos y ciudades"],
     "units": [["1 comunidad", "{n} comunidades"], ["1 provincia", "{n} provincias"], ["1 comarca", "{n} comarcas"]]

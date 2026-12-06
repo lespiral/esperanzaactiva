@@ -364,22 +364,32 @@ def friendly_part(city, p, course, cfg):
             g["fresh"] = True
 
 # Paquet A (1/12/2026): només presentació, cap id ni ruta es mou.
-PRES_T = {"rutes": "rutas", "ruta": "ruta", "here": "en esta página", "munis": "municipios"}
+PRES_T = {"rutes": "rutas", "ruta": "ruta", "here": "en esta página", "munis": "municipios",
+          # Canvi 14 (6/12/2026): pueblos con rutas de más de un curso
+          "in_courses": "en {m} cursos", "more": ["Este pueblo tiene {n} ruta más", "Este pueblo tiene {n} rutas más"],
+          "of_course": "del curso «{c}»", "n_of": "{n} de «{c}»", "and": "y",
+          "where_one": "Está en otra lista", "where_same": "Están en otra lista", "where_many": "Están en otras listas",
+          "below": "más abajo en esta misma página", "above": "más arriba en esta misma página",
+          "both": "unas más arriba y otras más abajo en esta misma página",
+          "see_one": "Ver la ruta de «{c}»", "see_many": "Ver las {n} rutas de «{c}»",
+          "pills_label": "Rutas de este pueblo, por curso"}
 
 
 def presentacio(city, blocks, is_territory):
     """Capçalera dels blocs de 10 rutes d'un sol poble que en té més d'un («Manresa · rutes 5–14»),
     resum per poble (si el poble és en més d'un mapa o curs) i resum de la pàgina, tot de les dades."""
     T = PRES_T
-    town = {}   # títol del poble → {bloc: [n rutes, id de la primera secció]}
-    for b in blocks:
+    town = {}   # títol del poble → {bloc: [n rutes, id de la primera secció, nom curt del curs, lloc del curs a la pàgina]}
+    last_sec = {}   # (títol del poble, curs) → l'última secció del poble en aquest curs (hi va l'avís de «més rutes»)
+    for bi, b in enumerate(blocks):
         per_key = {}
         for g in b["groups"]:
             for s in g.get("sections") or []:
                 per_key.setdefault(_town_key(s), set()).add(g["id"])
                 t = town.setdefault(s["title"], {})
-                v = t.setdefault(b["course"]["anchor"], [0, s["id"], b["course"]["short"]])
+                v = t.setdefault(b["course"]["anchor"], [0, s["id"], b["course"]["short"], bi])
                 v[0] += len(s["routes"])
+                last_sec[(s["title"], b["course"]["anchor"])] = s
         b["_per_key"] = per_key
     # Canvis 4, 6 i 8 (3/12/2026): un desplegable per poble (territoris), sense el tipus de lloc de sortida (pot canviar);
     # si el poble té més d'un mapa, a tota la pàgina: «Girona · mapa 2 de 4», numerats junts tots els mapes del poble.
@@ -427,6 +437,34 @@ def presentacio(city, blocks, is_territory):
                 if len(t) < 2 and len(b["_per_key"][_town_key(s)]) < 2:
                     continue
                 tot = sum(v[0] for v in t.values())
+                if is_territory and len(t) > 1:
+                    # Canvi 14 (6/12/2026): el poble té rutes de més d'un curs. Tot surt de les dades: recomptes, plurals,
+                    # noms de curs, enllaços (a la primera secció del poble de cada curs) i si l'altra llista és més amunt o més avall.
+                    cur = b["course"]["anchor"]
+                    bi_cur = t[cur][3]
+                    s["town_sum"] = {"head": f"{tot} {T['ruta'] if tot == 1 else T['rutes']} " + T["in_courses"].format(m=len(t)),
+                                     "label": T["pills_label"], "parts": [],
+                                     "pills": [{"text": f"{v[2]} · {v[0]} {T['ruta'] if v[0] == 1 else T['rutes']}",
+                                                "href": None if a == cur else v[1],
+                                                "dir": None if a == cur else ("up" if v[3] < bi_cur else "down")}
+                                               for a, v in sorted(t.items(), key=lambda kv: kv[1][3])]}
+                    others = sorted(((a, v) for a, v in t.items() if a != cur), key=lambda kv: kv[1][3])
+                    more = sum(v[0] for a, v in others)
+                    pair = T["more"]
+                    first = (pair[0] if more == 1 else pair[1]).format(n=more)
+                    if len(others) == 1:
+                        first += ", " + T["of_course"].format(c=others[0][1][2])
+                    else:
+                        items = [T["n_of"].format(n=v[0], c=v[2]) for a, v in others]
+                        first += ": " + ", ".join(items[:-1]) + f" {T['and']} " + items[-1]
+                    where = T["where_one"] if more == 1 else (T["where_same"] if len(others) == 1 else T["where_many"])
+                    dirs = {"up" if v[3] < bi_cur else "down" for a, v in others}
+                    pos = T["both"] if len(dirs) == 2 else (T["above"] if dirs == {"up"} else T["below"])
+                    last_sec[(s["title"], cur)]["town_note"] = {
+                        "text": f"{first}. {where}, {pos}.",
+                        "buttons": [{"label": (T["see_one"] if v[0] == 1 else T["see_many"]).format(n=v[0], c=v[2]), "href": v[1],
+                                     "dir": "up" if v[3] < bi_cur else "down"} for a, v in others]}
+                    continue
                 s["town_sum"] = {"head": f"{s['title']}: {tot} {T['ruta'] if tot == 1 else T['rutes']} {T['here']}",
                                  "parts": [{"text": f"{v[2]} {v[0]}", "href": None if a == b["course"]["anchor"] else v[1]} for a, v in t.items()] if len(t) > 1 else []}
         del b["_per_key"]
@@ -762,9 +800,11 @@ def place_tree(course=None):
     depth = len(L["columns"])
     places = {}
 
-    def add(name, href, n):
-        p = places.setdefault(name, {"name": name, "href": href, "routes": 0})
+    def add(name, href, n, ckey=None):
+        p = places.setdefault(name, {"name": name, "href": href, "routes": 0, "courses": set()})
         p["routes"] += n
+        if n and ckey:   # només els pobles de les pàgines de territori (a les pàgines de ciutat cada curs ja té la seva llista visible)
+            p["courses"].add(ckey)
 
     for city in cities:
         if course:
@@ -779,7 +819,7 @@ def place_tree(course=None):
                 continue
             for g in b["groups"]:
                 for s in g.get("sections") or []:
-                    add(s["title"], f"{t['slug']}/#{s['id']}", len(s["routes"]))
+                    add(s["title"], f"{t['slug']}/#{s['id']}", len(s["routes"]), b["course"]["key"])
     missing = sorted(p for p in places if slugify(p) not in COMARQUES and slugify(p) not in LUGARES)
     if missing:
         sys.exit("Falten la comarca i la província d'aquests llocs a data/cat/comarques.json (s'afegeixen a la .cat i es copien amb sync_cat.py): " + ", ".join(missing))
@@ -808,7 +848,10 @@ def place_tree(course=None):
         if level == depth - 1:
             where = " · ".join(reversed(names[1:] if skip_top else names))
             for t in sorted(node["towns"], key=lambda t: sort_key(t["name"])):
-                items.append({"name": t["name"], "href": t["href"], "sub": plural(L["routes"], t["routes"]), "where": where})
+                sub = plural(L["routes"], t["routes"])
+                if len(t["courses"]) > 1:   # Canvi 14: «3 rutas · 2 cursos» si el poble té rutes de més d'un curs
+                    sub += " · " + plural(L["courses"], len(t["courses"]))
+                items.append({"name": t["name"], "href": t["href"], "sub": sub, "where": where})
         else:
             for name in sorted(node["kids"], key=sort_key):
                 k = node["kids"][name]

@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "parts.html" import page_head, before_walk, picker, route_item, map_box %}
+{% from "parts.html" import page_head, before_walk, picker, route_item, map_box, town_sum, town_note %}
 
 {% macro top_notes() -%}
 {% if city.kind != 'subpage' %}<p class="langnote">{{ icon('info') }}<span>{{ site.cities_page.independent_note }}</span></p>{% endif %}
@@ -159,8 +159,8 @@
         <summary><span class="routes__ic" aria-hidden="true">{{ icon('pin') }}</span><span class="routes__t"><strong>{{ s.head }}</strong><small>{{ s.routes|length }} {{ 'ruta' if s.routes|length == 1 else 'rutas' }}</small></span>{{ icon('caret', 'faq__caret') }}</summary>
         {% set sfirst = loop.first %}{% for m in g.maps %}{{ map_box(m, 1 if sfirst else 2, s.head if g.maps|length == 1 else '') }}{% endfor %}
         <h{{ hl }} class="routes__district" id="{{ s.id }}">{{ s.title }}</h{{ hl }}>
-        {% if s.town_sum %}<p class="routes__town"><strong>{{ s.town_sum.head }}</strong>{% for t in s.town_sum.parts %} · {% if t.href %}<a href="#{{ t.href }}">{{ t.text }}</a>{% else %}{{ t.text }}{% endif %}{% endfor %}</p>{% endif %}
-        <ol class="routes__list">{% for r in s.routes %}{{ route_item(r, hl + 1) }}{% endfor %}</ol>
+        {% if s.town_sum %}{{ town_sum(s) }}{% endif %}
+        <ol class="routes__list">{% for r in s.routes %}{{ route_item(r, hl + 1) }}{% endfor %}</ol>{{ town_note(s) }}
       </details>
     </div>
     {% endfor %}
@@ -177,8 +177,8 @@
         {% if g.sections %}
           {% for s in g.sections %}
           <h{{ hl }} class="routes__district" id="{{ s.id }}">{{ s.title }}</h{{ hl }}>
-          {% if s.town_sum %}<p class="routes__town"><strong>{{ s.town_sum.head }}</strong>{% for t in s.town_sum.parts %} · {% if t.href %}<a href="#{{ t.href }}">{{ t.text }}</a>{% else %}{{ t.text }}{% endif %}{% endfor %}</p>{% endif %}
-          <ol class="routes__list">{% for r in s.routes %}{{ route_item(r, hl + 1) }}{% endfor %}</ol>
+          {% if s.town_sum %}{{ town_sum(s) }}{% endif %}
+          <ol class="routes__list">{% for r in s.routes %}{{ route_item(r, hl + 1) }}{% endfor %}</ol>{{ town_note(s) }}
           {% endfor %}
         {% else %}
           <ol class="routes__list">{% for r in g.routes %}{{ route_item(r, hl + 1) }}{% endfor %}</ol>
