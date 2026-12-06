@@ -391,6 +391,9 @@
     "mans": {"src": "ambient/mans.webp", "src_m": "ambient/mans-m.webp", "w": 760, "h": 680, "pos": "50% 50%", "alt": "Dos manos sosteniendo una taza"},
     "entitats": {"src": "", "alt": ""}
   },
+  "iframe_titles": {
+    "193ToP5UhLxsghlPc6U75e2rW1vt8mgg": "Mapa de las rutas de Olot"
+  },
   "home": {
     "title": "Caminos de Esperanza [Activa] · Cursos gratuitos y rutas a pie para cuidarte",
     "kicker": "Una práctica, una caminata, un pequeño paso.",
@@ -402,7 +405,7 @@
     "how_after": "Elige un curso y, para cada paso, una ruta cerca de ti.",
     "course_btn": "Ver el curso",
     "rest_title": "¿No tienes ganas, o no puedes andar?",
-    "rest_text": "No pasa nada. Haz la reflexión sentado/a con un té o un café, en el lugar que prefieras.",
+    "rest_text": "Haz la reflexión con un té o un café, en el lugar donde estés cómodo/a.",
     "each_course": "Cada curso tiene sus rutas en cada lugar: el curso te da la práctica, y la ruta, el tiempo para caminarla. ¿No encuentras tu pueblo o tu ciudad? Haz la caminata cerca de casa o en un lugar tranquilo.",
     "neighbourhood": "Cada ruta empieza en un lugar de tu barrio: un parque, un centro de salud, una entidad o una cooperativa que trabaja lo que te preocupa.",
     "how_title": "Cómo funciona",
