@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "parts.html" import page_head, before_walk, picker, route_item, map_box, town_sum, town_note %}
+{% from "parts.html" import page_head, before_walk, picker, route_item, map_box, town_sum, town_note, nearby, c15_cards %}
 
 {% macro top_notes() -%}
 {% if city.kind != 'subpage' %}<p class="langnote">{{ icon('info') }}<span>{{ site.cities_page.independent_note }}</span></p>{% endif %}
@@ -35,9 +35,16 @@
 <div class="thead__scene" aria-hidden="true">{% include 'ilustracions/escena-' ~ ('territori' if is_territory else 'ciutat') ~ '.svg' %}</div>
 </div>
 
-{% set has_jump = city.blocks|length > 1 %}
+{% if city.c15 %}
+{# Canvi 15 · Fase A: cercador per ubicació i adreça (només les rutes d'aquesta ciutat), desplegable de tipus de lloc de sortida i targetes de curs #}
+<div class="band band--white tband tband--c15"><div class="wrap wrap--mid stack">
+  {{ nearby(c15_L, root, src='assets/rutas-' ~ city.slug ~ '.json', nid='ciutat', hl=2, tipus=city.c15.cats, ui=site.c15.ui, max=3) }}
+  {{ c15_cards(city, site.c15.ui, top_notes()) }}
+</div></div>
+{% endif %}
+{% set has_jump = city.blocks|length > 1 and not city.c15 %}
 {% set tn %}{{ top_notes() }}{% endset %}
-{% if has_jump or tn|trim %}
+{% if (has_jump or tn|trim) and not city.c15 %}
 <div class="band band--white tband tband--intro"><div class="wrap wrap--mid stack">
   {% if not has_jump %}{{ top_notes() }}{% endif %}
   {% if city.blocks|length > 1 %}
@@ -72,7 +79,7 @@
     {% if is_territory and b.course.soon %}<p class="soon-note"><span class="btn btn--soon">{{ cc.soon_label }}</span> {{ cc.soon_text }} <a class="soon-note__btn" href="mailto:{{ site.contact.email }}?subject={{ ("Avísame cuando se abra el curso: " ~ b.course.title)|urlencode }}">{{ cc.notify_label }}</a></p>{% endif %}
     <p>{{ b.course.use }}</p>
     <p><strong>{{ b.tele }}</strong></p>
-    {% set gen = b.course.origin_generic_walks if (b.walks and b.course.origin_generic_walks) else b.course.origin_generic %}<p>{{ gen }} {{ cc.origin_tail }}</p>
+    {% set gen = b.course.origin_generic_walks if (b.walks and b.course.origin_generic_walks) else b.course.origin_generic %}<p>{% if not city.c15 %}{{ gen }} {% endif %}{{ cc.origin_tail }}</p>
     <p><small>{{ cc.origin_note }}</small></p>
     {% if b.credit %}<p><small>{{ b.credit }}</small></p>{% endif %}
     {% else %}<p>{{ b.text }}</p>{% endif %}
@@ -123,8 +130,12 @@
     </nav>
     {% endif %}
 
+    {% if city.c15 and b.total %}<div class="tb__empty" data-tb-empty hidden><p><strong>{{ site.c15.ui.empty }}</strong> {{ site.c15.ui.empty_try }}</p><button class="btn btn--outline" type="button" data-tb-all>{{ site.c15.ui.empty_btn }}</button></div>{% endif %}
     {% for p in b.parts %}
     {% set hl = 4 if (p.title and not b.flat) else 3 %}
+    {% if p.tb %}<details class="tb"{% if not (b.flat and p.title and p.id) %} id="{{ p.id or ('tb-' ~ b.course.key ~ '-' ~ loop.index) }}"{% endif %} data-cats="{{ p.tb.cats }}"{% if p.tb.open %} open{% endif %}>
+      <summary class="tb__sum"><span class="tb__t"><strong>{{ p.tb.title }}</strong><small>{{ p.tb.n }} {{ site.c15.ui.routes[0] if p.tb.n == 1 else site.c15.ui.routes[1] }} · {{ p.tb.desc }}{% if p.tb.review %} <span class="pending">[REVISAR]</span>{% endif %}</small></span>{{ icon('caret', 'faq__caret') }}</summary>
+      <div class="tb__body">{% endif %}
     {% if b.flat and p.title and p.id %}<span class="anchor" id="{{ p.id }}"></span>{% endif %}
     {% if p.title and not b.flat %}
     <div class="part" id="{{ p.id }}">
@@ -152,7 +163,14 @@
     <div class="group group--page"><div class="routes routes--page"><a class="routes__link" href="{{ root }}{{ r.href }}"><span class="routes__ic" aria-hidden="true">{{ icon('pin') }}</span><span class="routes__t"><strong>{{ r.name }}</strong><small>{{ r.n }} {{ 'ruta' if r.n == 1 else 'rutas' }}</small></span>{{ icon('arrow', 'routes__arrow') }}</a></div></div>
     {% endfor %}{% endif %}{% endif %}
     {% for g in p.groups %}
-    {% if g.split %}
+    {% if p.tb and p.tb.single %}
+    <span class="anchor" id="{{ g.id }}"></span>
+    {% for m in g.maps %}{{ map_box(m, 0, '') }}{% endfor %}
+    {% if not g.maps and g.map_pending %}<div class="map map--pending"><p>{{ icon('map') }}<span>{{ g.map_pending }}</span></p></div>{% endif %}
+    <ol class="routes__list tb__list">{% for r in g.routes[:3] %}{{ route_item(r, hl + 1) }}{% endfor %}</ol>
+    {% if g.routes|length > 3 %}<details class="tb__more"><summary class="btn btn--primary"><span class="tb__more-open">{{ site.c15.ui.see_n[1]|replace('{n}', g.routes|length|string) }}</span><span class="tb__more-close">{{ site.c15.ui.more_close }}</span></summary>
+    <ol class="routes__list tb__list">{% for r in g.routes[3:] %}{{ route_item(r, hl + 1) }}{% endfor %}</ol></details>{% endif %}
+    {% elif g.split %}
     {% for s in g.sections %}
     <div class="group"{% if loop.first %} id="{{ g.id }}"{% endif %}>
       <details class="routes">
@@ -189,6 +207,7 @@
     {% endfor %}
     {% if is_territory %}</div>{% endif %}
     {% if p.title and not b.flat %}</div>{% endif %}
+    {% if p.tb %}</div></details>{% endif %}
     {% endfor %}
   </section>
   {% endfor %}

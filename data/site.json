@@ -491,6 +491,177 @@
     "kicker": "Pueblos y comarcas"
   },
 
+  "c15": {
+    "_nota": "Canvi 15 · Fase A (6/12/2026). Diccionari tipus → títol i descripció dels blocs, categories del desplegable «Tipo de lugar de salida» i textos. Si surt un tipus de ruta que no és aquí, build.py s'atura. Les línies «origin» dels cursos 2–4 són esborrany del Gestor: pendents de revisió d'Aleix.",
+    "cats": [
+      {
+        "k": "parcs",
+        "label": "Parques, jardines y plazas",
+        "title": "Parques, jardines y plazas",
+        "desc": "salen de parques, jardines y plazas"
+      },
+      {
+        "k": "naturals",
+        "label": "Espacios naturales",
+        "title": "Espacios naturales",
+        "desc": "salen de espacios naturales"
+      },
+      {
+        "k": "miradors",
+        "label": "Miradores",
+        "title": "Miradores",
+        "desc": "salen de un mirador"
+      },
+      {
+        "k": "salut",
+        "label": "Centros de salud",
+        "title": "Centros de salud y rutas PAFES",
+        "desc": "salen de centros de salud o se inspiran en las rutas del programa PAFES"
+      },
+      {
+        "k": "equip",
+        "label": "Centros cívicos y equipamientos",
+        "title": "Centros cívicos y equipamientos",
+        "desc": "salen de equipamientos y espacios de encuentro"
+      },
+      {
+        "k": "edu",
+        "label": "Escuelas y centros educativos",
+        "title": "Centros educativos",
+        "desc": "salen de centros educativos"
+      },
+      {
+        "k": "ent",
+        "label": "Entidades y asociaciones",
+        "title": "Entidades y asociaciones",
+        "desc": "salen de entidades, asociaciones y cooperativas"
+      },
+      {
+        "k": "programa",
+        "label": "Rutas «Caminant fem salut»",
+        "title": "Rutas «Caminant fem salut»",
+        "desc": "rutas más largas, repartidas por la ciudad"
+      }
+    ],
+    "tipus": {
+      "cap": {
+        "cat": "salut",
+        "title": "Centros de salud",
+        "desc": "salen de un centro de salud",
+        "label": "Centro de salud"
+      },
+      "pafes": {
+        "cat": "salut",
+        "title": "Rutas saludables PAFES",
+        "desc": "inspiradas en las rutas del programa PAFES",
+        "label": ""
+      },
+      "caminant-fem-salut": {
+        "cat": "programa",
+        "title": "Rutas «Caminant fem salut»",
+        "desc": "rutas más largas, repartidas por la ciudad",
+        "label": "Caminant fem salut"
+      },
+      "equipaments": {
+        "cat": "equip",
+        "title": "Centros cívicos y equipamientos",
+        "desc": "salen de espacios donde la gente se encuentra y se apoya",
+        "label": "Equipamiento"
+      },
+      "biblioteques-i-centres": {
+        "cat": "equip",
+        "title": "Bibliotecas y centros cívicos y culturales",
+        "desc": "espacios públicos de encuentro y cultura",
+        "label": "Biblioteca o centro cívico"
+      },
+      "centres-educatius": {
+        "cat": "edu",
+        "title": "Centros educativos",
+        "desc": "salen de escuelas, institutos y otros centros educativos públicos",
+        "label": "Centro educativo"
+      },
+      "tercer-sector": {
+        "cat": "ent",
+        "title": "Entidades del Tercer Sector Social",
+        "desc": "espacios donde las personas se acompañan y se apoyan",
+        "label": "Entidad"
+      },
+      "economia-social": {
+        "cat": "ent",
+        "title": "Entidades de economía social y solidaria",
+        "desc": "cooperativas, asociaciones y fundaciones",
+        "label": "Entidad de economía social"
+      },
+      "cooperatives": {
+        "cat": "ent",
+        "title": "Cooperativas y economía solidaria",
+        "desc": "espacios donde las personas trabajan cooperando",
+        "label": "Cooperativa"
+      },
+      "parcs": {
+        "cat": "parcs",
+        "title": "Parques, jardines y plazas",
+        "desc": "salen de parques, jardines y plazas",
+        "label": "Parque, jardín o plaza"
+      },
+      "circuits-urbans": {
+        "cat": "parcs",
+        "title": "Circuitos urbanos",
+        "desc": "circuitos cortos por los barrios, de 10 a 15 minutos caminando",
+        "label": "Circuito urbano"
+      },
+      "delta": {
+        "cat": "naturals",
+        "title": "Espacios naturales del Delta",
+        "desc": "río, marisma, lagunas y litoral",
+        "label": "Espacio natural"
+      },
+      "miradors": {
+        "cat": "miradors",
+        "title": "Miradores",
+        "desc": "rutas cortas que salen de un mirador y vuelven a él",
+        "label": "Mirador"
+      }
+    },
+    "origin": {
+      "cuidar": "Salen de centros cívicos, asociaciones y otros equipamientos de la ciudad, lugares donde la comunidad se encuentra y se cuida.",
+      "mon": "Salen de espacios naturales, miradores, parques, jardines y plazas: lugares abiertos donde detenerse y mirar el mundo que nos rodea.",
+      "dia": "Salen de entidades de economía social y cooperativas, lugares donde se trabaja y se ayuda de manera colectiva."
+    },
+    "ui": {
+      "cards_title": "Elige tu curso",
+      "see_n": [
+        "Ver la ruta",
+        "Ver las {n} rutas"
+      ],
+      "routes": [
+        "ruta",
+        "rutas"
+      ],
+      "tipus_label": "Tipo de lugar de salida",
+      "tipus_question": "¿Desde dónde quieres empezar a caminar?",
+      "tipus_all": "Todos los lugares",
+      "tipus_status": "Mostrando solo: {tipus}.",
+      "mixed_title": "{n} rutas variadas",
+      "mixed_desc": "salen de distintos lugares: {types}",
+      "empty": "Ninguna ruta de este tipo en este curso.",
+      "empty_try": "Prueba con «Todos los lugares» o con otro tipo.",
+      "empty_btn": "Ver todos los lugares",
+      "more_close": "Ver menos",
+      "no_routes_card": "Todavía no hay rutas de este curso"
+    },
+    "js": {
+      "near_n": [
+        "{n} ruta cercana",
+        "{n} rutas cercanas"
+      ],
+      "tipus_none": "Ninguna ruta de este tipo en este curso.",
+      "tipus_try": "Prueba con «Todos los lugares» o con otro tipo.",
+      "tipus_btn": "Ver todos los lugares",
+      "wikiloc": "Ábrela en Wikiloc",
+      "tipus_title": "{n} cercanas · {tipus}"
+    }
+  },
   "nearby": {
     "title": "Encuentra las rutas más cercanas a ti",
     "intro": "Usa tu ubicación o escribe una dirección y te mostramos, para cada curso, las rutas que empiezan más cerca.",

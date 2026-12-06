@@ -621,6 +621,50 @@ def flatten_city_block(b, parts):
                 m["title"] = f"{t} · mapa {done[t]} de {cnt[t]}"
 
 
+C15 = site.get("c15")
+
+
+def c15_block(city, b):
+    """Canvi 15 · Fase A (6/12/2026), pàgines de ciutat: el títol, la descripció i la categoria de cada part (el seu «tipus de lloc de sortida»)
+    surten del diccionari data/site.json › c15 › tipus, a partir del camp «tipus» de cada ruta. Si una ruta té un tipus que no hi és, el build s'atura."""
+    for p in b["parts"]:
+        rs = [r for g in p["groups"] for s in (g.get("sections") or [g]) for r in s["routes"]]
+        p["tb"] = None
+        if not rs:
+            continue
+        for r in rs:
+            e = C15["tipus"].get(r.get("tipus"))
+            if not e:
+                sys.exit(f"Canvi 15: la ruta {city['slug']}#{r.get('id')} té el tipus «{r.get('tipus')}», que no és a data/site.json › c15 › tipus. "
+                         f"Afegeix-hi el títol i la descripció (ca i es) i la categoria del desplegable.")
+            r["cat"] = e["cat"]
+            r["type_label"] = e["label"]
+        ts = collections.Counter(r["tipus"] for r in rs)
+        cs = collections.Counter(r["cat"] for r in rs)
+        cats = {c["k"]: c for c in C15["cats"]}
+        U = C15["ui"]
+        review = False
+        if len(ts) == 1:
+            e = C15["tipus"][next(iter(ts))]
+            title, desc = e["title"], e["desc"]
+        elif len(cs) == 1:
+            e = cats[next(iter(cs))]
+            title, desc = e["title"], e["desc"]
+        else:   # Una llista que barreja tipus de categories diferents: títol neutre i es marca per revisar (cap tipus s'inventa)
+            review = True
+            title = U["mixed_title"].format(n=len(rs))
+            desc = U["mixed_desc"].format(types=", ".join(cats[c]["label"] for c in cats if c in cs).lower())
+            print(f"REVISAR (Canvi 15): {city['slug']} · {b['course']['key']}: part amb tipus barrejats {dict(ts)}")
+        single = len(p["groups"]) == 1 and not p["groups"][0].get("sections")
+        p["tb"] = {"open": not any(q.get("tb") for q in b["parts"][:b["parts"].index(p)]), "title": title, "desc": desc, "n": len(rs), "cats": " ".join(sorted(cs)), "single": single, "review": review}
+    # Línia «Surten de…» de la targeta del curs: la de data/site.json › courses (curs 1) o la de c15 › origin (cursos 2–4; esborrany pendent de revisar)
+    c = b["course"]
+    origin = C15["origin"].get(c["key"]) or (c.get("origin_generic_walks") if (b.get("walks") and c.get("origin_generic_walks")) else c.get("origin_generic"))
+    if not origin:
+        sys.exit(f"Canvi 15: el curs «{c['key']}» no té la línia «Surten de…» (data/site.json › c15 › origin ni origin_generic del curs).")
+    b["c15_origin"] = origin
+
+
 def meta_total(city, total):
     """Canvi 9 (3/12/2026): metadescripció només amb el total de rutes, sense recomptes per tipus ni per curs."""
     return f"{city['name']}: {total} {'ruta' if total == 1 else 'rutas'} a pie para hacer el tiempo de reflexión de cada paso."
@@ -694,6 +738,8 @@ for c in site["cities"] + site.get("territories", []) + site.get("subpages", [])
         b["parts"] = parts
         if city["kind"] == "city":
             flatten_city_block(b, parts)
+            if C15:
+                c15_block(city, b)
         b["groups"] = [g for p in parts for g in p["groups"]]
         b["total"] = total
         BLOCK_TOTALS[(city["slug"], key)] = total
@@ -710,6 +756,9 @@ for c in site["cities"] + site.get("territories", []) + site.get("subpages", [])
     city["tele"] = True
     # Primer els cursos que tenen rutes en aquesta ciutat; després, els que encara no en tenen
     city["blocks"] = [b for b in blocks if b["total"]] + [b for b in blocks if not b["total"]]
+    if C15 and city["kind"] == "city":   # Canvi 15 · Fase A: les categories de tipus de lloc que la ciutat té de debò (per al desplegable)
+        present = {r["cat"] for b in blocks for g in b["groups"] for s in (g.get("sections") or [g]) for r in s["routes"]}
+        city["c15"] = {"cats": [c for c in C15["cats"] if c["k"] in present]}
     # Canvi 7: l'enllaç a la pàgina pròpia d'un poble és una fila de la llista de pobles del seu curs, amb el nombre de rutes
     # de la pàgina d'aquell poble (no un text escrit a mà) i només al bloc del seu propi curs.
     if is_territory:
@@ -922,6 +971,7 @@ for city in cities + territories + subpages:
 # Cerca per ubicació: punt d'inici de cada ruta (data/inicis.json, per pàgina i id de ruta) → docs/assets/rutas.json
 INICIS = json.loads((DATA / "inicis.json").read_text(encoding="utf-8")) if (DATA / "inicis.json").exists() else {}
 RUTAS, sense_inici, SENSE_DETALL = [], [], []
+RUTAS_CITY = {}   # Canvi 15
 for city in cities + territories + subpages:
     ll = INICIS.get(city["slug"], {})
     for b in city["blocks"]:
@@ -938,6 +988,9 @@ for city in cities + territories + subpages:
                     mid = r["map_url"].split("mid=")[-1] if r.get("map_url") else ""
                     lloc = g["title"] if city["kind"] == "territory" else city["name"]
                     RUTAS.append([float(lat), float(lon), ci, city["slug"], lloc, r["id"], r["name"], mid])
+                    if city.get("c15"):   # Canvi 15: la cerca de la pàgina de ciutat (assets/rutas-<ciutat>.json): amb la categoria i l'enllaç de Wikiloc de la ruta
+                        _k = [c["k"] for c in city["c15"]["cats"]]
+                        RUTAS_CITY.setdefault(city["slug"], []).append(RUTAS[-1] + [_k.index(r["cat"]), r.get("wikiloc") or ""])
 if os.environ.get("PUNTS_SENSE"):  # export de les rutes sense punt d'inici (per a tools/punts_inici.py)
     Path(os.environ["PUNTS_SENSE"]).write_text(json.dumps(SENSE_DETALL, ensure_ascii=False), encoding="utf-8")
 if sense_inici:
@@ -999,7 +1052,9 @@ def _example_route():
     return ""
 EXAMPLE_ROUTE = _example_route()
 
-env.globals.update(icon=icon, milers=milers, school_privacy_url=json.loads((DATA / "legal.json").read_text(encoding="utf-8")).get("school_privacy_url", ""), site=site_t, noindex=NOINDEX, version=str(int(time.time())),
+if C15:
+    site_t["c15"]["L"] = {**site_t["nearby"], "js": {**site_t["nearby"]["js"], **site_t["c15"]["js"]}}
+env.globals.update(c15_L=(site_t["c15"]["L"] if C15 else None), icon=icon, milers=milers, school_privacy_url=json.loads((DATA / "legal.json").read_text(encoding="utf-8")).get("school_privacy_url", ""), site=site_t, noindex=NOINDEX, version=str(int(time.time())),
                    logo=(SRC / "img" / "logo.png").exists(),
                    partners_logo=(SRC / "img" / "lespiral-elara.png").exists(), example_route=EXAMPLE_ROUTE,
                    facilitator_photo=(SRC / "img" / "aleix-boronat.jpg").exists(),
@@ -1269,6 +1324,9 @@ def _llocs():
     return out
 (OUT / "assets" / "llocs.json").write_text(json.dumps(_llocs(), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 (OUT / "assets" / "rutas.json").write_text(json.dumps({"courses": [{"k": k, "t": c["title"], "s": c["slug"]} for k, c in courses.items()], "routes": RUTAS}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+for _c in cities:   # Canvi 15 · Fase A: la cerca per ubicació de cada pàgina de ciutat només busca entre les rutes d'aquella ciutat
+    if _c.get("c15"):
+        (OUT / "assets" / f"rutas-{_c['slug']}.json").write_text(json.dumps({"courses": [{"k": k, "t": c["title"], "s": c["slug"]} for k, c in courses.items()], "cats": [{"k": c["k"], "t": c["label"]} for c in _c["c15"]["cats"]], "routes": RUTAS_CITY.get(_c["slug"], [])}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 if not any(c["enroll"] for c in site["courses"]):
     _bad = [str(f.relative_to(OUT)) for f in OUT.rglob("*.html") if "thinkific.com/enroll" in f.read_text(encoding="utf-8")]
     if _bad:

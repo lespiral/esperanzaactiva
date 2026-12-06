@@ -1179,3 +1179,66 @@ a.tpill:hover { border-color: var(--green-800); background: var(--sun-50); }
   .hero--centre .hero__sub { margin: 0 auto 20px; }
   .hero--centre .hero__lead { margin: 0 auto 14px; }
 }
+
+/* ---------- Canvi 15 · Fase A (6/12/2026): pàgines de ciutat amb cercador, tipus de lloc de sortida, targetes de curs i blocs per tipus ---------- */
+.tband--c15 { padding: clamp(28px, 5vw, 44px) 0 clamp(10px, 2vw, 18px); }
+.nearby--c15 { max-width: none; margin: 0; }
+.tipus { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); }
+.tipus__q { margin: 0 0 8px; font: 700 1rem/1.3 var(--font-head); color: var(--green-900); }
+.picker--tipus { margin: 0; }
+.picker--tipus .picker__box { flex: 1 1 280px; max-width: 420px; }
+.tipus__status { margin: 10px 0 0; font-size: .93rem; color: var(--green-700); font-weight: 700; }
+.nearby--c15 .nearby__item { flex-wrap: nowrap; gap: 14px; align-items: center; }
+.nearby--c15 .nearby__body { flex: 1 1 auto; }
+.nearby--c15 .nearby__links { flex: 0 1 auto; flex-direction: column; align-items: flex-start; gap: 2px; }
+.nearby__dist { flex: none; display: grid; place-items: center; width: 62px; height: 62px; border-radius: 50%; background: var(--sun); color: var(--green-900); font: 700 .86rem/1.1 var(--font-head); text-align: center; box-shadow: 0 0 0 3px var(--sun-200); }
+.nearby__count { display: block; margin-top: 2px; font: 400 .9rem/1.3 var(--font-body); color: var(--muted); }
+.nearby--c15 .nearby__coursename { text-transform: none; }
+@media (max-width: 560px) {
+  .nearby--c15 .nearby__item { flex-wrap: wrap; }
+  .nearby--c15 .nearby__links { flex-direction: row; flex-wrap: wrap; gap: 4px 14px; }
+}
+
+.c15cards { background: var(--green-800); color: #fff; border-radius: var(--radius-lg); padding: clamp(18px, 3vw, 28px); }
+.c15cards__h { margin: 0 4px 14px; font: 700 1.05rem/1.2 var(--font-head); color: var(--sun); }
+.c15cards__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.c15card { display: flex; flex-direction: column; gap: 8px; padding: 18px 18px 20px; background: #2c5b4f; border-radius: var(--radius); color: #fff; }
+.c15card__art { flex: none; width: 58px; height: 58px; border-radius: 50%; overflow: hidden; background: var(--green-50); box-shadow: 0 0 0 3px rgba(226, 198, 104, .6); }
+.c15card__art svg { display: block; width: 100%; height: 100%; }
+.c15card__title { margin: 6px 0 0; font: 700 1.1rem/1.25 var(--font-head); color: #fff; }
+.c15card__sub { margin: 0; color: #cfe0d8; font-size: .95rem; }
+.c15card__chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 0; }
+.c15card__origin { margin: 4px 0 0; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, .18); color: #e3eee9; font-size: .93rem; line-height: 1.5; }
+.c15card__go { margin-top: auto; align-self: flex-start; }
+.c15card__origin + .c15card__go { margin-top: 12px; }
+.c15card--off { background: rgba(255, 255, 255, .06); }
+.c15card--off .c15card__origin { border-top: 0; padding-top: 0; }
+
+.tb { border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); overflow: hidden; margin-top: 16px; }
+.tb[hidden] { display: none; }
+.tb > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 20px; background: var(--green-50); }
+.tb > summary::-webkit-details-marker { display: none; }
+.tb > summary:hover { background: var(--green-100); }
+.tb[open] > summary { border-bottom: 1px solid var(--line); }
+.tb[open] > summary .faq__caret { transform: rotate(180deg); }
+.tb__t strong { display: block; font: 700 1.05rem/1.3 var(--font-head); color: var(--green-900); }
+.tb__t small { display: block; margin-top: 3px; font: 400 .93rem/1.4 var(--font-body); color: var(--muted); }
+.tb__body { padding: 14px clamp(10px, 2vw, 18px) 18px; }
+.tb__body > .map:first-child, .tb__body > .picker:first-child { margin-top: 4px; }
+.tb__body .group + .group { margin-top: 12px; }
+.tb__list { padding: 0; }
+.tb__more { margin-top: 12px; }
+.tb__more > summary { list-style: none; cursor: pointer; width: fit-content; }
+.tb__more > summary::-webkit-details-marker { display: none; }
+.tb__more-close { display: none; }
+.tb__more[open] .tb__more-open { display: none; }
+.tb__more[open] .tb__more-close { display: inline; }
+.tb__more[open] > summary { margin-bottom: 8px; }
+.tb__empty { margin: 14px 0 0; padding: 16px 18px; background: var(--sun-50); border: 1px solid var(--sun-200); border-radius: var(--radius); }
+.tb__empty[hidden] { display: none; }
+.tb__empty p { margin: 0 0 10px; }
+.route__type { margin: 0 0 4px; font-size: .88rem; font-weight: 700; color: var(--green-600); text-transform: uppercase; letter-spacing: .03em; }
+.tband--c15 .langnote { margin-top: 18px; }
+@media (min-width: 561px) {
+  .nearby--c15 .nearby__links { flex-direction: row; flex-wrap: wrap; justify-content: flex-end; max-width: 340px; gap: 0 16px; }
+}

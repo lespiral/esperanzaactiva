@@ -224,9 +224,9 @@
 {%- endmacro %}
 
 {# Cerca per ubicació o adreça: llista de les rutes que comencen més a prop, per curs (src/site.js › data-nearby; dades a assets/rutas.json) #}
-{% macro nearby(L, root, course=None, src=None, nid=None, max=None, hl=3) -%}
+{% macro nearby(L, root, course=None, src=None, nid=None, max=None, hl=3, tipus=None, ui=None) -%}
 {% set nid = nid or course or 'all' %}
-<section class="nearby" data-nearby data-src="{{ root }}{{ src or 'assets/rutas.json' }}" data-root="{{ root }}"{% if max %} data-max="{{ max }}"{% endif %}{% if course %} data-course="{{ course }}"{% endif %} data-labels='{{ L.js|tojson }}'{% if not src %} data-warn{% endif %} aria-labelledby="nearby-h-{{ nid }}">
+<section class="nearby{% if tipus %} nearby--c15{% endif %}" data-nearby data-src="{{ root }}{{ src or 'assets/rutas.json' }}" data-root="{{ root }}"{% if max %} data-max="{{ max }}"{% endif %}{% if course %} data-course="{{ course }}"{% endif %} data-labels='{{ L.js|tojson }}'{% if not src %} data-warn{% endif %} aria-labelledby="nearby-h-{{ nid }}">
   <h{{ hl }} class="nearby__title" id="nearby-h-{{ nid }}">{{ L.title }}</h{{ hl }}>
   <p class="nearby__intro">{{ L.intro }}</p>
   <div class="nearby__form">
@@ -240,6 +240,22 @@
     </form>
   </div>
   <p class="nearby__privacy">{{ L.privacy }}</p>
+  {% if tipus %}{# Canvi 15: tipus de lloc de sortida (només els que la ciutat té de debò); afecta els resultats i els blocs de cada curs #}
+  <div class="tipus">
+    <p class="tipus__q">{{ ui.tipus_question }}</p>
+    <div class="picker picker--tipus">
+      <label class="picker__label" for="tipus-{{ nid }}">{{ icon('pin') }}<span>{{ ui.tipus_label }}</span></label>
+      <div class="picker__box">
+        <select id="tipus-{{ nid }}" class="picker__select" data-tipus>
+          <option value="">{{ ui.tipus_all }}</option>
+          {% for c in tipus %}<option value="{{ c.k }}">{{ c.label }}</option>{% endfor %}
+        </select>
+        {{ icon('caret', 'picker__caret') }}
+      </div>
+    </div>
+    <p class="tipus__status" role="status" aria-live="polite" data-text="{{ ui.tipus_status }}" hidden></p>
+  </div>
+  {% endif %}
   <p class="nearby__status" role="status" aria-live="polite"></p>
   <div class="nearby__results" hidden></div>
 </section>
@@ -323,6 +339,7 @@
   <div class="route__body">
     <h{{ hl }} class="route__name"><span class="sr">Ruta {{ r.n }}: </span>{% if r.pafes %}<span class="route__tag" title="Ruta saludable del programa PAFES (Plan de Actividad Física, Deporte y Salud)">Ruta PAFES</span> {% endif %}{{ r.name }}</h{{ hl }}>
     {% if r.start %}<p class="route__start">{{ r.start }}</p>{% endif %}
+    {% if r.type_label %}<p class="route__type">{{ r.type_label }}</p>{% endif %}
     <p class="route__info">{% for t in (r.info|string).split(' · ') %}{% if t|trim %}<span class="route__chip">{{ t }}</span>{% if not loop.last %}<span class="sr"> · </span>{% endif %}{% endif %}{% endfor %}</p>
     {% if r.address %}<p class="route__addr">{{ icon('pin') }}<span{% if '[' in r.address %} class="pending"{% endif %}>{{ r.address }}</span></p>{% endif %}
     {% if r.note %}<p class="route__note{% if '[' in r.note %} pending{% endif %}">{{ r.note }}</p>{% endif %}
@@ -333,6 +350,28 @@
     </div>{% endif %}
   </div>
 </li>
+{%- endmacro %}
+
+{# Canvi 15 · Fase A: targetes dels cursos d'una pàgina de ciutat (en verd fosc): icona, títol, per a què serveix, rutes · km · minuts de la ciutat, «Surten de…» i botó #}
+{% macro c15_cards(city, ui, notes='') -%}
+<nav class="c15cards" aria-labelledby="c15-cards-h">
+  <h2 class="c15cards__h" id="c15-cards-h">{{ ui.cards_title }}</h2>
+  <ul class="c15cards__list">
+    {% for b in city.blocks %}
+    <li class="c15card{% if not b.total %} c15card--off{% endif %}">
+      <span class="c15card__art" aria-hidden="true">{% include "ilustracions/curs-" ~ b.course.key ~ ".svg" %}</span>
+      <h3 class="c15card__title">{{ b.course.title }}</h3>
+      <p class="c15card__sub">{{ b.course.subtitle }}</p>
+      {% if b.total %}
+      <p class="c15card__chips">{% for t in (b.tele|string).split(' · ') %}<span class="jump__chip">{{ t }}</span>{% if not loop.last %}<span class="sr"> · </span>{% endif %}{% endfor %}</p>
+      <p class="c15card__origin">{{ b.c15_origin }}</p>
+      <a class="btn btn--light c15card__go" href="#{{ b.course.anchor }}">{{ ui.see_n[0] if b.total == 1 else ui.see_n[1]|replace('{n}', b.total|string) }}</a>
+      {% else %}<p class="c15card__origin">{{ ui.no_routes_card }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</nav>
+{{ notes }}
 {%- endmacro %}
 
 {% macro map_box(m, part=0, cap='') -%}

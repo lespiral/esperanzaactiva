@@ -205,6 +205,10 @@
   // a més de NEAR km, l'avís surt abans de la ruta; a més de FAR km, no es llista cap ruta (només l'avís).
   var warn = box.hasAttribute('data-warn'), NEAR = 5, FAR = 40;
   var places = null, placesLoading = null;
+  // Canvi 15 (pàgines de ciutat): desplegable de tipus de lloc de sortida; la cerca recorda l'última ubicació per refer-se en canviar-lo
+  var c15 = box.classList.contains('nearby--c15');
+  var tipusSel = c15 ? box.querySelector('[data-tipus]') : null;
+  var last = null;
 
   function load() {
     if (data) return Promise.resolve(data);
@@ -263,6 +267,7 @@
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 
   function show(lat, lon, where, addr) {
+    last = { lat: lat, lon: lon, where: where, addr: addr };
     load().then(function (d) {
       // L'enllaç de l'avís només es busca si cal (i només amb l'adreça escrita: la ubicació del navegador no surt del dispositiu)
       var need = warn && d.courses.some(function (c, ci) {
@@ -276,15 +281,36 @@
       var head = el('h4', 'nearby__restitle', L.results.replace('{where}', where));
       head.tabIndex = -1;
       out.appendChild(head);
+      var catIdx = -1, catName = '', inCity = {};
+      if (c15) {
+        d.routes.forEach(function (r) { inCity[r[2]] = true; });
+        if (tipusSel && tipusSel.value) d.cats.forEach(function (c, i) { if (c.k === tipusSel.value) { catIdx = i; catName = c.t; } });
+      }
       d.courses.forEach(function (c, ci) {
         if (only && c.k !== only) return;
         var list = [];
-        d.routes.forEach(function (r) { if (r[2] === ci) list.push({ r: r, d: km(lat, lon, r[0], r[1]) }); });
+        d.routes.forEach(function (r) { if (r[2] === ci && (catIdx < 0 || r[8] === catIdx)) list.push({ r: r, d: km(lat, lon, r[0], r[1]) }); });
         var isWarn = warn && c.t;
+        if (c15 && !list.length && inCity[ci]) {   // el curs té rutes a la ciutat, però cap d'aquest tipus
+          var es = el('section', 'nearby__course');
+          es.appendChild(el('h5', 'nearby__coursename', c.t));
+          var ep = el('p', 'nearby__far', L.tipus_none + ' ' + L.tipus_try);
+          es.appendChild(ep);
+          var eb = el('button', 'btn btn--outline', L.tipus_btn); eb.type = 'button';
+          eb.addEventListener('click', function () { tipusSel.value = ''; tipusSel.dispatchEvent(new Event('change')); tipusSel.focus(); });
+          es.appendChild(eb);
+          out.appendChild(es);
+          return;
+        }
         if (!list.length && !isWarn) return;
         list.sort(function (a, b) { return a.d - b.d; });
         var sec = el('section', 'nearby__course');
-        if (c.t) {
+        if (c15) {
+          var h5 = el('h5', 'nearby__coursename', c.t);
+          var n = Math.min(max, list.length);
+          h5.appendChild(el('small', 'nearby__count', (n === 1 ? L.near_n[0] : L.near_n[1]).replace('{n}', n) + (catIdx >= 0 ? ' · ' + catName.toLowerCase() : '')));
+          sec.appendChild(h5);
+        } else if (c.t) {
           var h = el('h5', 'nearby__coursename');
           var ca = el('a', null, c.t); ca.href = root + c.s + '/';
           h.appendChild(ca); sec.appendChild(h);
@@ -298,11 +324,14 @@
         list.slice(0, max).forEach(function (x) {
           var r = x.r, li = el('li', 'nearby__item');
           var body = el('div', 'nearby__body');
+          if (c15) li.appendChild(el('span', 'nearby__dist', fmt(x.d)));
           body.appendChild(el('strong', 'nearby__name', r[6]));
-          body.appendChild(el('span', 'nearby__meta', r[4] + ' · ' + L.away.replace('{d}', fmt(x.d))));
+          if (c15) body.appendChild(el('span', 'nearby__meta', d.cats[r[8]].t));
+          else body.appendChild(el('span', 'nearby__meta', r[4] + ' · ' + L.away.replace('{d}', fmt(x.d))));
           li.appendChild(body);
           var links = el('div', 'nearby__links');
           var a1 = el('a', 'nearby__link', L.go); a1.href = root + r[3] + '/#' + r[5]; links.appendChild(a1);
+          if (c15 && r[9]) { var aw = el('a', 'nearby__link nearby__link--wl', L.wikiloc); aw.href = r[9]; aw.target = '_blank'; aw.rel = 'noopener'; links.appendChild(aw); }
           if (r[7]) { var a2 = el('a', 'nearby__link nearby__link--map', L.map); a2.href = 'https://www.google.com/maps/d/viewer?mid=' + encodeURIComponent(r[7]); a2.target = '_blank'; a2.rel = 'noopener'; links.appendChild(a2); }
           li.appendChild(links);
           ul.appendChild(li);
@@ -318,6 +347,8 @@
       if (head.scrollIntoView) head.scrollIntoView({ block: 'nearest' });
     }).catch(function () { busy(false); say(L.network); });
   }
+
+  if (tipusSel) tipusSel.addEventListener('change', function () { if (last) show(last.lat, last.lon, last.where, last.addr); });
 
   locBtn.addEventListener('click', function () {
     if (!navigator.geolocation) { say(L.unsupported); return; }
@@ -343,6 +374,42 @@
       })
       .catch(function () { busy(false); say(L.network); });
   });
+})();
+
+// Canvi 15: el desplegable «Tipus de lloc de sortida» també filtra els blocs de cada curs (pàgines de ciutat)
+(function () {
+  var sel = document.querySelector('[data-tipus]');
+  if (!sel) return;
+  var status = document.querySelector('.tipus__status');
+  var blocks = Array.prototype.slice.call(document.querySelectorAll('details.tb'));
+  function apply() {
+    var v = sel.value, shown = 0;
+    blocks.forEach(function (d) {
+      var ok = !v || (' ' + d.getAttribute('data-cats') + ' ').indexOf(' ' + v + ' ') >= 0;
+      d.hidden = !ok;
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-tb-empty]'), function (e) {
+      var panel = e.closest('.block');
+      var vis = panel ? panel.querySelectorAll('details.tb:not([hidden])').length : 1;
+      e.hidden = !(v && !vis);
+    });
+    if (status) {
+      status.hidden = !v;
+      status.textContent = v ? status.getAttribute('data-text').replace('{tipus}', sel.options[sel.selectedIndex].text) : '';
+    }
+  }
+  sel.addEventListener('change', apply);
+  Array.prototype.forEach.call(document.querySelectorAll('[data-tb-all]'), function (b) {
+    b.addEventListener('click', function () { sel.value = ''; apply(); sel.dispatchEvent(new Event('change')); });
+  });
+  // Un enllaç a una ruta o a un bloc que el filtre amaga: es torna a «Tots els llocs»
+  function reveal() {
+    var id = decodeURIComponent(location.hash.slice(1));
+    var t = id && document.getElementById(id);
+    if (t && t.closest('details.tb[hidden]')) { sel.value = ''; apply(); }
+  }
+  window.addEventListener('hashchange', reveal);
+  reveal();
 })();
 
 // Filtre d'entitats (subpàgines amb moltes rutes): amaga les rutes que no coincideixen amb el text

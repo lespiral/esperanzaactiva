@@ -11,7 +11,7 @@
   <meta property="og:description" content="Zamora: 23 rutas a pie para hacer el tiempo de reflexión de cada paso.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
-<link rel="icon" type="image/png" sizes="48x48" href="../assets/img/favicon-48.png"><link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">  <link rel="stylesheet" href="../assets/site.css?v=1796567132">
+<link rel="icon" type="image/png" sizes="48x48" href="../assets/img/favicon-48.png"><link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">  <link rel="stylesheet" href="../assets/site.css?v=1796585693">
   <meta property="og:image" content="https://esperanzaactiva.org/assets/og/camins-og-general.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -82,11 +82,42 @@
 </svg></div>
 </div>
 
-<div class="band band--white tband tband--intro"><div class="wrap wrap--mid stack">
-  <nav class="jump" aria-label="Cursos en esta ciudad">
-    <p class="jump__h">Elige tu curso</p>
-    <ul>
-      <li><a href="#cuando-el-mundo"><span class="jump__art" aria-hidden="true"><svg viewBox="0 0 260 160" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+<div class="band band--white tband tband--c15"><div class="wrap wrap--mid stack">
+  <section class="nearby nearby--c15" data-nearby data-src="../assets/rutas-zamora.json" data-root="../" data-max="3" data-labels='{"away": "a {d}", "cities_path": "ciudades/", "course_go": "Ir al curso", "course_none": "Todav\u00eda no hay rutas de este curso.", "denied": "No hemos podido saber d\u00f3nde est\u00e1s. Puedes escribir una direcci\u00f3n.", "far": "Todav\u00eda no hay rutas de este curso cerca de ti: la m\u00e1s cercana est\u00e1 a {d}.", "go": "Ver la ruta", "here": "tu ubicaci\u00f3n", "locating": "Buscando tu ubicaci\u00f3n\u2026", "map": "Abrir el mapa", "near_n": ["{n} ruta cercana", "{n} rutas cercanas"], "network": "No hemos podido buscar la direcci\u00f3n ahora mismo. Int\u00e9ntalo de nuevo en unos minutos.", "note": "Las distancias son en l\u00ednea recta hasta el punto de inicio.", "notfound": "No encontramos esa direcci\u00f3n. Prueba con la calle y la poblaci\u00f3n.", "results": "Rutas que empiezan m\u00e1s cerca de {where}", "searching": "Buscando la direcci\u00f3n\u2026", "tipus_btn": "Ver todos los lugares", "tipus_none": "Ninguna ruta de este tipo en este curso.", "tipus_title": "{n} cercanas \u00b7 {tipus}", "tipus_try": "Prueba con \u00abTodos los lugares\u00bb o con otro tipo.", "unsupported": "Tu navegador no permite usar la ubicaci\u00f3n. Puedes escribir una direcci\u00f3n.", "warn_after": "O camina cerca de casa o por un lugar tranquilo.", "warn_before": "Por ahora, este curso no tiene rutas cerca de ti. Mira qu\u00e9 hay en tu ciudad o provincia:", "warn_generic": "Ver las ciudades con rutas", "warn_link": "Ver las rutas {de_where}", "wikiloc": "\u00c1brela en Wikiloc"}' aria-labelledby="nearby-h-ciutat">
+  <h2 class="nearby__title" id="nearby-h-ciutat">Encuentra las rutas más cercanas a ti</h2>
+  <p class="nearby__intro">Usa tu ubicación o escribe una dirección y te mostramos, para cada curso, las rutas que empiezan más cerca.</p>
+  <div class="nearby__form">
+    <button class="btn btn--primary nearby__locate" type="button"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z"/></svg>Usar mi ubicación</button>
+    <form class="nearby__addr" role="search">
+      <label class="nearby__label" for="nearby-q-ciutat">O escribe una dirección</label>
+      <div class="nearby__row">
+        <input class="nearby__input" id="nearby-q-ciutat" type="search" placeholder="Calle, número y población" autocomplete="street-address" enterkeyhint="search">
+        <button class="btn btn--outline nearby__go" type="submit">Buscar</button>
+      </div>
+    </form>
+  </div>
+  <p class="nearby__privacy">Tu ubicación no sale de tu dispositivo. Si escribes una dirección, se envía a Nominatim (OpenStreetMap) para localizarla.</p>
+  <div class="tipus">
+    <p class="tipus__q">¿Desde dónde quieres empezar a caminar?</p>
+    <div class="picker picker--tipus">
+      <label class="picker__label" for="tipus-ciutat"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z"/></svg><span>Tipo de lugar de salida</span></label>
+      <div class="picker__box">
+        <select id="tipus-ciutat" class="picker__select" data-tipus>
+          <option value="">Todos los lugares</option>
+<option value="miradors">Miradores</option>        </select>
+        <svg class="i picker__caret" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg>
+      </div>
+    </div>
+    <p class="tipus__status" role="status" aria-live="polite" data-text="Mostrando solo: {tipus}." hidden></p>
+  </div>
+  <p class="nearby__status" role="status" aria-live="polite"></p>
+  <div class="nearby__results" hidden></div>
+</section>
+  <nav class="c15cards" aria-labelledby="c15-cards-h">
+  <h2 class="c15cards__h" id="c15-cards-h">Elige tu curso</h2>
+  <ul class="c15cards__list">
+    <li class="c15card">
+      <span class="c15card__art" aria-hidden="true"><svg viewBox="0 0 260 160" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
 <rect width="260" height="160" fill="#c9dcd4"/>
 <circle cx="52" cy="34" r="3" fill="#f8f5ef"/><circle cx="214" cy="26" r="2.5" fill="#f8f5ef"/><circle cx="226" cy="120" r="3" fill="#f8f5ef"/><circle cx="30" cy="124" r="2.5" fill="#f8f5ef"/>
 <g transform="rotate(-18 130 82)"><ellipse cx="130" cy="82" rx="96" ry="26" fill="none" stroke="#e2c668" stroke-width="3" stroke-dasharray="1 9" stroke-linecap="round" opacity=".9"/></g>
@@ -96,8 +127,15 @@
 <path d="M150 56c6-2 12 0 12 6s-6 8-10 6-4-10-2-12Z" fill="#2e7561"/>
 <path d="M92 84c4 8-2 16-8 14" fill="none" stroke="#22604f" stroke-width="3" stroke-linecap="round"/>
 <circle cx="212" cy="62" r="7" fill="#e2c668"/><circle cx="212" cy="62" r="12" fill="#e2c668" opacity=".3"/>
-</svg></span><span><strong>Cuando el mundo te preocupa</strong><small>Crisis climática, ecoansiedad y futuro incierto</small><small class="jump__stats"><span class="jump__chip">6 rutas</span><span class="sr"> · </span><span class="jump__chip">1,3–1,5 km</span><span class="sr"> · </span><span class="jump__chip">17–22 min caminando</span></small></span></a></li>
-      <li><a href="#cuando-cuidarnos"><span class="jump__art" aria-hidden="true"><svg viewBox="0 0 260 160" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+</svg></span>
+      <h3 class="c15card__title">Cuando el mundo te preocupa</h3>
+      <p class="c15card__sub">Crisis climática, ecoansiedad y futuro incierto</p>
+      <p class="c15card__chips"><span class="jump__chip">6 rutas</span><span class="sr"> · </span><span class="jump__chip">1,3–1,5 km</span><span class="sr"> · </span><span class="jump__chip">17–22 min caminando</span></p>
+      <p class="c15card__origin">Salen de espacios naturales, miradores, parques, jardines y plazas: lugares abiertos donde detenerse y mirar el mundo que nos rodea.</p>
+      <a class="btn btn--light c15card__go" href="#cuando-el-mundo">Ver las 6 rutas</a>
+    </li>
+    <li class="c15card">
+      <span class="c15card__art" aria-hidden="true"><svg viewBox="0 0 260 160" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
 <rect width="260" height="160" fill="#f8efd2"/>
 <ellipse cx="130" cy="112" rx="112" ry="38" fill="#f1e3b0"/>
 <circle cx="130" cy="78" r="46" fill="#e2c668" opacity=".22"/><circle cx="130" cy="78" r="30" fill="#e2c668" opacity=".4"/><circle cx="130" cy="78" r="17" fill="#e2c668"/>
@@ -108,8 +146,15 @@
 <g transform="translate(214 110)"><circle cx="0" cy="-26" r="8" fill="#22604f"/><path d="M-11 22V-10a11 11 0 0 1 22 0V22Z" fill="#22604f"/></g>
 <g transform="translate(130 128)"><circle cx="0" cy="-26" r="8" fill="#11352c"/><path d="M-11 22V-10a11 11 0 0 1 22 0V22Z" fill="#11352c"/></g>
 </g>
-</svg></span><span><strong>Cuando cuidarnos es una tarea colectiva</strong><small>Apoyo mutuo, redes de cuidado y necesidad de conexión</small><small class="jump__stats"><span class="jump__chip">17 rutas</span><span class="sr"> · </span><span class="jump__chip">1,2–1,7 km</span><span class="sr"> · </span><span class="jump__chip">16–25 min caminando</span></small></span></a></li>
-      <li><a href="#cuando-la-vida"><span class="jump__art" aria-hidden="true"><svg viewBox="0 0 260 160" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+</svg></span>
+      <h3 class="c15card__title">Cuando cuidarnos es una tarea colectiva</h3>
+      <p class="c15card__sub">Apoyo mutuo, redes de cuidado y necesidad de conexión</p>
+      <p class="c15card__chips"><span class="jump__chip">17 rutas</span><span class="sr"> · </span><span class="jump__chip">1,2–1,7 km</span><span class="sr"> · </span><span class="jump__chip">16–25 min caminando</span></p>
+      <p class="c15card__origin">Salen de centros cívicos, asociaciones y otros equipamientos de la ciudad, lugares donde la comunidad se encuentra y se cuida.</p>
+      <a class="btn btn--light c15card__go" href="#cuando-cuidarnos">Ver las 17 rutas</a>
+    </li>
+    <li class="c15card c15card--off">
+      <span class="c15card__art" aria-hidden="true"><svg viewBox="0 0 260 160" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
 <rect width="260" height="160" fill="#e3eee9"/>
 <circle cx="168" cy="62" r="40" fill="#e2c668" opacity=".25"/><circle cx="168" cy="62" r="27" fill="#e2c668"/>
 <path d="M0 132C50 118 110 126 170 120S240 116 260 120V160H0Z" fill="#2e7561"/>
@@ -117,8 +162,12 @@
 <g fill="#f8f5ef"><circle cx="92" cy="66" r="22"/><circle cx="120" cy="56" r="28"/><circle cx="150" cy="68" r="20"/><rect x="72" y="66" width="98" height="22" rx="11"/></g>
 <g fill="none" stroke="#2e7561" stroke-width="3" stroke-linecap="round"><path d="M88 98l-5 14M106 98l-5 14M124 98l-5 14M142 98l-5 14M160 98l-5 14"/><path d="M97 110l-5 14M115 110l-5 14M133 110l-5 14M151 110l-5 14" opacity=".6"/></g>
 <g><rect x="214" y="106" width="3" height="22" fill="#11352c"/><circle cx="215.5" cy="102" r="12" fill="#11352c" opacity=".85"/></g>
-</svg></span><span><strong>Cuando la vida te desborda</strong><small>Ansiedad, duelo, conflictos y cansancio emocional</small><small class="jump__stats"><span class="jump__chip">Todavía no hay rutas de este curso</span></small></span></a></li>
-      <li><a href="#cuando-sostener"><span class="jump__art" aria-hidden="true"><svg viewBox="0 0 260 160" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+</svg></span>
+      <h3 class="c15card__title">Cuando la vida te desborda</h3>
+      <p class="c15card__sub">Ansiedad, duelo, conflictos y cansancio emocional</p>
+<p class="c15card__origin">Todavía no hay rutas de este curso</p>    </li>
+    <li class="c15card c15card--off">
+      <span class="c15card__art" aria-hidden="true"><svg viewBox="0 0 260 160" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
 <rect width="260" height="160" fill="#f1e3b0"/>
 <circle cx="214" cy="38" r="22" fill="#fcf8ea" opacity=".9"/>
 <path d="M0 124C60 110 130 120 190 114S240 110 260 114V160H0Z" fill="#2e7561"/>
@@ -132,10 +181,13 @@
 <path d="M186 134l-4-24h32l-4 24Z" fill="#6f5711"/>
 <g fill="#2e7561"><ellipse cx="198" cy="96" rx="7" ry="18" transform="rotate(-24 198 96)"/><ellipse cx="214" cy="94" rx="7" ry="18" transform="rotate(26 214 94)"/></g>
 <g fill="#22604f"><ellipse cx="206" cy="88" rx="6" ry="20"/></g>
-</svg></span><span><strong>Cuando sostener la vida se hace difícil</strong><small>Trabajo, vivienda, precariedad e incertidumbre económica</small><small class="jump__stats"><span class="jump__chip">Todavía no hay rutas de este curso</span></small></span></a></li>
-    </ul>
-  </nav>
-  <p class="langnote"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm16-40a8,8,0,0,1-8,8,16,16,0,0,1-16-16V128a8,8,0,0,1,0-16,16,16,0,0,1,16,16v40A8,8,0,0,1,144,176ZM112,84a12,12,0,1,1,12,12A12,12,0,0,1,112,84Z"/></svg><span>Rutas independientes. Son una propuesta de Esperanza Activa para caminar por tu cuenta. Los centros, entidades o equipamientos que aparecen como punto de salida, y sus gestores, no las organizan ni las recomiendan: solo son la referencia donde empieza y acaba la ruta. Antes de salir, valora el estado del camino, el tiempo y tus fuerzas, y camina a tu ritmo.</span></p>
+</svg></span>
+      <h3 class="c15card__title">Cuando sostener la vida se hace difícil</h3>
+      <p class="c15card__sub">Trabajo, vivienda, precariedad e incertidumbre económica</p>
+<p class="c15card__origin">Todavía no hay rutas de este curso</p>    </li>
+  </ul>
+</nav>
+<p class="langnote"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm16-40a8,8,0,0,1-8,8,16,16,0,0,1-16-16V128a8,8,0,0,1,0-16,16,16,0,0,1,16,16v40A8,8,0,0,1,144,176ZM112,84a12,12,0,1,1,12,12A12,12,0,0,1,112,84Z"/></svg><span>Rutas independientes. Son una propuesta de Esperanza Activa para caminar por tu cuenta. Los centros, entidades o equipamientos que aparecen como punto de salida, y sus gestores, no las organizan ni las recomiendan: solo son la referencia donde empieza y acaba la ruta. Antes de salir, valora el estado del camino, el tiempo y tus fuerzas, y camina a tu ritmo.</span></p>
 </div></div>
 
 <div class="band band--green tband tband--read"><div class="wrap wrap--mid">
@@ -389,7 +441,7 @@
     </div>
     <p>Para la ecoansiedad y la preocupación por el futuro.</p>
     <p><strong>6 rutas · 1,3–1,5 km · 17–22 min caminando</strong></p>
-<p>Un momento para reconectar con la naturaleza de fuera y la de dentro. Elige la que te quede más cerca y haz en ella el tiempo de reflexión de cada paso.</p>
+<p>Elige la que te quede más cerca y haz en ella el tiempo de reflexión de cada paso.</p>
     <p><small>Los espacios, entidades u organizaciones de salida no participan en las rutas ni las recomiendan: solo son su punto de partida.</small></p>
     <p class="block__actions">
 <span class="btn btn--soon">Próximamente</span>      <a class="btn btn--outline" href="../accion-climatica/">Vuelve al curso</a>
@@ -399,56 +451,55 @@
 <p class="note__p">Los tiempos son aproximados: caminando a un ritmo tranquilo y con pausas para descansar. Algunos caminos tienen escaleras o pendientes y no son accesibles para sillas de ruedas ni cochecitos.</p><p class="note__p">El punto de salida es solo el punto de referencia del recorrido. Más información en <a href="https://elarasocial.com/es/" target="_blank" rel="noopener">elarasocial.com</a>.</p>    </aside>
 
 
+<div class="tb__empty" data-tb-empty hidden><p><strong>Ninguna ruta de este tipo en este curso.</strong> Prueba con «Todos los lugares» o con otro tipo.</p><button class="btn btn--outline" type="button" data-tb-all>Ver todos los lugares</button></div><details class="tb" id="rutas-mon" data-cats="miradors" open>
+      <summary class="tb__sum"><span class="tb__t"><strong>Miradores</strong><small>6 rutas · rutas cortas que salen de un mirador y vuelven a él</small></span><svg class="i faq__caret" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary>
+      <div class="tb__body">
 
-
-    <div class="group" id="rutas-mon-rutas">
-      <details class="routes">
-        <summary><span class="routes__ic" aria-hidden="true"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z"/></svg></span><span class="routes__t"><strong>Las 6 rutas</strong></span><svg class="i faq__caret" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary>
+    <span class="anchor" id="rutas-mon-rutas"></span>
 <figure class="map">
 <div class="map__head"><p class="map__label"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M228.92,49.69a8,8,0,0,0-6.86-1.45L160.93,63.52,99.58,32.84a8,8,0,0,0-5.52-.6l-64,16A8,8,0,0,0,24,56V200a8,8,0,0,0,9.94,7.76l61.13-15.28,61.35,30.68A8.15,8.15,0,0,0,160,224a8,8,0,0,0,1.94-.24l64-16A8,8,0,0,0,232,200V56A8,8,0,0,0,228.92,49.69ZM104,52.94l48,24V203.06l-48-24ZM40,62.25l48-12v127.5l-48,12Zm176,131.5-48,12V78.25l48-12Z"/></svg>Zamora</p></div>  <div class="map__frame">
     <iframe data-src="https://www.google.com/maps/d/embed?mid=1FDh-hkhCG9uCS9lPHKet-qWi3CIyl_I&amp;ehbc=2E312F&amp;ll=41.5034,-5.7467&amp;z=12" title="Mapa: Zamora" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe><div class="map__consent"><p>El mapa de Google My Maps no se carga hasta que aceptes las cookies de mapas.</p><button type="button" class="btn btn--primary" data-consent="accept">Aceptar y ver los mapas</button></div>
   </div>
   <figcaption><a href="https://www.google.com/maps/d/viewer?mid=1FDh-hkhCG9uCS9lPHKet-qWi3CIyl_I" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,104a8,8,0,0,1-16,0V59.32l-66.33,66.34a8,8,0,0,1-11.32-11.32L196.68,48H152a8,8,0,0,1,0-16h64a8,8,0,0,1,8,8Zm-40,24a8,8,0,0,0-8,8v72H48V80h72a8,8,0,0,0,0-16H48A16,16,0,0,0,32,80V208a16,16,0,0,0,16,16H176a16,16,0,0,0,16-16V136A8,8,0,0,0,184,128Z"/></svg>Abrir el mapa a pantalla completa</a></figcaption>
-</figure>          <ol class="routes__list"><li class="route" id="cuando-el-mundo-ruta-951">
+</figure>    <ol class="routes__list tb__list"><li class="route" id="cuando-el-mundo-ruta-951">
   <span class="route__n" aria-hidden="true">951</span>
   <div class="route__body">
     <h4 class="route__name"><span class="sr">Ruta 951: </span>Mirador del Castillo</h4>
-<p class="route__start">Inicio y final: Mirador del Castillo</p>    <p class="route__info"><span class="route__chip">1,39 km</span><span class="sr"> · </span><span class="route__chip">17–21 min caminando</span><span class="sr"> · </span><span class="route__chip">25–40 min con pausas</span><span class="sr"> · </span><span class="route__chip">circular</span></p>
+<p class="route__start">Inicio y final: Mirador del Castillo</p><p class="route__type">Mirador</p>    <p class="route__info"><span class="route__chip">1,39 km</span><span class="sr"> · </span><span class="route__chip">17–21 min caminando</span><span class="sr"> · </span><span class="route__chip">25–40 min con pausas</span><span class="sr"> · </span><span class="route__chip">circular</span></p>
 <div class="route__links"><a class="route__go" href="https://www.google.com/maps/d/viewer?mid=1FDh-hkhCG9uCS9lPHKet-qWi3CIyl_I" target="_blank" rel="noopener" aria-label="Abrir el mapa de la ruta 951"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M228.92,49.69a8,8,0,0,0-6.86-1.45L160.93,63.52,99.58,32.84a8,8,0,0,0-5.52-.6l-64,16A8,8,0,0,0,24,56V200a8,8,0,0,0,9.94,7.76l61.13-15.28,61.35,30.68A8.15,8.15,0,0,0,160,224a8,8,0,0,0,1.94-.24l64-16A8,8,0,0,0,232,200V56A8,8,0,0,0,228.92,49.69ZM104,52.94l48,24V203.06l-48-24ZM40,62.25l48-12v127.5l-48,12Zm176,131.5-48,12V78.25l48-12Z"/></svg>Abrir el mapa</a><a class="route__wl" href="https://www.wikiloc.com/wikiloc/view.do?id=297991406" target="_blank" rel="noopener" aria-label="Abrir la ruta 951 en Wikiloc (pestaña nueva)"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,104a8,8,0,0,1-16,0V59.32l-66.33,66.34a8,8,0,0,1-11.32-11.32L196.68,48H152a8,8,0,0,1,0-16h64a8,8,0,0,1,8,8Zm-40,24a8,8,0,0,0-8,8v72H48V80h72a8,8,0,0,0,0-16H48A16,16,0,0,0,32,80V208a16,16,0,0,0,16,16H176a16,16,0,0,0,16-16V136A8,8,0,0,0,184,128Z"/></svg>Ábrela en Wikiloc</a></div>  </div>
 </li><li class="route" id="cuando-el-mundo-ruta-952">
   <span class="route__n" aria-hidden="true">952</span>
   <div class="route__body">
     <h4 class="route__name"><span class="sr">Ruta 952: </span>Mirador Ramos Carrión</h4>
-<p class="route__start">Inicio y final: Mirador Ramos Carrión</p>    <p class="route__info"><span class="route__chip">1,41 km</span><span class="sr"> · </span><span class="route__chip">17–22 min caminando</span><span class="sr"> · </span><span class="route__chip">25–40 min con pausas</span><span class="sr"> · </span><span class="route__chip">circular</span></p>
+<p class="route__start">Inicio y final: Mirador Ramos Carrión</p><p class="route__type">Mirador</p>    <p class="route__info"><span class="route__chip">1,41 km</span><span class="sr"> · </span><span class="route__chip">17–22 min caminando</span><span class="sr"> · </span><span class="route__chip">25–40 min con pausas</span><span class="sr"> · </span><span class="route__chip">circular</span></p>
 <div class="route__links"><a class="route__go" href="https://www.google.com/maps/d/viewer?mid=1FDh-hkhCG9uCS9lPHKet-qWi3CIyl_I" target="_blank" rel="noopener" aria-label="Abrir el mapa de la ruta 952"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M228.92,49.69a8,8,0,0,0-6.86-1.45L160.93,63.52,99.58,32.84a8,8,0,0,0-5.52-.6l-64,16A8,8,0,0,0,24,56V200a8,8,0,0,0,9.94,7.76l61.13-15.28,61.35,30.68A8.15,8.15,0,0,0,160,224a8,8,0,0,0,1.94-.24l64-16A8,8,0,0,0,232,200V56A8,8,0,0,0,228.92,49.69ZM104,52.94l48,24V203.06l-48-24ZM40,62.25l48-12v127.5l-48,12Zm176,131.5-48,12V78.25l48-12Z"/></svg>Abrir el mapa</a><a class="route__wl" href="https://www.wikiloc.com/wikiloc/view.do?id=297991410" target="_blank" rel="noopener" aria-label="Abrir la ruta 952 en Wikiloc (pestaña nueva)"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,104a8,8,0,0,1-16,0V59.32l-66.33,66.34a8,8,0,0,1-11.32-11.32L196.68,48H152a8,8,0,0,1,0-16h64a8,8,0,0,1,8,8Zm-40,24a8,8,0,0,0-8,8v72H48V80h72a8,8,0,0,0,0-16H48A16,16,0,0,0,32,80V208a16,16,0,0,0,16,16H176a16,16,0,0,0,16-16V136A8,8,0,0,0,184,128Z"/></svg>Ábrela en Wikiloc</a></div>  </div>
 </li><li class="route" id="cuando-el-mundo-ruta-953">
   <span class="route__n" aria-hidden="true">953</span>
   <div class="route__body">
     <h4 class="route__name"><span class="sr">Ruta 953: </span>Mirador de San Cipriano</h4>
-<p class="route__start">Inicio y final: Mirador de San Cipriano</p>    <p class="route__info"><span class="route__chip">1,38 km</span><span class="sr"> · </span><span class="route__chip">17–21 min caminando</span><span class="sr"> · </span><span class="route__chip">25–40 min con pausas</span><span class="sr"> · </span><span class="route__chip">circular</span></p>
+<p class="route__start">Inicio y final: Mirador de San Cipriano</p><p class="route__type">Mirador</p>    <p class="route__info"><span class="route__chip">1,38 km</span><span class="sr"> · </span><span class="route__chip">17–21 min caminando</span><span class="sr"> · </span><span class="route__chip">25–40 min con pausas</span><span class="sr"> · </span><span class="route__chip">circular</span></p>
 <div class="route__links"><a class="route__go" href="https://www.google.com/maps/d/viewer?mid=1FDh-hkhCG9uCS9lPHKet-qWi3CIyl_I" target="_blank" rel="noopener" aria-label="Abrir el mapa de la ruta 953"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M228.92,49.69a8,8,0,0,0-6.86-1.45L160.93,63.52,99.58,32.84a8,8,0,0,0-5.52-.6l-64,16A8,8,0,0,0,24,56V200a8,8,0,0,0,9.94,7.76l61.13-15.28,61.35,30.68A8.15,8.15,0,0,0,160,224a8,8,0,0,0,1.94-.24l64-16A8,8,0,0,0,232,200V56A8,8,0,0,0,228.92,49.69ZM104,52.94l48,24V203.06l-48-24ZM40,62.25l48-12v127.5l-48,12Zm176,131.5-48,12V78.25l48-12Z"/></svg>Abrir el mapa</a><a class="route__wl" href="https://www.wikiloc.com/wikiloc/view.do?id=297991412" target="_blank" rel="noopener" aria-label="Abrir la ruta 953 en Wikiloc (pestaña nueva)"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,104a8,8,0,0,1-16,0V59.32l-66.33,66.34a8,8,0,0,1-11.32-11.32L196.68,48H152a8,8,0,0,1,0-16h64a8,8,0,0,1,8,8Zm-40,24a8,8,0,0,0-8,8v72H48V80h72a8,8,0,0,0,0-16H48A16,16,0,0,0,32,80V208a16,16,0,0,0,16,16H176a16,16,0,0,0,16-16V136A8,8,0,0,0,184,128Z"/></svg>Ábrela en Wikiloc</a></div>  </div>
-</li><li class="route" id="cuando-el-mundo-ruta-954">
+</li></ol>
+<details class="tb__more"><summary class="btn btn--primary"><span class="tb__more-open">Ver las 6 rutas</span><span class="tb__more-close">Ver menos</span></summary>
+    <ol class="routes__list tb__list"><li class="route" id="cuando-el-mundo-ruta-954">
   <span class="route__n" aria-hidden="true">954</span>
   <div class="route__body">
     <h4 class="route__name"><span class="sr">Ruta 954: </span>Mirador de Puente Viejo</h4>
-<p class="route__start">Inicio y final: Mirador de Puente Viejo</p>    <p class="route__info"><span class="route__chip">1,45 km</span><span class="sr"> · </span><span class="route__chip">18–22 min caminando</span><span class="sr"> · </span><span class="route__chip">30–40 min con pausas</span><span class="sr"> · </span><span class="route__chip">circular</span></p>
+<p class="route__start">Inicio y final: Mirador de Puente Viejo</p><p class="route__type">Mirador</p>    <p class="route__info"><span class="route__chip">1,45 km</span><span class="sr"> · </span><span class="route__chip">18–22 min caminando</span><span class="sr"> · </span><span class="route__chip">30–40 min con pausas</span><span class="sr"> · </span><span class="route__chip">circular</span></p>
 <div class="route__links"><a class="route__go" href="https://www.google.com/maps/d/viewer?mid=1FDh-hkhCG9uCS9lPHKet-qWi3CIyl_I" target="_blank" rel="noopener" aria-label="Abrir el mapa de la ruta 954"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M228.92,49.69a8,8,0,0,0-6.86-1.45L160.93,63.52,99.58,32.84a8,8,0,0,0-5.52-.6l-64,16A8,8,0,0,0,24,56V200a8,8,0,0,0,9.94,7.76l61.13-15.28,61.35,30.68A8.15,8.15,0,0,0,160,224a8,8,0,0,0,1.94-.24l64-16A8,8,0,0,0,232,200V56A8,8,0,0,0,228.92,49.69ZM104,52.94l48,24V203.06l-48-24ZM40,62.25l48-12v127.5l-48,12Zm176,131.5-48,12V78.25l48-12Z"/></svg>Abrir el mapa</a><a class="route__wl" href="https://www.wikiloc.com/wikiloc/view.do?id=297989772" target="_blank" rel="noopener" aria-label="Abrir la ruta 954 en Wikiloc (pestaña nueva)"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,104a8,8,0,0,1-16,0V59.32l-66.33,66.34a8,8,0,0,1-11.32-11.32L196.68,48H152a8,8,0,0,1,0-16h64a8,8,0,0,1,8,8Zm-40,24a8,8,0,0,0-8,8v72H48V80h72a8,8,0,0,0,0-16H48A16,16,0,0,0,32,80V208a16,16,0,0,0,16,16H176a16,16,0,0,0,16-16V136A8,8,0,0,0,184,128Z"/></svg>Ábrela en Wikiloc</a></div>  </div>
 </li><li class="route" id="cuando-el-mundo-ruta-955">
   <span class="route__n" aria-hidden="true">955</span>
   <div class="route__body">
     <h4 class="route__name"><span class="sr">Ruta 955: </span>Mirador del Duero al Poniente</h4>
-<p class="route__start">Inicio y final: Mirador del Duero al Poniente</p>    <p class="route__info"><span class="route__chip">1,42 km</span><span class="sr"> · </span><span class="route__chip">18–22 min caminando</span><span class="sr"> · </span><span class="route__chip">30–40 min con pausas</span><span class="sr"> · </span><span class="route__chip">circular</span></p>
+<p class="route__start">Inicio y final: Mirador del Duero al Poniente</p><p class="route__type">Mirador</p>    <p class="route__info"><span class="route__chip">1,42 km</span><span class="sr"> · </span><span class="route__chip">18–22 min caminando</span><span class="sr"> · </span><span class="route__chip">30–40 min con pausas</span><span class="sr"> · </span><span class="route__chip">circular</span></p>
 <div class="route__links"><a class="route__go" href="https://www.google.com/maps/d/viewer?mid=1FDh-hkhCG9uCS9lPHKet-qWi3CIyl_I" target="_blank" rel="noopener" aria-label="Abrir el mapa de la ruta 955"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M228.92,49.69a8,8,0,0,0-6.86-1.45L160.93,63.52,99.58,32.84a8,8,0,0,0-5.52-.6l-64,16A8,8,0,0,0,24,56V200a8,8,0,0,0,9.94,7.76l61.13-15.28,61.35,30.68A8.15,8.15,0,0,0,160,224a8,8,0,0,0,1.94-.24l64-16A8,8,0,0,0,232,200V56A8,8,0,0,0,228.92,49.69ZM104,52.94l48,24V203.06l-48-24ZM40,62.25l48-12v127.5l-48,12Zm176,131.5-48,12V78.25l48-12Z"/></svg>Abrir el mapa</a><a class="route__wl" href="https://www.wikiloc.com/wikiloc/view.do?id=297989776" target="_blank" rel="noopener" aria-label="Abrir la ruta 955 en Wikiloc (pestaña nueva)"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,104a8,8,0,0,1-16,0V59.32l-66.33,66.34a8,8,0,0,1-11.32-11.32L196.68,48H152a8,8,0,0,1,0-16h64a8,8,0,0,1,8,8Zm-40,24a8,8,0,0,0-8,8v72H48V80h72a8,8,0,0,0,0-16H48A16,16,0,0,0,32,80V208a16,16,0,0,0,16,16H176a16,16,0,0,0,16-16V136A8,8,0,0,0,184,128Z"/></svg>Ábrela en Wikiloc</a></div>  </div>
 </li><li class="route" id="cuando-el-mundo-ruta-956">
   <span class="route__n" aria-hidden="true">956</span>
   <div class="route__body">
     <h4 class="route__name"><span class="sr">Ruta 956: </span>Mirador del Troncoso</h4>
-<p class="route__start">Inicio y final: Mirador del Troncoso</p>    <p class="route__info"><span class="route__chip">1,41 km</span><span class="sr"> · </span><span class="route__chip">17–22 min caminando</span><span class="sr"> · </span><span class="route__chip">25–40 min con pausas</span><span class="sr"> · </span><span class="route__chip">circular</span></p>
+<p class="route__start">Inicio y final: Mirador del Troncoso</p><p class="route__type">Mirador</p>    <p class="route__info"><span class="route__chip">1,41 km</span><span class="sr"> · </span><span class="route__chip">17–22 min caminando</span><span class="sr"> · </span><span class="route__chip">25–40 min con pausas</span><span class="sr"> · </span><span class="route__chip">circular</span></p>
 <div class="route__links"><a class="route__go" href="https://www.google.com/maps/d/viewer?mid=1FDh-hkhCG9uCS9lPHKet-qWi3CIyl_I" target="_blank" rel="noopener" aria-label="Abrir el mapa de la ruta 956"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M228.92,49.69a8,8,0,0,0-6.86-1.45L160.93,63.52,99.58,32.84a8,8,0,0,0-5.52-.6l-64,16A8,8,0,0,0,24,56V200a8,8,0,0,0,9.94,7.76l61.13-15.28,61.35,30.68A8.15,8.15,0,0,0,160,224a8,8,0,0,0,1.94-.24l64-16A8,8,0,0,0,232,200V56A8,8,0,0,0,228.92,49.69ZM104,52.94l48,24V203.06l-48-24ZM40,62.25l48-12v127.5l-48,12Zm176,131.5-48,12V78.25l48-12Z"/></svg>Abrir el mapa</a><a class="route__wl" href="https://www.wikiloc.com/wikiloc/view.do?id=297989780" target="_blank" rel="noopener" aria-label="Abrir la ruta 956 en Wikiloc (pestaña nueva)"><svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,104a8,8,0,0,1-16,0V59.32l-66.33,66.34a8,8,0,0,1-11.32-11.32L196.68,48H152a8,8,0,0,1,0-16h64a8,8,0,0,1,8,8Zm-40,24a8,8,0,0,0-8,8v72H48V80h72a8,8,0,0,0,0-16H48A16,16,0,0,0,32,80V208a16,16,0,0,0,16,16H176a16,16,0,0,0,16-16V136A8,8,0,0,0,184,128Z"/></svg>Ábrela en Wikiloc</a></div>  </div>
-</li></ol>
-      </details>
-    </div>
-  </section>
+</li></ol></details></div></details>  </section>
   <section class="panel block block--empty" id="cuando-cuidarnos" aria-labelledby="h-cuando-cuidarnos">
     <div class="panel__head">
       <span class="panel__icon panel__icon--art" aria-hidden="true"><svg viewBox="0 0 260 160" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
@@ -467,14 +518,14 @@
     </div>
     <p>Para la soledad, el cansancio emocional y la falta de espacios donde sentirte escuchado/a.</p>
     <p><strong>17 rutas · 1,2–1,7 km · 16–25 min caminando</strong></p>
-<p>Salen de espacios donde la gente se encuentra, se acompaña y se da apoyo, o donde se crea comunidad. Elige la que te quede más cerca y haz en ella el tiempo de reflexión de cada paso.</p>
+<p>Elige la que te quede más cerca y haz en ella el tiempo de reflexión de cada paso.</p>
     <p><small>Los espacios, entidades u organizaciones de salida no participan en las rutas ni las recomiendan: solo son su punto de partida.</small></p>
     <p class="block__actions">
 <span class="btn btn--soon">Próximamente</span>      <a class="btn btn--outline" href="../cuidado-colectivo/">Vuelve al curso</a>
     </p>
 <p class="block__actions"><a class="btn btn--primary" href="../rutas-centros-educativos/castilla-y-leon/#zamora-zamora">Ver las 17 rutas de Zamora <svg class="i" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a></p>
 
-
+<div class="tb__empty" data-tb-empty hidden><p><strong>Ninguna ruta de este tipo en este curso.</strong> Prueba con «Todos los lugares» o con otro tipo.</p><button class="btn btn--outline" type="button" data-tb-all>Ver todos los lugares</button></div>
 
   </section>
   <section class="panel block block--empty" id="cuando-la-vida" aria-labelledby="h-cuando-la-vida">
@@ -988,6 +1039,6 @@
     </div>
   </div>
 
-  <script src="../assets/site.js?v=1796567132" defer></script>
+  <script src="../assets/site.js?v=1796585693" defer></script>
 </body>
 </html>
