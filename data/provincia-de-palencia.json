@@ -163,6 +163,7 @@
               "routes": [
                 {
                   "n": 1970,
+                  "tipus": "miradors",
                   "name": "Observatorio Laguna de Pedraza",
                   "start": "Inicio y final: Observatorio Laguna de Pedraza",
                   "info": "1,30 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",

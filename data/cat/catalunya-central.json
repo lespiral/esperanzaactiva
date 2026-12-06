@@ -43,6 +43,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Kult",
                   "info": "1,97 km · 23–30 min caminant · circular",
                   "address": "Carrer de la Foneria, 5–7, baixos, Manresa",
@@ -60,6 +61,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "economia-social",
                   "name": "Casa de la Música de Manresa",
                   "info": "1,94 km · 23–30 min caminant · circular",
                   "address": "Carrer de Mossèn Jacint Verdaguer, 21, Manresa",
@@ -68,6 +70,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "economia-social",
                   "name": "Frescoop",
                   "info": "1,73 km · 20–26 min caminant · circular",
                   "address": "Carrer de Sallent, 28, Manresa",
@@ -118,6 +121,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Mixité",
                   "info": "1,82 km · 21–28 min caminant · circular",
                   "address": "Carrer de Barcelona, 40, Tona",
@@ -2144,6 +2148,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Aula Municipal de Música de Santa Maria d'Oló",
                   "info": "1,62 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer de Barcelona, 15, Santa Maria d'Oló",
@@ -4315,6 +4320,7 @@
               "routes": [
                 {
                   "n": 1138,
+                  "tipus": "miradors",
                   "name": "Miranda dels Ermitans",
                   "start": "Inici i final: Miranda dels Ermitans",
                   "info": "1,23 km · 15–19 min caminant · 25–40 min amb pauses · circular",

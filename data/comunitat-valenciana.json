@@ -72,6 +72,7 @@
               "routes": [
                 {
                   "n": 1059,
+                  "tipus": "miradors",
                   "name": "Tarima del Río",
                   "start": "Inicio y final: Tarima del Río",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -508,6 +509,7 @@
                 },
                 {
                   "n": 1107,
+                  "tipus": "miradors",
                   "name": "Balcón del Mediterráneo",
                   "start": "Inicio y final: Balcón del Mediterráneo",
                   "info": "1,48 km · 18–23 min caminando · 30–45 min con pausas · circular",

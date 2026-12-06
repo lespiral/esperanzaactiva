@@ -75,6 +75,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "economia-social",
                   "name": "Economia del Bé Comú",
                   "info": "1,97 km · 23–30 min caminant · circular",
                   "address": "Carrer de Saragossa, 27 (Centre Cívic Palau), Girona",
@@ -83,6 +84,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "economia-social",
                   "name": "La Juganera",
                   "info": "1,97 km · 23–30 min caminant · circular",
                   "address": "Carrer Nou, 4, Girona",
@@ -114,6 +116,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "economia-social",
                   "name": "Ilabso (actualment Olma) i Som Provisionals",
                   "info": "1,88 km · 22–29 min caminant · circular",
                   "address": "Carrer de Sant Antoni, 1 (Factoria Cultural Coma Cros, viver d'empreses), Salt",
@@ -122,6 +125,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "economia-social",
                   "name": "Eina Activa",
                   "info": "1,98 km · 23–30 min caminant · circular",
                   "address": "Carrer Major, 334, Salt",
@@ -6051,6 +6055,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "equipaments",
                   "name": "Aula de Música Municipal de Tossa de Mar",
                   "info": "1,37 km · 16–21 min caminant · 25–40 min amb pauses · circular",
                   "address": "Avinguda del Pelegrí, 8, Tossa de Mar",

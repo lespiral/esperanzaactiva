@@ -36,6 +36,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Animació en Acció",
                   "info": "2,14 km · 25–33 min caminant · circular",
                   "address": "Carrer d'Avall, 6, 2n 1a, el Pont de Suert",
@@ -253,6 +254,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Aula de Música Municipal d'Oliana",
                   "info": "1,54 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Germà Frederic, s/n, Oliana",

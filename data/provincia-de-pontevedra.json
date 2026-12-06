@@ -132,6 +132,7 @@
               "routes": [
                 {
                   "n": 1618,
+                  "tipus": "miradors",
                   "name": "Banco Panorámico de Noalla",
                   "start": "Inicio y final: Banco Panorámico de Noalla",
                   "info": "1,54 km · 19–24 min caminando · 30–45 min con pausas · circular",
@@ -267,6 +268,7 @@
               "routes": [
                 {
                   "n": 1628,
+                  "tipus": "miradors",
                   "name": "Baixada a Cruzada",
                   "start": "Inicio y final: Baixada a Cruzada",
                   "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · circular",

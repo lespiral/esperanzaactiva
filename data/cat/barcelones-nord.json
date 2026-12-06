@@ -36,6 +36,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Unió Segones Oportunitats",
                   "info": "2,25 km · 27–34 min caminant · circular",
                   "address": "Carrer del General Moragues, 5, Badalona",
@@ -44,6 +45,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "economia-social",
                   "name": "Gramagraf",
                   "info": "1,75 km · 20–27 min caminant · circular",
                   "address": "Carrer dels Corders, 22–28, Badalona",
@@ -70,6 +72,7 @@
                 },
                 {
                   "n": 5,
+                  "tipus": "economia-social",
                   "name": "La Page Original",
                   "info": "1,86 km · 22–28 min caminant · circular",
                   "address": "Carrer de Santa Anna, 16, Badalona",
@@ -134,6 +137,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "economia-social",
                   "name": "Àgora Desenvolupament Personal",
                   "info": "2,13 km · 25–32 min caminant · circular",
                   "address": "Carrer de Sant Jeroni, 61, Santa Coloma de Gramenet",
@@ -156,6 +160,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Tallers Guinardó",
                   "info": "2,17 km · 25–33 min caminant · circular",
                   "address": "Via Trajana, 15, Sant Adrià de Besòs",

@@ -36,6 +36,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Ateneu Informàtic",
                   "info": "1,83 km · 21–28 min caminant · circular",
                   "address": "Carrer de Teodor González, 31, baixos, Tortosa",
@@ -58,6 +59,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "economia-social",
                   "name": "EPI Energia per la Igualtat",
                   "info": "1,83 km · 22–28 min caminant · circular",
                   "address": "Carrer Primer de Maig, 1, 3r B, Amposta",
@@ -1779,6 +1781,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "equipaments",
                   "name": "Aula Municipal de Música de la Torre de l'Espanyol",
                   "info": "1,77 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Balmes, 7, 1r 2a, La Torre de l'Espanyol",

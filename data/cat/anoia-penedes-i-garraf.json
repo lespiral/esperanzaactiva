@@ -2303,6 +2303,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Aula Municipal de Música del Bruc",
                   "info": "1,27 km · 15–19 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer del Bruc del Mig, 55 \"Can Casas\", El Bruc",

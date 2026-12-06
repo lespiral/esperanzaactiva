@@ -54,6 +54,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "economia-social",
                   "name": "Ateneu Candela",
                   "info": "1,91 km · 22–29 min caminant · circular",
                   "address": "Carrer de Montserrat, 136, Terrassa",
@@ -62,6 +63,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "economia-social",
                   "name": "Vesc",
                   "info": "1,75 km · 20–27 min caminant · circular",
                   "address": "Carrer de Sant Gaietà, 76, Terrassa",
@@ -107,6 +109,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "GRACER",
                   "info": "1,56 km · 18–24 min caminant · circular",
                   "address": "Carrer d'Enric Granados, 77–79, Barberà del Vallès",

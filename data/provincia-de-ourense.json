@@ -434,6 +434,7 @@
               "routes": [
                 {
                   "n": 1582,
+                  "tipus": "miradors",
                   "name": "Os Balcóns de Madrid",
                   "start": "Inicio y final: Os Balcóns de Madrid",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -457,6 +458,7 @@
               "routes": [
                 {
                   "n": 1584,
+                  "tipus": "miradors",
                   "name": "A Cadeira da Raína",
                   "start": "Inicio y final: A Cadeira da Raína",
                   "info": "1,35 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",

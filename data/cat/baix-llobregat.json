@@ -234,6 +234,7 @@
                 },
                 {
                   "n": 1142,
+                  "tipus": "miradors",
                   "name": "Miranda de Santa Magdalena",
                   "start": "Inici i final: Miranda de Santa Magdalena",
                   "info": "1,39 km · 17–21 min caminant · 25–40 min amb pauses · anada i tornada",
@@ -261,6 +262,7 @@
               "routes": [
                 {
                   "n": 1175,
+                  "tipus": "miradors",
                   "name": "Balcó de Montserrat",
                   "start": "Inici i final: Balcó de Montserrat",
                   "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",

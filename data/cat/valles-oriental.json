@@ -36,6 +36,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "La Clau Baix Montseny",
                   "info": "2,04 km · 24–31 min caminant · circular",
                   "address": "Carrer d'Alguersuari, 16, Sant Celoni",
@@ -49,6 +50,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Afadis Baix Montseny",
                   "info": "2,10 km · 25–32 min caminant · circular",
                   "address": "Passeig del Doctor Barri, 2, Santa Maria de Palautordera",
@@ -62,6 +64,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "La Magrana Vallesana",
                   "info": "2,00 km · 23–30 min caminant · circular",
                   "address": "Carrer de Joan Pere Fontanella, 45, Granollers",

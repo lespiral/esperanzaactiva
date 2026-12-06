@@ -64,6 +64,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Leader Ponent",
                   "info": "1,74 km · 20–27 min caminant · circular",
                   "address": "Carrer de Prat de la Riba, 1, Mollerussa",
@@ -91,6 +92,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Btàctic",
                   "info": "1,59 km · 19–24 min caminant · circular",
                   "address": "Avinguda de Balmes, 34, 4t 1a B, Lleida",
@@ -108,6 +110,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "economia-social",
                   "name": "La Baldufa Teatre",
                   "info": "1,71 km · 20–26 min caminant · circular",
                   "address": "Carrer del Músic Vivaldi, 12, baixos, Lleida",
@@ -125,6 +128,7 @@
                 },
                 {
                   "n": 5,
+                  "tipus": "economia-social",
                   "name": "La Cristaleria Espai Esportiu",
                   "info": "1,69 km · 20–26 min caminant · circular",
                   "address": "Carrer de Sant Pere Claver, 4, Lleida",
@@ -138,6 +142,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "La Boqueria Taller d'Arquitectura",
                   "info": "1,75 km · 20–27 min caminant · circular",
                   "address": "Carrer d'Urgell, 57, baixos, Tàrrega",
@@ -1237,6 +1242,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "equipaments",
                   "name": "Aula Municipal de Música d'Artesa de Segre",
                   "info": "1,51 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Mare de Déu del Pla, 25, Artesa de Segre",
@@ -1368,6 +1374,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "equipaments",
                   "name": "Aula Municipal de Música d'Ivars d'Urgell",
                   "info": "1,81 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Felip Rodés, 8, Ivars d'Urgell",

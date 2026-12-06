@@ -101,6 +101,7 @@
               "routes": [
                 {
                   "n": 5531,
+                  "tipus": "miradors",
                   "name": "Zona de Acampada Presa de las Niñas",
                   "start": "Inicio y final: Zona de Acampada Presa de las Niñas",
                   "info": "1,11 km · 14–17 min caminando · 25–35 min con pausas · circular",
@@ -108,6 +109,7 @@
                 },
                 {
                   "n": 5532,
+                  "tipus": "miradors",
                   "name": "Zona de Acampada Bailico",
                   "start": "Inicio y final: Zona de Acampada Bailico",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -175,6 +177,7 @@
                 },
                 {
                   "n": 5537,
+                  "tipus": "miradors",
                   "name": "Zona de Acampada Alto del Morro de Santiago",
                   "start": "Inicio y final: Zona de Acampada Alto del Morro de Santiago",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",

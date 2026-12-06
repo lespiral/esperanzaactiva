@@ -114,6 +114,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Aprodisca",
                   "info": "1,72 km · 20–26 min caminant · circular",
                   "address": "Carrer de Josep Maria Poblet, 1, Montblanc",
@@ -127,6 +128,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Museu de la Vida Rural (actualment Museu Terra)",
                   "info": "1,90 km · 22–29 min caminant · circular",
                   "address": "Carretera de Montblanc, 35, l'Espluga de Francolí",
@@ -3520,6 +3522,7 @@
               "routes": [
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Òrgan Gestor del Complex Educatiu de Tarragona",
                   "info": "1,55 km · 19–23 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carretera de Salou, s/n, Tarragona",
