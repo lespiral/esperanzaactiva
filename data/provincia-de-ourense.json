@@ -44,6 +44,7 @@
               "routes": [
                 {
                   "n": 1552,
+                  "tipus": "miradors",
                   "name": "Miradouro das Fechas do Malho",
                   "start": "Inicio y final: Miradouro das Fechas do Malho",
                   "info": "1,44 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -51,6 +52,7 @@
                 },
                 {
                   "n": 1554,
+                  "tipus": "miradors",
                   "name": "Miradoiro do Pedreiriño",
                   "start": "Inicio y final: Miradoiro do Pedreiriño",
                   "info": "1,07 km · 13–17 min caminando · 25–35 min con pausas · circular",
@@ -64,6 +66,7 @@
               "routes": [
                 {
                   "n": 1553,
+                  "tipus": "miradors",
                   "name": "Miradoiro do Carballón",
                   "start": "Inicio y final: Miradoiro do Carballón",
                   "info": "1,11 km · 14–17 min caminando · 25–35 min con pausas · ida y vuelta",
@@ -77,6 +80,7 @@
               "routes": [
                 {
                   "n": 1555,
+                  "tipus": "miradors",
                   "name": "Miradoiro de A Chaira",
                   "start": "Inicio y final: Miradoiro de A Chaira",
                   "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -91,6 +95,7 @@
               "routes": [
                 {
                   "n": 1556,
+                  "tipus": "miradors",
                   "name": "Miradoiro de Requiás",
                   "start": "Inicio y final: Miradoiro de Requiás",
                   "info": "1,76 km · 22–27 min caminando · 30–45 min con pausas · circular",
@@ -104,6 +109,7 @@
               "routes": [
                 {
                   "n": 1557,
+                  "tipus": "miradors",
                   "name": "Miradoiro da Martiñá",
                   "start": "Inicio y final: Miradoiro da Martiñá",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -118,6 +124,7 @@
               "routes": [
                 {
                   "n": 1558,
+                  "tipus": "miradors",
                   "name": "Miradoiro de Falán",
                   "start": "Inicio y final: Miradoiro de Falán",
                   "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -132,6 +139,7 @@
               "routes": [
                 {
                   "n": 1559,
+                  "tipus": "miradors",
                   "name": "Miradoiro do Briñal",
                   "start": "Inicio y final: Miradoiro do Briñal",
                   "info": "1,44 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -146,6 +154,7 @@
               "routes": [
                 {
                   "n": 1560,
+                  "tipus": "miradors",
                   "name": "Miradoiro Terras de Celanova",
                   "start": "Inicio y final: Miradoiro Terras de Celanova",
                   "info": "1,70 km · 21–26 min caminando · 30–45 min con pausas · circular",
@@ -159,6 +168,7 @@
               "routes": [
                 {
                   "n": 1561,
+                  "tipus": "miradors",
                   "name": "Miradoiro San Cibrao",
                   "start": "Inicio y final: Miradoiro San Cibrao",
                   "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -187,6 +197,7 @@
               "routes": [
                 {
                   "n": 1562,
+                  "tipus": "miradors",
                   "name": "Miradoiro de Montealegre",
                   "start": "Inicio y final: Miradoiro de Montealegre",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -194,6 +205,7 @@
                 },
                 {
                   "n": 1563,
+                  "tipus": "miradors",
                   "name": "Miradoiro da Batundeira",
                   "start": "Inicio y final: Miradoiro da Batundeira",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -201,6 +213,7 @@
                 },
                 {
                   "n": 1564,
+                  "tipus": "miradors",
                   "name": "Miradoiro das Marmitas de Xigante",
                   "start": "Inicio y final: Miradoiro das Marmitas de Xigante",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -216,6 +229,7 @@
               "routes": [
                 {
                   "n": 1565,
+                  "tipus": "miradors",
                   "name": "Miradoiro del Castillo de Sandiás",
                   "start": "Inicio y final: Miradoiro del Castillo de Sandiás",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -229,6 +243,7 @@
               "routes": [
                 {
                   "n": 1566,
+                  "tipus": "miradors",
                   "name": "Miradoiro Casdavil",
                   "start": "Inicio y final: Miradoiro Casdavil",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -242,6 +257,7 @@
               "routes": [
                 {
                   "n": 1567,
+                  "tipus": "miradors",
                   "name": "Miradoiro da Campaza",
                   "start": "Inicio y final: Miradoiro da Campaza",
                   "info": "1,40 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -249,6 +265,7 @@
                 },
                 {
                   "n": 1568,
+                  "tipus": "miradors",
                   "name": "Miradoiro O Bambán do Solpor",
                   "start": "Inicio y final: Miradoiro O Bambán do Solpor",
                   "info": "1,66 km · 20–25 min caminando · 30–45 min con pausas · circular",
@@ -256,6 +273,7 @@
                 },
                 {
                   "n": 1569,
+                  "tipus": "miradors",
                   "name": "Miradoiro da Lampa",
                   "start": "Inicio y final: Miradoiro da Lampa",
                   "info": "1,78 km · 22–27 min caminando · 30–45 min con pausas · circular",
@@ -263,6 +281,7 @@
                 },
                 {
                   "n": 1570,
+                  "tipus": "miradors",
                   "name": "Mirador Presa de Santo Estevo",
                   "start": "Inicio y final: Mirador Presa de Santo Estevo",
                   "info": "1,32 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -270,6 +289,7 @@
                 },
                 {
                   "n": 1571,
+                  "tipus": "miradors",
                   "name": "Miradoiro da Ribeira Sacra",
                   "start": "Inicio y final: Miradoiro da Ribeira Sacra",
                   "info": "1,32 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -298,6 +318,7 @@
               "routes": [
                 {
                   "n": 1572,
+                  "tipus": "miradors",
                   "name": "Miradoiro Banco da Ribeira Sacra",
                   "start": "Inicio y final: Miradoiro Banco da Ribeira Sacra",
                   "info": "1,34 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -306,6 +327,7 @@
                 },
                 {
                   "n": 1573,
+                  "tipus": "miradors",
                   "name": "Miradoiro de Pé do Home",
                   "start": "Inicio y final: Miradoiro de Pé do Home",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -313,6 +335,7 @@
                 },
                 {
                   "n": 1575,
+                  "tipus": "miradors",
                   "name": "Miradoiro de As Escadas",
                   "start": "Inicio y final: Miradoiro de As Escadas",
                   "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -320,6 +343,7 @@
                 },
                 {
                   "n": 1576,
+                  "tipus": "miradors",
                   "name": "Miradoiro de Vilouxe",
                   "start": "Inicio y final: Miradoiro de Vilouxe",
                   "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -335,6 +359,7 @@
               "routes": [
                 {
                   "n": 1574,
+                  "tipus": "miradors",
                   "name": "Miradoiro da Serra de San Mamede",
                   "start": "Inicio y final: Miradoiro da Serra de San Mamede",
                   "info": "1,48 km · 18–23 min caminando · 30–45 min con pausas · circular",
@@ -348,6 +373,7 @@
               "routes": [
                 {
                   "n": 1577,
+                  "tipus": "miradors",
                   "name": "Miradoiro da Cividá",
                   "start": "Inicio y final: Miradoiro da Cividá",
                   "info": "1,47 km · 18–23 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -355,6 +381,7 @@
                 },
                 {
                   "n": 1578,
+                  "tipus": "miradors",
                   "name": "Miradoiro Pena da Cividá",
                   "start": "Inicio y final: Miradoiro Pena da Cividá",
                   "info": "1,79 km · 22–27 min caminando · 30–45 min con pausas · circular",
@@ -362,6 +389,7 @@
                 },
                 {
                   "n": 1579,
+                  "tipus": "miradors",
                   "name": "Miradoiro Cañón del Sil",
                   "start": "Inicio y final: Miradoiro Cañón del Sil",
                   "info": "1,28 km · 16–20 min caminando · 25–40 min con pausas · circular",
@@ -369,6 +397,7 @@
                 },
                 {
                   "n": 1580,
+                  "tipus": "miradors",
                   "name": "Miradoiro As Fontiñas",
                   "start": "Inicio y final: Miradoiro As Fontiñas",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -376,6 +405,7 @@
                 },
                 {
                   "n": 1581,
+                  "tipus": "miradors",
                   "name": "Miradoiro O Fental",
                   "start": "Inicio y final: Miradoiro O Fental",
                   "info": "1,34 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -411,6 +441,7 @@
                 },
                 {
                   "n": 1583,
+                  "tipus": "miradors",
                   "name": "Miradoiro do Curral Do Penso",
                   "start": "Inicio y final: Miradoiro do Curral Do Penso",
                   "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -439,6 +470,7 @@
               "routes": [
                 {
                   "n": 1585,
+                  "tipus": "miradors",
                   "name": "Mirador Banco Séntate Comigo",
                   "start": "Inicio y final: Mirador Banco Séntate Comigo",
                   "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -446,6 +478,7 @@
                 },
                 {
                   "n": 1586,
+                  "tipus": "miradors",
                   "name": "Miradoiro das Estrelas",
                   "start": "Inicio y final: Miradoiro das Estrelas",
                   "info": "1,50 km · 18–23 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -460,6 +493,7 @@
               "routes": [
                 {
                   "n": 1587,
+                  "tipus": "miradors",
                   "name": "Miradoiro da Chaira das Lamas",
                   "start": "Inicio y final: Miradoiro da Chaira das Lamas",
                   "info": "1,46 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -473,6 +507,7 @@
               "routes": [
                 {
                   "n": 1588,
+                  "tipus": "miradors",
                   "name": "Miradoiro do Vilariño de Conso",
                   "start": "Inicio y final: Miradoiro do Vilariño de Conso",
                   "info": "1,24 km · 15–19 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -480,6 +515,7 @@
                 },
                 {
                   "n": 1590,
+                  "tipus": "miradors",
                   "name": "Mirador do Cenza",
                   "start": "Inicio y final: Mirador do Cenza",
                   "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -487,6 +523,7 @@
                 },
                 {
                   "n": 1591,
+                  "tipus": "miradors",
                   "name": "Mirador Penedo Redondo",
                   "start": "Inicio y final: Mirador Penedo Redondo",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -500,6 +537,7 @@
               "routes": [
                 {
                   "n": 1589,
+                  "tipus": "miradors",
                   "name": "Mirador Fervenza da Cidadela",
                   "start": "Inicio y final: Mirador Fervenza da Cidadela",
                   "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -528,6 +566,7 @@
               "routes": [
                 {
                   "n": 1592,
+                  "tipus": "miradors",
                   "name": "Mirador Poza Mora",
                   "start": "Inicio y final: Mirador Poza Mora",
                   "info": "1,34 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -543,6 +582,7 @@
               "routes": [
                 {
                   "n": 1593,
+                  "tipus": "miradors",
                   "name": "Mirador do Pensado Solitario",
                   "start": "Inicio y final: Mirador do Pensado Solitario",
                   "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -550,6 +590,7 @@
                 },
                 {
                   "n": 1595,
+                  "tipus": "miradors",
                   "name": "Mirador Quintela do Pando",
                   "start": "Inicio y final: Mirador Quintela do Pando",
                   "info": "1,44 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -557,6 +598,7 @@
                 },
                 {
                   "n": 1596,
+                  "tipus": "miradors",
                   "name": "Mirador de San Cibrao",
                   "start": "Inicio y final: Mirador de San Cibrao",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -564,6 +606,7 @@
                 },
                 {
                   "n": 1597,
+                  "tipus": "miradors",
                   "name": "Mirador de Viana do Bolo",
                   "start": "Inicio y final: Mirador de Viana do Bolo",
                   "info": "1,13 km · 14–17 min caminando · 25–35 min con pausas · ida y vuelta",
@@ -571,6 +614,7 @@
                 },
                 {
                   "n": 1598,
+                  "tipus": "miradors",
                   "name": "Miradoiro de Caldesiños",
                   "start": "Inicio y final: Miradoiro de Caldesiños",
                   "info": "1,40 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -579,6 +623,7 @@
                 },
                 {
                   "n": 1599,
+                  "tipus": "miradors",
                   "name": "Mirador Embalse do Bao",
                   "start": "Inicio y final: Mirador Embalse do Bao",
                   "info": "1,17 km · 15–18 min caminando · 25–40 min con pausas · circular",
@@ -586,6 +631,7 @@
                 },
                 {
                   "n": 1600,
+                  "tipus": "miradors",
                   "name": "Mirador Do Bibei",
                   "start": "Inicio y final: Mirador Do Bibei",
                   "info": "1,33 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -599,6 +645,7 @@
               "routes": [
                 {
                   "n": 1594,
+                  "tipus": "miradors",
                   "name": "Mirador de Tuxe",
                   "start": "Inicio y final: Mirador de Tuxe",
                   "info": "1,34 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -627,6 +674,7 @@
               "routes": [
                 {
                   "n": 1601,
+                  "tipus": "miradors",
                   "name": "Mirador de Valdín",
                   "start": "Inicio y final: Mirador de Valdín",
                   "info": "1,73 km · 21–26 min caminando · 30–45 min con pausas · circular",
@@ -634,6 +682,7 @@
                 },
                 {
                   "n": 1602,
+                  "tipus": "miradors",
                   "name": "Mirador de Xares",
                   "start": "Inicio y final: Mirador de Xares",
                   "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -641,6 +690,7 @@
                 },
                 {
                   "n": 1603,
+                  "tipus": "miradors",
                   "name": "Mirador de Morteira",
                   "start": "Inicio y final: Mirador de Morteira",
                   "info": "1,47 km · 18–23 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -654,6 +704,7 @@
               "routes": [
                 {
                   "n": 1604,
+                  "tipus": "miradors",
                   "name": "Miradoiro A Escrita",
                   "start": "Inicio y final: Miradoiro A Escrita",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -661,6 +712,7 @@
                 },
                 {
                   "n": 1605,
+                  "tipus": "miradors",
                   "name": "Miradoiro de Covas II",
                   "start": "Inicio y final: Miradoiro de Covas II",
                   "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -668,6 +720,7 @@
                 },
                 {
                   "n": 1606,
+                  "tipus": "miradors",
                   "name": "Miradoiro de Covas",
                   "start": "Inicio y final: Miradoiro de Covas",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -675,6 +728,7 @@
                 },
                 {
                   "n": 1607,
+                  "tipus": "miradors",
                   "name": "Miradoiro A Portela",
                   "start": "Inicio y final: Miradoiro A Portela",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -682,6 +736,7 @@
                 },
                 {
                   "n": 1608,
+                  "tipus": "miradors",
                   "name": "Miradoiro de Pardellán",
                   "start": "Inicio y final: Miradoiro de Pardellán",
                   "info": "1,47 km · 18–23 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -689,6 +744,7 @@
                 },
                 {
                   "n": 1609,
+                  "tipus": "miradors",
                   "name": "Miradoiro da Cruz",
                   "start": "Inicio y final: Miradoiro da Cruz",
                   "info": "1,51 km · 19–23 min caminando · 30–45 min con pausas · ida y vuelta",

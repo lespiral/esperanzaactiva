@@ -44,6 +44,7 @@
               "routes": [
                 {
                   "n": 1287,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -58,6 +59,7 @@
               "routes": [
                 {
                   "n": 1288,
+                  "tipus": "miradors",
                   "name": "El Escurto begiratokia/Mirador El Escurto",
                   "start": "Inicio y final: El Escurto begiratokia/Mirador El Escurto",
                   "info": "1,33 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -71,6 +73,7 @@
               "routes": [
                 {
                   "n": 1289,
+                  "tipus": "miradors",
                   "name": "Galeako espigoiaren Behatokia/Mirador del Espigón de Punta Galea",
                   "start": "Inicio y final: Galeako espigoiaren Behatokia/Mirador del Espigón de Punta Galea",
                   "info": "1,46 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -78,6 +81,7 @@
                 },
                 {
                   "n": 1290,
+                  "tipus": "miradors",
                   "name": "Mirador Norte de Punta Galea",
                   "start": "Inicio y final: Mirador Norte de Punta Galea",
                   "info": "1,35 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -85,6 +89,7 @@
                 },
                 {
                   "n": 1291,
+                  "tipus": "miradors",
                   "name": "Mirador Oeste Punta Galea",
                   "start": "Inicio y final: Mirador Oeste Punta Galea",
                   "info": "1,46 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -92,6 +97,7 @@
                 },
                 {
                   "n": 1292,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,53 km · 19–24 min caminando · 30–45 min con pausas · circular",
@@ -106,6 +112,7 @@
               "routes": [
                 {
                   "n": 1293,
+                  "tipus": "miradors",
                   "name": "Mirador de La Salvaje",
                   "start": "Inicio y final: Mirador de La Salvaje",
                   "info": "1,40 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -119,6 +126,7 @@
               "routes": [
                 {
                   "n": 1294,
+                  "tipus": "miradors",
                   "name": "Mirador Arraiz",
                   "start": "Inicio y final: Mirador Arraiz",
                   "info": "1,29 km · 16–20 min caminando · 25–40 min con pausas · circular",
@@ -147,6 +155,7 @@
               "routes": [
                 {
                   "n": 1295,
+                  "tipus": "miradors",
                   "name": "Artxandako begiratokia",
                   "start": "Inicio y final: Artxandako begiratokia",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -162,6 +171,7 @@
               "routes": [
                 {
                   "n": 1296,
+                  "tipus": "miradors",
                   "name": "Mirador de Bikotzgane",
                   "start": "Inicio y final: Mirador de Bikotzgane",
                   "info": "1,33 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -175,6 +185,7 @@
               "routes": [
                 {
                   "n": 1297,
+                  "tipus": "miradors",
                   "name": "Mirador Eneperi",
                   "start": "Inicio y final: Mirador Eneperi",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -188,6 +199,7 @@
               "routes": [
                 {
                   "n": 1298,
+                  "tipus": "miradors",
                   "name": "Mirador de San Juan de Gaztelugatxe",
                   "start": "Inicio y final: Mirador de San Juan de Gaztelugatxe",
                   "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -201,6 +213,7 @@
               "routes": [
                 {
                   "n": 1299,
+                  "tipus": "miradors",
                   "name": "Mirador Urdaibai",
                   "start": "Inicio y final: Mirador Urdaibai",
                   "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -214,6 +227,7 @@
               "routes": [
                 {
                   "n": 1300,
+                  "tipus": "miradors",
                   "name": "Mirador Balcón de Bizkaia",
                   "start": "Inicio y final: Mirador Balcón de Bizkaia",
                   "info": "1,71 km · 21–26 min caminando · 30–45 min con pausas · circular",
@@ -227,6 +241,7 @@
               "routes": [
                 {
                   "n": 1301,
+                  "tipus": "miradors",
                   "name": "Mirador de San Nicolás",
                   "start": "Inicio y final: Mirador de San Nicolás",
                   "info": "1,31 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",

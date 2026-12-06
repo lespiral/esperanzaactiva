@@ -44,6 +44,7 @@
               "routes": [
                 {
                   "n": 1896,
+                  "tipus": "miradors",
                   "name": "Mirador del Castillo",
                   "start": "Inicio y final: Mirador del Castillo",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -57,6 +58,7 @@
               "routes": [
                 {
                   "n": 1897,
+                  "tipus": "miradors",
                   "name": "Mirador Embalse la Tranquera",
                   "start": "Inicio y final: Mirador Embalse la Tranquera",
                   "info": "1,34 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -70,6 +72,7 @@
               "routes": [
                 {
                   "n": 1898,
+                  "tipus": "miradors",
                   "name": "Mirador de la Cruz de Armantes",
                   "start": "Inicio y final: Mirador de la Cruz de Armantes",
                   "info": "1,16 km · 14–18 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -83,6 +86,7 @@
               "routes": [
                 {
                   "n": 1899,
+                  "tipus": "miradors",
                   "name": "Mirador de Cetina",
                   "start": "Inicio y final: Mirador de Cetina",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -96,6 +100,7 @@
               "routes": [
                 {
                   "n": 1900,
+                  "tipus": "miradors",
                   "name": "Mirador de La Diezma",
                   "start": "Inicio y final: Mirador de La Diezma",
                   "info": "1,61 km · 20–25 min caminando · 30–45 min con pausas · circular",
@@ -109,6 +114,7 @@
               "routes": [
                 {
                   "n": 1901,
+                  "tipus": "miradors",
                   "name": "Mirador de San Blas",
                   "start": "Inicio y final: Mirador de San Blas",
                   "info": "1,40 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -116,6 +122,7 @@
                 },
                 {
                   "n": 1902,
+                  "tipus": "miradors",
                   "name": "Mirador de San Roque",
                   "start": "Inicio y final: Mirador de San Roque",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -129,6 +136,7 @@
               "routes": [
                 {
                   "n": 1903,
+                  "tipus": "miradors",
                   "name": "Mirador de Purujosa",
                   "start": "Inicio y final: Mirador de Purujosa",
                   "info": "1,35 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -142,6 +150,7 @@
               "routes": [
                 {
                   "n": 1904,
+                  "tipus": "miradors",
                   "name": "Mirador de la Falaguera",
                   "start": "Inicio y final: Mirador de la Falaguera",
                   "info": "1,25 km · 16–19 min caminando · 25–40 min con pausas · circular",
@@ -170,6 +179,7 @@
               "routes": [
                 {
                   "n": 1905,
+                  "tipus": "miradors",
                   "name": "Mirador de Gallocanta",
                   "start": "Inicio y final: Mirador de Gallocanta",
                   "info": "1,35 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -183,6 +193,7 @@
               "routes": [
                 {
                   "n": 1906,
+                  "tipus": "miradors",
                   "name": "Mirador de los Buitres",
                   "start": "Inicio y final: Mirador de los Buitres",
                   "info": "1,29 km · 16–20 min caminando · 25–40 min con pausas · circular",
@@ -196,6 +207,7 @@
               "routes": [
                 {
                   "n": 1907,
+                  "tipus": "miradors",
                   "name": "Mirador de San Miguel",
                   "start": "Inicio y final: Mirador de San Miguel",
                   "info": "1,32 km · 16–20 min caminando · 25–40 min con pausas · circular",
@@ -209,6 +221,7 @@
               "routes": [
                 {
                   "n": 1908,
+                  "tipus": "miradors",
                   "name": "Mirador de Jaraba",
                   "start": "Inicio y final: Mirador de Jaraba",
                   "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -216,6 +229,7 @@
                 },
                 {
                   "n": 1909,
+                  "tipus": "miradors",
                   "name": "Mirador del Mesa",
                   "start": "Inicio y final: Mirador del Mesa",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -229,6 +243,7 @@
               "routes": [
                 {
                   "n": 1910,
+                  "tipus": "miradors",
                   "name": "Mirador de la Cruz",
                   "start": "Inicio y final: Mirador de la Cruz",
                   "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -236,6 +251,7 @@
                 },
                 {
                   "n": 1911,
+                  "tipus": "miradors",
                   "name": "Mirador de la Puerta Negra",
                   "start": "Inicio y final: Mirador de la Puerta Negra",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -243,6 +259,7 @@
                 },
                 {
                   "n": 1912,
+                  "tipus": "miradors",
                   "name": "Mirador del Lago del Espejo",
                   "start": "Inicio y final: Mirador del Lago del Espejo",
                   "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -256,6 +273,7 @@
               "routes": [
                 {
                   "n": 1913,
+                  "tipus": "miradors",
                   "name": "Mirador del Reconquillo",
                   "start": "Inicio y final: Mirador del Reconquillo",
                   "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -284,6 +302,7 @@
               "routes": [
                 {
                   "n": 1914,
+                  "tipus": "miradors",
                   "name": "Mirador del Poyad",
                   "start": "Inicio y final: Mirador del Poyad",
                   "info": "1,33 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -297,6 +316,7 @@
               "routes": [
                 {
                   "n": 1915,
+                  "tipus": "miradors",
                   "name": "Mirador de Las Planas",
                   "start": "Inicio y final: Mirador de Las Planas",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -310,6 +330,7 @@
               "routes": [
                 {
                   "n": 1916,
+                  "tipus": "miradors",
                   "name": "Mirador de La Llana",
                   "start": "Inicio y final: Mirador de La Llana",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -323,6 +344,7 @@
               "routes": [
                 {
                   "n": 1917,
+                  "tipus": "miradors",
                   "name": "Mirador de La Muela",
                   "start": "Inicio y final: Mirador de La Muela",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -336,6 +358,7 @@
               "routes": [
                 {
                   "n": 1918,
+                  "tipus": "miradors",
                   "name": "Mirador Mallos de Riglos",
                   "start": "Inicio y final: Mirador Mallos de Riglos",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -349,6 +372,7 @@
               "routes": [
                 {
                   "n": 1919,
+                  "tipus": "miradors",
                   "name": "Mirador del Sagrado Corazón",
                   "start": "Inicio y final: Mirador del Sagrado Corazón",
                   "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -362,6 +386,7 @@
               "routes": [
                 {
                   "n": 1920,
+                  "tipus": "miradors",
                   "name": "Mirador de San Esteban",
                   "start": "Inicio y final: Mirador de San Esteban",
                   "info": "1,32 km · 16–20 min caminando · 25–40 min con pausas · circular",
@@ -369,6 +394,7 @@
                 },
                 {
                   "n": 1921,
+                  "tipus": "miradors",
                   "name": "Mirador de los Rechelaos",
                   "start": "Inicio y final: Mirador de los Rechelaos",
                   "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -382,6 +408,7 @@
               "routes": [
                 {
                   "n": 1922,
+                  "tipus": "miradors",
                   "name": "Mirador Humedal las Fuentes",
                   "start": "Inicio y final: Mirador Humedal las Fuentes",
                   "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -410,6 +437,7 @@
               "routes": [
                 {
                   "n": 1923,
+                  "tipus": "miradors",
                   "name": "Mirador de las Tres Aguas",
                   "start": "Inicio y final: Mirador de las Tres Aguas",
                   "info": "1,34 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -423,6 +451,7 @@
               "routes": [
                 {
                   "n": 1924,
+                  "tipus": "miradors",
                   "name": "Mirador de la Cuba",
                   "start": "Inicio y final: Mirador de la Cuba",
                   "info": "1,40 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -436,6 +465,7 @@
               "routes": [
                 {
                   "n": 1925,
+                  "tipus": "miradors",
                   "name": "Mirador de Botorrita",
                   "start": "Inicio y final: Mirador de Botorrita",
                   "info": "1,58 km · 19–24 min caminando · 30–45 min con pausas · circular",
@@ -449,6 +479,7 @@
               "routes": [
                 {
                   "n": 1926,
+                  "tipus": "miradors",
                   "name": "Mirador El Tozal",
                   "start": "Inicio y final: Mirador El Tozal",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -462,6 +493,7 @@
               "routes": [
                 {
                   "n": 1927,
+                  "tipus": "miradors",
                   "name": "Mirador del Ebro",
                   "start": "Inicio y final: Mirador del Ebro",
                   "info": "0,90 km · 11–14 min caminando · 20–35 min con pausas · circular",
@@ -475,6 +507,7 @@
               "routes": [
                 {
                   "n": 1928,
+                  "tipus": "miradors",
                   "name": "Mirador de Tarayuelas",
                   "start": "Inicio y final: Mirador de Tarayuelas",
                   "info": "1,45 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -488,6 +521,7 @@
               "routes": [
                 {
                   "n": 1929,
+                  "tipus": "miradors",
                   "name": "Mirador de los Meandros",
                   "start": "Inicio y final: Mirador de los Meandros",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -495,6 +529,7 @@
                 },
                 {
                   "n": 1930,
+                  "tipus": "miradors",
                   "name": "Mirador del Ebro",
                   "start": "Inicio y final: Mirador del Ebro",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -508,6 +543,7 @@
               "routes": [
                 {
                   "n": 1931,
+                  "tipus": "miradors",
                   "name": "Mirador de San Nicolás",
                   "start": "Inicio y final: Mirador de San Nicolás",
                   "info": "1,34 km · 17–21 min caminando · 25–40 min con pausas · circular",

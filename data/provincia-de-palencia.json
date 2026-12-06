@@ -44,6 +44,7 @@
               "routes": [
                 {
                   "n": 1961,
+                  "tipus": "miradors",
                   "name": "Mirador Tejeda de Tosande",
                   "start": "Inicio y final: Mirador Tejeda de Tosande",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -52,6 +53,7 @@
                 },
                 {
                   "n": 1962,
+                  "tipus": "miradors",
                   "name": "Mirador de la Tejeda de Tosande",
                   "start": "Inicio y final: Mirador de la Tejeda de Tosande",
                   "info": "1,45 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -65,6 +67,7 @@
               "routes": [
                 {
                   "n": 1963,
+                  "tipus": "miradors",
                   "name": "Mirador Los Peñucos",
                   "start": "Inicio y final: Mirador Los Peñucos",
                   "info": "1,30 km · 16–20 min caminando · 25–40 min con pausas · circular",
@@ -78,6 +81,7 @@
               "routes": [
                 {
                   "n": 1964,
+                  "tipus": "miradors",
                   "name": "Mirador Cascada de Mazobre",
                   "start": "Inicio y final: Mirador Cascada de Mazobre",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -85,6 +89,7 @@
                 },
                 {
                   "n": 1965,
+                  "tipus": "miradors",
                   "name": "Mirador de Alba de los Cardaños",
                   "start": "Inicio y final: Mirador de Alba de los Cardaños",
                   "info": "1,31 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -93,6 +98,7 @@
                 },
                 {
                   "n": 1966,
+                  "tipus": "miradors",
                   "name": "Mirador de Compuerto",
                   "start": "Inicio y final: Mirador de Compuerto",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -100,6 +106,7 @@
                 },
                 {
                   "n": 1967,
+                  "tipus": "miradors",
                   "name": "Mirador de la Senda del Pinar de Velilla",
                   "start": "Inicio y final: Mirador de la Senda del Pinar de Velilla",
                   "info": "1,77 km · 22–27 min caminando · 30–45 min con pausas · circular",
@@ -128,6 +135,7 @@
               "routes": [
                 {
                   "n": 1968,
+                  "tipus": "miradors",
                   "name": "Mirador de la Presa de Aguilar",
                   "start": "Inicio y final: Mirador de la Presa de Aguilar",
                   "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -141,6 +149,7 @@
               "routes": [
                 {
                   "n": 1969,
+                  "tipus": "miradors",
                   "name": "Mirador de Campos",
                   "start": "Inicio y final: Mirador de Campos",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -167,6 +176,7 @@
               "routes": [
                 {
                   "n": 1971,
+                  "tipus": "miradors",
                   "name": "Mirador de Nuestra Señora de Belén",
                   "start": "Inicio y final: Mirador de Nuestra Señora de Belén",
                   "info": "1,35 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -180,6 +190,7 @@
               "routes": [
                 {
                   "n": 1972,
+                  "tipus": "miradors",
                   "name": "Mirador de Campos",
                   "start": "Inicio y final: Mirador de Campos",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -193,6 +204,7 @@
               "routes": [
                 {
                   "n": 1973,
+                  "tipus": "miradors",
                   "name": "Mirador de Palencia",
                   "start": "Inicio y final: Mirador de Palencia",
                   "info": "1,40 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -206,6 +218,7 @@
               "routes": [
                 {
                   "n": 1974,
+                  "tipus": "miradors",
                   "name": "Mirador de Valcabado",
                   "start": "Inicio y final: Mirador de Valcabado",
                   "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -219,6 +232,7 @@
               "routes": [
                 {
                   "n": 1975,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -227,6 +241,7 @@
                 },
                 {
                   "n": 1976,
+                  "tipus": "miradors",
                   "name": "Mirador de la Vega",
                   "start": "Inicio y final: Mirador de la Vega",
                   "info": "1,35 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -240,6 +255,7 @@
               "routes": [
                 {
                   "n": 1977,
+                  "tipus": "miradors",
                   "name": "Mirador del Castillo",
                   "start": "Inicio y final: Mirador del Castillo",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -268,6 +284,7 @@
               "routes": [
                 {
                   "n": 1978,
+                  "tipus": "miradors",
                   "name": "Mirador Peña Longa",
                   "start": "Inicio y final: Mirador Peña Longa",
                   "info": "1,52 km · 19–23 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -283,6 +300,7 @@
               "routes": [
                 {
                   "n": 1979,
+                  "tipus": "miradors",
                   "name": "Mirador de San Julián",
                   "start": "Inicio y final: Mirador de San Julián",
                   "info": "1,46 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -296,6 +314,7 @@
               "routes": [
                 {
                   "n": 1984,
+                  "tipus": "miradors",
                   "name": "Mirador de Piedrasluengas",
                   "start": "Inicio y final: Mirador de Piedrasluengas",
                   "info": "1,28 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -303,6 +322,7 @@
                 },
                 {
                   "n": 1985,
+                  "tipus": "miradors",
                   "name": "Mirador del Campo",
                   "start": "Inicio y final: Mirador del Campo",
                   "info": "1,44 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -316,6 +336,7 @@
               "routes": [
                 {
                   "n": 1986,
+                  "tipus": "miradors",
                   "name": "Mirador de la Umbría",
                   "start": "Inicio y final: Mirador de la Umbría",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",

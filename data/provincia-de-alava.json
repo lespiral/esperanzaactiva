@@ -44,6 +44,7 @@
               "routes": [
                 {
                   "n": 1272,
+                  "tipus": "miradors",
                   "name": "Mirador del Campillo",
                   "start": "Inicio y final: Mirador del Campillo",
                   "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -57,6 +58,7 @@
               "routes": [
                 {
                   "n": 1273,
+                  "tipus": "miradors",
                   "name": "Mirador Esquina de Rubén",
                   "start": "Inicio y final: Mirador Esquina de Rubén",
                   "info": "1,04 km · 13–16 min caminando · 25–35 min con pausas · circular",
@@ -70,6 +72,7 @@
               "routes": [
                 {
                   "n": 1274,
+                  "tipus": "miradors",
                   "name": "Mirador Salinas Añana",
                   "start": "Inicio y final: Mirador Salinas Añana",
                   "info": "1,79 km · 22–27 min caminando · 30–45 min con pausas · circular",
@@ -77,6 +80,7 @@
                 },
                 {
                   "n": 1275,
+                  "tipus": "miradors",
                   "name": "Mirador Peña Primera",
                   "start": "Inicio y final: Mirador Peña Primera",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -90,6 +94,7 @@
               "routes": [
                 {
                   "n": 1276,
+                  "tipus": "miradors",
                   "name": "Goiuriko begiratokia / Mirador de Gujuli",
                   "start": "Inicio y final: Goiuriko begiratokia / Mirador de Gujuli",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -103,6 +108,7 @@
               "routes": [
                 {
                   "n": 1277,
+                  "tipus": "miradors",
                   "name": "Errioxako begiratokia / Balcón de la Rioja",
                   "start": "Inicio y final: Errioxako begiratokia / Balcón de la Rioja",
                   "info": "1,45 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -116,6 +122,7 @@
               "routes": [
                 {
                   "n": 1278,
+                  "tipus": "miradors",
                   "name": "Mirador de Altún Villacardiel",
                   "start": "Inicio y final: Mirador de Altún Villacardiel",
                   "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -129,6 +136,7 @@
               "routes": [
                 {
                   "n": 1279,
+                  "tipus": "miradors",
                   "name": "Mirador de la Presa",
                   "start": "Inicio y final: Mirador de la Presa",
                   "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · circular",

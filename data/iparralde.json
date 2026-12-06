@@ -44,6 +44,7 @@
               "routes": [
                 {
                   "n": 6029,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,35 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -58,6 +59,7 @@
               "routes": [
                 {
                   "n": 6030,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,53 km · 19–24 min caminando · 30–45 min con pausas · circular",
@@ -72,6 +74,7 @@
               "routes": [
                 {
                   "n": 6031,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -86,6 +89,7 @@
               "routes": [
                 {
                   "n": 6032,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -100,6 +104,7 @@
               "routes": [
                 {
                   "n": 6033,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -114,6 +119,7 @@
               "routes": [
                 {
                   "n": 6034,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -143,6 +149,7 @@
               "routes": [
                 {
                   "n": 6035,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -157,6 +164,7 @@
               "routes": [
                 {
                   "n": 6036,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -179,6 +187,7 @@
                 },
                 {
                   "n": 6039,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,12 km · 14–17 min caminando · 25–35 min con pausas · circular",
@@ -193,6 +202,7 @@
               "routes": [
                 {
                   "n": 6038,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · circular",

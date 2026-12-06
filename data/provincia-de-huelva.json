@@ -44,6 +44,7 @@
               "routes": [
                 {
                   "n": 5368,
+                  "tipus": "miradors",
                   "name": "Mirador Cuesta Maneli",
                   "start": "Inicio y final: Mirador Cuesta Maneli",
                   "info": "0,90 km · 11–14 min caminando · 20–35 min con pausas · circular",
@@ -51,6 +52,7 @@
                 },
                 {
                   "n": 5369,
+                  "tipus": "miradors",
                   "name": "Mirador El Asperillo",
                   "start": "Inicio y final: Mirador El Asperillo",
                   "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -64,6 +66,7 @@
               "routes": [
                 {
                   "n": 5370,
+                  "tipus": "miradors",
                   "name": "Mirador del Guadiana",
                   "start": "Inicio y final: Mirador del Guadiana",
                   "info": "1,61 km · 20–25 min caminando · 30–45 min con pausas · circular",
@@ -77,6 +80,7 @@
               "routes": [
                 {
                   "n": 5371,
+                  "tipus": "miradors",
                   "name": "Mirador Flecha de El Rompido",
                   "start": "Inicio y final: Mirador Flecha de El Rompido",
                   "info": "1,21 km · 15–19 min caminando · 25–40 min con pausas · circular",
@@ -84,6 +88,7 @@
                 },
                 {
                   "n": 5372,
+                  "tipus": "miradors",
                   "name": "Mirador San Miguel",
                   "start": "Inicio y final: Mirador San Miguel",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -98,6 +103,7 @@
               "routes": [
                 {
                   "n": 5373,
+                  "tipus": "miradors",
                   "name": "Mirador Conquero",
                   "start": "Inicio y final: Mirador Conquero",
                   "info": "1,40 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -105,6 +111,7 @@
                 },
                 {
                   "n": 5376,
+                  "tipus": "miradors",
                   "name": "Mirador del Conquero",
                   "start": "Inicio y final: Mirador del Conquero",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -118,6 +125,7 @@
               "routes": [
                 {
                   "n": 5377,
+                  "tipus": "miradors",
                   "name": "Mirador de la Laguna del Portil",
                   "start": "Inicio y final: Mirador de la Laguna del Portil",
                   "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -146,6 +154,7 @@
               "routes": [
                 {
                   "n": 5378,
+                  "tipus": "miradors",
                   "name": "Mirador Corta Filón Centro",
                   "start": "Inicio y final: Mirador Corta Filón Centro",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -159,6 +168,7 @@
               "routes": [
                 {
                   "n": 5379,
+                  "tipus": "miradors",
                   "name": "Mirador de Río Odiel",
                   "start": "Inicio y final: Mirador de Río Odiel",
                   "info": "1,06 km · 13–16 min caminando · 25–35 min con pausas · circular",
@@ -172,6 +182,7 @@
               "routes": [
                 {
                   "n": 5380,
+                  "tipus": "miradors",
                   "name": "Mirador Mina de San Telmo",
                   "start": "Inicio y final: Mirador Mina de San Telmo",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -185,6 +196,7 @@
               "routes": [
                 {
                   "n": 5381,
+                  "tipus": "miradors",
                   "name": "Mirador Cabezo de Los Silos",
                   "start": "Inicio y final: Mirador Cabezo de Los Silos",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -198,6 +210,7 @@
               "routes": [
                 {
                   "n": 5382,
+                  "tipus": "miradors",
                   "name": "Mirador Valverde",
                   "start": "Inicio y final: Mirador Valverde",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -227,6 +240,7 @@
               "routes": [
                 {
                   "n": 5383,
+                  "tipus": "miradors",
                   "name": "Mirador Cerro de San Cristóbal Norte",
                   "start": "Inicio y final: Mirador Cerro de San Cristóbal Norte",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -235,6 +249,7 @@
                 },
                 {
                   "n": 5384,
+                  "tipus": "miradors",
                   "name": "Mirador Cerro de San Cristóbal Sur",
                   "start": "Inicio y final: Mirador Cerro de San Cristóbal Sur",
                   "info": "1,48 km · 18–23 min caminando · 30–45 min con pausas · circular",
@@ -248,6 +263,7 @@
               "routes": [
                 {
                   "n": 5385,
+                  "tipus": "miradors",
                   "name": "Mirador El Alto",
                   "start": "Inicio y final: Mirador El Alto",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -262,6 +278,7 @@
               "routes": [
                 {
                   "n": 5386,
+                  "tipus": "miradors",
                   "name": "Mirdador del Risco",
                   "start": "Inicio y final: Mirdador del Risco",
                   "info": "1,29 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -275,6 +292,7 @@
               "routes": [
                 {
                   "n": 5387,
+                  "tipus": "miradors",
                   "name": "Mirador Piedra de Utrera",
                   "start": "Inicio y final: Mirador Piedra de Utrera",
                   "info": "1,25 km · 15–19 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -304,6 +322,7 @@
               "routes": [
                 {
                   "n": 5389,
+                  "tipus": "miradors",
                   "name": "Mirador de Castañuelo",
                   "start": "Inicio y final: Mirador de Castañuelo",
                   "info": "1,40 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -311,6 +330,7 @@
                 },
                 {
                   "n": 5390,
+                  "tipus": "miradors",
                   "name": "Nuevo Mirador de Aracena",
                   "start": "Inicio y final: Nuevo Mirador de Aracena",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -324,6 +344,7 @@
               "routes": [
                 {
                   "n": 5392,
+                  "tipus": "miradors",
                   "name": "Mirador Los Portales",
                   "start": "Inicio y final: Mirador Los Portales",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -337,6 +358,7 @@
               "routes": [
                 {
                   "n": 5393,
+                  "tipus": "miradors",
                   "name": "Mirador de Cerro Colorado",
                   "start": "Inicio y final: Mirador de Cerro Colorado",
                   "info": "1,32 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -344,6 +366,7 @@
                 },
                 {
                   "n": 5394,
+                  "tipus": "miradors",
                   "name": "Mirador de Corta Atalaya",
                   "start": "Inicio y final: Mirador de Corta Atalaya",
                   "info": "1,54 km · 19–24 min caminando · 30–45 min con pausas · circular",
@@ -357,6 +380,7 @@
               "routes": [
                 {
                   "n": 5395,
+                  "tipus": "miradors",
                   "name": "Mirador Peña del Hierro",
                   "start": "Inicio y final: Mirador Peña del Hierro",
                   "info": "1,50 km · 19–23 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -364,6 +388,7 @@
                 },
                 {
                   "n": 5396,
+                  "tipus": "miradors",
                   "name": "Mirador de Canaleos",
                   "start": "Inicio y final: Mirador de Canaleos",
                   "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -378,6 +403,7 @@
               "routes": [
                 {
                   "n": 5397,
+                  "tipus": "miradors",
                   "name": "Mirador Embalse de Aracena",
                   "start": "Inicio y final: Mirador Embalse de Aracena",
                   "info": "1,33 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -391,6 +417,7 @@
               "routes": [
                 {
                   "n": 5398,
+                  "tipus": "miradors",
                   "name": "Mirador de Santa Ana la Real",
                   "start": "Inicio y final: Mirador de Santa Ana la Real",
                   "info": "1,44 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",

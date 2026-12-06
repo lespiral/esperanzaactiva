@@ -44,6 +44,7 @@
               "routes": [
                 {
                   "n": 5097,
+                  "tipus": "miradors",
                   "name": "Mirador Castillo",
                   "start": "Inicio y final: Mirador Castillo",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -51,6 +52,7 @@
                 },
                 {
                   "n": 5098,
+                  "tipus": "miradors",
                   "name": "Mirador La Gorgotija",
                   "start": "Inicio y final: Mirador La Gorgotija",
                   "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -64,6 +66,7 @@
               "routes": [
                 {
                   "n": 5101,
+                  "tipus": "miradors",
                   "name": "Mirador del Espino",
                   "start": "Inicio y final: Mirador del Espino",
                   "info": "1,75 km · 21–27 min caminando · 30–45 min con pausas · circular",
@@ -77,6 +80,7 @@
               "routes": [
                 {
                   "n": 5102,
+                  "tipus": "miradors",
                   "name": "Mirador Peñones del Chorro",
                   "start": "Inicio y final: Mirador Peñones del Chorro",
                   "info": "0,80 km · 10–12 min caminando · 20–30 min con pausas · ida y vuelta",
@@ -90,6 +94,7 @@
               "routes": [
                 {
                   "n": 5104,
+                  "tipus": "miradors",
                   "name": "Mirador Laguna del Rey",
                   "start": "Inicio y final: Mirador Laguna del Rey",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -98,6 +103,7 @@
                 },
                 {
                   "n": 5105,
+                  "tipus": "miradors",
                   "name": "Mirador del Rey",
                   "start": "Inicio y final: Mirador del Rey",
                   "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",

@@ -44,6 +44,7 @@
               "routes": [
                 {
                   "n": 2111,
+                  "tipus": "miradors",
                   "name": "Miraor Primero Embalse del Pontón Alto",
                   "start": "Inicio y final: Miraor Primero Embalse del Pontón Alto",
                   "info": "1,48 km · 18–23 min caminando · 30–45 min con pausas · circular",
@@ -57,6 +58,7 @@
               "routes": [
                 {
                   "n": 2112,
+                  "tipus": "miradors",
                   "name": "El Mirador del Mar",
                   "start": "Inicio y final: El Mirador del Mar",
                   "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -85,6 +87,7 @@
               "routes": [
                 {
                   "n": 2119,
+                  "tipus": "miradors",
                   "name": "Mirador Cerro Minguete",
                   "start": "Inicio y final: Mirador Cerro Minguete",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -92,6 +95,7 @@
                 },
                 {
                   "n": 2120,
+                  "tipus": "miradors",
                   "name": "Mirador de Los Buitres",
                   "start": "Inicio y final: Mirador de Los Buitres",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -99,6 +103,7 @@
                 },
                 {
                   "n": 2121,
+                  "tipus": "miradors",
                   "name": "Mirador de la Forestal",
                   "start": "Inicio y final: Mirador de la Forestal",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -112,6 +117,7 @@
               "routes": [
                 {
                   "n": 2122,
+                  "tipus": "miradors",
                   "name": "Mirador de Gallarza",
                   "start": "Inicio y final: Mirador de Gallarza",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -119,6 +125,7 @@
                 },
                 {
                   "n": 2123,
+                  "tipus": "miradors",
                   "name": "Mirador de Maravillas",
                   "start": "Inicio y final: Mirador de Maravillas",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -126,6 +133,7 @@
                 },
                 {
                   "n": 2124,
+                  "tipus": "miradors",
                   "name": "Mirador de las Pozas",
                   "start": "Inicio y final: Mirador de las Pozas",
                   "info": "1,52 km · 19–23 min caminando · 30–45 min con pausas · circular",
@@ -133,6 +141,7 @@
                 },
                 {
                   "n": 2125,
+                  "tipus": "miradors",
                   "name": "Mirador del Cancho",
                   "start": "Inicio y final: Mirador del Cancho",
                   "info": "1,44 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -163,6 +172,7 @@
               "routes": [
                 {
                   "n": 2127,
+                  "tipus": "miradors",
                   "name": "Mirador de Navalcollado",
                   "start": "Inicio y final: Mirador de Navalcollado",
                   "info": "1,48 km · 18–23 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -176,6 +186,7 @@
               "routes": [
                 {
                   "n": 2128,
+                  "tipus": "miradors",
                   "name": "Mirador de San Frutos",
                   "start": "Inicio y final: Mirador de San Frutos",
                   "info": "1,04 km · 13–16 min caminando · 25–35 min con pausas · circular",
@@ -189,6 +200,7 @@
               "routes": [
                 {
                   "n": 2129,
+                  "tipus": "miradors",
                   "name": "Mirador Al fondo del Mar",
                   "start": "Inicio y final: Mirador Al fondo del Mar",
                   "info": "1,47 km · 18–23 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -202,6 +214,7 @@
               "routes": [
                 {
                   "n": 2130,
+                  "tipus": "miradors",
                   "name": "Mirador de las Cebadillas",
                   "start": "Inicio y final: Mirador de las Cebadillas",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -215,6 +228,7 @@
               "routes": [
                 {
                   "n": 2131,
+                  "tipus": "miradors",
                   "name": "Mirador Convento de la Hoz",
                   "start": "Inicio y final: Mirador Convento de la Hoz",
                   "info": "1,30 km · 16–20 min caminando · 25–40 min con pausas · circular",
@@ -243,6 +257,7 @@
               "routes": [
                 {
                   "n": 2135,
+                  "tipus": "miradors",
                   "name": "Mirador de las Tongueras",
                   "start": "Inicio y final: Mirador de las Tongueras",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -256,6 +271,7 @@
               "routes": [
                 {
                   "n": 2136,
+                  "tipus": "miradors",
                   "name": "Mirador de Piedras Llanas",
                   "start": "Inicio y final: Mirador de Piedras Llanas",
                   "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -263,6 +279,7 @@
                 },
                 {
                   "n": 2137,
+                  "tipus": "miradors",
                   "name": "Mirador de Riaza",
                   "start": "Inicio y final: Mirador de Riaza",
                   "info": "1,50 km · 18–23 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -276,6 +293,7 @@
               "routes": [
                 {
                   "n": 2138,
+                  "tipus": "miradors",
                   "name": "Mirador Lope Tablada de Diego",
                   "start": "Inicio y final: Mirador Lope Tablada de Diego",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -283,6 +301,7 @@
                 },
                 {
                   "n": 2139,
+                  "tipus": "miradors",
                   "name": "Mirador de Ignacio Zuloaga",
                   "start": "Inicio y final: Mirador de Ignacio Zuloaga",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -290,6 +309,7 @@
                 },
                 {
                   "n": 2140,
+                  "tipus": "miradors",
                   "name": "Mirador de la Senda de la Glorieta",
                   "start": "Inicio y final: Mirador de la Senda de la Glorieta",
                   "info": "1,63 km · 20–25 min caminando · 30–45 min con pausas · circular",
@@ -297,6 +317,7 @@
                 },
                 {
                   "n": 2141,
+                  "tipus": "miradors",
                   "name": "Mirador de la Virgen de la Peña",
                   "start": "Inicio y final: Mirador de la Virgen de la Peña",
                   "info": "1,53 km · 19–23 min caminando · 30–45 min con pausas · circular",
@@ -310,6 +331,7 @@
               "routes": [
                 {
                   "n": 2142,
+                  "tipus": "miradors",
                   "name": "Mirador de Cerro el Alto",
                   "start": "Inicio y final: Mirador de Cerro el Alto",
                   "info": "1,46 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",

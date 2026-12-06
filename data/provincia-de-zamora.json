@@ -44,6 +44,7 @@
               "routes": [
                 {
                   "n": 2030,
+                  "tipus": "miradors",
                   "name": "Mirador de la Falla de Ribas Altas",
                   "start": "Inicio y final: Mirador de la Falla de Ribas Altas",
                   "info": "1,11 km · 14–17 min caminando · 25–35 min con pausas · ida y vuelta",
@@ -52,6 +53,7 @@
                 },
                 {
                   "n": 2031,
+                  "tipus": "miradors",
                   "name": "Mirador de los Regatos",
                   "start": "Inicio y final: Mirador de los Regatos",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -59,6 +61,7 @@
                 },
                 {
                   "n": 2032,
+                  "tipus": "miradors",
                   "name": "Mirador del Alto del Cueto",
                   "start": "Inicio y final: Mirador del Alto del Cueto",
                   "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -66,6 +69,7 @@
                 },
                 {
                   "n": 2033,
+                  "tipus": "miradors",
                   "name": "Mirador del Castiello",
                   "start": "Inicio y final: Mirador del Castiello",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -80,6 +84,7 @@
               "routes": [
                 {
                   "n": 2034,
+                  "tipus": "miradors",
                   "name": "Mirador del Castillo",
                   "start": "Inicio y final: Mirador del Castillo",
                   "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -93,6 +98,7 @@
               "routes": [
                 {
                   "n": 2035,
+                  "tipus": "miradors",
                   "name": "Mirador de los Peces",
                   "start": "Inicio y final: Mirador de los Peces",
                   "info": "1,31 km · 16–20 min caminando · 25–40 min con pausas · circular",
@@ -121,6 +127,7 @@
               "routes": [
                 {
                   "n": 2036,
+                  "tipus": "miradors",
                   "name": "Mirador de las Barrancas",
                   "start": "Inicio y final: Mirador de las Barrancas",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -136,6 +143,7 @@
               "routes": [
                 {
                   "n": 2037,
+                  "tipus": "miradors",
                   "name": "Mirador Castillo de Castrotorafe",
                   "start": "Inicio y final: Mirador Castillo de Castrotorafe",
                   "info": "1,18 km · 15–18 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -149,6 +157,7 @@
               "routes": [
                 {
                   "n": 2038,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -157,6 +166,7 @@
                 },
                 {
                   "n": 2039,
+                  "tipus": "miradors",
                   "name": "Mirador Puerto de la Magdalena",
                   "start": "Inicio y final: Mirador Puerto de la Magdalena",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -164,6 +174,7 @@
                 },
                 {
                   "n": 2040,
+                  "tipus": "miradors",
                   "name": "Mirador del Alcázar",
                   "start": "Inicio y final: Mirador del Alcázar",
                   "info": "1,35 km · 17–21 min caminando · 25–40 min con pausas · circular",

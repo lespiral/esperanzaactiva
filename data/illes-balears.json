@@ -44,6 +44,7 @@
               "routes": [
                 {
                   "n": 1077,
+                  "tipus": "miradors",
                   "name": "Es Mirador",
                   "start": "Inicio y final: Es Mirador",
                   "info": "1,48 km · 18–23 min caminando · 30–45 min con pausas · circular",
@@ -51,6 +52,7 @@
                 },
                 {
                   "n": 1080,
+                  "tipus": "miradors",
                   "name": "Mirador d'Alzamora",
                   "start": "Inicio y final: Mirador d'Alzamora",
                   "info": "0,98 km · 12–15 min caminando · 20–35 min con pausas · circular",
@@ -65,6 +67,7 @@
               "routes": [
                 {
                   "n": 1083,
+                  "tipus": "miradors",
                   "name": "Mirador Es Pontàs",
                   "start": "Inicio y final: Mirador Es Pontàs",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -79,6 +82,7 @@
               "routes": [
                 {
                   "n": 1085,
+                  "tipus": "miradors",
                   "name": "Mirador Selva",
                   "start": "Inicio y final: Mirador Selva",
                   "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -92,6 +96,7 @@
               "routes": [
                 {
                   "n": 1087,
+                  "tipus": "miradors",
                   "name": "Mirador Plaça de la Catedral",
                   "start": "Inicio y final: Mirador Plaça de la Catedral",
                   "info": "1,65 km · 20–25 min caminando · 30–45 min con pausas · circular",
@@ -106,6 +111,7 @@
               "routes": [
                 {
                   "n": 1090,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,53 km · 19–23 min caminando · 30–45 min con pausas · circular",
@@ -119,6 +125,7 @@
               "routes": [
                 {
                   "n": 1091,
+                  "tipus": "miradors",
                   "name": "Mirador des Bos des Xerret",
                   "start": "Inicio y final: Mirador des Bos des Xerret",
                   "info": "1,79 km · 22–27 min caminando · 30–45 min con pausas · circular",
@@ -147,6 +154,7 @@
               "routes": [
                 {
                   "n": 1078,
+                  "tipus": "miradors",
                   "name": "Mirador des Grau",
                   "start": "Inicio y final: Mirador des Grau",
                   "info": "1,29 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -160,6 +168,7 @@
               "routes": [
                 {
                   "n": 1079,
+                  "tipus": "miradors",
                   "name": "Mirador d'en Josep Sastre",
                   "start": "Inicio y final: Mirador d'en Josep Sastre",
                   "info": "1,40 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -174,6 +183,7 @@
               "routes": [
                 {
                   "n": 1081,
+                  "tipus": "miradors",
                   "name": "Mirador Es Colomer",
                   "start": "Inicio y final: Mirador Es Colomer",
                   "info": "1,46 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -188,6 +198,7 @@
               "routes": [
                 {
                   "n": 1082,
+                  "tipus": "miradors",
                   "name": "Mirador del Centenari",
                   "start": "Inicio y final: Mirador del Centenari",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -196,6 +207,7 @@
                 },
                 {
                   "n": 1084,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -210,6 +222,7 @@
               "routes": [
                 {
                   "n": 1086,
+                  "tipus": "miradors",
                   "name": "Mirador ses Barques",
                   "start": "Inicio y final: Mirador ses Barques",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -224,6 +237,7 @@
               "routes": [
                 {
                   "n": 1088,
+                  "tipus": "miradors",
                   "name": "Mirador des Colomo",
                   "start": "Inicio y final: Mirador des Colomo",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -231,6 +245,7 @@
                 },
                 {
                   "n": 1089,
+                  "tipus": "miradors",
                   "name": "Mirador de ses Puntes",
                   "start": "Inicio y final: Mirador de ses Puntes",
                   "info": "1,40 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",

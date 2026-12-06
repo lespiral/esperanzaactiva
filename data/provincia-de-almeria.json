@@ -44,6 +44,7 @@
               "routes": [
                 {
                   "n": 5231,
+                  "tipus": "miradors",
                   "name": "Mirador de Alhabia",
                   "start": "Inicio y final: Mirador de Alhabia",
                   "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -57,6 +58,7 @@
               "routes": [
                 {
                   "n": 5232,
+                  "tipus": "miradors",
                   "name": "Mirador Alicún-Huécija",
                   "start": "Inicio y final: Mirador Alicún-Huécija",
                   "info": "1,74 km · 21–27 min caminando · 30–45 min con pausas · circular",
@@ -70,6 +72,7 @@
               "routes": [
                 {
                   "n": 5233,
+                  "tipus": "miradors",
                   "name": "Mirador de las Amoladeras",
                   "start": "Inicio y final: Mirador de las Amoladeras",
                   "info": "1,27 km · 16–19 min caminando · 25–40 min con pausas · circular",
@@ -78,6 +81,7 @@
                 },
                 {
                   "n": 5234,
+                  "tipus": "miradors",
                   "name": "Mirador del Cerro",
                   "start": "Inicio y final: Mirador del Cerro",
                   "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -91,6 +95,7 @@
               "routes": [
                 {
                   "n": 5235,
+                  "tipus": "miradors",
                   "name": "Mirador Lago Victoria",
                   "start": "Inicio y final: Mirador Lago Victoria",
                   "info": "1,74 km · 21–27 min caminando · 30–45 min con pausas · circular",
@@ -104,6 +109,7 @@
               "routes": [
                 {
                   "n": 5236,
+                  "tipus": "miradors",
                   "name": "Mirador del Castillo",
                   "start": "Inicio y final: Mirador del Castillo",
                   "info": "1,47 km · 18–23 min caminando · 30–45 min con pausas · circular",
@@ -117,6 +123,7 @@
               "routes": [
                 {
                   "n": 5237,
+                  "tipus": "miradors",
                   "name": "Mirador de Navarro",
                   "start": "Inicio y final: Mirador de Navarro",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -130,6 +137,7 @@
               "routes": [
                 {
                   "n": 5238,
+                  "tipus": "miradors",
                   "name": "Mirador El Chortal",
                   "start": "Inicio y final: Mirador El Chortal",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -143,6 +151,7 @@
               "routes": [
                 {
                   "n": 5239,
+                  "tipus": "miradors",
                   "name": "Mirador El Molino",
                   "start": "Inicio y final: Mirador El Molino",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -156,6 +165,7 @@
               "routes": [
                 {
                   "n": 5240,
+                  "tipus": "miradors",
                   "name": "Mirador del Cerrico Redondo",
                   "start": "Inicio y final: Mirador del Cerrico Redondo",
                   "info": "1,56 km · 19–24 min caminando · 30–45 min con pausas · circular",
@@ -184,6 +194,7 @@
               "routes": [
                 {
                   "n": 5241,
+                  "tipus": "miradors",
                   "name": "Mirador de las Conchas",
                   "start": "Inicio y final: Mirador de las Conchas",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -191,6 +202,7 @@
                 },
                 {
                   "n": 5242,
+                  "tipus": "miradors",
                   "name": "Mirador del Apartadero",
                   "start": "Inicio y final: Mirador del Apartadero",
                   "info": "1,59 km · 20–24 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -204,6 +216,7 @@
               "routes": [
                 {
                   "n": 5243,
+                  "tipus": "miradors",
                   "name": "Mirador de la Virgen del Rosario",
                   "start": "Inicio y final: Mirador de la Virgen del Rosario",
                   "info": "1,50 km · 19–23 min caminando · 30–45 min con pausas · circular",
@@ -212,6 +225,7 @@
                 },
                 {
                   "n": 5244,
+                  "tipus": "miradors",
                   "name": "Mirador de las Canteras",
                   "start": "Inicio y final: Mirador de las Canteras",
                   "info": "1,44 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -225,6 +239,7 @@
               "routes": [
                 {
                   "n": 5245,
+                  "tipus": "miradors",
                   "name": "Mirador Cerro del Espíritu Santo",
                   "start": "Inicio y final: Mirador Cerro del Espíritu Santo",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -232,6 +247,7 @@
                 },
                 {
                   "n": 5246,
+                  "tipus": "miradors",
                   "name": "Mirador del Salar 1",
                   "start": "Inicio y final: Mirador del Salar 1",
                   "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -239,6 +255,7 @@
                 },
                 {
                   "n": 5247,
+                  "tipus": "miradors",
                   "name": "Mirador del Salar 2",
                   "start": "Inicio y final: Mirador del Salar 2",
                   "info": "1,15 km · 14–18 min caminando · 25–40 min con pausas · circular",

@@ -44,6 +44,7 @@
               "routes": [
                 {
                   "n": 2041,
+                  "tipus": "miradors",
                   "name": "Mirador La Muela",
                   "start": "Inicio y final: Mirador La Muela",
                   "info": "1,52 km · 19–23 min caminando · 30–45 min con pausas · circular",
@@ -51,6 +52,7 @@
                 },
                 {
                   "n": 2042,
+                  "tipus": "miradors",
                   "name": "Mirador de Río Duero",
                   "start": "Inicio y final: Mirador de Río Duero",
                   "info": "1,33 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -58,6 +60,7 @@
                 },
                 {
                   "n": 2043,
+                  "tipus": "miradors",
                   "name": "Mirador del Pinar",
                   "start": "Inicio y final: Mirador del Pinar",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -65,6 +68,7 @@
                 },
                 {
                   "n": 2044,
+                  "tipus": "miradors",
                   "name": "Mirador del Teso Sombrero",
                   "start": "Inicio y final: Mirador del Teso Sombrero",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -78,6 +82,7 @@
               "routes": [
                 {
                   "n": 2045,
+                  "tipus": "miradors",
                   "name": "Mirador de Cartago",
                   "start": "Inicio y final: Mirador de Cartago",
                   "info": "1,31 km · 16–20 min caminando · 25–40 min con pausas · circular",
@@ -91,6 +96,7 @@
               "routes": [
                 {
                   "n": 2046,
+                  "tipus": "miradors",
                   "name": "Mirador Peinador de la Reina",
                   "start": "Inicio y final: Mirador Peinador de la Reina",
                   "info": "1,35 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -119,6 +125,7 @@
               "routes": [
                 {
                   "n": 2047,
+                  "tipus": "miradors",
                   "name": "Mirador del Lago",
                   "start": "Inicio y final: Mirador del Lago",
                   "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -132,6 +139,7 @@
               "routes": [
                 {
                   "n": 2048,
+                  "tipus": "miradors",
                   "name": "Mirador El Rollo",
                   "start": "Inicio y final: Mirador El Rollo",
                   "info": "1,40 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -145,6 +153,7 @@
               "routes": [
                 {
                   "n": 2049,
+                  "tipus": "miradors",
                   "name": "Mirador de Simancas",
                   "start": "Inicio y final: Mirador de Simancas",
                   "info": "1,27 km · 16–20 min caminando · 25–40 min con pausas · circular",
@@ -158,6 +167,7 @@
               "routes": [
                 {
                   "n": 2050,
+                  "tipus": "miradors",
                   "name": "Mirador de la Vaquera",
                   "start": "Inicio y final: Mirador de la Vaquera",
                   "info": "1,29 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -165,6 +175,7 @@
                 },
                 {
                   "n": 2051,
+                  "tipus": "miradors",
                   "name": "Mirador del Río Duero",
                   "start": "Inicio y final: Mirador del Río Duero",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · circular",

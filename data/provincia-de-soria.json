@@ -44,6 +44,7 @@
               "routes": [
                 {
                   "n": 2143,
+                  "tipus": "miradors",
                   "name": "Mirador de la Fuentona",
                   "start": "Inicio y final: Mirador de la Fuentona",
                   "info": "1,44 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -57,6 +58,7 @@
               "routes": [
                 {
                   "n": 2144,
+                  "tipus": "miradors",
                   "name": "Mirador de Castroviejo",
                   "start": "Inicio y final: Mirador de Castroviejo",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -70,6 +72,7 @@
               "routes": [
                 {
                   "n": 2145,
+                  "tipus": "miradors",
                   "name": "Mirador de la Lastrilla",
                   "start": "Inicio y final: Mirador de la Lastrilla",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -83,6 +86,7 @@
               "routes": [
                 {
                   "n": 2146,
+                  "tipus": "miradors",
                   "name": "Mirador de la Galiana",
                   "start": "Inicio y final: Mirador de la Galiana",
                   "info": "1,24 km · 15–19 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -90,6 +94,7 @@
                 },
                 {
                   "n": 2147,
+                  "tipus": "miradors",
                   "name": "Mirador de las Gullurias",
                   "start": "Inicio y final: Mirador de las Gullurias",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -97,6 +102,7 @@
                 },
                 {
                   "n": 2148,
+                  "tipus": "miradors",
                   "name": "Mirador del Castillo",
                   "start": "Inicio y final: Mirador del Castillo",
                   "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -125,6 +131,7 @@
               "routes": [
                 {
                   "n": 2149,
+                  "tipus": "miradors",
                   "name": "Mirador del Acebal",
                   "start": "Inicio y final: Mirador del Acebal",
                   "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -138,6 +145,7 @@
               "routes": [
                 {
                   "n": 2150,
+                  "tipus": "miradors",
                   "name": "Mirador de El Mirón",
                   "start": "Inicio y final: Mirador de El Mirón",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -153,6 +161,7 @@
               "routes": [
                 {
                   "n": 2151,
+                  "tipus": "miradors",
                   "name": "Mirador de la Cerrada El Ratón",
                   "start": "Inicio y final: Mirador de la Cerrada El Ratón",
                   "info": "0,91 km · 11–14 min caminando · 20–35 min con pausas · circular",
@@ -166,6 +175,7 @@
               "routes": [
                 {
                   "n": 2152,
+                  "tipus": "miradors",
                   "name": "Mirador de la Laguna Negra",
                   "start": "Inicio y final: Mirador de la Laguna Negra",
                   "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -179,6 +189,7 @@
               "routes": [
                 {
                   "n": 2153,
+                  "tipus": "miradors",
                   "name": "Mirador de Santa Inés",
                   "start": "Inicio y final: Mirador de Santa Inés",
                   "info": "1,22 km · 15–19 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -199,6 +210,7 @@
               "routes": [
                 {
                   "n": 2155,
+                  "tipus": "miradors",
                   "name": "Mirador Mina Petra",
                   "start": "Inicio y final: Mirador Mina Petra",
                   "info": "1,51 km · 19–23 min caminando · 30–45 min con pausas · ida y vuelta",

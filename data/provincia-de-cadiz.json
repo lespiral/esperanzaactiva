@@ -44,6 +44,7 @@
               "routes": [
                 {
                   "n": 5248,
+                  "tipus": "miradors",
                   "name": "Mirador Punto Mágico de la Espartosa",
                   "start": "Inicio y final: Mirador Punto Mágico de la Espartosa",
                   "info": "1,33 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -57,6 +58,7 @@
               "routes": [
                 {
                   "n": 5249,
+                  "tipus": "miradors",
                   "name": "Mirador de la Salina Dolores",
                   "start": "Inicio y final: Mirador de la Salina Dolores",
                   "info": "1,29 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -70,6 +72,7 @@
               "routes": [
                 {
                   "n": 5253,
+                  "tipus": "miradors",
                   "name": "Mirador de las Salinas",
                   "start": "Inicio y final: Mirador de las Salinas",
                   "info": "1,45 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -83,6 +86,7 @@
               "routes": [
                 {
                   "n": 5255,
+                  "tipus": "miradors",
                   "name": "Mirador Parque de la Montaña",
                   "start": "Inicio y final: Mirador Parque de la Montaña",
                   "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -96,6 +100,7 @@
               "routes": [
                 {
                   "n": 5256,
+                  "tipus": "miradors",
                   "name": "Mirador Laguna de Tarelo",
                   "start": "Inicio y final: Mirador Laguna de Tarelo",
                   "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -124,6 +129,7 @@
               "routes": [
                 {
                   "n": 5258,
+                  "tipus": "miradors",
                   "name": "Mirador del Puerto de las Palomas",
                   "start": "Inicio y final: Mirador del Puerto de las Palomas",
                   "info": "1,34 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -138,6 +144,7 @@
               "routes": [
                 {
                   "n": 5259,
+                  "tipus": "miradors",
                   "name": "Mirador Torre del Centenario",
                   "start": "Inicio y final: Mirador Torre del Centenario",
                   "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -151,6 +158,7 @@
               "routes": [
                 {
                   "n": 5260,
+                  "tipus": "miradors",
                   "name": "Mirador del Estrecho",
                   "start": "Inicio y final: Mirador del Estrecho",
                   "info": "1,27 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -180,6 +188,7 @@
               "routes": [
                 {
                   "n": 5261,
+                  "tipus": "miradors",
                   "name": "Mirador de Levante",
                   "start": "Inicio y final: Mirador de Levante",
                   "info": "1,46 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -193,6 +202,7 @@
               "routes": [
                 {
                   "n": 5262,
+                  "tipus": "miradors",
                   "name": "Mirador Plaza del Cabildo / Balcón de Arcos",
                   "start": "Inicio y final: Mirador Plaza del Cabildo / Balcón de Arcos",
                   "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -206,6 +216,7 @@
               "routes": [
                 {
                   "n": 5263,
+                  "tipus": "miradors",
                   "name": "Mirador del Cintillo",
                   "start": "Inicio y final: Mirador del Cintillo",
                   "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -219,6 +230,7 @@
               "routes": [
                 {
                   "n": 5264,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -227,6 +239,7 @@
                 },
                 {
                   "n": 5265,
+                  "tipus": "miradors",
                   "name": "Mirador Los Peñoncillos",
                   "start": "Inicio y final: Mirador Los Peñoncillos",
                   "info": "1,35 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -240,6 +253,7 @@
               "routes": [
                 {
                   "n": 5266,
+                  "tipus": "miradors",
                   "name": "Mirador Puerto de las Palomas",
                   "start": "Inicio y final: Mirador Puerto de las Palomas",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -247,6 +261,7 @@
                 },
                 {
                   "n": 5267,
+                  "tipus": "miradors",
                   "name": "Mirador Puerto de los Acebuches",
                   "start": "Inicio y final: Mirador Puerto de los Acebuches",
                   "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -255,6 +270,7 @@
                 },
                 {
                   "n": 5268,
+                  "tipus": "miradors",
                   "name": "Mirador Puerto del Boyar",
                   "start": "Inicio y final: Mirador Puerto del Boyar",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -281,6 +297,7 @@
               "routes": [
                 {
                   "n": 5270,
+                  "tipus": "miradors",
                   "name": "Mirador de Zahara de la Sierra",
                   "start": "Inicio y final: Mirador de Zahara de la Sierra",
                   "info": "1,70 km · 21–26 min caminando · 30–45 min con pausas · circular",

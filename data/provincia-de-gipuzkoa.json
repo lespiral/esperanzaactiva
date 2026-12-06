@@ -44,6 +44,7 @@
               "routes": [
                 {
                   "n": 1280,
+                  "tipus": "miradors",
                   "name": "Mirador de Mutriku",
                   "start": "Inicio y final: Mirador de Mutriku",
                   "info": "1,23 km · 15–19 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -57,6 +58,7 @@
               "routes": [
                 {
                   "n": 1281,
+                  "tipus": "miradors",
                   "name": "Mirador Itegi",
                   "start": "Inicio y final: Mirador Itegi",
                   "info": "1,22 km · 15–19 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -70,6 +72,7 @@
               "routes": [
                 {
                   "n": 1282,
+                  "tipus": "miradors",
                   "name": "Mirador Pasai San Pedroko Puntak",
                   "start": "Inicio y final: Mirador Pasai San Pedroko Puntak",
                   "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -83,6 +86,7 @@
               "routes": [
                 {
                   "n": 1283,
+                  "tipus": "miradors",
                   "name": "Mirador Cima Jaizkibel",
                   "start": "Inicio y final: Mirador Cima Jaizkibel",
                   "info": "1,50 km · 19–23 min caminando · 30–45 min con pausas · circular",
@@ -96,6 +100,7 @@
               "routes": [
                 {
                   "n": 1284,
+                  "tipus": "miradors",
                   "name": "Mirador Cima Jaizkibel",
                   "start": "Inicio y final: Mirador Cima Jaizkibel",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -103,6 +108,7 @@
                 },
                 {
                   "n": 1285,
+                  "tipus": "miradors",
                   "name": "Mirador Faro de Higuer",
                   "start": "Inicio y final: Mirador Faro de Higuer",
                   "info": "1,49 km · 18–23 min caminando · 30–45 min con pausas · circular",
@@ -110,6 +116,7 @@
                 },
                 {
                   "n": 1286,
+                  "tipus": "miradors",
                   "name": "Begiratokia/Mirador",
                   "start": "Inicio y final: Begiratokia/Mirador",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · circular",

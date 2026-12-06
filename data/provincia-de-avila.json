@@ -44,6 +44,7 @@
               "routes": [
                 {
                   "n": 2156,
+                  "tipus": "miradors",
                   "name": "Mirador de Santa Bárbara",
                   "start": "Inicio y final: Mirador de Santa Bárbara",
                   "info": "1,60 km · 20–25 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -57,6 +58,7 @@
               "routes": [
                 {
                   "n": 2157,
+                  "tipus": "miradors",
                   "name": "Mirador de Arbillas",
                   "start": "Inicio y final: Mirador de Arbillas",
                   "info": "1,51 km · 19–23 min caminando · 30–45 min con pausas · circular",
@@ -70,6 +72,7 @@
               "routes": [
                 {
                   "n": 2158,
+                  "tipus": "miradors",
                   "name": "Mirador Estelar Candeleda",
                   "start": "Inicio y final: Mirador Estelar Candeleda",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -83,6 +86,7 @@
               "routes": [
                 {
                   "n": 2159,
+                  "tipus": "miradors",
                   "name": "Mirador Estelar El Arenal",
                   "start": "Inicio y final: Mirador Estelar El Arenal",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -96,6 +100,7 @@
               "routes": [
                 {
                   "n": 2160,
+                  "tipus": "miradors",
                   "name": "Mirador Estelar de Mesegosillo",
                   "start": "Inicio y final: Mirador Estelar de Mesegosillo",
                   "info": "1,30 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -109,6 +114,7 @@
               "routes": [
                 {
                   "n": 2161,
+                  "tipus": "miradors",
                   "name": "Mirador Estelar San Martín del Pimpollar",
                   "start": "Inicio y final: Mirador Estelar San Martín del Pimpollar",
                   "info": "1,31 km · 16–20 min caminando · 25–40 min con pausas · circular",
@@ -135,6 +141,7 @@
               "routes": [
                 {
                   "n": 2163,
+                  "tipus": "miradors",
                   "name": "Mirador de Zapardiel",
                   "start": "Inicio y final: Mirador de Zapardiel",
                   "info": "1,42 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -163,6 +170,7 @@
               "routes": [
                 {
                   "n": 2164,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -171,6 +179,7 @@
                 },
                 {
                   "n": 2165,
+                  "tipus": "miradors",
                   "name": "Mirador Las Quebradas",
                   "start": "Inicio y final: Mirador Las Quebradas",
                   "info": "1,47 km · 18–23 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -178,6 +187,7 @@
                 },
                 {
                   "n": 2166,
+                  "tipus": "miradors",
                   "name": "Mirador de los Monteses",
                   "start": "Inicio y final: Mirador de los Monteses",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -192,6 +202,7 @@
               "routes": [
                 {
                   "n": 2167,
+                  "tipus": "miradors",
                   "name": "Mirador al Castillo de Mombeltran",
                   "start": "Inicio y final: Mirador al Castillo de Mombeltran",
                   "info": "1,40 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -206,6 +217,7 @@
               "routes": [
                 {
                   "n": 2168,
+                  "tipus": "miradors",
                   "name": "Mirador Estelar San Esteban del Valle",
                   "start": "Inicio y final: Mirador Estelar San Esteban del Valle",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -219,6 +231,7 @@
               "routes": [
                 {
                   "n": 2169,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -227,6 +240,7 @@
                 },
                 {
                   "n": 2170,
+                  "tipus": "miradors",
                   "name": "Mirador Estelar de Villarejo del Valle",
                   "start": "Inicio y final: Mirador Estelar de Villarejo del Valle",
                   "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -234,6 +248,7 @@
                 },
                 {
                   "n": 2171,
+                  "tipus": "miradors",
                   "name": "Mirador a Villarejo del Valle",
                   "start": "Inicio y final: Mirador a Villarejo del Valle",
                   "info": "1,45 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -241,6 +256,7 @@
                 },
                 {
                   "n": 2172,
+                  "tipus": "miradors",
                   "name": "Mirador del Puerto del Pico / Mirador las Cinco Villas",
                   "start": "Inicio y final: Mirador del Puerto del Pico / Mirador las Cinco Villas",
                   "info": "1,45 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -269,6 +285,7 @@
               "routes": [
                 {
                   "n": 2173,
+                  "tipus": "miradors",
                   "name": "Mirador de la Chorrera",
                   "start": "Inicio y final: Mirador de la Chorrera",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -276,6 +293,7 @@
                 },
                 {
                   "n": 2174,
+                  "tipus": "miradors",
                   "name": "Mirador del Rollo",
                   "start": "Inicio y final: Mirador del Rollo",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -283,6 +301,7 @@
                 },
                 {
                   "n": 2175,
+                  "tipus": "miradors",
                   "name": "Mirador del Valle",
                   "start": "Inicio y final: Mirador del Valle",
                   "info": "1,48 km · 18–23 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -296,6 +315,7 @@
               "routes": [
                 {
                   "n": 2176,
+                  "tipus": "miradors",
                   "name": "Mirador Estelar de Piedralaves",
                   "start": "Inicio y final: Mirador Estelar de Piedralaves",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -309,6 +329,7 @@
               "routes": [
                 {
                   "n": 2177,
+                  "tipus": "miradors",
                   "name": "Mirador de San Andrés",
                   "start": "Inicio y final: Mirador de San Andrés",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -324,6 +345,7 @@
               "routes": [
                 {
                   "n": 2178,
+                  "tipus": "miradors",
                   "name": "Mirador de la Cuesta Blanca",
                   "start": "Inicio y final: Mirador de la Cuesta Blanca",
                   "info": "1,15 km · 14–18 min caminando · 25–40 min con pausas · circular",
@@ -331,6 +353,7 @@
                 },
                 {
                   "n": 2179,
+                  "tipus": "miradors",
                   "name": "Mirador de la Dehesa",
                   "start": "Inicio y final: Mirador de la Dehesa",
                   "info": "1,46 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -345,6 +368,7 @@
               "routes": [
                 {
                   "n": 2180,
+                  "tipus": "miradors",
                   "name": "Mirador a los Picos de Villarejo",
                   "start": "Inicio y final: Mirador a los Picos de Villarejo",
                   "info": "1,52 km · 19–23 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -375,6 +399,7 @@
               "routes": [
                 {
                   "n": 2181,
+                  "tipus": "miradors",
                   "name": "Mirador Senda del Enebral",
                   "start": "Inicio y final: Mirador Senda del Enebral",
                   "info": "1,40 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -382,6 +407,7 @@
                 },
                 {
                   "n": 2182,
+                  "tipus": "miradors",
                   "name": "Mirador del Cerro Capón",
                   "start": "Inicio y final: Mirador del Cerro Capón",
                   "info": "1,35 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -395,6 +421,7 @@
               "routes": [
                 {
                   "n": 2183,
+                  "tipus": "miradors",
                   "name": "Mirador Ruta del Agua",
                   "start": "Inicio y final: Mirador Ruta del Agua",
                   "info": "1,35 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -408,6 +435,7 @@
               "routes": [
                 {
                   "n": 2184,
+                  "tipus": "miradors",
                   "name": "Mirador Estelar San Gregorio",
                   "start": "Inicio y final: Mirador Estelar San Gregorio",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -421,6 +449,7 @@
               "routes": [
                 {
                   "n": 2185,
+                  "tipus": "miradors",
                   "name": "Mirador de Navarredondilla",
                   "start": "Inicio y final: Mirador de Navarredondilla",
                   "info": "1,40 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -434,6 +463,7 @@
               "routes": [
                 {
                   "n": 2186,
+                  "tipus": "miradors",
                   "name": "Mirador de las Sildas",
                   "start": "Inicio y final: Mirador de las Sildas",
                   "info": "1,40 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -447,6 +477,7 @@
               "routes": [
                 {
                   "n": 2187,
+                  "tipus": "miradors",
                   "name": "Mirador de la Angostura",
                   "start": "Inicio y final: Mirador de la Angostura",
                   "info": "1,76 km · 22–27 min caminando · 30–45 min con pausas · circular",
@@ -462,6 +493,7 @@
               "routes": [
                 {
                   "n": 2188,
+                  "tipus": "miradors",
                   "name": "Mirador de Fausto Floro",
                   "start": "Inicio y final: Mirador de Fausto Floro",
                   "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -490,6 +522,7 @@
               "routes": [
                 {
                   "n": 2189,
+                  "tipus": "miradors",
                   "name": "Mirador del Adaja",
                   "start": "Inicio y final: Mirador del Adaja",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -503,6 +536,7 @@
               "routes": [
                 {
                   "n": 2190,
+                  "tipus": "miradors",
                   "name": "Mirador Estelar de El Bohodón",
                   "start": "Inicio y final: Mirador Estelar de El Bohodón",
                   "info": "1,47 km · 18–23 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -516,6 +550,7 @@
               "routes": [
                 {
                   "n": 2191,
+                  "tipus": "miradors",
                   "name": "Mirador del Herradón / Mirador de Valdelavía",
                   "start": "Inicio y final: Mirador del Herradón / Mirador de Valdelavía",
                   "info": "1,58 km · 19–24 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -529,6 +564,7 @@
               "routes": [
                 {
                   "n": 2192,
+                  "tipus": "miradors",
                   "name": "Mirador Fuente de las Bereas",
                   "start": "Inicio y final: Mirador Fuente de las Bereas",
                   "info": "1,44 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -536,6 +572,7 @@
                 },
                 {
                   "n": 2193,
+                  "tipus": "miradors",
                   "name": "Mirador de los Trece Roeles",
                   "start": "Inicio y final: Mirador de los Trece Roeles",
                   "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -543,6 +580,7 @@
                 },
                 {
                   "n": 2194,
+                  "tipus": "miradors",
                   "name": "Mirador del Alto de Cartagena",
                   "start": "Inicio y final: Mirador del Alto de Cartagena",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -550,6 +588,7 @@
                 },
                 {
                   "n": 2195,
+                  "tipus": "miradors",
                   "name": "Mirador del Valladal",
                   "start": "Inicio y final: Mirador del Valladal",
                   "info": "1,44 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -563,6 +602,7 @@
               "routes": [
                 {
                   "n": 2196,
+                  "tipus": "miradors",
                   "name": "Mirador Murallas de Ávila",
                   "start": "Inicio y final: Mirador Murallas de Ávila",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -570,6 +610,7 @@
                 },
                 {
                   "n": 2197,
+                  "tipus": "miradors",
                   "name": "Mirador de los Cuatro Postes",
                   "start": "Inicio y final: Mirador de los Cuatro Postes",
                   "info": "1,35 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",

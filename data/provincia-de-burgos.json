@@ -44,6 +44,7 @@
               "routes": [
                 {
                   "n": 1932,
+                  "tipus": "miradors",
                   "name": "Mirador de las Cajigas",
                   "start": "Inicio y final: Mirador de las Cajigas",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -57,6 +58,7 @@
               "routes": [
                 {
                   "n": 1933,
+                  "tipus": "miradors",
                   "name": "Mirador Alto de Retuerta",
                   "start": "Inicio y final: Mirador Alto de Retuerta",
                   "info": "1,52 km · 19–23 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -70,6 +72,7 @@
               "routes": [
                 {
                   "n": 1934,
+                  "tipus": "miradors",
                   "name": "MIrador de la Bureba",
                   "start": "Inicio y final: MIrador de la Bureba",
                   "info": "1,42 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -77,6 +80,7 @@
                 },
                 {
                   "n": 1935,
+                  "tipus": "miradors",
                   "name": "Mirador de Altotero",
                   "start": "Inicio y final: Mirador de Altotero",
                   "info": "1,31 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -90,6 +94,7 @@
               "routes": [
                 {
                   "n": 1936,
+                  "tipus": "miradors",
                   "name": "Mirador del Valle del Rudrón",
                   "start": "Inicio y final: Mirador del Valle del Rudrón",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -103,6 +108,7 @@
               "routes": [
                 {
                   "n": 1937,
+                  "tipus": "miradors",
                   "name": "Mirador de Vallejo",
                   "start": "Inicio y final: Mirador de Vallejo",
                   "info": "1,44 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -116,6 +122,7 @@
               "routes": [
                 {
                   "n": 1938,
+                  "tipus": "miradors",
                   "name": "Mirador del Cañón",
                   "start": "Inicio y final: Mirador del Cañón",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -129,6 +136,7 @@
               "routes": [
                 {
                   "n": 1939,
+                  "tipus": "miradors",
                   "name": "Mirador Alto de Cielma",
                   "start": "Inicio y final: Mirador Alto de Cielma",
                   "info": "1,47 km · 18–23 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -157,6 +165,7 @@
               "routes": [
                 {
                   "n": 1940,
+                  "tipus": "miradors",
                   "name": "Mirador Yacimiento de Atapuerca",
                   "start": "Inicio y final: Mirador Yacimiento de Atapuerca",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -170,6 +179,7 @@
               "routes": [
                 {
                   "n": 1941,
+                  "tipus": "miradors",
                   "name": "Mirador del Castillo",
                   "start": "Inicio y final: Mirador del Castillo",
                   "info": "1,45 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -177,6 +187,7 @@
                 },
                 {
                   "n": 1942,
+                  "tipus": "miradors",
                   "name": "Mirador del Parque San Isidro",
                   "start": "Inicio y final: Mirador del Parque San Isidro",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -190,6 +201,7 @@
               "routes": [
                 {
                   "n": 1943,
+                  "tipus": "miradors",
                   "name": "Mirador Cerezo de Río Tirón",
                   "start": "Inicio y final: Mirador Cerezo de Río Tirón",
                   "info": "1,40 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -203,6 +215,7 @@
               "routes": [
                 {
                   "n": 1944,
+                  "tipus": "miradors",
                   "name": "Mirador de Costalago",
                   "start": "Inicio y final: Mirador de Costalago",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -216,6 +229,7 @@
               "routes": [
                 {
                   "n": 1945,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,78 km · 22–27 min caminando · 30–45 min con pausas · circular",
@@ -230,6 +244,7 @@
               "routes": [
                 {
                   "n": 1946,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -238,6 +253,7 @@
                 },
                 {
                   "n": 1947,
+                  "tipus": "miradors",
                   "name": "Mirador de San Francisco",
                   "start": "Inicio y final: Mirador de San Francisco",
                   "info": "1,42 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -251,6 +267,7 @@
               "routes": [
                 {
                   "n": 1948,
+                  "tipus": "miradors",
                   "name": "Mirador de Santo Domingo de Silos",
                   "start": "Inicio y final: Mirador de Santo Domingo de Silos",
                   "info": "1,46 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -279,6 +296,7 @@
               "routes": [
                 {
                   "n": 1949,
+                  "tipus": "miradors",
                   "name": "Mirador Salto del Nervión",
                   "start": "Inicio y final: Mirador Salto del Nervión",
                   "info": "1,44 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -292,6 +310,7 @@
               "routes": [
                 {
                   "n": 1950,
+                  "tipus": "miradors",
                   "name": "Mirador El Portillo de Busto",
                   "start": "Inicio y final: Mirador El Portillo de Busto",
                   "info": "0,98 km · 12–15 min caminando · 20–35 min con pausas · circular",
@@ -305,6 +324,7 @@
               "routes": [
                 {
                   "n": 1951,
+                  "tipus": "miradors",
                   "name": "Mirador de Tobera",
                   "start": "Inicio y final: Mirador de Tobera",
                   "info": "1,32 km · 16–20 min caminando · 25–40 min con pausas · circular",
@@ -318,6 +338,7 @@
               "routes": [
                 {
                   "n": 1952,
+                  "tipus": "miradors",
                   "name": "Mirador Puerto de Orduña",
                   "start": "Inicio y final: Mirador Puerto de Orduña",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -331,6 +352,7 @@
               "routes": [
                 {
                   "n": 1953,
+                  "tipus": "miradors",
                   "name": "Mirador de Robredo",
                   "start": "Inicio y final: Mirador de Robredo",
                   "info": "1,35 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -344,6 +366,7 @@
               "routes": [
                 {
                   "n": 1954,
+                  "tipus": "miradors",
                   "name": "Mirador Susenes",
                   "start": "Inicio y final: Mirador Susenes",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -351,6 +374,7 @@
                 },
                 {
                   "n": 1955,
+                  "tipus": "miradors",
                   "name": "Mirador de Vista Alegre",
                   "start": "Inicio y final: Mirador de Vista Alegre",
                   "info": "1,63 km · 20–25 min caminando · 30–45 min con pausas · circular",
@@ -364,6 +388,7 @@
               "routes": [
                 {
                   "n": 1956,
+                  "tipus": "miradors",
                   "name": "Mirador Castillete de Pacorbo",
                   "start": "Inicio y final: Mirador Castillete de Pacorbo",
                   "info": "0,93 km · 12–14 min caminando · 20–35 min con pausas · circular",
@@ -377,6 +402,7 @@
               "routes": [
                 {
                   "n": 1957,
+                  "tipus": "miradors",
                   "name": "Mirador al Valle de Angulo y Cascada",
                   "start": "Inicio y final: Mirador al Valle de Angulo y Cascada",
                   "info": "1,60 km · 20–24 min caminando · 30–45 min con pausas · circular",

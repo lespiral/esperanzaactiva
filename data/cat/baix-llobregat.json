@@ -43,6 +43,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "MTK Space SCCL",
                   "info": "1,83 km · 22–28 min caminant · circular",
                   "address": "Carrer d'Anselm Clavé, 17, nau 15, polígon Matacàs, Sant Feliu de Llobregat",
@@ -56,6 +57,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Delta Coop SCCL",
                   "info": "1,73 km · 21–26 min caminant · circular",
                   "address": "Carrer de Santiago Rusiñol i Prats, 6, baixos, Viladecans",
@@ -69,6 +71,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Falt SCCL",
                   "info": "2,06 km · 25–31 min caminant · circular",
                   "address": "Carrer del General Palafox, 8, baixos, Castelldefels",
@@ -82,6 +85,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Innobaix",
                   "info": "1,79 km · 22–27 min caminant · circular",
                   "address": "Plaça de Can Suris, s/n, Cornellà de Llobregat",
@@ -95,6 +99,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Crearsa SCCL",
                   "info": "1,81 km · 22–27 min caminant · circular",
                   "address": "Carrer de Santa Oliva, 9, Olesa de Montserrat",
@@ -138,6 +143,7 @@
               "routes": [
                 {
                   "n": 1115,
+                  "tipus": "miradors",
                   "name": "Mirador del Delta",
                   "start": "Inici i final: Mirador del Delta",
                   "info": "1,38 km · 17–21 min caminant · 25–40 min amb pauses · circular",
@@ -145,6 +151,7 @@
                 },
                 {
                   "n": 1116,
+                  "tipus": "miradors",
                   "name": "Mirador de la Vidala",
                   "start": "Inici i final: Mirador de la Vidala",
                   "info": "1,49 km · 18–23 min caminant · 30–45 min amb pauses · anada i tornada",
@@ -152,6 +159,7 @@
                 },
                 {
                   "n": 1117,
+                  "tipus": "miradors",
                   "name": "Mirador de la Bassa dels Pollancres",
                   "start": "Inici i final: Mirador de la Bassa dels Pollancres",
                   "info": "1,39 km · 17–21 min caminant · 25–40 min amb pauses · anada i tornada",
@@ -159,6 +167,7 @@
                 },
                 {
                   "n": 1118,
+                  "tipus": "miradors",
                   "name": "Mirador de la Maresma",
                   "start": "Inici i final: Mirador de la Maresma",
                   "info": "1,41 km · 17–22 min caminant · 25–40 min amb pauses · anada i tornada",
@@ -166,6 +175,7 @@
                 },
                 {
                   "n": 1119,
+                  "tipus": "miradors",
                   "name": "Mirador de la Reguera Salabrosa",
                   "start": "Inici i final: Mirador de la Reguera Salabrosa",
                   "info": "1,41 km · 17–22 min caminant · 25–40 min amb pauses · anada i tornada",
@@ -179,6 +189,7 @@
               "routes": [
                 {
                   "n": 1157,
+                  "tipus": "miradors",
                   "name": "Mirador del Cerro de las Cortes",
                   "start": "Inici i final: Mirador del Cerro de las Cortes",
                   "info": "1,38 km · 17–21 min caminant · 25–40 min amb pauses · circular",
@@ -207,6 +218,7 @@
               "routes": [
                 {
                   "n": 1133,
+                  "tipus": "miradors",
                   "name": "Mirador Vos Sou",
                   "start": "Inici i final: Mirador Vos Sou",
                   "info": "1,46 km · 18–22 min caminant · 30–40 min amb pauses · anada i tornada",
@@ -214,6 +226,7 @@
                 },
                 {
                   "n": 1141,
+                  "tipus": "miradors",
                   "name": "Mirador de Montserrat",
                   "start": "Inici i final: Mirador de Montserrat",
                   "info": "1,48 km · 18–23 min caminant · 30–45 min amb pauses · anada i tornada",
@@ -234,6 +247,7 @@
               "routes": [
                 {
                   "n": 1148,
+                  "tipus": "miradors",
                   "name": "Mirador Roques Blaves",
                   "start": "Inici i final: Mirador Roques Blaves",
                   "info": "1,38 km · 17–21 min caminant · 25–40 min amb pauses · circular",
@@ -275,6 +289,7 @@
               "routes": [
                 {
                   "n": 1162,
+                  "tipus": "miradors",
                   "name": "Mirador de Les Planes",
                   "start": "Inici i final: Mirador de Les Planes",
                   "info": "1,46 km · 18–22 min caminant · 30–40 min amb pauses · circular",

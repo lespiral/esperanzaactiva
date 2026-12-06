@@ -44,6 +44,7 @@
               "routes": [
                 {
                   "n": 5493,
+                  "tipus": "miradors",
                   "name": "Mirador Las Canteras",
                   "start": "Inicio y final: Mirador Las Canteras",
                   "info": "1,40 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -57,6 +58,7 @@
               "routes": [
                 {
                   "n": 5494,
+                  "tipus": "miradors",
                   "name": "Mirador de Cerro Romero",
                   "start": "Inicio y final: Mirador de Cerro Romero",
                   "info": "1,40 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -64,6 +66,7 @@
                 },
                 {
                   "n": 5495,
+                  "tipus": "miradors",
                   "name": "Mirador de Estación de la Gergal",
                   "start": "Inicio y final: Mirador de Estación de la Gergal",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -71,6 +74,7 @@
                 },
                 {
                   "n": 5496,
+                  "tipus": "miradors",
                   "name": "Mirador de la Confluencia",
                   "start": "Inicio y final: Mirador de la Confluencia",
                   "info": "1,40 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -78,6 +82,7 @@
                 },
                 {
                   "n": 5497,
+                  "tipus": "miradors",
                   "name": "Mirador de la Lapa",
                   "start": "Inicio y final: Mirador de la Lapa",
                   "info": "1,30 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -85,6 +90,7 @@
                 },
                 {
                   "n": 5498,
+                  "tipus": "miradors",
                   "name": "Mirador de la Picota",
                   "start": "Inicio y final: Mirador de la Picota",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -92,6 +98,7 @@
                 },
                 {
                   "n": 5499,
+                  "tipus": "miradors",
                   "name": "Mirador de la Solana Recio",
                   "start": "Inicio y final: Mirador de la Solana Recio",
                   "info": "1,51 km · 19–23 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -99,6 +106,7 @@
                 },
                 {
                   "n": 5500,
+                  "tipus": "miradors",
                   "name": "Mirador del Montón de Trigo",
                   "start": "Inicio y final: Mirador del Montón de Trigo",
                   "info": "1,49 km · 18–23 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -112,6 +120,7 @@
               "routes": [
                 {
                   "n": 5501,
+                  "tipus": "miradors",
                   "name": "Mirador de la Peña",
                   "start": "Inicio y final: Mirador de la Peña",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -140,6 +149,7 @@
               "routes": [
                 {
                   "n": 5502,
+                  "tipus": "miradors",
                   "name": "Mirador de Sierra Padrona y Puerto Quejigo",
                   "start": "Inicio y final: Mirador de Sierra Padrona y Puerto Quejigo",
                   "info": "1,30 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -153,6 +163,7 @@
               "routes": [
                 {
                   "n": 5503,
+                  "tipus": "miradors",
                   "name": "Mirador Las Palomas",
                   "start": "Inicio y final: Mirador Las Palomas",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -166,6 +177,7 @@
               "routes": [
                 {
                   "n": 5505,
+                  "tipus": "miradors",
                   "name": "Mirador Cerro del Hierro",
                   "start": "Inicio y final: Mirador Cerro del Hierro",
                   "info": "1,22 km · 15–19 min caminando · 25–40 min con pausas · circular",

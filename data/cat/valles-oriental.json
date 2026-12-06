@@ -70,6 +70,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "economia-social",
                   "name": "La Fleca Digital SCCL, Neu al Carrer, Sauló Vinyes i Pins i COMSOC Comunicació Social",
                   "info": "1,92 km · 23–29 min caminant · circular",
                   "address": "Carrer d'Enric Prat de la Riba, 77 (Roca Umbert, Centre Audiovisual), Granollers",
@@ -78,6 +79,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "economia-social",
                   "name": "Abacus SCCL",
                   "info": "1,62 km · 19–25 min caminant · circular",
                   "address": "Carrer de Pompeu Fabra, 5, Granollers",
@@ -91,6 +93,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Apindep Ronçana",
                   "info": "1,75 km · 21–27 min caminant · circular",
                   "address": "Camí de Caldes, 37, Santa Eulàlia de Ronçana",
@@ -104,6 +107,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Cooperativa 70",
                   "info": "1,67 km · 20–26 min caminant · circular",
                   "address": "Carrer de Font i Boet, 7, Caldes de Montbui",
@@ -147,6 +151,7 @@
               "routes": [
                 {
                   "n": 1123,
+                  "tipus": "miradors",
                   "name": "Mirador San Feliu",
                   "start": "Inici i final: Mirador San Feliu",
                   "info": "1,47 km · 18–23 min caminant · 30–45 min amb pauses · anada i tornada",
@@ -175,6 +180,7 @@
               "routes": [
                 {
                   "n": 1150,
+                  "tipus": "miradors",
                   "name": "Mirador de la Pedra Plana",
                   "start": "Inici i final: Mirador de la Pedra Plana",
                   "info": "1,42 km · 18–22 min caminant · 30–40 min amb pauses · anada i tornada",
@@ -182,6 +188,7 @@
                 },
                 {
                   "n": 1151,
+                  "tipus": "miradors",
                   "name": "Mirador del Salt de Gualba",
                   "start": "Inici i final: Mirador del Salt de Gualba",
                   "info": "1,65 km · 20–25 min caminant · 30–45 min amb pauses · circular",

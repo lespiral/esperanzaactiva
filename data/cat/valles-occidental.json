@@ -36,6 +36,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Sprint Coop",
                   "info": "1,83 km · 21–28 min caminant · circular",
                   "address": "Carrer de Lleó XIII, 42, Terrassa",
@@ -44,6 +45,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "economia-social",
                   "name": "La Natural Coopmunicació",
                   "info": "1,76 km · 21–27 min caminant · circular",
                   "address": "Carrer de Lleó XIII, 62, Terrassa",
@@ -73,6 +75,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "La Sàrria",
                   "info": "1,65 km · 19–25 min caminant · circular",
                   "address": "Carrer de Fiveller, 171, Sabadell",
@@ -81,6 +84,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "economia-social",
                   "name": "Estratègies Socials per al Territori i els Espais Lliures — Estel SCCL",
                   "info": "2,07 km · 24–32 min caminant · circular",
                   "address": "Carrer de la Creueta, 119, baixos esquerra (La Cooveta), Sabadell",
@@ -89,6 +93,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "economia-social",
                   "name": "L'Eixida i La Productora",
                   "info": "1,71 km · 20–26 min caminant · circular",
                   "address": "Carrer del Doctor Puig, 14 (Mala Peça), Sabadell",
@@ -115,6 +120,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Arqbag SCCL",
                   "info": "1,87 km · 22–29 min caminant · circular",
                   "address": "Carrer de Pere Serra, 1–15, CRITT ETSAV, mòdul 17, Sant Cugat del Vallès",
@@ -158,6 +164,7 @@
               "routes": [
                 {
                   "n": 1143,
+                  "tipus": "miradors",
                   "name": "Mirador del Turó del Rector",
                   "start": "Inici i final: Mirador del Turó del Rector",
                   "info": "1,37 km · 17–21 min caminant · 25–40 min amb pauses · circular",
@@ -165,6 +172,7 @@
                 },
                 {
                   "n": 1144,
+                  "tipus": "miradors",
                   "name": "Mirador dels Quatre Vents",
                   "start": "Inici i final: Mirador dels Quatre Vents",
                   "info": "1,39 km · 17–21 min caminant · 25–40 min amb pauses · circular",
@@ -178,6 +186,7 @@
               "routes": [
                 {
                   "n": 1147,
+                  "tipus": "miradors",
                   "name": "Mirador Bellavista",
                   "start": "Inici i final: Mirador Bellavista",
                   "info": "1,39 km · 17–21 min caminant · 25–40 min amb pauses · circular",
@@ -206,6 +215,7 @@
               "routes": [
                 {
                   "n": 1161,
+                  "tipus": "miradors",
                   "name": "Mirador Camí Can Tiraries",
                   "start": "Inici i final: Mirador Camí Can Tiraries",
                   "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",

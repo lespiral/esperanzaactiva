@@ -44,6 +44,7 @@
               "routes": [
                 {
                   "n": 5066,
+                  "tipus": "miradors",
                   "name": "Mirador Cueva del Armentero",
                   "start": "Inicio y final: Mirador Cueva del Armentero",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -51,6 +52,7 @@
                 },
                 {
                   "n": 5067,
+                  "tipus": "miradors",
                   "name": "Mirador de Beteta",
                   "start": "Inicio y final: Mirador de Beteta",
                   "info": "1,54 km · 19–24 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -64,6 +66,7 @@
               "routes": [
                 {
                   "n": 5069,
+                  "tipus": "miradors",
                   "name": "Mirador Hoz del Conde",
                   "start": "Inicio y final: Mirador Hoz del Conde",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -71,6 +74,7 @@
                 },
                 {
                   "n": 5070,
+                  "tipus": "miradors",
                   "name": "Mirador Vega del Río Escabas",
                   "start": "Inicio y final: Mirador Vega del Río Escabas",
                   "info": "1,15 km · 14–18 min caminando · 25–40 min con pausas · circular",
@@ -78,6 +82,7 @@
                 },
                 {
                   "n": 5071,
+                  "tipus": "miradors",
                   "name": "Mirador de Priego",
                   "start": "Inicio y final: Mirador de Priego",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -91,6 +96,7 @@
               "routes": [
                 {
                   "n": 5072,
+                  "tipus": "miradors",
                   "name": "Mirador de la Chorrera",
                   "start": "Inicio y final: Mirador de la Chorrera",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -104,6 +110,7 @@
               "routes": [
                 {
                   "n": 5073,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,34 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -133,6 +140,7 @@
               "routes": [
                 {
                   "n": 5079,
+                  "tipus": "miradors",
                   "name": "Mirador del Castillo de Huélamo",
                   "start": "Inicio y final: Mirador del Castillo de Huélamo",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -146,6 +154,7 @@
               "routes": [
                 {
                   "n": 5080,
+                  "tipus": "miradors",
                   "name": "Mirador de la Laguna de Uña",
                   "start": "Inicio y final: Mirador de la Laguna de Uña",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -153,6 +162,7 @@
                 },
                 {
                   "n": 5081,
+                  "tipus": "miradors",
                   "name": "Mirador del Refrentón",
                   "start": "Inicio y final: Mirador del Refrentón",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -181,6 +191,7 @@
               "routes": [
                 {
                   "n": 5082,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -189,6 +200,7 @@
                 },
                 {
                   "n": 5083,
+                  "tipus": "miradors",
                   "name": "Mirador de San Juan",
                   "start": "Inicio y final: Mirador de San Juan",
                   "info": "0,99 km · 12–15 min caminando · 20–35 min con pausas · circular",
@@ -196,6 +208,7 @@
                 },
                 {
                   "n": 5084,
+                  "tipus": "miradors",
                   "name": "Mirador de la Peña",
                   "start": "Inicio y final: Mirador de la Peña",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -209,6 +222,7 @@
               "routes": [
                 {
                   "n": 5086,
+                  "tipus": "miradors",
                   "name": "Mirador de la Virgen",
                   "start": "Inicio y final: Mirador de la Virgen",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -216,6 +230,7 @@
                 },
                 {
                   "n": 5087,
+                  "tipus": "miradors",
                   "name": "Mirador del Río Mira",
                   "start": "Inicio y final: Mirador del Río Mira",
                   "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -229,6 +244,7 @@
               "routes": [
                 {
                   "n": 5088,
+                  "tipus": "miradors",
                   "name": "Mirador de Las Valeras",
                   "start": "Inicio y final: Mirador de Las Valeras",
                   "info": "1,09 km · 14–17 min caminando · 25–35 min con pausas · circular",
@@ -242,6 +258,7 @@
               "routes": [
                 {
                   "n": 5089,
+                  "tipus": "miradors",
                   "name": "Mirador del Pantano de Contreras",
                   "start": "Inicio y final: Mirador del Pantano de Contreras",
                   "info": "1,33 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",

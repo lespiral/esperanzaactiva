@@ -44,6 +44,7 @@
               "routes": [
                 {
                   "n": 5106,
+                  "tipus": "miradors",
                   "name": "Mirador de Munera",
                   "start": "Inicio y final: Mirador de Munera",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -57,6 +58,7 @@
               "routes": [
                 {
                   "n": 5107,
+                  "tipus": "miradors",
                   "name": "Mirador Cascadas del Lago Batanas",
                   "start": "Inicio y final: Mirador Cascadas del Lago Batanas",
                   "info": "0,99 km · 12–15 min caminando · 20–35 min con pausas · circular",
@@ -64,6 +66,7 @@
                 },
                 {
                   "n": 5108,
+                  "tipus": "miradors",
                   "name": "Mirador Cruz de las Monjas",
                   "start": "Inicio y final: Mirador Cruz de las Monjas",
                   "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -71,6 +74,7 @@
                 },
                 {
                   "n": 5109,
+                  "tipus": "miradors",
                   "name": "Mirador Laguna Lengua",
                   "start": "Inicio y final: Mirador Laguna Lengua",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -78,6 +82,7 @@
                 },
                 {
                   "n": 5110,
+                  "tipus": "miradors",
                   "name": "Mirador Laguna Redondilla",
                   "start": "Inicio y final: Mirador Laguna Redondilla",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -85,6 +90,7 @@
                 },
                 {
                   "n": 5111,
+                  "tipus": "miradors",
                   "name": "Mirador Saltos de Agua Lagunas Lengua-Salvadora",
                   "start": "Inicio y final: Mirador Saltos de Agua Lagunas Lengua-Salvadora",
                   "info": "1,70 km · 21–26 min caminando · 30–45 min con pausas · circular",
@@ -98,6 +104,7 @@
               "routes": [
                 {
                   "n": 5112,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,45 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -127,6 +134,7 @@
               "routes": [
                 {
                   "n": 5113,
+                  "tipus": "miradors",
                   "name": "Mirador del Diablo",
                   "start": "Inicio y final: Mirador del Diablo",
                   "info": "1,25 km · 15–19 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -140,6 +148,7 @@
               "routes": [
                 {
                   "n": 5114,
+                  "tipus": "miradors",
                   "name": "Mirador del Castillo de Chinchilla",
                   "start": "Inicio y final: Mirador del Castillo de Chinchilla",
                   "info": "1,21 km · 15–19 min caminando · 25–40 min con pausas · circular",
@@ -153,6 +162,7 @@
               "routes": [
                 {
                   "n": 5115,
+                  "tipus": "miradors",
                   "name": "Mirador Embalse Cenajo",
                   "start": "Inicio y final: Mirador Embalse Cenajo",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -166,6 +176,7 @@
               "routes": [
                 {
                   "n": 5116,
+                  "tipus": "miradors",
                   "name": "Mirador Jorquera",
                   "start": "Inicio y final: Mirador Jorquera",
                   "info": "1,44 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -179,6 +190,7 @@
               "routes": [
                 {
                   "n": 5117,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -195,6 +207,7 @@
               "routes": [
                 {
                   "n": 5118,
+                  "tipus": "miradors",
                   "name": "Mirador de la Virgen",
                   "start": "Inicio y final: Mirador de la Virgen",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -208,6 +221,7 @@
               "routes": [
                 {
                   "n": 5119,
+                  "tipus": "miradors",
                   "name": "Mirador de la Borriqueta",
                   "start": "Inicio y final: Mirador de la Borriqueta",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",

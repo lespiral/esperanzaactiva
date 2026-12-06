@@ -44,6 +44,7 @@
               "routes": [
                 {
                   "n": 5199,
+                  "tipus": "miradors",
                   "name": "Mirador de la Cobaná",
                   "start": "Inicio y final: Mirador de la Cobaná",
                   "info": "1,28 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -57,6 +58,7 @@
               "routes": [
                 {
                   "n": 5200,
+                  "tipus": "miradors",
                   "name": "Mirador de la Albufera",
                   "start": "Inicio y final: Mirador de la Albufera",
                   "info": "1,49 km · 18–23 min caminando · 30–45 min con pausas · circular",
@@ -70,6 +72,7 @@
               "routes": [
                 {
                   "n": 5201,
+                  "tipus": "miradors",
                   "name": "Mirador de Don Augusto",
                   "start": "Inicio y final: Mirador de Don Augusto",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -84,6 +87,7 @@
               "routes": [
                 {
                   "n": 5202,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,47 km · 18–23 min caminando · 30–45 min con pausas · circular",
@@ -98,6 +102,7 @@
               "routes": [
                 {
                   "n": 5203,
+                  "tipus": "miradors",
                   "name": "Mirador del Embalse de Tentudía",
                   "start": "Inicio y final: Mirador del Embalse de Tentudía",
                   "info": "1,08 km · 13–17 min caminando · 25–35 min con pausas · ida y vuelta",
@@ -111,6 +116,7 @@
               "routes": [
                 {
                   "n": 5205,
+                  "tipus": "miradors",
                   "name": "Mirador Buena Vista",
                   "start": "Inicio y final: Mirador Buena Vista",
                   "info": "1,47 km · 18–23 min caminando · 30–45 min con pausas · circular",
@@ -124,6 +130,7 @@
               "routes": [
                 {
                   "n": 5206,
+                  "tipus": "miradors",
                   "name": "Mirador de Cuncos",
                   "start": "Inicio y final: Mirador de Cuncos",
                   "info": "1,28 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -153,6 +160,7 @@
               "routes": [
                 {
                   "n": 5208,
+                  "tipus": "miradors",
                   "name": "Mirador de la Dehesa",
                   "start": "Inicio y final: Mirador de la Dehesa",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -166,6 +174,7 @@
               "routes": [
                 {
                   "n": 5209,
+                  "tipus": "miradors",
                   "name": "Mirador El Molino",
                   "start": "Inicio y final: Mirador El Molino",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -179,6 +188,7 @@
               "routes": [
                 {
                   "n": 5210,
+                  "tipus": "miradors",
                   "name": "Mirador Norte Embalse Proserpina",
                   "start": "Inicio y final: Mirador Norte Embalse Proserpina",
                   "info": "1,45 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -186,6 +196,7 @@
                 },
                 {
                   "n": 5211,
+                  "tipus": "miradors",
                   "name": "Mirador de Proserpina",
                   "start": "Inicio y final: Mirador de Proserpina",
                   "info": "1,48 km · 18–23 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -194,6 +205,7 @@
                 },
                 {
                   "n": 5212,
+                  "tipus": "miradors",
                   "name": "Mirador del Guadiana",
                   "start": "Inicio y final: Mirador del Guadiana",
                   "info": "1,53 km · 19–23 min caminando · 30–45 min con pausas · circular",
@@ -207,6 +219,7 @@
               "routes": [
                 {
                   "n": 5213,
+                  "tipus": "miradors",
                   "name": "Mirador de Sierra Gorda",
                   "start": "Inicio y final: Mirador de Sierra Gorda",
                   "info": "1,49 km · 18–23 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -236,6 +249,7 @@
               "routes": [
                 {
                   "n": 5215,
+                  "tipus": "miradors",
                   "name": "Mirador Pata del Buey",
                   "start": "Inicio y final: Mirador Pata del Buey",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -243,6 +257,7 @@
                 },
                 {
                   "n": 5216,
+                  "tipus": "miradors",
                   "name": "Mirador Sagrado Corazón",
                   "start": "Inicio y final: Mirador Sagrado Corazón",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -250,6 +265,7 @@
                 },
                 {
                   "n": 5217,
+                  "tipus": "miradors",
                   "name": "Mirador de San Bartolomé",
                   "start": "Inicio y final: Mirador de San Bartolomé",
                   "info": "1,45 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -263,6 +279,7 @@
               "routes": [
                 {
                   "n": 5218,
+                  "tipus": "miradors",
                   "name": "Mirador Senda de las Pozatas",
                   "start": "Inicio y final: Mirador Senda de las Pozatas",
                   "info": "1,23 km · 15–19 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -276,6 +293,7 @@
               "routes": [
                 {
                   "n": 5220,
+                  "tipus": "miradors",
                   "name": "Mirador de la Sierra de San Miguel",
                   "start": "Inicio y final: Mirador de la Sierra de San Miguel",
                   "info": "1,34 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -289,6 +307,7 @@
               "routes": [
                 {
                   "n": 5221,
+                  "tipus": "miradors",
                   "name": "Mirador Castillo de Aguafría",
                   "start": "Inicio y final: Mirador Castillo de Aguafría",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -296,6 +315,7 @@
                 },
                 {
                   "n": 5222,
+                  "tipus": "miradors",
                   "name": "Mirador de Monesterio",
                   "start": "Inicio y final: Mirador de Monesterio",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -326,6 +346,7 @@
               "routes": [
                 {
                   "n": 5223,
+                  "tipus": "miradors",
                   "name": "Mirador Masatrigo",
                   "start": "Inicio y final: Mirador Masatrigo",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -339,6 +360,7 @@
               "routes": [
                 {
                   "n": 5224,
+                  "tipus": "miradors",
                   "name": "Mirador de Fuenlabrada de los Montes",
                   "start": "Inicio y final: Mirador de Fuenlabrada de los Montes",
                   "info": "1,31 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -352,6 +374,7 @@
               "routes": [
                 {
                   "n": 5226,
+                  "tipus": "miradors",
                   "name": "Mirador Castillo de Herrera",
                   "start": "Inicio y final: Mirador Castillo de Herrera",
                   "info": "1,44 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -365,6 +388,7 @@
               "routes": [
                 {
                   "n": 5227,
+                  "tipus": "miradors",
                   "name": "Mirador de Puerto Peña",
                   "start": "Inicio y final: Mirador de Puerto Peña",
                   "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -372,6 +396,7 @@
                 },
                 {
                   "n": 5228,
+                  "tipus": "miradors",
                   "name": "Mirador de la Playa de Puerto Peña",
                   "start": "Inicio y final: Mirador de la Playa de Puerto Peña",
                   "info": "1,46 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -386,6 +411,7 @@
               "routes": [
                 {
                   "n": 5229,
+                  "tipus": "miradors",
                   "name": "Mirador La Pinguta",
                   "start": "Inicio y final: Mirador La Pinguta",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -394,6 +420,7 @@
                 },
                 {
                   "n": 5230,
+                  "tipus": "miradors",
                   "name": "Mirador La Siberia",
                   "start": "Inicio y final: Mirador La Siberia",
                   "info": "1,51 km · 19–23 min caminando · 30–45 min con pausas · ida y vuelta",

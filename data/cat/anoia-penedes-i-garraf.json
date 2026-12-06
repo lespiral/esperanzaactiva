@@ -36,6 +36,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Arqueovitis SCCL",
                   "info": "1,94 km · 23–30 min caminant · circular",
                   "address": "Carrer del Carme, 1 bis, Avinyonet del Penedès",
@@ -49,6 +50,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Camerata Penedès SCCL",
                   "info": "1,88 km · 22–29 min caminant · circular",
                   "address": "Carrer de l'Escorxador, 19, Vilafranca del Penedès",
@@ -57,6 +59,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "economia-social",
                   "name": "La Fura Continguts SCCL",
                   "info": "1,95 km · 23–30 min caminant · circular",
                   "address": "Carrer de Santa Digna, 9, Vilafranca del Penedès",
@@ -65,6 +68,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "economia-social",
                   "name": "Actua SCCL",
                   "info": "2,26 km · 27–34 min caminant · circular",
                   "address": "Carrer de Sant Raimon de Penyafort, 8, Vilafranca del Penedès",
@@ -73,6 +77,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "economia-social",
                   "name": "Fundació Mas Albornà",
                   "info": "1,67 km · 20–26 min caminant · circular",
                   "address": "Plaça de la Verema, 1, Vilafranca del Penedès",
@@ -86,6 +91,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Cellers Domenys SCCL",
                   "info": "1,73 km · 20–26 min caminant · circular",
                   "address": "Carrer de Prat de la Riba, 18, Sant Jaume dels Domenys",
@@ -99,6 +105,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Contrapunt SCCL",
                   "info": "1,65 km · 19–25 min caminant · circular",
                   "address": "Carretera de Valls, 92, el Vendrell",
@@ -112,6 +119,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "AmbTu SCCL",
                   "info": "2,10 km · 25–32 min caminant · circular",
                   "address": "Carrer de Jaume Balmes, 56, baixos, Sant Pere de Ribes",
@@ -125,6 +133,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "economia-social",
                   "name": "Associació de Consum Responsable La Vinagreta",
                   "info": "1,94 km · 23–30 min caminant · circular",
                   "address": "Carrer de l'Ametller, 3, Vilanova i la Geltrú",
@@ -168,6 +177,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Picarols",
                   "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer del Camp, 8-10, Castellet i la Gornal",
@@ -176,6 +186,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Escola Montanyans",
                   "info": "1,56 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Montserrat, 17-19, Castellet i la Gornal",
@@ -190,6 +201,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Municipal de la Ràpita",
                   "info": "1,54 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda del Penedès, 1, Santa Margarida i els Monjos",
@@ -198,6 +210,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Escola Sant Domènec",
                   "info": "1,63 km · 20–24 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Montanyans, 4, Santa Margarida i els Monjos",
@@ -206,6 +219,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "centres-educatius",
                   "name": "Escola Doctor Samaranch i Fina",
                   "info": "1,39 km · 17–21 min caminant · 25–40 min amb pauses · circular",
                   "address": "Avinguda Mas Catarro, 1, Santa Margarida i els Monjos",
@@ -214,6 +228,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Xiroi",
                   "info": "1,48 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Tarragona, s/n, Santa Margarida i els Monjos",
@@ -222,6 +237,7 @@
                 },
                 {
                   "n": 5,
+                  "tipus": "centres-educatius",
                   "name": "Escola Arrels",
                   "info": "1,57 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer del Camí Fondo, s/n, Santa Margarida i els Monjos",
@@ -230,6 +246,7 @@
                 },
                 {
                   "n": 6,
+                  "tipus": "centres-educatius",
                   "name": "Institut El Foix",
                   "info": "1,36 km · 16–20 min caminant · 25–40 min amb pauses · circular",
                   "address": "Carrer Maria Aurèlia Capmany, s/n, Santa Margarida i els Monjos",
@@ -244,6 +261,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants El Petit Drac",
                   "info": "1,45 km · 17–22 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda Diputació, s/n, Pacs del Penedès",
@@ -252,6 +270,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Escola El Drac",
                   "info": "1,59 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda Diputació, 11, Pacs del Penedès",
@@ -281,6 +300,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola Circell",
                   "info": "1,39 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer de Rafael Casanovas, s/n, Olèrdola",
@@ -289,6 +309,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Escola Bressol Gotims",
                   "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Lluís Companys, 1-3, Olèrdola",
@@ -297,6 +318,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "centres-educatius",
                   "name": "Escola Rossend Montané",
                   "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Wilson, s/n, Olèrdola",
@@ -305,6 +327,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants El Pàmpol",
                   "info": "1,55 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Wilson, s/n, Olèrdola",
@@ -319,6 +342,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Institut Milà i Fontanals",
                   "info": "1,15 km · 14–17 min caminant · 25–35 min amb pauses · circular",
                   "address": "Carrer Torrelles de Foix, s/n, Vilafranca del Penedès",
@@ -327,6 +351,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "EOI de l'Alt Penedès",
                   "info": "1,47 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Torrelles de Foix, s/n, Vilafranca del Penedès",
@@ -335,6 +360,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "centres-educatius",
                   "name": "Escola Josep Baltà i Elias",
                   "info": "1,74 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Francesc de Paula Bové, 1, Vilafranca del Penedès",
@@ -343,6 +369,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Sol Solet",
                   "info": "1,85 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                   "address": "Carrer Eugeni d'Ors, 29, Vilafranca del Penedès",
@@ -351,6 +378,7 @@
                 },
                 {
                   "n": 5,
+                  "tipus": "centres-educatius",
                   "name": "Esc. de Música de l'Alt Penedès",
                   "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Hermenegild Clascar, 1-3, Vilafranca del Penedès",
@@ -359,6 +387,7 @@
                 },
                 {
                   "n": 6,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Lola Anglada",
                   "info": "1,59 km · 19–24 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Amàlia Soler, 142, Vilafranca del Penedès",
@@ -390,6 +419,7 @@
               "routes": [
                 {
                   "n": 7,
+                  "tipus": "centres-educatius",
                   "name": "CFA Vilafranca del Penedès",
                   "info": "1,23 km · 15–19 min caminant · 25–40 min amb pauses · circular",
                   "address": "Avinguda de Tarragona, 90, Vilafranca del Penedès",
@@ -398,6 +428,7 @@
                 },
                 {
                   "n": 8,
+                  "tipus": "centres-educatius",
                   "name": "Institut Alt Penedès",
                   "info": "1,59 km · 19–24 min caminant · 30–45 min amb pauses · circular",
                   "address": "Avinguda de Tarragona, 90, Vilafranca del Penedès",
@@ -406,6 +437,7 @@
                 },
                 {
                   "n": 9,
+                  "tipus": "centres-educatius",
                   "name": "Institut Eugeni d'Ors",
                   "info": "1,47 km · 18–22 min caminant · 30–40 min amb pauses · circular",
                   "address": "Avinguda Tarragona, s/n, Vilafranca del Penedès",
@@ -414,6 +446,7 @@
                 },
                 {
                   "n": 10,
+                  "tipus": "centres-educatius",
                   "name": "Institut La Girada",
                   "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
                   "address": "Avinguda Europa, s/n, Vilafranca del Penedès",
@@ -422,6 +455,7 @@
                 },
                 {
                   "n": 11,
+                  "tipus": "centres-educatius",
                   "name": "Escola Cristòfor Mestre",
                   "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer J.V. Foix, 8, Vilafranca del Penedès",
@@ -430,6 +464,7 @@
                 },
                 {
                   "n": 12,
+                  "tipus": "centres-educatius",
                   "name": "Escola Dolors Piera",
                   "info": "1,52 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda Europa 28, Vilafranca del Penedès",
@@ -438,6 +473,7 @@
                 },
                 {
                   "n": 13,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants El Parquet",
                   "info": "1,42 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda Europa/c. de Josep Tarradellas, Vilafranca del Penedès",
@@ -446,6 +482,7 @@
                 },
                 {
                   "n": 14,
+                  "tipus": "centres-educatius",
                   "name": "Institut de Formació Professional d'Enoturisme de Catalunya",
                   "info": "1,36 km · 16–20 min caminant · 25–40 min amb pauses · circular",
                   "address": "Carrer Amàlia Soler, 29, Vilafranca del Penedès",
@@ -454,6 +491,7 @@
                 },
                 {
                   "n": 15,
+                  "tipus": "centres-educatius",
                   "name": "Escola Mas i Perera",
                   "info": "1,87 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                   "address": "Plaça Espirall, s/n, Vilafranca del Penedès",
@@ -462,6 +500,7 @@
                 },
                 {
                   "n": 16,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants L'Anxaneta",
                   "info": "1,45 km · 17–22 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Plaça Fèlix Mestre Nutó, 2, Vilafranca del Penedès",
@@ -493,6 +532,7 @@
               "routes": [
                 {
                   "n": 17,
+                  "tipus": "centres-educatius",
                   "name": "Institut Vilafranca 2",
                   "info": "1,47 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer de la vinya / Carrer núm 2, Vilafranca del Penedès",
@@ -501,6 +541,7 @@
                 },
                 {
                   "n": 18,
+                  "tipus": "centres-educatius",
                   "name": "Esc. de Música Municipal Maria Dolors Calvet",
                   "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Plaça del Penedès, 4, Vilafranca del Penedès",
@@ -509,6 +550,7 @@
                 },
                 {
                   "n": 19,
+                  "tipus": "centres-educatius",
                   "name": "EA Municipal Arsenal",
                   "info": "1,65 km · 20–25 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer de la Font, 43, Vilafranca del Penedès",
@@ -517,6 +559,7 @@
                 },
                 {
                   "n": 20,
+                  "tipus": "centres-educatius",
                   "name": "Escola Estalella i Graells",
                   "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Carme, 1, Vilafranca del Penedès",
@@ -525,6 +568,7 @@
                 },
                 {
                   "n": 21,
+                  "tipus": "centres-educatius",
                   "name": "Escola Pau Boada",
                   "info": "1,56 km · 19–23 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer l'Espirall, s/n, Vilafranca del Penedès",
@@ -539,6 +583,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants de La Granada",
                   "info": "1,39 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer de Sant Cristòfol, 13, La Granada",
@@ -547,6 +592,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Escola Jacint Verdaguer",
                   "info": "1,63 km · 20–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Jacint Verdaguer, 43, La Granada",
@@ -561,6 +607,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola Les Moreres - ZER Cep de Sis",
                   "info": "1,98 km · 24–30 min caminant · 35–50 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Les Escoles, 3, Santa Fe del Penedès",
@@ -569,6 +616,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Les Moreres",
                   "info": "1,47 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer de les Escoles, 3, Santa Fe del Penedès",
@@ -583,6 +631,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola La Cabana",
                   "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
                   "address": "Carrer Vint-i-sis, 2, Les Cabanyes",
@@ -614,6 +663,7 @@
               "routes": [
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Escola Bressol La Cabanyeta",
                   "info": "1,35 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Vint-i-sis, 4, Les Cabanyes",
@@ -628,6 +678,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola Bressol Els Ocellets",
                   "info": "1,62 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda de la Generalitat, s/n, Vilobí del Penedès",
@@ -636,6 +687,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Escola Llebeig",
                   "info": "1,35 km · 16–20 min caminant · 25–40 min amb pauses · circular",
                   "address": "Avinguda Generalitat, 7, Vilobí del Penedès",
@@ -650,6 +702,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants El Xic Martinenc",
                   "info": "1,55 km · 19–23 min caminant · 30–45 min amb pauses · circular",
                   "address": "Passeig Esportiu, 6, Sant Martí Sarroca",
@@ -658,6 +711,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Institut de l'Alt Foix",
                   "info": "1,22 km · 15–18 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Passeig Esportiu, 18, Sant Martí Sarroca",
@@ -666,6 +720,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "centres-educatius",
                   "name": "Escola Jaume Balmes",
                   "info": "1,52 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Verge Montserrat, 12, Sant Martí Sarroca",
@@ -680,6 +735,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola El Castellot",
                   "info": "1,47 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer dels Esports, 1, Castellví de la Marca",
@@ -688,6 +744,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Els Gotims",
                   "info": "1,78 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Esport, 14, Castellví de la Marca",
@@ -702,6 +759,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola Guerau de Peguera",
                   "info": "1,63 km · 20–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carretera Pontons, s/n, Torrelles de Foix",
@@ -710,6 +768,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants La Petita Foix",
                   "info": "1,30 km · 16–19 min caminant · 25–40 min amb pauses · circular",
                   "address": "Carretera de Pontons, s/n, Torrelles de Foix",
@@ -739,6 +798,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola El Roure",
                   "info": "1,33 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Camp de Futbol, s/n, Pontons",
@@ -753,6 +813,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "C.Educ.Justícia Oriol Badia",
                   "info": "1,88 km · 23–28 min caminant · 35–50 min amb pauses · circular amb tram d'anada i tornada",
                   "desc": "Centre educatiu de justícia juvenil.",
@@ -760,6 +821,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Els Pinells",
                   "info": "1,34 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer de les Escoles, s/n, Font-rubí",
@@ -768,6 +830,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "centres-educatius",
                   "name": "Escola Font-rúbia",
                   "info": "1,35 km · 16–20 min caminant · 25–40 min amb pauses · circular",
                   "address": "Carrer de les escoles, s/n, Font-rubí",
@@ -782,6 +845,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants La Cabana",
                   "info": "1,81 km · 22–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Onze de Setembre, s/n, Puigdàlber",
@@ -790,6 +854,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Escola Virolai - ZER Cep de Sis",
                   "info": "1,51 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda Catalunya, Puigdàlber",
@@ -804,6 +869,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola Sants Abdó i Senén",
                   "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Sants Abdó i Senen, 7, El Pla del Penedès",
@@ -812,6 +878,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Escola Bressol El Pla del Penedès",
                   "info": "1,52 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer del Sol, 12 A, El Pla del Penedès",
@@ -826,6 +893,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants El Patufet",
                   "info": "1,17 km · 14–17 min caminant · 25–35 min amb pauses · circular",
                   "address": "Carrer Pirineu, 53, Sant Pere de Riudebitlles",
@@ -834,6 +902,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Escola Sant Jeroni",
                   "info": "1,99 km · 24–30 min caminant · 35–50 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Passeig Sant Jeroni, s/n, Sant Pere de Riudebitlles",
@@ -863,6 +932,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola J.J. Ràfols",
                   "info": "2,21 km · 27–33 min caminant · 35–55 min amb pauses · circular",
                   "address": "Plaça de l'U d'octubre, s/n, Torrelavit",
@@ -871,6 +941,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants El Patinet",
                   "info": "2,18 km · 26–33 min caminant · 35–55 min amb pauses · circular",
                   "address": "Plaça de l'U d'octubre, 2, Torrelavit",
@@ -885,6 +956,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Esc. de Música Municipal Mossèn Pla",
                   "info": "1,49 km · 18–22 min caminant · 30–40 min amb pauses · circular",
                   "address": "Carrer Pi i Margall, 14-20, Sant Quintí de Mediona",
@@ -893,6 +965,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants El Cigronet",
                   "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Passeig de les Deus, s/n, Sant Quintí de Mediona",
@@ -901,6 +974,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "centres-educatius",
                   "name": "Institut Escola Sant Quintí de Mediona",
                   "info": "1,72 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Passeig de les Deus, 17, Sant Quintí de Mediona",
@@ -915,6 +989,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Tangram",
                   "info": "1,36 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda Maristany, 20-22, Mediona",
@@ -923,6 +998,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Escola Renaixença",
                   "info": "1,85 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                   "address": "Carrer Escoles, s/n, Mediona",
@@ -931,6 +1007,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "centres-educatius",
                   "name": "Escola La Fassina",
                   "info": "1,71 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Escoles, 41, Mediona",
@@ -939,6 +1016,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Nins",
                   "info": "2,59 km · 31–39 min caminant · 40–60 min amb pauses · circular",
                   "address": "Carrer de les Escoles, 41, bis, Mediona",
@@ -968,6 +1046,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Els Gotims",
                   "info": "1,21 km · 15–18 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer de Pau Casals, 28, Sant Llorenç d'Hortons",
@@ -976,6 +1055,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Escola Pau Casals",
                   "info": "1,35 km · 16–20 min caminant · 25–40 min amb pauses · circular",
                   "address": "Carrer Pau Casals, 12, Sant Llorenç d'Hortons",
@@ -990,6 +1070,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Esc. Viticultura i Enolo. Mercè Rossell i Domènech",
                   "info": "2,13 km · 26–32 min caminant · 35–50 min amb pauses · circular",
                   "desc": "Escola pública de viticultura i enologia.",
@@ -997,6 +1078,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Esc. de Música Municipal de Sant Sadurní d'Anoia",
                   "info": "1,86 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                   "desc": "Escola pública de música.",
@@ -1004,6 +1086,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "centres-educatius",
                   "name": "Institut Intermunicipal del Penedès",
                   "info": "1,79 km · 21–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Plaça Santiago Rusi¦ol, s/n, Sant Sadurní d'Anoia",
@@ -1012,6 +1095,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "centres-educatius",
                   "name": "Escola Bressol L'Espurna",
                   "info": "1,51 km · 18–23 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer de Salvador Espriu, s/n, Sant Sadurní d'Anoia",
@@ -1020,6 +1104,7 @@
                 },
                 {
                   "n": 5,
+                  "tipus": "centres-educatius",
                   "name": "Escola La Pau",
                   "info": "1,29 km · 15–19 min caminant · 25–40 min amb pauses · circular",
                   "address": "Carrer de Salvador Espriu, s/n, Sant Sadurní d'Anoia",
@@ -1028,6 +1113,7 @@
                 },
                 {
                   "n": 6,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants La Fil·loxereta",
                   "info": "1,84 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                   "address": "Carrer Gelida, 44, Sant Sadurní d'Anoia",
@@ -1036,6 +1122,7 @@
                 },
                 {
                   "n": 7,
+                  "tipus": "centres-educatius",
                   "name": "Institut Escola Jacint Verdaguer",
                   "info": "1,49 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Gelida, s/n, Sant Sadurní d'Anoia",
@@ -1065,6 +1152,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Institut Gelida",
                   "info": "1,85 km · 22–28 min caminant · 30–50 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer de Joan Pascual i Batlle, 1-15, Gelida",
@@ -1073,6 +1161,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Esc. de Música Municipal de Gelida",
                   "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Sant Lluís, 21 (ed. Can Valls), Gelida",
@@ -1081,6 +1170,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Montcauet",
                   "info": "1,44 km · 17–22 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Montcau, 26, Gelida",
@@ -1089,6 +1179,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "centres-educatius",
                   "name": "Escola Montcau",
                   "info": "1,79 km · 22–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Passeig Circumval·lació, 72, Gelida",
@@ -1097,6 +1188,7 @@
                 },
                 {
                   "n": 5,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants El Cérvol Blau",
                   "info": "1,24 km · 15–19 min caminant · 25–40 min amb pauses · circular",
                   "address": "Passeig Circumval·lació, 59, Gelida",
@@ -1105,6 +1197,7 @@
                 },
                 {
                   "n": 6,
+                  "tipus": "centres-educatius",
                   "name": "Escola Les Fonts",
                   "info": "1,11 km · 13–17 min caminant · 25–35 min amb pauses · circular",
                   "address": "Carrer Enric Prat de la Riba, 9, Gelida",
@@ -1119,6 +1212,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola El Montcau - ZER Subirats",
                   "info": "1,59 km · 19–24 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer del Pi, 1, Subirats",
@@ -1127,6 +1221,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants d'Ordal",
                   "info": "1,41 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer del Pi, 1, Subirats",
@@ -1135,6 +1230,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants L'Esquirol",
                   "info": "1,97 km · 24–29 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer Ponent, 28, Subirats",
@@ -1166,6 +1262,7 @@
               "routes": [
                 {
                   "n": 4,
+                  "tipus": "centres-educatius",
                   "name": "Escola Sant Jordi",
                   "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Ponent, 17, Subirats",
@@ -1174,6 +1271,7 @@
                 },
                 {
                   "n": 5,
+                  "tipus": "centres-educatius",
                   "name": "Escola El Serral - ZER Subirats",
                   "info": "1,37 km · 16–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Bosc, s/n, Subirats",
@@ -1182,6 +1280,7 @@
                 },
                 {
                   "n": 6,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants de Lavern",
                   "info": "1,21 km · 14–18 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Escoles, s/n, Subirats",
@@ -1196,6 +1295,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola Les Vinyes",
                   "info": "1,48 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer La Masia, s/n, Sant Cugat Sesgarrigues",
@@ -1204,6 +1304,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants La Balena",
                   "info": "1,55 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Rasa de l'Amell, s/n, Sant Cugat Sesgarrigues",
@@ -1218,6 +1319,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola d'Avinyonet del Penedès",
                   "info": "1,96 km · 24–29 min caminant · 35–50 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Passeig de la Grava, s/n, Avinyonet del Penedès",
@@ -1226,6 +1328,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants El Cargol",
                   "info": "1,84 km · 22–28 min caminant · 30–50 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Plaça de la Vila, 1 baixos, Avinyonet del Penedès",
@@ -1240,6 +1343,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola Pont de l'Arcada",
                   "info": "1,59 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda Hospital, 25, Olesa de Bonesvalls",
@@ -1248,6 +1352,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants d'Olesa de Bonesvalls",
                   "info": "1,69 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda de l'Hospital, s/n, Olesa de Bonesvalls",
@@ -1277,6 +1382,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola Vilademàger - ZER Serra d'Ancosa",
                   "info": "1,29 km · 16–19 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Camí del Castell, s/n, La Llacuna",
@@ -1285,6 +1391,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants El Sol i la Lluna",
                   "info": "1,51 km · 18–23 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer de l'Alzina, s/n, La Llacuna",
@@ -1299,6 +1406,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola Les Oliveres - ZER Serra d'Ancosa",
                   "info": "1,66 km · 20–25 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer de Sant Jaume, s/n, Cabrera d'Anoia",
@@ -1313,6 +1421,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola Josep Masclans",
                   "info": "1,67 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Escoles, 1, Vallbona d'Anoia",
@@ -1321,6 +1430,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Institut de Vallbona d'Anoia",
                   "info": "1,28 km · 15–19 min caminant · 25–40 min amb pauses · circular",
                   "address": "Carrer Reguerot, s/n, Vallbona d'Anoia",
@@ -1329,6 +1439,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants El Fangueig",
                   "info": "1,05 km · 13–16 min caminant · 25–35 min amb pauses · circular",
                   "address": "Carrer de les Escoles, 1, Vallbona d'Anoia",
@@ -1343,6 +1454,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Institut Molí de la Vila",
                   "info": "1,57 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Dr. Fleming, 24, Capellades",
@@ -1351,6 +1463,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Escola Bressol Municipal de Capellades",
                   "info": "1,87 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                   "address": "Carrer Doctor Fleming, 24, Capellades",
@@ -1359,6 +1472,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "centres-educatius",
                   "name": "Escola Bressol Vailets II",
                   "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Sarrià de Ter, 36, Capellades",
@@ -1367,6 +1481,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "centres-educatius",
                   "name": "Escola Marquès de la Pobla",
                   "info": "1,75 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                   "address": "Passeig Miquel i Mas, 19, Capellades",
@@ -1396,6 +1511,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola Torrescasana",
                   "info": "1,68 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Camí Cal Muntadas, s/n, La Torre de Claramunt",
@@ -1404,6 +1520,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Espoia-Pinedes",
                   "info": "1,66 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer de l'Estudi 5 / Camí del Carme, 6, La Torre de Claramunt",
@@ -1412,6 +1529,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants La Torre I",
                   "info": "1,51 km · 18–23 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer de Barcelona, s/n, La Torre de Claramunt",
@@ -1420,6 +1538,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "centres-educatius",
                   "name": "Escola La Torre",
                   "info": "1,26 km · 15–19 min caminant · 25–40 min amb pauses · circular",
                   "address": "Carrer del Dr. Fleming, s/n, La Torre de Claramunt",
@@ -1434,6 +1553,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Municipal de Carme",
                   "info": "1,34 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda de Catalunya, 9, Carme",
@@ -1442,6 +1562,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Escola Serra de Coll-Bas",
                   "info": "1,94 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                   "address": "Camí del Mas, s/n, Carme",
@@ -1456,6 +1577,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola Guerau de Jorba",
                   "info": "1,36 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer les Eres, s/n, Jorba",
@@ -1470,6 +1592,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Llar inf. rural Els Vailets",
                   "info": "1,57 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Verdaguer, 2, Òdena",
@@ -1478,6 +1601,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Institut Escola Castell d'Òdena",
                   "info": "1,25 km · 15–19 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Verdaguer, s/n, Òdena",
@@ -1492,6 +1616,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola Pare Ramon Castelltort i Miralda",
                   "info": "1,57 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Comarca, 83-85, Igualada",
@@ -1523,6 +1648,7 @@
               "routes": [
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Escola Dolors Martí i Badia",
                   "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda de Catalunya, 1, Igualada",
@@ -1531,6 +1657,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants La Rosella",
                   "info": "1,42 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda de Catalunya, 2, Igualada",
@@ -1539,6 +1666,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "centres-educatius",
                   "name": "Institut Badia i Margarit",
                   "info": "1,29 km · 16–19 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda de Montserrat, 42-44, Igualada",
@@ -1547,6 +1675,7 @@
                 },
                 {
                   "n": 5,
+                  "tipus": "centres-educatius",
                   "name": "Escola Gabriel Castella i Raich",
                   "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda Montserrat, 38-40., Igualada",
@@ -1563,6 +1692,7 @@
                 },
                 {
                   "n": 7,
+                  "tipus": "centres-educatius",
                   "name": "Institut Joan Mercader",
                   "info": "1,56 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Sant Vicenç, 27, Igualada",
@@ -1571,6 +1701,7 @@
                 },
                 {
                   "n": 8,
+                  "tipus": "centres-educatius",
                   "name": "EA d'Igualada",
                   "info": "1,37 km · 16–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda Barcelona, 105-107, Igualada",
@@ -1579,6 +1710,7 @@
                 },
                 {
                   "n": 9,
+                  "tipus": "centres-educatius",
                   "name": "EOI d'Igualada",
                   "info": "1,51 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Plaça del Rei, 15, 2a. planta, Igualada",
@@ -1587,6 +1719,7 @@
                 },
                 {
                   "n": 10,
+                  "tipus": "centres-educatius",
                   "name": "Escola García i Fossas",
                   "info": "1,39 km · 17–21 min caminant · 25–40 min amb pauses · circular",
                   "address": "Carretera de Manresa, 65, Igualada",
@@ -1618,6 +1751,7 @@
               "routes": [
                 {
                   "n": 11,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants La Lluna",
                   "info": "1,49 km · 18–22 min caminant · 30–40 min amb pauses · circular",
                   "address": "Carrer del Bruc, 2, Igualada",
@@ -1626,6 +1760,7 @@
                 },
                 {
                   "n": 12,
+                  "tipus": "centres-educatius",
                   "name": "Esc. de Música Municipal Mestre Joan Just i Bertran",
                   "info": "1,20 km · 14–18 min caminant · 25–40 min amb pauses · circular",
                   "address": "Passeig Mossén Jacint Verdaguer, 84, Igualada",
@@ -1634,6 +1769,7 @@
                 },
                 {
                   "n": 13,
+                  "tipus": "centres-educatius",
                   "name": "Cons. de Música Mestre Joan Just i Bertran",
                   "info": "1,68 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Passeig Mossèn Jacint Verdaguer, 84, Igualada",
@@ -1642,6 +1778,7 @@
                 },
                 {
                   "n": 14,
+                  "tipus": "centres-educatius",
                   "name": "Escola Ateneu Igualadí",
                   "info": "1,82 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer de Esquiladors, 13, Igualada",
@@ -1650,6 +1787,7 @@
                 },
                 {
                   "n": 15,
+                  "tipus": "centres-educatius",
                   "name": "Escola Bressol Municipal El Rusc",
                   "info": "1,53 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer dels Esquiladors, 13, Igualada",
@@ -1658,6 +1796,7 @@
                 },
                 {
                   "n": 16,
+                  "tipus": "centres-educatius",
                   "name": "Escola Emili Vallès",
                   "info": "1,88 km · 23–28 min caminant · 35–50 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda Emili Vallès, 2, Igualada",
@@ -1666,6 +1805,7 @@
                 },
                 {
                   "n": 17,
+                  "tipus": "centres-educatius",
                   "name": "CFA Anoia",
                   "info": "1,33 km · 16–20 min caminant · 25–40 min amb pauses · circular",
                   "address": "Plaça de Rei, 15, 3a. planta, Igualada",
@@ -1674,6 +1814,7 @@
                 },
                 {
                   "n": 18,
+                  "tipus": "centres-educatius",
                   "name": "Institut Pere Vives i Vich",
                   "info": "1,51 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda Emili Vallès, 17, Igualada",
@@ -1682,6 +1823,7 @@
                 },
                 {
                   "n": 19,
+                  "tipus": "centres-educatius",
                   "name": "Institut Milà i Fontanals",
                   "info": "2,00 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                   "address": "Avinguda Emili Vallès, 4, Igualada",
@@ -1713,6 +1855,7 @@
               "routes": [
                 {
                   "n": 20,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants L'Espígol",
                   "info": "1,91 km · 23–29 min caminant · 35–50 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda Emili Vallès, s/n, Igualada",
@@ -1727,6 +1870,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants l'Estel",
                   "info": "1,39 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Cadis, 2, Santa Margarida de Montbui",
@@ -1735,6 +1879,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Santa Anna",
                   "info": "1,46 km · 18–22 min caminant · 30–40 min amb pauses · circular",
                   "address": "Carrer Santa Anna, 17, Santa Margarida de Montbui",
@@ -1743,6 +1888,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "centres-educatius",
                   "name": "Escola Antoni Gaudí",
                   "info": "1,65 km · 20–25 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer La Tossa, 46, Santa Margarida de Montbui",
@@ -1751,6 +1897,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "centres-educatius",
                   "name": "Institut Montbui",
                   "info": "1,52 km · 18–23 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer de la Mercè, 9, Santa Margarida de Montbui",
@@ -1759,6 +1906,7 @@
                 },
                 {
                   "n": 5,
+                  "tipus": "centres-educatius",
                   "name": "Escola García Lorca",
                   "info": "1,82 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Escoles, 1, Santa Margarida de Montbui",
@@ -1767,6 +1915,7 @@
                 },
                 {
                   "n": 6,
+                  "tipus": "centres-educatius",
                   "name": "Llar inf. rural Montxic",
                   "info": "1,59 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Anselm Clavé, 5, Santa Margarida de Montbui",
@@ -1775,6 +1924,7 @@
                 },
                 {
                   "n": 7,
+                  "tipus": "centres-educatius",
                   "name": "Escola Montbou",
                   "info": "1,78 km · 21–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Progrés, 57, Santa Margarida de Montbui",
@@ -1789,6 +1939,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola Bressol La Baldufa",
                   "info": "1,81 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Bonaterra, 12, Vilanova del Camí",
@@ -1820,6 +1971,7 @@
               "routes": [
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Escola Marta Mata",
                   "info": "1,65 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Comtes de Cardona, s/n, Vilanova del Camí",
@@ -1828,6 +1980,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants El Molinet",
                   "info": "1,53 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer del Molí, 20, Vilanova del Camí",
@@ -1836,6 +1989,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "centres-educatius",
                   "name": "Escola Joan Maragall",
                   "info": "1,51 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer de Sta Llúcia, s/n, Vilanova del Camí",
@@ -1844,6 +1998,7 @@
                 },
                 {
                   "n": 5,
+                  "tipus": "centres-educatius",
                   "name": "Institut Pla de les Moreres",
                   "info": "1,35 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Cristòfor Colom, s/n, Vilanova del Camí",
@@ -1852,6 +2007,7 @@
                 },
                 {
                   "n": 6,
+                  "tipus": "centres-educatius",
                   "name": "Escola Pompeu Fabra",
                   "info": "1,79 km · 22–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Frai Juníper Serra, s/n, Vilanova del Camí",
@@ -1866,6 +2022,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Sol Solet",
                   "info": "1,22 km · 15–18 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Marie Curie, s/n, La Pobla de Claramunt",
@@ -1874,6 +2031,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Escola Maria Borés",
                   "info": "1,39 km · 17–21 min caminant · 25–40 min amb pauses · circular",
                   "address": "Carrer Josep Aguilera, s/n, La Pobla de Claramunt",
@@ -1888,6 +2046,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Quitxalla",
                   "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Escoles, s/n, Castellolí",
@@ -1896,6 +2055,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Escola Les Passeres - ZER Tres Branques",
                   "info": "1,78 km · 21–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Ronda de la Font, s/n, Castellolí",
@@ -1925,6 +2085,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola Quatre Vents - ZER Vent d'Avall",
                   "info": "1,64 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Vilanova, 3, Copons",
@@ -1939,6 +2100,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola Cérvola Blanca",
                   "info": "1,76 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer de les Escoles, 28, Sant Martí de Tous",
@@ -1947,6 +2109,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Petita Cérvola",
                   "info": "1,59 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer de les Escoles, s/n, Sant Martí de Tous",
@@ -1961,6 +2124,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola Font de l'Anoia - ZER Vent d'Avall",
                   "info": "1,68 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer La Ciutadella, 42, Sant Martí Sesgueioles",
@@ -1975,6 +2139,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants d'Els Prats de Rei",
                   "info": "1,53 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carretera de Pedrafita, 39, Els Prats de Rei",
@@ -1983,6 +2148,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Escola Mare de Déu del Portal - ZER Vent d'Avall",
                   "info": "1,23 km · 15–18 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Del Mur, s/n, Els Prats de Rei",
@@ -1997,6 +2163,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Municipal de Calaf \"la Boireta\"",
                   "info": "1,47 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer de Francesc Casajoana/ Dr. Llorens, Calaf",
@@ -2005,6 +2172,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Esc. de Música Municipal de Calaf",
                   "info": "1,52 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Mestre Manel Giralt, s/n, Calaf",
@@ -2013,6 +2181,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "centres-educatius",
                   "name": "Escola Alta Segarra",
                   "info": "1,39 km · 17–21 min caminant · 25–40 min amb pauses · circular",
                   "address": "Carrer Pius Forn, 1, Calaf",
@@ -2044,6 +2213,7 @@
               "routes": [
                 {
                   "n": 4,
+                  "tipus": "centres-educatius",
                   "name": "Institut Alexandre de Riquer",
                   "info": "1,36 km · 16–20 min caminant · 25–40 min amb pauses · circular",
                   "address": "Carrer Joan Baptista de la Salle, 6 i 8, Calaf",
@@ -2058,6 +2228,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola Sant Roc - ZER Vent d'Avall",
                   "info": "1,21 km · 15–18 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Major, 10, Castellfollit de Riubregós",
@@ -2072,6 +2243,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Institut Escola Piera",
                   "info": "1,92 km · 23–29 min caminant · 35–50 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Mossèn Jaume Guixà, 26-28, Piera",
@@ -2080,6 +2252,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Escola Herois del Bruc",
                   "info": "1,71 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Pompeu Fabra, 19, Piera",
@@ -2088,6 +2261,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "centres-educatius",
                   "name": "Institut Guinovarda",
                   "info": "1,85 km · 22–28 min caminant · 30–50 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Pompeu Fabra, 17, Piera",
@@ -2096,6 +2270,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Gall Mullat",
                   "info": "1,59 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda Gall Mullat, s/n, Piera",
@@ -2104,6 +2279,7 @@
                 },
                 {
                   "n": 5,
+                  "tipus": "centres-educatius",
                   "name": "Esc. de Música Maria Escolà i Cases",
                   "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer de la Plaça, 6/c. dels Planters, s/n, Piera",
@@ -2112,6 +2288,7 @@
                 },
                 {
                   "n": 6,
+                  "tipus": "centres-educatius",
                   "name": "Escola Creixà",
                   "info": "0,72 km · 9–11 min caminant · 20–30 min amb pauses · circular",
                   "address": "Rambla de Piera, s/n, Piera",
@@ -2157,6 +2334,7 @@
               "routes": [
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Escola El Bruc",
                   "info": "2,00 km · 24–30 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer Bruc del Mig, 106, El Bruc",
@@ -2165,6 +2343,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants La Cadireta",
                   "info": "1,82 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Joan Ponç/Udalard/Montserrat, El Bruc",
@@ -2179,6 +2358,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Institut Escola Renaixença",
                   "info": "1,46 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Esglèsia, 82, Els Hostalets de Pierola",
@@ -2187,6 +2367,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants La Granota",
                   "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer de l'Esglèsia/c. de Ronda de Ponent, Els Hostalets de Pierola",
@@ -2201,6 +2382,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola El Turó",
                   "info": "1,47 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Santa Clara, 30, Masquefa",
@@ -2209,6 +2391,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Institut de Masquefa",
                   "info": "1,28 km · 15–19 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda del Maresme, 47-87, Masquefa",
@@ -2217,6 +2400,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants La Baldufa",
                   "info": "1,61 km · 19–24 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer de Rogelio Rojo / av. Línia, Masquefa",
@@ -2225,6 +2409,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "centres-educatius",
                   "name": "Escola Font del Roure",
                   "info": "1,45 km · 17–22 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer de Leònie Mirapeix, 1, Masquefa",
@@ -2233,6 +2418,7 @@
                 },
                 {
                   "n": 5,
+                  "tipus": "centres-educatius",
                   "name": "Escola Vinyes Verdes",
                   "info": "2,36 km · 28–35 min caminant · 40–55 min amb pauses · circular",
                   "address": "Carrer Jacint Verdaguer, 50, Masquefa",
@@ -2262,6 +2448,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola L'Estel - ZER Els Ceps",
                   "info": "1,72 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Muralla, s/n, Bonastre",
@@ -2270,6 +2457,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants de Bonastre",
                   "info": "1,74 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Albinyana, 2, Bonastre",
@@ -2284,6 +2472,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Esc. de Música Municipal Pau Casals",
                   "info": "1,47 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Passatge Tívoli, 3-7, El Vendrell",
@@ -2292,6 +2481,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Escola Bressol El Botafoc",
                   "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda Baix Penedès, 90, El Vendrell",
@@ -2300,6 +2490,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "centres-educatius",
                   "name": "Institut Escola Àngel de Tobies",
                   "info": "1,67 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
@@ -2307,6 +2498,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Mestral",
                   "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Conflent, 111, El Vendrell",
@@ -2315,6 +2507,7 @@
                 },
                 {
                   "n": 5,
+                  "tipus": "centres-educatius",
                   "name": "Institut Andreu Nin",
                   "info": "1,34 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda Salvador Palau Rabassó, 18, El Vendrell",
@@ -2323,6 +2516,7 @@
                 },
                 {
                   "n": 6,
+                  "tipus": "centres-educatius",
                   "name": "Escola Pau Casals",
                   "info": "1,91 km · 23–29 min caminant · 35–50 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda S. Palau Rabassó, 7, El Vendrell",
@@ -2331,6 +2525,7 @@
                 },
                 {
                   "n": 7,
+                  "tipus": "centres-educatius",
                   "name": "Institut Baix Penedès",
                   "info": "1,56 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda Salvador Palau Rabassó, 1, El Vendrell",
@@ -2362,6 +2557,7 @@
               "routes": [
                 {
                   "n": 8,
+                  "tipus": "centres-educatius",
                   "name": "EOI del Vendrell",
                   "info": "1,42 km · 17–21 min caminant · 25–40 min amb pauses · circular",
                   "address": "Avinguda Salvador Palau Rabassó, 1, El Vendrell",
@@ -2370,6 +2566,7 @@
                 },
                 {
                   "n": 9,
+                  "tipus": "centres-educatius",
                   "name": "CFA El Vendrell",
                   "info": "1,71 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda de les Escoles, 19, El Vendrell",
@@ -2378,6 +2575,7 @@
                 },
                 {
                   "n": 10,
+                  "tipus": "centres-educatius",
                   "name": "CEE Garbí",
                   "info": "1,61 km · 19–24 min caminant · 30–45 min amb pauses · circular",
                   "desc": "Centre públic d'educació especial.",
@@ -2385,6 +2583,7 @@
                 },
                 {
                   "n": 11,
+                  "tipus": "centres-educatius",
                   "name": "Escola Àngels Garriga",
                   "info": "1,37 km · 16–21 min caminant · 25–40 min amb pauses · circular",
                   "address": "Avinguda Salvador Palau Rabassó, s/n, El Vendrell",
@@ -2393,6 +2592,7 @@
                 },
                 {
                   "n": 12,
+                  "tipus": "centres-educatius",
                   "name": "Escola Marta Mata",
                   "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda Tancat de la Plana, 131-135, El Vendrell",
@@ -2401,6 +2601,7 @@
                 },
                 {
                   "n": 13,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants municipal de Ralet Ralet",
                   "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Ribera d'Ebre, 13, El Vendrell",
@@ -2409,6 +2610,7 @@
                 },
                 {
                   "n": 14,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants El Puig",
                   "info": "1,78 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                   "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
@@ -2416,6 +2618,7 @@
                 },
                 {
                   "n": 15,
+                  "tipus": "centres-educatius",
                   "name": "Escola Àngel Guimerà",
                   "info": "1,41 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Apel.les Fenosa, 9, El Vendrell",
@@ -2424,6 +2627,7 @@
                 },
                 {
                   "n": 16,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Migjorn",
                   "info": "1,39 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda Generalitat/Av. Parlament de Cat., El Vendrell",
@@ -2455,6 +2659,7 @@
               "routes": [
                 {
                   "n": 17,
+                  "tipus": "centres-educatius",
                   "name": "Institut Escola Coma-ruga",
                   "info": "1,44 km · 17–22 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer dels Ocells, El Vendrell",
@@ -2463,6 +2668,7 @@
                 },
                 {
                   "n": 18,
+                  "tipus": "centres-educatius",
                   "name": "Escola Bressol Vent de Migjorn",
                   "info": "1,93 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer dels Ocells, s/n (Urban.Les Clotes), El Vendrell",
@@ -2471,6 +2677,7 @@
                 },
                 {
                   "n": 19,
+                  "tipus": "centres-educatius",
                   "name": "Institut Mediterrània",
                   "info": "1,56 km · 19–23 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Ramon Casas Carbó, s/n, El Vendrell",
@@ -2485,6 +2692,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola Solcunit",
                   "info": "1,55 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer La Selva, 36-38, Cunit",
@@ -2493,6 +2701,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "CFA M. Dolors Paul",
                   "info": "1,77 km · 21–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer de la creueta, s/n, Cunit",
@@ -2501,6 +2710,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "centres-educatius",
                   "name": "Escola Pompeu Fabra",
                   "info": "1,54 km · 19–23 min caminant · 30–45 min amb pauses · circular",
                   "address": "Avinguda Barcelona, 70, Cunit",
@@ -2509,6 +2719,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "centres-educatius",
                   "name": "Institut Ernest Lluch i Martí",
                   "info": "1,47 km · 18–22 min caminant · 30–40 min amb pauses · circular",
                   "address": "Avinguda del Castell, s/n, Cunit",
@@ -2517,6 +2728,7 @@
                 },
                 {
                   "n": 5,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants El Trenet",
                   "info": "1,67 km · 20–25 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer del Castell/ c. de les Sorres, Cunit",
@@ -2525,6 +2737,7 @@
                 },
                 {
                   "n": 6,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Les Marietes",
                   "info": "1,37 km · 16–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Rosselló / c. Progrés, Cunit",
@@ -2556,6 +2769,7 @@
               "routes": [
                 {
                   "n": 7,
+                  "tipus": "centres-educatius",
                   "name": "Escola Els Cossetans",
                   "info": "1,68 km · 20–25 min caminant · 30–45 min amb pauses · circular",
                   "address": "Avinguda Roca Plana, 28, Cunit",
@@ -2570,6 +2784,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Institut La Talaia",
                   "info": "1,49 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Brasil, 8, Calafell",
@@ -2578,6 +2793,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants El Rasclet",
                   "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer del Repós, 44-46, Calafell",
@@ -2586,6 +2802,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "centres-educatius",
                   "name": "Escola La Ginesta",
                   "info": "2,18 km · 26–33 min caminant · 35–55 min amb pauses · circular",
                   "address": "Carrer de Les Garrigues, s/n, Calafell",
@@ -2594,6 +2811,7 @@
                 },
                 {
                   "n": 4,
+                  "tipus": "centres-educatius",
                   "name": "CFA Cal Bolavà",
                   "info": "2,04 km · 25–31 min caminant · 35–50 min amb pauses · circular",
                   "address": "Avinguda de la Generalitat, 2-3, Calafell",
@@ -2602,6 +2820,7 @@
                 },
                 {
                   "n": 5,
+                  "tipus": "centres-educatius",
                   "name": "Escola Mossèn Jacint Verdaguer",
                   "info": "1,87 km · 22–28 min caminant · 30–50 min amb pauses · circular",
                   "address": "Carrer Josep Lluís de la Rosa, Calafell",
@@ -2610,6 +2829,7 @@
                 },
                 {
                   "n": 6,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants El Petit Trenet",
                   "info": "1,73 km · 21–26 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer del Terral de Dalt, s/n, Calafell",
@@ -2618,6 +2838,7 @@
                 },
                 {
                   "n": 7,
+                  "tipus": "centres-educatius",
                   "name": "Escola Vilamar",
                   "info": "1,52 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Passatge del Ferrocarril, s/n, Calafell",
@@ -2626,6 +2847,7 @@
                 },
                 {
                   "n": 8,
+                  "tipus": "centres-educatius",
                   "name": "Institut Camí de Mar",
                   "info": "1,56 km · 19–23 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Jaume Pallarès, s/n, Calafell",
@@ -2657,6 +2879,7 @@
               "routes": [
                 {
                   "n": 9,
+                  "tipus": "centres-educatius",
                   "name": "Escola Santa Creu de Calafell",
                   "info": "1,68 km · 20–25 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Joan Nin, s/n, Calafell",
@@ -2665,6 +2888,7 @@
                 },
                 {
                   "n": 10,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Els Terrossets",
                   "info": "1,23 km · 15–18 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer d'Alfons Mané, s/n, Calafell",
@@ -2673,6 +2897,7 @@
                 },
                 {
                   "n": 11,
+                  "tipus": "centres-educatius",
                   "name": "Escola Castell de Calafell",
                   "info": "1,46 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Cosme Maine, s/n, Calafell",
@@ -2681,6 +2906,7 @@
                 },
                 {
                   "n": 12,
+                  "tipus": "centres-educatius",
                   "name": "Escola Bressol El Petit Príncep",
                   "info": "1,63 km · 20–24 min caminant · 30–45 min amb pauses · circular",
                   "address": "Avinguda Central, s/n, Calafell Park, Calafell",
@@ -2695,6 +2921,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola La Muntanyeta",
                   "info": "1,72 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Montserrat. s/n, Bellvei",
@@ -2703,6 +2930,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Els Cargolins",
                   "info": "1,92 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                   "address": "Plaça Església, 1, Bellvei",
@@ -2717,6 +2945,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola Joan Perucho",
                   "info": "1,53 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer Francesc Macià, 1, Albinyana",
@@ -2725,6 +2954,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants d'Albinyana",
                   "info": "1,84 km · 22–28 min caminant · 30–50 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer de Barcelona, 11 (Les Peces), Albinyana",
@@ -2739,6 +2969,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola La Parellada",
                   "info": "1,17 km · 14–18 min caminant · 25–40 min amb pauses · circular",
                   "address": "Carrer Josep M. Mas, s/n, Santa Oliva",
@@ -2770,6 +3001,7 @@
               "routes": [
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Les Orenetes",
                   "info": "1,47 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer de Josep Maria Mas, s/n, Santa Oliva",
@@ -2784,6 +3016,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants de Banyeres del Penedès",
                   "info": "1,27 km · 15–19 min caminant · 25–40 min amb pauses · circular",
                   "address": "Carrer Penedès/av.Marta Mata, Banyeres del Penedès",
@@ -2792,6 +3025,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Escola Mare de Déu del Priorat",
                   "info": "1,54 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda Verge del Priorat, s/n, Banyeres del Penedès",
@@ -2806,6 +3040,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants El Nieró",
                   "info": "1,37 km · 16–21 min caminant · 25–40 min amb pauses · circular",
                   "address": "Carrer d'Antoni Gaudí, s/n, Llorenç del Penedès",
@@ -2814,6 +3049,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Escola Les Cometes",
                   "info": "1,96 km · 23–29 min caminant · 35–50 min amb pauses · circular",
                   "address": "Carrer Escoles, s/n, Llorenç del Penedès",
@@ -2828,6 +3064,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola Els Quatre Vents",
                   "info": "1,63 km · 20–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carretera, s/n, Sant Jaume dels Domenys",
@@ -2836,6 +3073,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants Els Petits Arcs",
                   "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
                   "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
@@ -2849,6 +3087,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola Sant Julià",
                   "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda Priorat, s/n, L'Arboç",
@@ -2857,6 +3096,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Institut de L'Arboç",
                   "info": "1,44 km · 17–22 min caminant · 25–40 min amb pauses · circular",
                   "address": "Carrer Pompeu Fabra, s/n, L'Arboç",
@@ -2888,6 +3128,7 @@
               "routes": [
                 {
                   "n": 3,
+                  "tipus": "centres-educatius",
                   "name": "Escola Bressol Minyons",
                   "info": "1,64 km · 20–25 min caminant · 30–45 min amb pauses · circular",
                   "address": "Avinguda Nostra Sra. de Montserrat, 1, L'Arboç",
@@ -2902,6 +3143,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola Ull del Vent",
                   "info": "1,47 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda Baix Penedès, s/n, La Bisbal del Penedès",
@@ -2910,6 +3152,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants l'Oreneta",
                   "info": "1,31 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda del Baix Penedès, s/n, La Bisbal del Penedès",
@@ -2918,6 +3161,7 @@
                 },
                 {
                   "n": 3,
+                  "tipus": "centres-educatius",
                   "name": "Institut Coster de la Torre",
                   "info": "1,44 km · 17–22 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda de la Diputació, s/n, La Bisbal del Penedès",
@@ -2932,6 +3176,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Escola Teresa Godes i Domènech",
                   "info": "1,65 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carretera, s/n, El Montmell",
@@ -2940,6 +3185,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants El Cabirol",
                   "info": "1,37 km · 16–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Carrer de l'Esglèsia, s/n, El Montmell",
@@ -2954,6 +3200,7 @@
               "routes": [
                 {
                   "n": 1,
+                  "tipus": "centres-educatius",
                   "name": "Llar d'infants de Masllorenç",
                   "info": "1,63 km · 20–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
                   "address": "Avinguda Catalunya, 24, Masllorenç",
@@ -2962,6 +3209,7 @@
                 },
                 {
                   "n": 2,
+                  "tipus": "centres-educatius",
                   "name": "Escola Berenguer de Montoliu - ZER Els Ceps",
                   "info": "1,39 km · 17–21 min caminant · 25–40 min amb pauses · circular",
                   "address": "Carrer Major, 48, Masllorenç",
@@ -3005,6 +3253,7 @@
               "routes": [
                 {
                   "n": 1131,
+                  "tipus": "miradors",
                   "name": "Mirador de Canòpolis",
                   "start": "Inici i final: Mirador de Canòpolis",
                   "info": "1,34 km · 17–21 min caminant · 25–40 min amb pauses · circular",
@@ -3012,6 +3261,7 @@
                 },
                 {
                   "n": 1132,
+                  "tipus": "miradors",
                   "name": "Mirador de la Serra del Lladre",
                   "start": "Inici i final: Mirador de la Serra del Lladre",
                   "info": "1,43 km · 18–22 min caminant · 30–40 min amb pauses · anada i tornada",
@@ -3025,6 +3275,7 @@
               "routes": [
                 {
                   "n": 1156,
+                  "tipus": "miradors",
                   "name": "Mirador del Castell de Subirats",
                   "start": "Inici i final: Mirador del Castell de Subirats",
                   "info": "1,08 km · 13–17 min caminant · 25–35 min amb pauses · circular",
@@ -3038,6 +3289,7 @@
               "routes": [
                 {
                   "n": 1160,
+                  "tipus": "miradors",
                   "name": "Mirador del Pèlag Gran",
                   "start": "Inici i final: Mirador del Pèlag Gran",
                   "info": "1,65 km · 20–25 min caminant · 30–45 min amb pauses · circular",
@@ -3066,6 +3318,7 @@
               "routes": [
                 {
                   "n": 1217,
+                  "tipus": "miradors",
                   "name": "Mirador de Segur de Calafell",
                   "start": "Inici i final: Mirador de Segur de Calafell",
                   "info": "1,53 km · 19–23 min caminant · 30–45 min amb pauses · circular",
@@ -3073,6 +3326,7 @@
                 },
                 {
                   "n": 1218,
+                  "tipus": "miradors",
                   "name": "Mirador de Sant Miquel",
                   "start": "Inici i final: Mirador de Sant Miquel",
                   "info": "1,61 km · 20–25 min caminant · 30–45 min amb pauses · circular",
@@ -3086,6 +3340,7 @@
               "routes": [
                 {
                   "n": 1219,
+                  "tipus": "miradors",
                   "name": "Mirador Comarruga",
                   "start": "Inici i final: Mirador Comarruga",
                   "info": "1,48 km · 18–23 min caminant · 30–45 min amb pauses · circular",
@@ -3093,6 +3348,7 @@
                 },
                 {
                   "n": 1220,
+                  "tipus": "miradors",
                   "name": "Mirador del Parc de Sant Vicenç",
                   "start": "Inici i final: Mirador del Parc de Sant Vicenç",
                   "info": "1,42 km · 18–22 min caminant · 30–40 min amb pauses · circular",
@@ -3106,6 +3362,7 @@
               "routes": [
                 {
                   "n": 1221,
+                  "tipus": "miradors",
                   "name": "Mirador Ermita de Sant Antoni",
                   "start": "Inici i final: Mirador Ermita de Sant Antoni",
                   "info": "1,37 km · 17–21 min caminant · 25–40 min amb pauses · circular",
@@ -3119,6 +3376,7 @@
               "routes": [
                 {
                   "n": 1222,
+                  "tipus": "miradors",
                   "name": "Mirador Dipòsit",
                   "start": "Inici i final: Mirador Dipòsit",
                   "info": "1,41 km · 17–22 min caminant · 25–40 min amb pauses · anada i tornada",
@@ -3132,6 +3390,7 @@
               "routes": [
                 {
                   "n": 1223,
+                  "tipus": "miradors",
                   "name": "Mirador Camí de Masarbonès",
                   "start": "Inici i final: Mirador Camí de Masarbonès",
                   "info": "1,41 km · 17–22 min caminant · 25–40 min amb pauses · circular",

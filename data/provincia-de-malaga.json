@@ -44,6 +44,7 @@
               "routes": [
                 {
                   "n": 5449,
+                  "tipus": "miradors",
                   "name": "Mirador de los Castañares",
                   "start": "Inicio y final: Mirador de los Castañares",
                   "info": "1,77 km · 22–27 min caminando · 30–45 min con pausas · circular",
@@ -57,6 +58,7 @@
               "routes": [
                 {
                   "n": 5450,
+                  "tipus": "miradors",
                   "name": "Mirador de África",
                   "start": "Inicio y final: Mirador de África",
                   "info": "1,58 km · 20–24 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -71,6 +73,7 @@
               "routes": [
                 {
                   "n": 5451,
+                  "tipus": "miradors",
                   "name": "Mirador Puerto de Ronda",
                   "start": "Inicio y final: Mirador Puerto de Ronda",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -78,6 +81,7 @@
                 },
                 {
                   "n": 5452,
+                  "tipus": "miradors",
                   "name": "Mirador del Castillón",
                   "start": "Inicio y final: Mirador del Castillón",
                   "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -91,6 +95,7 @@
               "routes": [
                 {
                   "n": 5453,
+                  "tipus": "miradors",
                   "name": "Mirador de la Guerra de la Independencia",
                   "start": "Inicio y final: Mirador de la Guerra de la Independencia",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -98,6 +103,7 @@
                 },
                 {
                   "n": 5454,
+                  "tipus": "miradors",
                   "name": "Mirador el Asalto del Cura",
                   "start": "Inicio y final: Mirador el Asalto del Cura",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -126,6 +132,7 @@
               "routes": [
                 {
                   "n": 5455,
+                  "tipus": "miradors",
                   "name": "Mirador del Cuervo",
                   "start": "Inicio y final: Mirador del Cuervo",
                   "info": "1,24 km · 15–19 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -139,6 +146,7 @@
               "routes": [
                 {
                   "n": 5456,
+                  "tipus": "miradors",
                   "name": "Mirador del Torreón",
                   "start": "Inicio y final: Mirador del Torreón",
                   "info": "1,46 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -152,6 +160,7 @@
               "routes": [
                 {
                   "n": 5457,
+                  "tipus": "miradors",
                   "name": "Mirador Estepona-Jubrique",
                   "start": "Inicio y final: Mirador Estepona-Jubrique",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -160,6 +169,7 @@
                 },
                 {
                   "n": 5458,
+                  "tipus": "miradors",
                   "name": "Mirador de Salvador Guerrero",
                   "start": "Inicio y final: Mirador de Salvador Guerrero",
                   "info": "1,45 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -173,6 +183,7 @@
               "routes": [
                 {
                   "n": 5459,
+                  "tipus": "miradors",
                   "name": "Mirador del Castañar",
                   "start": "Inicio y final: Mirador del Castañar",
                   "info": "1,20 km · 15–19 min caminando · 25–40 min con pausas · circular",
@@ -201,6 +212,7 @@
               "routes": [
                 {
                   "n": 5460,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,66 km · 20–25 min caminando · 30–45 min con pausas · circular",
@@ -215,6 +227,7 @@
               "routes": [
                 {
                   "n": 5461,
+                  "tipus": "miradors",
                   "name": "Mirador del Guarda Forestal",
                   "start": "Inicio y final: Mirador del Guarda Forestal",
                   "info": "1,16 km · 14–18 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -228,6 +241,7 @@
               "routes": [
                 {
                   "n": 5462,
+                  "tipus": "miradors",
                   "name": "Mirador de Igualeja",
                   "start": "Inicio y final: Mirador de Igualeja",
                   "info": "1,45 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -241,6 +255,7 @@
               "routes": [
                 {
                   "n": 5463,
+                  "tipus": "miradors",
                   "name": "Mirador del Karst",
                   "start": "Inicio y final: Mirador del Karst",
                   "info": "1,44 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -254,6 +269,7 @@
               "routes": [
                 {
                   "n": 5465,
+                  "tipus": "miradors",
                   "name": "Mirador de Luis Ceballos#Mirador del Caucón",
                   "start": "Inicio y final: Mirador de Luis Ceballos#Mirador del Caucón",
                   "info": "1,57 km · 19–24 min caminando · 30–45 min con pausas · circular",
@@ -282,6 +298,7 @@
               "routes": [
                 {
                   "n": 5467,
+                  "tipus": "miradors",
                   "name": "Mirador de la Charca de los Tubos",
                   "start": "Inicio y final: Mirador de la Charca de los Tubos",
                   "info": "1,67 km · 21–26 min caminando · 30–45 min con pausas · circular",
@@ -295,6 +312,7 @@
               "routes": [
                 {
                   "n": 5469,
+                  "tipus": "miradors",
                   "name": "Mirador Tajo Banderas",
                   "start": "Inicio y final: Mirador Tajo Banderas",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -308,6 +326,7 @@
               "routes": [
                 {
                   "n": 5470,
+                  "tipus": "miradors",
                   "name": "Mirador del Muelle de Honor",
                   "start": "Inicio y final: Mirador del Muelle de Honor",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -321,6 +340,7 @@
               "routes": [
                 {
                   "n": 5471,
+                  "tipus": "miradors",
                   "name": "Mirador del Macho Montés",
                   "start": "Inicio y final: Mirador del Macho Montés",
                   "info": "1,68 km · 21–26 min caminando · 30–45 min con pausas · circular",
@@ -349,6 +369,7 @@
               "routes": [
                 {
                   "n": 5472,
+                  "tipus": "miradors",
                   "name": "Mirador Cerro Alaminos",
                   "start": "Inicio y final: Mirador Cerro Alaminos",
                   "info": "1,17 km · 14–18 min caminando · 25–40 min con pausas · circular",
@@ -362,6 +383,7 @@
               "routes": [
                 {
                   "n": 5473,
+                  "tipus": "miradors",
                   "name": "Mirador Almendro",
                   "start": "Inicio y final: Mirador Almendro",
                   "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -377,6 +399,7 @@
               "routes": [
                 {
                   "n": 5474,
+                  "tipus": "miradors",
                   "name": "Mirador de Ojén",
                   "start": "Inicio y final: Mirador de Ojén",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -384,6 +407,7 @@
                 },
                 {
                   "n": 5475,
+                  "tipus": "miradors",
                   "name": "Mirador del Corzo",
                   "start": "Inicio y final: Mirador del Corzo",
                   "info": "1,40 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -399,6 +423,7 @@
               "routes": [
                 {
                   "n": 5476,
+                  "tipus": "miradors",
                   "name": "Mirador de la Cañada del Lobo",
                   "start": "Inicio y final: Mirador de la Cañada del Lobo",
                   "info": "1,44 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -427,6 +452,7 @@
               "routes": [
                 {
                   "n": 5477,
+                  "tipus": "miradors",
                   "name": "Mirador Las Ventanillas",
                   "start": "Inicio y final: Mirador Las Ventanillas",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -434,6 +460,7 @@
                 },
                 {
                   "n": 5478,
+                  "tipus": "miradors",
                   "name": "Mirador de la Atalaya",
                   "start": "Inicio y final: Mirador de la Atalaya",
                   "info": "1,61 km · 20–25 min caminando · 30–45 min con pausas · circular",
@@ -447,6 +474,7 @@
               "routes": [
                 {
                   "n": 5479,
+                  "tipus": "miradors",
                   "name": "Mirador del Santo Cristo",
                   "start": "Inicio y final: Mirador del Santo Cristo",
                   "info": "1,24 km · 15–19 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -460,6 +488,7 @@
               "routes": [
                 {
                   "n": 5480,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,53 km · 19–23 min caminando · 30–45 min con pausas · circular",
@@ -468,6 +497,7 @@
                 },
                 {
                   "n": 5481,
+                  "tipus": "miradors",
                   "name": "Mirador de los Embalses",
                   "start": "Inicio y final: Mirador de los Embalses",
                   "info": "1,77 km · 22–27 min caminando · 30–45 min con pausas · circular",
@@ -481,6 +511,7 @@
               "routes": [
                 {
                   "n": 5482,
+                  "tipus": "miradors",
                   "name": "Mirador del Embalse",
                   "start": "Inicio y final: Mirador del Embalse",
                   "info": "1,53 km · 19–23 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -495,6 +526,7 @@
               "routes": [
                 {
                   "n": 5483,
+                  "tipus": "miradors",
                   "name": "Mirador del Cerro del Palo",
                   "start": "Inicio y final: Mirador del Cerro del Palo",
                   "info": "1,44 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -502,6 +534,7 @@
                 },
                 {
                   "n": 5484,
+                  "tipus": "miradors",
                   "name": "Mirador del Laguneto",
                   "start": "Inicio y final: Mirador del Laguneto",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -516,6 +549,7 @@
               "routes": [
                 {
                   "n": 5485,
+                  "tipus": "miradors",
                   "name": "Mirador del Gangarro",
                   "start": "Inicio y final: Mirador del Gangarro",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -544,6 +578,7 @@
               "routes": [
                 {
                   "n": 5486,
+                  "tipus": "miradors",
                   "name": "Mirador Barranco del Río Higuerón",
                   "start": "Inicio y final: Mirador Barranco del Río Higuerón",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -564,6 +599,7 @@
                 },
                 {
                   "n": 5490,
+                  "tipus": "miradors",
                   "name": "Mirador de los Acantilados de Maro",
                   "start": "Inicio y final: Mirador de los Acantilados de Maro",
                   "info": "1,32 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -577,6 +613,7 @@
               "routes": [
                 {
                   "n": 5491,
+                  "tipus": "miradors",
                   "name": "Mirador de la Peña",
                   "start": "Inicio y final: Mirador de la Peña",
                   "info": "1,35 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -590,6 +627,7 @@
               "routes": [
                 {
                   "n": 5492,
+                  "tipus": "miradors",
                   "name": "Mirador La Zenaida",
                   "start": "Inicio y final: Mirador La Zenaida",
                   "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · circular",

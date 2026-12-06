@@ -700,6 +700,13 @@ for c in site["cities"] + site.get("territories", []) + site.get("subpages", [])
     city.setdefault("title", f"Caminar por {city['name']}")
     city["icon"] = c["icon"]
     city["kind"] = "territory" if is_territory else "subpage" if is_subpage else "city"
+    if C15 and city["kind"] == "territory":   # Canvi 18 · Fase B: el tipus de lloc de sortida de les rutes de territori (si en tenen) ha de ser del diccionari
+        for _b in city["blocks"]:
+            for _g in _b.get("groups") or []:
+                for _s in _g.get("sections") or [_g]:
+                    for _r in _s.get("routes") or []:
+                        if _r.get("tipus") is not None and _r["tipus"] not in C15["tipus"]:
+                            sys.exit(f"Canvi 18: la ruta {city['slug']}/{_s.get('title')}#{_r.get('n')} té el tipus «{_r['tipus']}», que no és a data/site.json › c15 › tipus.")
     # Enllaços a una altra pàgina, p. ex. {"text": ..., "city": "el-prat", "course": "dia"} → el-prat/#cuando-sostener
     for s in city.get("see_also") or []:
         s["href"] = f"{s['city']}/#{courses[s['course']]['anchor']}"

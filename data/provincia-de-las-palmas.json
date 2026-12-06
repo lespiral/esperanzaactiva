@@ -44,6 +44,7 @@
               "routes": [
                 {
                   "n": 5526,
+                  "tipus": "miradors",
                   "name": "Mirador de San Nicolás o de Tasartico",
                   "start": "Inicio y final: Mirador de San Nicolás o de Tasartico",
                   "info": "1,40 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -57,6 +58,7 @@
               "routes": [
                 {
                   "n": 5528,
+                  "tipus": "miradors",
                   "name": "Mirador Taurito",
                   "start": "Inicio y final: Mirador Taurito",
                   "info": "1,20 km · 15–19 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -70,6 +72,7 @@
               "routes": [
                 {
                   "n": 5529,
+                  "tipus": "miradors",
                   "name": "Mirador Llanos de la Mimbre",
                   "start": "Inicio y final: Mirador Llanos de la Mimbre",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -84,6 +87,7 @@
               "routes": [
                 {
                   "n": 5530,
+                  "tipus": "miradors",
                   "name": "Mirador Presa del Parralillo",
                   "start": "Inicio y final: Mirador Presa del Parralillo",
                   "info": "1,27 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -117,6 +121,7 @@
               "routes": [
                 {
                   "n": 5533,
+                  "tipus": "miradors",
                   "name": "Mirador San Agustín",
                   "start": "Inicio y final: Mirador San Agustín",
                   "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -124,6 +129,7 @@
                 },
                 {
                   "n": 5534,
+                  "tipus": "miradors",
                   "name": "Mirador Degollada de la Yegua",
                   "start": "Inicio y final: Mirador Degollada de la Yegua",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -153,6 +159,7 @@
               "routes": [
                 {
                   "n": 5535,
+                  "tipus": "miradors",
                   "name": "Mirador de Arteara",
                   "start": "Inicio y final: Mirador de Arteara",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -160,6 +167,7 @@
                 },
                 {
                   "n": 5536,
+                  "tipus": "miradors",
                   "name": "Mirador Las Tirajanas",
                   "start": "Inicio y final: Mirador Las Tirajanas",
                   "info": "1,29 km · 16–20 min caminando · 25–40 min con pausas · circular",
@@ -174,6 +182,7 @@
                 },
                 {
                   "n": 5538,
+                  "tipus": "miradors",
                   "name": "Mirador del Pico de los Pozos de las Nieves",
                   "start": "Inicio y final: Mirador del Pico de los Pozos de las Nieves",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -189,6 +198,7 @@
               "routes": [
                 {
                   "n": 5539,
+                  "tipus": "miradors",
                   "name": "Mirador Balcón de Zamora",
                   "start": "Inicio y final: Mirador Balcón de Zamora",
                   "info": "1,44 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -202,6 +212,7 @@
               "routes": [
                 {
                   "n": 5540,
+                  "tipus": "miradors",
                   "name": "Mirador de Montaña Cabreja",
                   "start": "Inicio y final: Mirador de Montaña Cabreja",
                   "info": "1,34 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -216,6 +227,7 @@
               "routes": [
                 {
                   "n": 5541,
+                  "tipus": "miradors",
                   "name": "Mirador El Helechal",
                   "start": "Inicio y final: Mirador El Helechal",
                   "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -229,6 +241,7 @@
               "routes": [
                 {
                   "n": 5543,
+                  "tipus": "miradors",
                   "name": "Mirador Playa de Tufia",
                   "start": "Inicio y final: Mirador Playa de Tufia",
                   "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -258,6 +271,7 @@
               "routes": [
                 {
                   "n": 5544,
+                  "tipus": "miradors",
                   "name": "Mirador de Cofete",
                   "start": "Inicio y final: Mirador de Cofete",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -265,6 +279,7 @@
                 },
                 {
                   "n": 5545,
+                  "tipus": "miradors",
                   "name": "Mirador del Salmo",
                   "start": "Inicio y final: Mirador del Salmo",
                   "info": "1,48 km · 18–23 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -272,6 +287,7 @@
                 },
                 {
                   "n": 5546,
+                  "tipus": "miradors",
                   "name": "Mirador de Sotavento",
                   "start": "Inicio y final: Mirador de Sotavento",
                   "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -300,6 +316,7 @@
               "routes": [
                 {
                   "n": 5549,
+                  "tipus": "miradors",
                   "name": "Mirador de Femés",
                   "start": "Inicio y final: Mirador de Femés",
                   "info": "1,22 km · 15–19 min caminando · 25–40 min con pausas · circular",
@@ -307,6 +324,7 @@
                 },
                 {
                   "n": 5550,
+                  "tipus": "miradors",
                   "name": "Mirador Salinas de Janubio",
                   "start": "Inicio y final: Mirador Salinas de Janubio",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -314,6 +332,7 @@
                 },
                 {
                   "n": 5551,
+                  "tipus": "miradors",
                   "name": "Mirador Salinas",
                   "start": "Inicio y final: Mirador Salinas",
                   "info": "1,26 km · 16–19 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -328,6 +347,7 @@
               "routes": [
                 {
                   "n": 5553,
+                  "tipus": "miradors",
                   "name": "Mirador de Ermita de las Nieves",
                   "start": "Inicio y final: Mirador de Ermita de las Nieves",
                   "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -335,6 +355,7 @@
                 },
                 {
                   "n": 5554,
+                  "tipus": "miradors",
                   "name": "Mirador Baja de las Majapalomas",
                   "start": "Inicio y final: Mirador Baja de las Majapalomas",
                   "info": "1,43 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",
@@ -363,6 +384,7 @@
               "routes": [
                 {
                   "n": 5555,
+                  "tipus": "miradors",
                   "name": "Mirador de Haría",
                   "start": "Inicio y final: Mirador de Haría",
                   "info": "1,42 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -371,6 +393,7 @@
                 },
                 {
                   "n": 5556,
+                  "tipus": "miradors",
                   "name": "Mirador Valle de Malpaso Haría",
                   "start": "Inicio y final: Mirador Valle de Malpaso Haría",
                   "info": "1,66 km · 20–25 min caminando · 30–45 min con pausas · circular",
@@ -378,6 +401,7 @@
                 },
                 {
                   "n": 5557,
+                  "tipus": "miradors",
                   "name": "Mirador la Caldera",
                   "start": "Inicio y final: Mirador la Caldera",
                   "info": "0,99 km · 12–15 min caminando · 20–35 min con pausas · circular",
@@ -385,6 +409,7 @@
                 },
                 {
                   "n": 5558,
+                  "tipus": "miradors",
                   "name": "Mirador de Guinate",
                   "start": "Inicio y final: Mirador de Guinate",
                   "info": "1,40 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -392,6 +417,7 @@
                 },
                 {
                   "n": 5559,
+                  "tipus": "miradors",
                   "name": "Mirador de Nahum",
                   "start": "Inicio y final: Mirador de Nahum",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -399,6 +425,7 @@
                 },
                 {
                   "n": 5560,
+                  "tipus": "miradors",
                   "name": "Mirador del Río",
                   "start": "Inicio y final: Mirador del Río",
                   "info": "1,44 km · 18–22 min caminando · 30–40 min con pausas · ida y vuelta",

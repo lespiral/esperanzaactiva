@@ -44,6 +44,7 @@
               "routes": [
                 {
                   "n": 5090,
+                  "tipus": "miradors",
                   "name": "Mirador Cárcavas de Burujón",
                   "start": "Inicio y final: Mirador Cárcavas de Burujón",
                   "info": "1,30 km · 16–20 min caminando · 25–40 min con pausas · circular",
@@ -52,6 +53,7 @@
                 },
                 {
                   "n": 5091,
+                  "tipus": "miradors",
                   "name": "Mirador del Cambrón",
                   "start": "Inicio y final: Mirador del Cambrón",
                   "info": "1,32 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -65,6 +67,7 @@
               "routes": [
                 {
                   "n": 5092,
+                  "tipus": "miradors",
                   "name": "Mirador de Darkitos",
                   "start": "Inicio y final: Mirador de Darkitos",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · circular",
@@ -78,6 +81,7 @@
               "routes": [
                 {
                   "n": 5093,
+                  "tipus": "miradors",
                   "name": "Mirador",
                   "start": "Inicio y final: Mirador",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -92,6 +96,7 @@
               "routes": [
                 {
                   "n": 5094,
+                  "tipus": "miradors",
                   "name": "Mirador de los Enebros",
                   "start": "Inicio y final: Mirador de los Enebros",
                   "info": "1,39 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -105,6 +110,7 @@
               "routes": [
                 {
                   "n": 5095,
+                  "tipus": "miradors",
                   "name": "Mirador Los Castillos",
                   "start": "Inicio y final: Mirador Los Castillos",
                   "info": "1,63 km · 20–25 min caminando · 30–45 min con pausas · ida y vuelta",
@@ -118,6 +124,7 @@
               "routes": [
                 {
                   "n": 5096,
+                  "tipus": "miradors",
                   "name": "Mirador Risco La Mesa",
                   "start": "Inicio y final: Mirador Risco La Mesa",
                   "info": "1,33 km · 16–20 min caminando · 25–40 min con pausas · ida y vuelta",

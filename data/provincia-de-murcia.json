@@ -57,6 +57,7 @@
               "routes": [
                 {
                   "n": 5507,
+                  "tipus": "miradors",
                   "name": "Mirador Patio de los Yébenes",
                   "start": "Inicio y final: Mirador Patio de los Yébenes",
                   "info": "1,56 km · 19–24 min caminando · 30–45 min con pausas · circular",
@@ -64,6 +65,7 @@
                 },
                 {
                   "n": 5508,
+                  "tipus": "miradors",
                   "name": "Mirador de la Casa de Cristo",
                   "start": "Inicio y final: Mirador de la Casa de Cristo",
                   "info": "1,36 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -71,6 +73,7 @@
                 },
                 {
                   "n": 5509,
+                  "tipus": "miradors",
                   "name": "Mirador los Arcos de Moratalla",
                   "start": "Inicio y final: Mirador los Arcos de Moratalla",
                   "info": "1,23 km · 15–19 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -99,6 +102,7 @@
               "routes": [
                 {
                   "n": 5510,
+                  "tipus": "miradors",
                   "name": "Mirador de Alhama",
                   "start": "Inicio y final: Mirador de Alhama",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -106,6 +110,7 @@
                 },
                 {
                   "n": 5511,
+                  "tipus": "miradors",
                   "name": "Mirador del Avión",
                   "start": "Inicio y final: Mirador del Avión",
                   "info": "1,40 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -119,6 +124,7 @@
               "routes": [
                 {
                   "n": 5513,
+                  "tipus": "miradors",
                   "name": "Mirador del Castillo",
                   "start": "Inicio y final: Mirador del Castillo",
                   "info": "1,53 km · 19–23 min caminando · 30–45 min con pausas · circular",
@@ -126,6 +132,7 @@
                 },
                 {
                   "n": 5514,
+                  "tipus": "miradors",
                   "name": "Mirador del Valle",
                   "start": "Inicio y final: Mirador del Valle",
                   "info": "1,47 km · 18–22 min caminando · 30–40 min con pausas · circular",
@@ -139,6 +146,7 @@
               "routes": [
                 {
                   "n": 5515,
+                  "tipus": "miradors",
                   "name": "Mirador Columpio de Bolnuevo",
                   "start": "Inicio y final: Mirador Columpio de Bolnuevo",
                   "info": "1,37 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -146,6 +154,7 @@
                 },
                 {
                   "n": 5516,
+                  "tipus": "miradors",
                   "name": "Mirador del Cabezo de Santa Catalina",
                   "start": "Inicio y final: Mirador del Cabezo de Santa Catalina",
                   "info": "1,42 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -159,6 +168,7 @@
               "routes": [
                 {
                   "n": 5517,
+                  "tipus": "miradors",
                   "name": "Mirador del Collado Bermejo",
                   "start": "Inicio y final: Mirador del Collado Bermejo",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -172,6 +182,7 @@
               "routes": [
                 {
                   "n": 5518,
+                  "tipus": "miradors",
                   "name": "Mirador Joan Manuel Serrat",
                   "start": "Inicio y final: Mirador Joan Manuel Serrat",
                   "info": "1,75 km · 22–27 min caminando · 30–45 min con pausas · circular",
@@ -200,6 +211,7 @@
               "routes": [
                 {
                   "n": 5519,
+                  "tipus": "miradors",
                   "name": "Mirador del Lugar Alto",
                   "start": "Inicio y final: Mirador del Lugar Alto",
                   "info": "1,38 km · 17–21 min caminando · 25–40 min con pausas · circular",
@@ -213,6 +225,7 @@
               "routes": [
                 {
                   "n": 5520,
+                  "tipus": "miradors",
                   "name": "Mirador Alto de Bayna",
                   "start": "Inicio y final: Mirador Alto de Bayna",
                   "info": "1,34 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -226,6 +239,7 @@
               "routes": [
                 {
                   "n": 5521,
+                  "tipus": "miradors",
                   "name": "Mirador del Cigarralejo",
                   "start": "Inicio y final: Mirador del Cigarralejo",
                   "info": "1,40 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -240,6 +254,7 @@
               "routes": [
                 {
                   "n": 5522,
+                  "tipus": "miradors",
                   "name": "Mirador El Puntarrón",
                   "start": "Inicio y final: Mirador El Puntarrón",
                   "info": "1,41 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -247,6 +262,7 @@
                 },
                 {
                   "n": 5523,
+                  "tipus": "miradors",
                   "name": "Mirador de la Fuensanta",
                   "start": "Inicio y final: Mirador de la Fuensanta",
                   "info": "1,35 km · 17–21 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -260,6 +276,7 @@
               "routes": [
                 {
                   "n": 5524,
+                  "tipus": "miradors",
                   "name": "Mirador del Sagrado Corazón de Jesús",
                   "start": "Inicio y final: Mirador del Sagrado Corazón de Jesús",
                   "info": "1,40 km · 17–22 min caminando · 25–40 min con pausas · ida y vuelta",
@@ -274,6 +291,7 @@
               "routes": [
                 {
                   "n": 5525,
+                  "tipus": "miradors",
                   "name": "Mirador de la Molineta",
                   "start": "Inicio y final: Mirador de la Molineta",
                   "info": "1,44 km · 18–22 min caminando · 30–40 min con pausas · circular",
