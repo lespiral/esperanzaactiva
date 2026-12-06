@@ -144,3 +144,11 @@ Només presentació: cap ruta es mou, cap secció es fusiona i cap id canvia (co
 - Els ids provisionals de Thinkific ja no són a les dades.
 - **El dia del llançament**: posar els enllaços a `inscripcio`, `disponible: true`, i fer el paquet de llançament (treure «Properament» / «En construcción» de la resta de la web, `cta_building`, `soon`, «Avisa'm»).
 - Comparador: `tools/comprovador.py --permesos tools/permesos-cursos-no-disponibles.json` (permet la retirada dels 4 enllaços de la pàgina d'arribada).
+
+## Tipus de lloc de sortida a les rutes de territori (Canvi 18 · Fase B, 6/12/2026)
+
+Cada ruta de les pàgines de territori porta el camp `tipus` (un dels 13 valors de `data/site.json › c15 › tipus`), just després de `n`, com a les ciutats. De moment no es mostra enlloc —el menú i el filtre per tipus només existeixen a les pàgines de ciutat—; el `build.py` només comprova que el valor sigui del diccionari. Serveix per al menú i el filtre dels pobles (fase posterior). Una ruta present a les dues webs té el mateix tipus a totes dues.
+
+- **Regles** (nom del punt de sortida o descripció): curs `mon` («El món et preocupa») = `miradors`; curs `dia` («Sostenir el dia a dia») = `economia-social`; curs `cuidar` = `centres-educatius` (escola, institut, llar d'infants, escola bressol, conservatori, escola de música, CFA, EOI…), les «Aula de música municipal» = `equipaments` i l'Òrgan Gestor del Complex Educatiu de Tarragona = `centres-educatius`. Detall a `claude/canvi-18-6-dic.md` del projecte de Claude.
+- **En blanc, a propòsit (6):** els hospitals de dia / aules hospitalàries (HDA / AH d'Igualada, Tarragona, Manresa, Tortosa, Girona i Salt), per decisió d'Aleix.
+- **Compte amb els generadors.** Cap generador de `tools/` no coneix el camp `tipus`. Si es torna a executar un generador que escrigui un fitxer de territori (`data/<territori>.json`, i a la .org també `data/cat/*.json` via `sync_cat.py`), **les rutes que regeneri perdran el `tipus`**. Després de tornar-ne a executar un, cal executar `python3 tools/compta_tipus_territoris.py`: ha de dir que n'hi ha 6 sense tipus; si en diu més, s'han d'omplir de nou amb les mateixes regles, i **a les dues webs alhora** perquè una ruta no tingui tipus diferent a cada web.
