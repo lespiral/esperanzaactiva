@@ -1303,10 +1303,8 @@ for _slug, _p in _legal["pages"].items():
 render("404.html", "404.html", page_title="Página no encontrada", root=BASE, base=BASE)
 
 (OUT / "assets").mkdir(exist_ok=True)
-# Búsqueda por ubicación de la página de espacios afines: solo las rutas de estos espacios (assets/espais.json, mismo formato que rutas.json)
-_ap = site["afins_page"]
-_esp = [[float(e["ll"].split(",")[0]), float(e["ll"].split(",")[1]), 0, "entidades-y-espacios-afines", e["town"], e["id"], e["name"], _ap["routes_map_url"].split("mid=")[-1]] for e in _ap["espais"]]
-(OUT / "assets" / "espais.json").write_text(json.dumps({"courses": [{"k": "espais", "t": "", "s": ""}], "routes": _esp}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+# Canvi 19 (7/12/2026): ja no es genera assets/espais.json (el cercador de la pàgina d'espais afins; aquesta pàgina és ara una redirecció i cap pàgina no el carregava).
+# Si la pàgina d'espais afins torna a activar-se, cal tornar a generar-lo (vegeu git: commit anterior) i que els ids d'espais.json existeixin a la pàgina.
 # Avís del cercador («aquest curs no té rutes a prop teu»): pàgina que ja existeix de cada lloc, comarca i província,
 # perquè l'enllaç porti a la de la persona (assets/llocs.json: t = pobles i ciutats; c = comarques; p = províncies).
 # Una comarca o una província només hi surt si tots els seus llocs són a la mateixa pàgina (i el nom no és ambigu).
