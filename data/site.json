@@ -29,7 +29,7 @@
     "sister_label": "esperançaactiva.cat",
     "sister_url": "https://xn--esperanaactiva-mjb.cat/",
     "entities_h": "Para entidades",
-    "entities_links": [["Para entidades", "https://elarasocial.com/es/entidades/caminos/", true]],
+    "entities_links": [["Para entidades", "https://elarasocial.com/es/entidades/caminos/", true], ["Centros colaboradores", "centros-colaboradores/"]],
     "external_note": "se abre en Elara Social"
   },
 
@@ -452,7 +452,7 @@
       "title": "¿Queréis hacer este camino con vuestro equipo?",
       "text": "Si sois una cooperativa, asociación o colectivo, podemos adaptar los 7 pasos y las caminatas a vuestro espacio.",
       "pending": "La primera conversación es sin compromiso: os explicamos cómo lo haríamos en vuestro espacio.",
-      "buttons": [["Ver qué os proponemos", "https://elarasocial.com/es/entidades/caminos/", true]],
+      "buttons": [["Ver qué os proponemos", "https://elarasocial.com/es/entidades/caminos/", true], ["Ver los centros colaboradores", "centros-colaboradores/"]],
       "external_note": "se abre en Elara Social"
     },
     "therapy": {
@@ -1023,6 +1023,21 @@
     },
     "contact_title": "Contacto del centro"
   },
+  "centros_page": {
+    "kicker": "Caminos de Esperanza [Activa]",
+    "title": "Centros colaboradores",
+    "lead": "Espacios que orientan hacia Caminos de Esperanza [Activa].",
+    "list_title": "Centros colaboradores",
+    "list_visit": "Ver la página del centro",
+    "promoters_title": "Espacios promotores",
+    "promoters_intro": "Los espacios promotores son los que impulsan el proyecto.",
+    "promoters": ["pra-cui-001", "pra-cui-002"],
+    "promoters_map_btn": "Abrir el mapa de las rutas",
+    "first_btn": "¿Quieres que tu espacio sea centro colaborador?",
+    "first_url": "https://elarasocial.com/es/entidades-centro-colaborador/",
+    "first_note": "se abre en Elara Social"
+  },
+
   "redirects": {
     "active": true,
     "title": "Esta página se ha movido",

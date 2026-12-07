@@ -1276,6 +1276,10 @@ _nb = dict(site_t["nearby"]); _nb.update({k: v for k, v in site_t["afins_page"][
 site_t["afins_page"]["nearby_L"] = _nb
 site_t["afins_page"]["safety_html"] = Markup(site["afins_page"]["safety_html"])
 render("afines.html", "entidades-y-espacios-afines", section="entidades", page_title="Para entidades y espacios afines", page_description=site["afins_page"]["lead"].replace("**", ""), pp=site_t["afins_page"])
+# Centros colaboradores (/centros-colaboradores/): misma plantilla que la .cat. Sin centros publicados no hay lista; los espacios promotores salen siempre.
+_ap = site_t["afins_page"]
+_promoters = [next(e for e in _ap["espais"] if e["id"] == i) for i in site["centros_page"]["promoters"]]
+render("centros.html", "centros-colaboradores", section="entidades", page_title=site["centros_page"]["title"], page_description="Centros que colaboran con Caminos de Esperanza [Activa].", cp=site_t["centros_page"], ap=_ap, promoters=_promoters, centres=CENTRES)
 # Pàgina d'arribada per a qui ve d'una entitat (data/site.json › landing). Surt al sitemap, no al menú.
 _lp = site["landing"]
 render("landing.html", _lp["slug"], section=_lp["section"], page_title=_lp["title"], page_description=_lp["lead"], lp=_lp)
