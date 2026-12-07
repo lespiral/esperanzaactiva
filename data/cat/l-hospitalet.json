@@ -3,7 +3,7 @@
   "name": "L'Hospitalet de Llobregat",
   "title": "Caminar per l'Hospitalet de Llobregat",
   "region": "Barcelonès",
-  "summary": "10 rutes des d'entitats de l'economia social i solidària.",
+  "summary": "10 rutes des d'entitats de l'economia social i solidària i 73 des de centres educatius públics.",
   "intro": "Rutes a peu per fer el temps de reflexió de cada passa. Cada curs té les seves rutes: tria el teu i camina.",
   "blocks": [
     {
@@ -114,6 +114,885 @@
               "address": "Travessia Industrial, 157–161, l'Hospitalet de Llobregat",
               "desc": "El Centre d'Estudis Jaume Balmes és un centre educatiu de l'Hospitalet de Llobregat amb ensenyaments de diferents etapes i formació professional.",
               "wikiloc": "https://ca.wikiloc.com/rutes-senderisme/camins-desperanca-activa-centre-destudis-jaume-balmes-institut-jaume-balmes-al-web-de-lateneu-lhosp-295076095"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "cuidar",
+      "text": "73 rutes circulars, de 1,30 a 2,00 km (uns 15–31 minuts caminant). Surten de centres educatius públics (escoles, instituts, llars d'infants, escoles de música i d'adults): espais on la gent aprèn, es troba i fa comunitat. Tria el centre que tinguis més a prop i fes-hi el temps de reflexió de cada passa. El centre només és el punt de sortida de la ruta: no l'organitza ni la recomana.",
+      "summary": "73 rutes des de centres educatius",
+      "notice": {
+        "title": "Traçats orientatius",
+        "html": [
+          "Els traçats s'han reconstruït sobre OpenStreetMap a partir de la ubicació de cada centre: no són traçats oficials i no s'han revisat a peu. Algunes rutes tornen per una part del mateix camí (la fitxa de cada ruta ho diu). Camina amb atenció al trànsit i a l'estat dels camins. El centre només és el punt de sortida de la ruta: no l'organitza ni la recomana.",
+          "Més propostes i recursos a <a href=\"https://elarasocial.com/\" target=\"_blank\" rel=\"noopener\">elarasocial.com</a>."
+        ]
+      },
+      "groups": [
+        {
+          "id": "centres-educatius-1",
+          "title": "Mapa 13 de 20 (8 rutes)",
+          "maps": [
+            {
+              "mid": "1fQ1H8egnnHsg6cL1mfaGvjxn_QfxTBM",
+              "title": "Barcelonès · mapa 13 de 20 · Santa Coloma de Gramenet, L'Hospitalet de Llobregat",
+              "ll": "41.4253,2.1427",
+              "z": 11,
+              "label": "Barcelonès · mapa 13 de 20",
+              "routes": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "n": 1,
+              "tipus": "centres-educatius",
+              "name": "Escola Bernat Desclot",
+              "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+              "address": "Carrer Aprestadora, 35, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188029"
+            },
+            {
+              "n": 2,
+              "tipus": "centres-educatius",
+              "name": "Institut Santa Eulàlia",
+              "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+              "address": "Plaça Pius XII, s/n, L'Hospitalet de Llobregat",
+              "desc": "Institut públic d'educació secundària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187649"
+            },
+            {
+              "n": 3,
+              "tipus": "centres-educatius",
+              "name": "Escola Milagros Consarnau",
+              "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+              "address": "Carrer Aprestadora, 30, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187622"
+            },
+            {
+              "n": 4,
+              "tipus": "centres-educatius",
+              "name": "Institut Bisbe Berenguer",
+              "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+              "address": "Carrer Aprestadora, 49, L'Hospitalet de Llobregat",
+              "desc": "Institut públic d'educació secundària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189294"
+            },
+            {
+              "n": 5,
+              "tipus": "centres-educatius",
+              "name": "Escola Provençana",
+              "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+              "address": "Carrer Martín Codolar 46-48-50, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187646"
+            },
+            {
+              "n": 6,
+              "tipus": "centres-educatius",
+              "name": "Escola Bressol La Casa del Parc",
+              "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+              "address": "Carrer Albareda, 2-12, L'Hospitalet de Llobregat",
+              "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190146"
+            },
+            {
+              "n": 7,
+              "tipus": "centres-educatius",
+              "name": "Escola Santiago Ramon y Cajal",
+              "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+              "address": "Carrer Albareda, 2, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187575"
+            },
+            {
+              "n": 8,
+              "tipus": "centres-educatius",
+              "name": "Escola Pompeu Fabra",
+              "info": "1,60 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+              "address": "Carrer Pi i Margall, 27, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187613"
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-2",
+          "title": "Mapa 14 de 20 (10 rutes)",
+          "maps": [
+            {
+              "mid": "1L7VLlqwOuANIY-QGgJLLh19hWDQf0Ns",
+              "title": "Barcelonès · mapa 14 de 20 · L'Hospitalet de Llobregat",
+              "ll": "41.3677,2.1161",
+              "z": 14,
+              "label": "Barcelonès · mapa 14 de 20",
+              "routes": [
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "n": 9,
+              "tipus": "centres-educatius",
+              "name": "Llar d'infants Casa dels Arbres",
+              "info": "1,60 km · 20–24 min caminant · 30–45 min amb pauses · circular",
+              "address": "Avinguda del Carrilet, 133, baixos, L'Hospitalet de Llobregat",
+              "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189746"
+            },
+            {
+              "n": 10,
+              "tipus": "centres-educatius",
+              "name": "Institut Jaume Botey",
+              "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+              "address": "Carrer Ferrer i Guàrdia, s/n, L'Hospitalet de Llobregat",
+              "desc": "Institut públic d'educació secundària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190509"
+            },
+            {
+              "n": 11,
+              "tipus": "centres-educatius",
+              "name": "Institut Provençana",
+              "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+              "address": "Carrer de Sant Pius X, 8, L'Hospitalet de Llobregat",
+              "desc": "Institut públic d'educació secundària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187662"
+            },
+            {
+              "n": 12,
+              "tipus": "centres-educatius",
+              "name": "Institut Llobregat",
+              "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+              "address": "Carrer Enric Prat de la Riba, 11-17, L'Hospitalet de Llobregat",
+              "desc": "Institut públic d'educació secundària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187660"
+            },
+            {
+              "n": 13,
+              "tipus": "centres-educatius",
+              "name": "Institut Eduard Fontserè",
+              "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+              "address": "Carrer Mimoses, 31, L'Hospitalet de Llobregat",
+              "desc": "Institut públic d'educació secundària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189226"
+            },
+            {
+              "n": 14,
+              "tipus": "centres-educatius",
+              "name": "Escola Joaquim Ruyra",
+              "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+              "address": "Carrer Llorer, s/n, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187633"
+            },
+            {
+              "n": 15,
+              "tipus": "centres-educatius",
+              "name": "Escola Pau Casals",
+              "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+              "address": "Carrer Almeria, 1-7, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188031"
+            },
+            {
+              "n": 16,
+              "tipus": "centres-educatius",
+              "name": "Escola Bressol La Casa de les Flors",
+              "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular",
+              "address": "Carrer Alegria, 58, L'Hospitalet de Llobregat",
+              "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190201"
+            },
+            {
+              "n": 17,
+              "tipus": "centres-educatius",
+              "name": "HDA Hospital de Dia de Collblanc - HDA",
+              "info": "1,80 km · 21–26 min caminant · 30–45 min amb pauses · circular",
+              "address": "Carrer de la Vinyeta, 15-17, L'Hospitalet de Llobregat",
+              "desc": "Hospital de dia.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190856"
+            },
+            {
+              "n": 18,
+              "tipus": "centres-educatius",
+              "name": "Institut Pedraforca",
+              "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+              "address": "Carrer Enginyer Moncunill, 2, L'Hospitalet de Llobregat",
+              "desc": "Institut públic d'educació secundària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187652"
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-3",
+          "title": "Mapa 15 de 20 (10 rutes)",
+          "maps": [
+            {
+              "mid": "1AKO_a7ooefpCqUhoxnXI9ERVRdu5BBc",
+              "title": "Barcelonès · mapa 15 de 20 · L'Hospitalet de Llobregat",
+              "ll": "41.3706,2.1053",
+              "z": 13,
+              "label": "Barcelonès · mapa 15 de 20",
+              "routes": [
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "n": 19,
+              "tipus": "centres-educatius",
+              "name": "Institut Escola Pere Lliscart",
+              "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+              "address": "Plaça del Cadí, s/n, L'Hospitalet de Llobregat",
+              "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190767"
+            },
+            {
+              "n": 20,
+              "tipus": "centres-educatius",
+              "name": "Institut Margarida Xirgu",
+              "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+              "address": "Travessia de Collblanch, 56, L'Hospitalet de Llobregat",
+              "desc": "Institut públic d'educació secundària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188470"
+            },
+            {
+              "n": 21,
+              "tipus": "centres-educatius",
+              "name": "Escola Màrius Torres",
+              "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+              "address": "Carretera de Collblanc, 93-95, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187971"
+            },
+            {
+              "n": 22,
+              "tipus": "centres-educatius",
+              "name": "CFA Sant Ramon",
+              "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+              "address": "Passatge Amat, 5-7, L'Hospitalet de Llobregat",
+              "desc": "Centre públic de formació de persones adultes.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189737"
+            },
+            {
+              "n": 23,
+              "tipus": "centres-educatius",
+              "name": "Institut Eugeni d'Ors",
+              "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+              "address": "Carrer Vallparda, 32-42, L'Hospitalet de Llobregat",
+              "desc": "Institut públic d'educació secundària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189302"
+            },
+            {
+              "n": 24,
+              "tipus": "centres-educatius",
+              "name": "Escola Charlie Rivel",
+              "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+              "address": "Carrer Llança, 20, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188109"
+            },
+            {
+              "n": 25,
+              "tipus": "centres-educatius",
+              "name": "Institut Escola Maria Miret",
+              "info": "1,60 km · 20–24 min caminant · 30–45 min amb pauses · circular",
+              "address": "Carrer Mas, 20-26, L'Hospitalet de Llobregat",
+              "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190865"
+            },
+            {
+              "n": 26,
+              "tipus": "centres-educatius",
+              "name": "Escola Pep Ventura",
+              "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+              "address": "Plaça Guernica, s/n, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187567"
+            },
+            {
+              "n": 27,
+              "tipus": "centres-educatius",
+              "name": "Escola Pablo Neruda",
+              "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+              "address": "Carrer Cornellà, 37, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187992"
+            },
+            {
+              "n": 28,
+              "tipus": "centres-educatius",
+              "name": "HDA Hospital de Dia Miralta - HDA",
+              "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+              "address": "Carrer de Miralta, 27-29, L'Hospitalet de Llobregat",
+              "desc": "Hospital de dia.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190004"
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-4",
+          "title": "Mapa 16 de 20 (9 rutes)",
+          "maps": [
+            {
+              "mid": "1TJHVIpJmZArKeTW_2cltiXSsA9h5Vp8",
+              "title": "Barcelonès · mapa 16 de 20 · L'Hospitalet de Llobregat",
+              "ll": "41.3692,2.1006",
+              "z": 14,
+              "label": "Barcelonès · mapa 16 de 20",
+              "routes": [
+                29,
+                30,
+                31,
+                32,
+                33,
+                34,
+                35,
+                36,
+                37
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "n": 29,
+              "tipus": "centres-educatius",
+              "name": "CFA Sanfeliu",
+              "info": "2,00 km · 25–31 min caminant · 35–50 min amb pauses · circular",
+              "address": "Carrer Estronci, 24-26, L'Hospitalet de Llobregat",
+              "desc": "Centre públic de formació de persones adultes.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189690"
+            },
+            {
+              "n": 30,
+              "tipus": "centres-educatius",
+              "name": "Escola Bressol La Casa de la Muntanya",
+              "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+              "address": "Carrer Estronci, 24-26, L'Hospitalet de Llobregat",
+              "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190341"
+            },
+            {
+              "n": 31,
+              "tipus": "centres-educatius",
+              "name": "Institut Apel·les Mestres",
+              "info": "1,50 km · 17–22 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+              "address": "Carrer Zuloaga, s/n, L'Hospitalet de Llobregat",
+              "desc": "Institut públic d'educació secundària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188050"
+            },
+            {
+              "n": 32,
+              "tipus": "centres-educatius",
+              "name": "Escola Nova de l'Hospitalet de LLobregat",
+              "info": "1,90 km · 22–28 min caminant · 30–50 min amb pauses · circular amb tram d'anada i tornada",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190987"
+            },
+            {
+              "n": 33,
+              "tipus": "centres-educatius",
+              "name": "Escola Ausiàs March",
+              "info": "1,40 km · 16–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+              "address": "Carrer Riera del Canyet, 45, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188033"
+            },
+            {
+              "n": 34,
+              "tipus": "centres-educatius",
+              "name": "Escola Busquets i Punset",
+              "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+              "address": "Avinguda Josep Tarradellas i Joan, 226, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187620"
+            },
+            {
+              "n": 35,
+              "tipus": "centres-educatius",
+              "name": "EOI de L'Hospitalet de Llobregat",
+              "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+              "address": "Carrer Oriental, 21 (Can Serra), L'Hospitalet de Llobregat",
+              "desc": "Escola oficial d'idiomes.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188914"
+            },
+            {
+              "n": 36,
+              "tipus": "centres-educatius",
+              "name": "Institut Escola Puig i Gairalt",
+              "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+              "address": "Avinguda Josep Molins, 11-19, L'Hospitalet de Llobregat",
+              "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190794"
+            },
+            {
+              "n": 37,
+              "tipus": "centres-educatius",
+              "name": "Escola Menéndez Pidal",
+              "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+              "address": "Carrer Pedraforca, 31, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187558"
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-5",
+          "title": "Mapa 17 de 20 (9 rutes)",
+          "maps": [
+            {
+              "mid": "1MmgOJ7o6wUMWJO3znI-gLnY7dLjwPB0",
+              "title": "Barcelonès · mapa 17 de 20 · L'Hospitalet de Llobregat",
+              "ll": "41.3691,2.1046",
+              "z": 14,
+              "label": "Barcelonès · mapa 17 de 20",
+              "routes": [
+                38,
+                39,
+                40,
+                41,
+                42,
+                43,
+                44,
+                45,
+                46
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "n": 38,
+              "tipus": "centres-educatius",
+              "name": "Escola Pau Vila",
+              "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+              "address": "Carrer Menorca, 1-3, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187571"
+            },
+            {
+              "n": 39,
+              "tipus": "centres-educatius",
+              "name": "Llar d'infants La Florida",
+              "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+              "address": "Carrer Primavera/Levante, L'Hospitalet de Llobregat",
+              "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189180"
+            },
+            {
+              "n": 40,
+              "tipus": "centres-educatius",
+              "name": "Escola Josep Maria Folch i Torres",
+              "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+              "address": "Carrer Isabel la Catòlica, 61, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189235"
+            },
+            {
+              "n": 41,
+              "tipus": "centres-educatius",
+              "name": "Llar d'infants La Casa del Molí",
+              "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+              "address": "Carrer Amapolas, 41, L'Hospitalet de Llobregat",
+              "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190053"
+            },
+            {
+              "n": 42,
+              "tipus": "centres-educatius",
+              "name": "CFA Can Serra",
+              "info": "1,70 km · 20–26 min caminant · 30–45 min amb pauses · circular",
+              "address": "Carrer Andorra, 12-14, L'Hospitalet de Llobregat",
+              "desc": "Centre públic de formació de persones adultes.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189411"
+            },
+            {
+              "n": 43,
+              "tipus": "centres-educatius",
+              "name": "Institut Rubió i Ors",
+              "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+              "address": "Carrer Molí, 24, L'Hospitalet de Llobregat",
+              "desc": "Institut públic d'educació secundària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189389"
+            },
+            {
+              "n": 44,
+              "tipus": "centres-educatius",
+              "name": "Escola Lola Anglada",
+              "info": "1,30 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+              "address": "Carrer Isabel la Catolica, 41, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188106"
+            },
+            {
+              "n": 45,
+              "tipus": "centres-educatius",
+              "name": "Institut Torras i Bages",
+              "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+              "address": "Avinguda Can Serra, 101, L'Hospitalet de Llobregat",
+              "desc": "Institut públic d'educació secundària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187656"
+            },
+            {
+              "n": 46,
+              "tipus": "centres-educatius",
+              "name": "Escola La Carpa",
+              "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+              "address": "Carrer La Carpa, 11-19, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188091"
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-6",
+          "title": "Mapa 18 de 20 (9 rutes)",
+          "maps": [
+            {
+              "mid": "1uyx7NR8-L0Cq5fU1nsRq6aH7nbyLe44",
+              "title": "Barcelonès · mapa 18 de 20 · L'Hospitalet de Llobregat",
+              "ll": "41.3590,2.1069",
+              "z": 14,
+              "label": "Barcelonès · mapa 18 de 20",
+              "routes": [
+                47,
+                48,
+                49,
+                50,
+                51,
+                52,
+                53,
+                54,
+                55
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "n": 47,
+              "tipus": "centres-educatius",
+              "name": "Institut Can Vilumara",
+              "info": "1,60 km · 20–24 min caminant · 30–45 min amb pauses · circular",
+              "address": "Avinguda de Josep Tarradellas i Joan, 153, L'Hospitalet de Llobregat",
+              "desc": "Institut públic d'educació secundària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189391"
+            },
+            {
+              "n": 48,
+              "tipus": "centres-educatius",
+              "name": "Escola Josep Janés",
+              "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular",
+              "address": "Avinguda de Josep Tarradellas i Joan, 116, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188411"
+            },
+            {
+              "n": 49,
+              "tipus": "centres-educatius",
+              "name": "Escola Sant Josep - El Pi",
+              "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+              "address": "Avinguda Josep Tarradellas, 122, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188637"
+            },
+            {
+              "n": 50,
+              "tipus": "centres-educatius",
+              "name": "Escola Joan Maragall",
+              "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+              "address": "Carrer Sant Josep, 28, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187997"
+            },
+            {
+              "n": 51,
+              "tipus": "centres-educatius",
+              "name": "Escola Pau Sans",
+              "info": "1,90 km · 23–28 min caminant · 35–50 min amb pauses · circular",
+              "address": "Passatge Miner, 25, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188515"
+            },
+            {
+              "n": 52,
+              "tipus": "centres-educatius",
+              "name": "Esc. de Música Mpal.de l'Hospitalet de Llobre.Centre de les Arts",
+              "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular",
+              "address": "Carrer Girona, 10, 2a planta, (ed. La Farga), L'Hospitalet de Llobregat",
+              "desc": "Escola pública de música.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190084"
+            },
+            {
+              "n": 53,
+              "tipus": "centres-educatius",
+              "name": "Institut Mercè Rodoreda",
+              "info": "1,40 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+              "address": "Rambla Marina, 393, L'Hospitalet de Llobregat",
+              "desc": "Institut públic d'educació secundària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187978"
+            },
+            {
+              "n": 54,
+              "tipus": "centres-educatius",
+              "name": "Escola Patufet Sant Jordi-Francesc Batallé i Ara",
+              "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+              "address": "Rambla de la Marina, 413, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188634"
+            },
+            {
+              "n": 55,
+              "tipus": "centres-educatius",
+              "name": "Escola La Marina",
+              "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+              "address": "Rambla de la Marina 408, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187640"
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-7",
+          "title": "Mapa 19 de 20 (9 rutes)",
+          "maps": [
+            {
+              "mid": "1PGcACN8jfnEOAUk8J6wzxzV6UNftDqc",
+              "title": "Barcelonès · mapa 19 de 20 · L'Hospitalet de Llobregat",
+              "ll": "41.3552,2.1065",
+              "z": 14,
+              "label": "Barcelonès · mapa 19 de 20",
+              "routes": [
+                56,
+                57,
+                58,
+                59,
+                60,
+                61,
+                62,
+                63,
+                64
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "n": 56,
+              "tipus": "centres-educatius",
+              "name": "Escola Bellvitge",
+              "info": "1,60 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+              "address": "Carrer Prat, 43-47, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187563"
+            },
+            {
+              "n": 57,
+              "tipus": "centres-educatius",
+              "name": "Escola Ramon Muntaner",
+              "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+              "address": "Carrer Ermita de Bellvitge, 60, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188013"
+            },
+            {
+              "n": 58,
+              "tipus": "centres-educatius",
+              "name": "CFA Bellvitge-Gornal",
+              "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+              "address": "Carrer Ermita, 40, L'Hospitalet de Llobregat",
+              "desc": "Centre públic de formació de persones adultes.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189405"
+            },
+            {
+              "n": 59,
+              "tipus": "centres-educatius",
+              "name": "CEE L'Estel- Can Bori",
+              "info": "1,80 km · 21–27 min caminant · 30–45 min amb pauses · circular",
+              "address": "Carrer Bellavista, 32, L'Hospitalet de Llobregat",
+              "desc": "Centre públic d'educació especial.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188893"
+            },
+            {
+              "n": 60,
+              "tipus": "centres-educatius",
+              "name": "Institut Bellvitge",
+              "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+              "address": "Avinguda Amèrica, 99, L'Hospitalet de Llobregat",
+              "desc": "Institut públic d'educació secundària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187899"
+            },
+            {
+              "n": 61,
+              "tipus": "centres-educatius",
+              "name": "Escola Bernat Metge",
+              "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+              "address": "Carrer França, 80-88, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187592"
+            },
+            {
+              "n": 62,
+              "tipus": "centres-educatius",
+              "name": "Llar d'infants El Passeig",
+              "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+              "address": "Carrer França, 61-69, L'Hospitalet de Llobregat",
+              "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189191"
+            },
+            {
+              "n": 63,
+              "tipus": "centres-educatius",
+              "name": "Cons. de Música Municipal de l'Hospitalet",
+              "info": "1,60 km · 20–24 min caminant · 30–45 min amb pauses · circular",
+              "address": "Avinguda Vilanova, 32, L'Hospitalet de Llobregat",
+              "desc": "Conservatori públic de música.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190860"
+            },
+            {
+              "n": 64,
+              "tipus": "centres-educatius",
+              "name": "Llar d'infants El Tren",
+              "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular",
+              "address": "Avinguda de Carmen Amaya, s/n, L'Hospitalet de Llobregat",
+              "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189183"
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-8",
+          "title": "Mapa 20 de 20 (9 rutes)",
+          "maps": [
+            {
+              "mid": "15tEpwd3JIuH_IjaTY7JkFTrPgOmBVVQ",
+              "title": "Barcelonès · mapa 20 de 20 · L'Hospitalet de Llobregat",
+              "ll": "41.3591,2.1230",
+              "z": 14,
+              "label": "Barcelonès · mapa 20 de 20",
+              "routes": [
+                65,
+                66,
+                67,
+                68,
+                69,
+                70,
+                71,
+                72,
+                73
+              ]
+            }
+          ],
+          "routes": [
+            {
+              "n": 65,
+              "tipus": "centres-educatius",
+              "name": "Institut Europa",
+              "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+              "address": "Avinguda Europa, 153, L'Hospitalet de Llobregat",
+              "desc": "Institut públic d'educació secundària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188954"
+            },
+            {
+              "n": 66,
+              "tipus": "centres-educatius",
+              "name": "CFA Sant Josep",
+              "info": "1,50 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+              "address": "Carrer Mare de Déu de la Mercè, 20, L'Hospitalet de Llobregat",
+              "desc": "Centre públic de formació de persones adultes.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189732"
+            },
+            {
+              "n": 67,
+              "tipus": "centres-educatius",
+              "name": "Institut Escola Gornal",
+              "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+              "address": "Avinguda Carmen Amaya, 44, L'Hospitalet de Llobregat",
+              "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190513"
+            },
+            {
+              "n": 68,
+              "tipus": "centres-educatius",
+              "name": "Escola Paco Candel",
+              "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+              "address": "Carrer Aprestadora, 125, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190101"
+            },
+            {
+              "n": 69,
+              "tipus": "centres-educatius",
+              "name": "Escola Bressol La Casa dels Contes",
+              "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+              "address": "Carrer Amadeu Torner, 57, L'Hospitalet de Llobregat",
+              "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190143"
+            },
+            {
+              "n": 70,
+              "tipus": "centres-educatius",
+              "name": "EA Josep Serra i Abella",
+              "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+              "address": "Carrer Jerusalem, 2B, L'Hospitalet de Llobregat",
+              "desc": "Escola d'art pública.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188849"
+            },
+            {
+              "n": 71,
+              "tipus": "centres-educatius",
+              "name": "CFA Catalònia",
+              "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+              "address": "Carrer Transversal, 2-4, L'Hospitalet de Llobregat",
+              "desc": "Centre públic de formació de persones adultes.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189407"
+            },
+            {
+              "n": 72,
+              "tipus": "centres-educatius",
+              "name": "Escola Prat de la Manta",
+              "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+              "address": "Carrer Natzaret, 11, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188511"
+            },
+            {
+              "n": 73,
+              "tipus": "centres-educatius",
+              "name": "Escola Frederic Mistral",
+              "info": "1,30 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+              "address": "Carrer Arquitectura, 10, L'Hospitalet de Llobregat",
+              "desc": "Escola pública d'educació infantil i primària.",
+              "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187625"
             }
           ]
         }

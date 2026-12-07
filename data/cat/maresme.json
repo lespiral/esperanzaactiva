@@ -4,8 +4,8 @@
   "kind": "territory",
   "title": "Caminar pel Maresme",
   "region": "Maresme",
-  "summary": "4 rutes de l'economia social i solidària i 4 de miradors en 6 municipis.",
-  "intro": "Rutes a peu per fer el temps de reflexió de cada passa.",
+  "summary": "4 rutes de l'economia social i solidària, 198 de centres educatius i 4 de miradors en 30 municipis.",
+  "intro": "Rutes a peu per fer el temps de reflexió de cada passa, des d'entitats de l'economia social i solidària, de centres educatius i de miradors.",
   "zones": {
     "by": "section",
     "label": "Vés directament al teu poble",
@@ -74,6 +74,2405 @@
                   "address": "Carrer de Sant Antoni, 61 (Ca la Cartera), Premià de Mar",
                   "desc": "L'Agència Talaia és una cooperativa de comunicació i periodisme que treballa amb una mirada de transformació social. La Gûspira és una associació socioeducativa que promou la gestió cooperativa i no violenta dels conflictes. Ca la Cartera és un espai de cotreball de Premià de Mar que afavoreix la trobada entre persones i iniciatives de l'economia social.",
                   "wikiloc": "https://ca.wikiloc.com/rutes-senderisme/camins-desperanca-activa-agencia-talaia-premia-de-mar-295076726"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": "cuidar",
+      "text": "Surten de centres educatius públics (escoles, instituts, llars d'infants, escoles de música i d'adults): espais on la gent aprèn, es troba i fa comunitat. Tria el centre que tinguis més a prop i fes-hi el temps de reflexió de cada passa. El centre només és el punt de sortida de la ruta: no l'organitza ni la recomana.",
+      "summary": "198 rutes des de centres educatius",
+      "notice": {
+        "title": "Traçats orientatius",
+        "html": [
+          "Els traçats s'han reconstruït sobre OpenStreetMap a partir de la ubicació de cada centre: no són traçats oficials i no s'han revisat a peu. Algunes rutes tornen per una part del mateix camí (la fitxa de cada ruta ho diu). Camina amb atenció al trànsit i a l'estat dels camins. El centre només és el punt de sortida de la ruta: no l'organitza ni la recomana.",
+          "Més propostes i recursos a <a href=\"https://elarasocial.com/\" target=\"_blank\" rel=\"noopener\">elarasocial.com</a>."
+        ]
+      },
+      "groups": [
+        {
+          "id": "centres-educatius-maresme-1",
+          "title": "Tordera i Palafolls",
+          "maps": [
+            {
+              "mid": "13x00A6VitLQ96v_Km6nWhgL6sM2FZEI",
+              "title": "Maresme · mapa 01 de 20 · Tordera, Palafolls",
+              "ll": "41.6881,2.6917",
+              "z": 11,
+              "label": "Maresme · mapa 1 de 20"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Tordera",
+              "id": "tordera-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola La Roureda",
+                  "info": "1,40 km · 16–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer de la Roureda, s/n (Veïnat Sant Pere), Tordera",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192642"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants El Niu",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer d'Eduardo Torroja, 14, Tordera",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192749"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Serra de Miralles",
+                  "info": "1,10 km · 13–17 min caminant · 25–35 min amb pauses · circular",
+                  "address": "Carrer Doctor Fleming, 9-13, Tordera",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192558"
+                },
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Esc. Mús. i D. Municipal Teatre Ateneu Clavé",
+                  "info": "1,20 km · 14–18 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Plaça Miquel Martí i Pol, s/n, Tordera",
+                  "desc": "Escola pública de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192348"
+                },
+                {
+                  "n": 5,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Lluís Companys",
+                  "info": "1,10 km · 13–16 min caminant · 25–35 min amb pauses · circular",
+                  "address": "Carrer Joan Maragall, s/n, Tordera",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192008"
+                },
+                {
+                  "n": 6,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Ignasi Iglesias",
+                  "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda Països Catalans, 3, Tordera",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191550"
+                },
+                {
+                  "n": 7,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Tordària",
+                  "info": "1,80 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer València, s/n, Tordera",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192887"
+                },
+                {
+                  "n": 8,
+                  "tipus": "centres-educatius",
+                  "name": "Escola d'Hortsavinyà",
+                  "info": "2,30 km · 27–34 min caminant · 35–55 min amb pauses · circular amb tram d'anada i tornada",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192353"
+                }
+              ]
+            },
+            {
+              "title": "Palafolls",
+              "id": "palafolls-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Font del Ferro",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Camí de la Ciutadella, s/n, Palafolls",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192497"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Palafollets",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Camí de Can Baltassar, s/n, Palafolls",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192106"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-maresme-2",
+          "title": "Palafolls, Santa Susanna i 1 municipi més",
+          "maps": [
+            {
+              "mid": "1nBwb7cvRnJkMRFNEnhjlC19FmwDTe6Y",
+              "title": "Maresme · mapa 02 de 20 · Palafolls, Santa Susanna i 1 municipi més",
+              "ll": "41.6530,2.7274",
+              "z": 13,
+              "label": "Maresme · mapa 2 de 20"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Palafolls",
+              "id": "palafolls-centres-educatius-2",
+              "route_prefix": "palafolls-centres-educatius",
+              "nav": "Palafolls (mapa 2)",
+              "routes": [
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Mas Prats",
+                  "info": "1,80 km · 21–27 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Camí de Mas Prats, s/n, Palafolls",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192399"
+                },
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Les Ferreries de Palafolls",
+                  "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Rambla Ferreries, s/n, Palafolls",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191479"
+                },
+                {
+                  "n": 5,
+                  "tipus": "centres-educatius",
+                  "name": "Esc. Mús. i D. Municipal de Palafolls",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Plaça Fòrum Palatiolo, s/n, Palafolls",
+                  "desc": "Escola pública de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192827"
+                }
+              ]
+            },
+            {
+              "title": "Santa Susanna",
+              "id": "santa-susanna-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Santa Susanna",
+                  "info": "1,60 km · 20–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191508"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Municipal de Santa Susanna",
+                  "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Sant Ramon, s/n, Santa Susanna",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192384"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Escola Montagut",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Camí de la riera de Dalt, s/n, Santa Susanna",
+                  "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192934"
+                },
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Professional de Turisme Eqüestre del Maresme",
+                  "info": "1,80 km · 21–27 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Salvador Espriu, 15, Santa Susanna",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192939"
+                }
+              ]
+            },
+            {
+              "title": "Malgrat de Mar",
+              "id": "malgrat-de-mar-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "CFA Municipal de Malgrat de Mar",
+                  "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Escoles, 10, Malgrat de Mar",
+                  "desc": "Centre públic de formació de persones adultes.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192993"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Mare de Déu de Montserrat",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Escoles, 10, Malgrat de Mar",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191442"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Ramon Turró i Darder",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Avinguda Tarragona, 4-12, Malgrat de Mar",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192032"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-maresme-3",
+          "title": "Malgrat de Mar i Pineda de Mar",
+          "maps": [
+            {
+              "mid": "1Yjyci6HKumiRaX1ma7gf6yM6rufQ6bU",
+              "title": "Maresme · mapa 03 de 20 · Malgrat de Mar, Pineda de Mar",
+              "ll": "41.6391,2.7121",
+              "z": 12,
+              "label": "Maresme · mapa 3 de 20"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Malgrat de Mar",
+              "id": "malgrat-de-mar-centres-educatius-2",
+              "route_prefix": "malgrat-de-mar-centres-educatius",
+              "nav": "Malgrat de Mar (mapa 3)",
+              "routes": [
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Marià Cubí i Soler",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Pirineu, s/n, Malgrat de Mar",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191445"
+                },
+                {
+                  "n": 5,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Els Fesolets",
+                  "info": "1,90 km · 22–28 min caminant · 30–50 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Badalona, 13, Malgrat de Mar",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192795"
+                }
+              ]
+            },
+            {
+              "title": "Pineda de Mar",
+              "id": "pineda-de-mar-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "CEE Horitzó",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Passatge de la Mora, s/n, Pineda de Mar",
+                  "desc": "Centre públic d'educació especial.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192005"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Mediterrània",
+                  "info": "1,80 km · 22–28 min caminant · 30–50 min amb pauses · circular",
+                  "address": "Plaça Pau Casals, s/n (Urb. Can Cornet), Pineda de Mar",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192012"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Institut de Pineda de Mar",
+                  "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Botticelli, 6-8, Pineda de Mar",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192747"
+                },
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Joan Coromines",
+                  "info": "1,10 km · 13–17 min caminant · 25–35 min amb pauses · circular",
+                  "address": "Carrer Extremadura, 27, Pineda de Mar",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192121"
+                },
+                {
+                  "n": 5,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Sant Jordi",
+                  "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Mossèn Jacint Verdaguer, s/n, Pineda de Mar",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192154"
+                },
+                {
+                  "n": 6,
+                  "tipus": "centres-educatius",
+                  "name": "Esc. de Música Municipal de Pineda de Mar",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+                  "address": "Carrer Verdaguer, 15, Pineda de Mar",
+                  "desc": "Escola pública de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192586"
+                },
+                {
+                  "n": 7,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Jaume I",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Lluís Vives, 5-7, Pineda de Mar",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191483"
+                },
+                {
+                  "n": 8,
+                  "tipus": "centres-educatius",
+                  "name": "CFA Natura",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+                  "address": "Plaça d'Orient, 9, Pineda de Mar",
+                  "desc": "Centre públic de formació de persones adultes.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192169"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-maresme-4",
+          "title": "Pineda de Mar i Calella",
+          "maps": [
+            {
+              "mid": "1tq6CbERexsSg9UwTdWYDYT0Nnrgvzks",
+              "title": "Maresme · mapa 04 de 20 · Pineda de Mar, Calella",
+              "ll": "41.6228,2.6778",
+              "z": 13,
+              "label": "Maresme · mapa 4 de 20"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Pineda de Mar",
+              "id": "pineda-de-mar-centres-educatius-2",
+              "route_prefix": "pineda-de-mar-centres-educatius",
+              "nav": "Pineda de Mar (mapa 4)",
+              "routes": [
+                {
+                  "n": 9,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Aloc",
+                  "info": "1,20 km · 15–18 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Sant Jordi, 36, Pineda de Mar",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192146"
+                },
+                {
+                  "n": 10,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Bressol de Mar",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Plaça de Can Bel, s/n, Pineda de Mar",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192755"
+                },
+                {
+                  "n": 11,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Montpalau",
+                  "info": "1,30 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Avinguda de la Generalitat, s/n, Pineda de Mar",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192010"
+                },
+                {
+                  "n": 12,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Poblenou",
+                  "info": "1,20 km · 14–17 min caminant · 25–35 min amb pauses · circular",
+                  "address": "Carrer Cardenal Cisneros/València, Pineda de Mar",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192662"
+                },
+                {
+                  "n": 13,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Marinada",
+                  "info": "1,20 km · 15–19 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer de la Guàrdia, 11, Pineda de Mar",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192577"
+                },
+                {
+                  "n": 14,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Euclides",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Passeig d'Europa, 65, Pineda de Mar",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192138"
+                },
+                {
+                  "n": 15,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Antoni Doltra",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Narcis Monturiol, 55, Pineda de Mar",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191481"
+                }
+              ]
+            },
+            {
+              "title": "Calella",
+              "id": "calella-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola La Minerva",
+                  "info": "1,10 km · 13–17 min caminant · 25–35 min amb pauses · circular",
+                  "address": "Carrer de Sant Jaume, s/n, Calella",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191427"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola El Far",
+                  "info": "1,80 km · 21–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Sant Pere, 142-150, Calella",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191429"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "EOI de Calella",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Sant Pere, 152, Calella",
+                  "desc": "Escola oficial d'idiomes.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192901"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-maresme-5",
+          "title": "Calella, Sant Pol de Mar i 2 municipis més",
+          "maps": [
+            {
+              "mid": "1ERYRlBHgc-_xHurTvkJNSShH1RrfAeM",
+              "title": "Maresme · mapa 05 de 20 · Calella, Sant Pol de Mar i 2 municipis més",
+              "ll": "41.6044,2.6163",
+              "z": 12,
+              "label": "Maresme · mapa 5 de 20"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Calella",
+              "id": "calella-centres-educatius-2",
+              "route_prefix": "calella-centres-educatius",
+              "nav": "Calella (mapa 5)",
+              "routes": [
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol El Carrilet",
+                  "info": "1,90 km · 23–29 min caminant · 35–50 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Sant Jaume, 341-347, Calella",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192102"
+                },
+                {
+                  "n": 5,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Bisbe Sivilla",
+                  "info": "1,20 km · 14–17 min caminant · 25–35 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Valldebanador, 39, Calella",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191431"
+                }
+              ]
+            },
+            {
+              "title": "Sant Pol de Mar",
+              "id": "sant-pol-de-mar-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Escola de Sant Pol de Mar",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Camp Balmanya Zona Esportiva, s/n, Sant Pol de Mar",
+                  "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192950"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol El Pi del Soldat",
+                  "info": "0,90 km · 10–13 min caminant · 20–35 min amb pauses · circular",
+                  "address": "Carrer Sot de la Coma, s/n, Sant Pol de Mar",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192763"
+                }
+              ]
+            },
+            {
+              "title": "Sant Cebrià de Vallalta",
+              "id": "sant-cebria-de-vallalta-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Escola El Pi Gros",
+                  "info": "1,90 km · 22–28 min caminant · 30–50 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer 1 d'octubre de 2017, 1, Sant Cebrià de Vallalta",
+                  "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192936"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants El Rial",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Passeig de la II República, 2, Sant Cebrià de Vallalta",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192109"
+                }
+              ]
+            },
+            {
+              "title": "Canet de Mar",
+              "id": "canet-de-mar-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Escola de Teixits",
+                  "info": "1,60 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Plaça de la Indústria, 1, Canet de Mar",
+                  "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192997"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants El Palauet",
+                  "info": "1,30 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Ronda Doctor Manresa, 21, Canet de Mar",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192566"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Misericòrdia",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda Àngel Planet, s/n, Canet de Mar",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191434"
+                },
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Sunsi Móra",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Jaume Romagosa Duran, 4, Canet de Mar",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192883"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-maresme-6",
+          "title": "Canet de Mar, Sant Iscle de Vallalta i 2 municipis més",
+          "maps": [
+            {
+              "mid": "1cKrcFlNs4xSvTQSqEd2InIqtYwzVWEU",
+              "title": "Maresme · mapa 06 de 20 · Canet de Mar, Sant Iscle de Vallalta i 2 municipis més",
+              "ll": "41.5959,2.4911",
+              "z": 11,
+              "label": "Maresme · mapa 6 de 20"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Canet de Mar",
+              "id": "canet-de-mar-centres-educatius-2",
+              "route_prefix": "canet-de-mar-centres-educatius",
+              "nav": "Canet de Mar (mapa 6)",
+              "routes": [
+                {
+                  "n": 5,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Turó del Drac",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Ronda Ferrer de Canet, 11-13, Canet de Mar",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192429"
+                },
+                {
+                  "n": 6,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Lluís Domènech i Montaner",
+                  "info": "1,20 km · 14–18 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Francesc Cambó, 2, Canet de Mar",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192028"
+                }
+              ]
+            },
+            {
+              "title": "Sant Iscle de Vallalta",
+              "id": "sant-iscle-de-vallalta-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Dones d'Aigua",
+                  "info": "1,80 km · 21–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Marta Mata, 1, Sant Iscle de Vallalta",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191491"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Municipal de Sant Iscle de Vallalta",
+                  "info": "2,30 km · 27–34 min caminant · 35–55 min amb pauses · circular",
+                  "address": "Carrer Generalitat, 1, Sant Iscle de Vallalta",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192375"
+                }
+              ]
+            },
+            {
+              "title": "Dosrius",
+              "id": "dosrius-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Els Roures",
+                  "info": "1,80 km · 21–27 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer del Torrent d'en Vergés, 2-4, Dosrius",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192544"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol Municipal La caseta del bosc de Can Martorell",
+                  "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192829"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Castell de Dosrius",
+                  "info": "1,10 km · 13–17 min caminant · 25–35 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer de l'1 d'Octubre, s/n, Dosrius",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192903"
+                }
+              ]
+            },
+            {
+              "title": "Sant Andreu de Llavaneres",
+              "id": "sant-andreu-de-llavaneres-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Serena Vall",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Passeig de la Riera, 25, Sant Andreu de Llavaneres",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192325"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Sant Nicolau",
+                  "info": "1,60 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Camí de la Masia, 6-8, Sant Andreu de Llavaneres",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192817"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Llavaneres",
+                  "info": "1,80 km · 22–28 min caminant · 30–50 min amb pauses · circular",
+                  "address": "Passeig del Perelló, 2, Sant Andreu de Llavaneres",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192086"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-maresme-7",
+          "title": "Sant Andreu de Llavaneres, Sant Vicenç de Montalt i 1 municipi més",
+          "maps": [
+            {
+              "mid": "1KunNluZTAbdvUWJeCskfPRhI6BlYQRI",
+              "title": "Maresme · mapa 07 de 20 · Sant Andreu de Llavaneres, Sant Vicenç de Montalt i 1 municipi més",
+              "ll": "41.5919,2.5074",
+              "z": 12,
+              "label": "Maresme · mapa 7 de 20"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Sant Andreu de Llavaneres",
+              "id": "sant-andreu-de-llavaneres-centres-educatius-2",
+              "route_prefix": "sant-andreu-de-llavaneres-centres-educatius",
+              "nav": "Sant Andreu de Llavaneres (mapa 7)",
+              "routes": [
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Esc. de Música Municipal de Llavaneres",
+                  "info": "0,90 km · 11–14 min caminant · 20–35 min amb pauses · circular amb tram d'anada i tornada",
+                  "desc": "Escola pública de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192426"
+                },
+                {
+                  "n": 5,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Jaume Llull",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Contrabandistes, s/n, Sant Andreu de Llavaneres",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192905"
+                },
+                {
+                  "n": 6,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Minerva",
+                  "info": "1,90 km · 23–28 min caminant · 35–50 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda de Can Amat, s/n, Sant Andreu de Llavaneres",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192514"
+                }
+              ]
+            },
+            {
+              "title": "Sant Vicenç de Montalt",
+              "id": "sant-vicenc-de-montalt-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Sot del Camp",
+                  "info": "0,90 km · 11–13 min caminant · 20–35 min amb pauses · circular",
+                  "address": "Camí del Padró, Sant Vicenç de Montalt",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192507"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Esteve Albert",
+                  "info": "1,50 km · 17–22 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda Sot del Camp, 1-3, Sant Vicenç de Montalt",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192550"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Esc. de Música Municipal L'Oriola",
+                  "info": "1,20 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Escoles, 10, Sant Vicenç de Montalt",
+                  "desc": "Escola pública de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192847"
+                },
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Sant Jordi",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Escoles, 10, Sant Vicenç de Montalt",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191564"
+                },
+                {
+                  "n": 5,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Els Garrofers",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Riera del Gorg, 11, Sant Vicenç de Montalt",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192026"
+                }
+              ]
+            },
+            {
+              "title": "Arenys de Munt",
+              "id": "arenys-de-munt-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol La Petjada",
+                  "info": "1,30 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Can Barbeta, 8, Arenys de Munt",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192851"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Sobirans",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carretera de Lourdes, 29, Arenys de Munt",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192162"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-maresme-8",
+          "title": "Arenys de Munt, Arenys de Mar i 1 municipi més",
+          "maps": [
+            {
+              "mid": "1rHIRpqfJusFXBPBLTnA3zbm5Rf3DtvM",
+              "title": "Maresme · mapa 08 de 20 · Arenys de Munt, Arenys de Mar i 1 municipi més",
+              "ll": "41.5945,2.5382",
+              "z": 12,
+              "label": "Maresme · mapa 8 de 20"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Arenys de Munt",
+              "id": "arenys-de-munt-centres-educatius-2",
+              "route_prefix": "arenys-de-munt-centres-educatius",
+              "nav": "Arenys de Munt (mapa 8)",
+              "routes": [
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Domènec Perramon",
+                  "info": "1,80 km · 22–28 min caminant · 30–50 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Paratge Torrent d'en Terra, s/n, Arenys de Munt",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191567"
+                },
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Sant Martí",
+                  "info": "1,80 km · 22–28 min caminant · 30–50 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Generalitat, 2, Arenys de Munt",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191416"
+                },
+                {
+                  "n": 5,
+                  "tipus": "centres-educatius",
+                  "name": "CFA Enric Camón",
+                  "info": "2,00 km · 24–30 min caminant · 35–50 min amb pauses · circular",
+                  "address": "Carrer Generalitat, 2, Arenys de Munt",
+                  "desc": "Centre públic de formació de persones adultes.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192911"
+                }
+              ]
+            },
+            {
+              "title": "Arenys de Mar",
+              "id": "arenys-de-mar-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol dels Colors",
+                  "info": "1,90 km · 22–28 min caminant · 30–50 min amb pauses · circular",
+                  "address": "Avinguda Pau Costa, 75, Arenys de Mar",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192885"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Sinera",
+                  "info": "1,60 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Avinguda de Pau Costa, 73, Arenys de Mar",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192342"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Maricel",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192981"
+                },
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Esc. de Música Municipal",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "desc": "Escola pública de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192378"
+                },
+                {
+                  "n": 5,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Joan Maragall",
+                  "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191406"
+                },
+                {
+                  "n": 6,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Els Tres Turons",
+                  "info": "1,10 km · 14–17 min caminant · 25–35 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Passatge Tres Turons, 1, Arenys de Mar",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191645"
+                }
+              ]
+            },
+            {
+              "title": "Caldes d'Estrac",
+              "id": "caldes-d-estrac-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Sagrada Família",
+                  "info": "1,90 km · 23–28 min caminant · 35–50 min amb pauses · circular",
+                  "address": "Carrer Major, 50, Caldes d'Estrac",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191425"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-maresme-9",
+          "title": "Caldes d'Estrac, Argentona i 1 municipi més",
+          "maps": [
+            {
+              "mid": "1icLmkQIbbVjlsOmQUPuU1_3YAbpa1mc",
+              "title": "Maresme · mapa 09 de 20 · Caldes d'Estrac, Argentona i 1 municipi més",
+              "ll": "41.5511,2.4626",
+              "z": 11,
+              "label": "Maresme · mapa 9 de 20"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Caldes d'Estrac",
+              "id": "caldes-d-estrac-centres-educatius-2",
+              "route_prefix": "caldes-d-estrac-centres-educatius",
+              "nav": "Caldes d'Estrac (mapa 9)",
+              "routes": [
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol Sagrada Familia",
+                  "info": "1,90 km · 22–28 min caminant · 30–50 min amb pauses · circular",
+                  "address": "Passatge Joan Barber, s/n, Caldes d'Estrac",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192095"
+                }
+              ]
+            },
+            {
+              "title": "Argentona",
+              "id": "argentona-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Nova d'Argentona",
+                  "info": "1,90 km · 23–28 min caminant · 35–50 min amb pauses · circular",
+                  "address": "Avinguda dels Països Catalans, s/n, Argentona",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192889"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bernat de Riudemeia",
+                  "info": "1,60 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Bernat de Riudemeia, 27, Argentona",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191419"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Institut d'Argentona",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Peons Caminers, 25, Argentona",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192129"
+                },
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Les Fonts",
+                  "info": "1,80 km · 21–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Abad Escarré, 49, Argentona",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192394"
+                },
+                {
+                  "n": 5,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants El Bosquet",
+                  "info": "1,60 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer J. Domingo Bellalta i Collet, 1, Argentona",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192775"
+                },
+                {
+                  "n": 6,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Cargol Treu Banya",
+                  "info": "1,30 km · 15–19 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192424"
+                },
+                {
+                  "n": 7,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Sant Miquel del Cros",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191666"
+                }
+              ]
+            },
+            {
+              "title": "Mataró",
+              "id": "mataro-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Marta Mata",
+                  "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Aristòtil, 23, Mataró",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192669"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants La Riereta",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192333"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-maresme-10",
+          "title": "Mataró",
+          "maps": [
+            {
+              "mid": "1fnYUdiHDz4JQs-1ZEiayIa9nKyUSkVM",
+              "title": "Maresme · mapa 10 de 20 · Mataró",
+              "ll": "41.5461,2.4480",
+              "z": 14,
+              "label": "Maresme · mapa 10 de 20"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Mataró",
+              "id": "mataro-centres-educatius-2",
+              "route_prefix": "mataro-centres-educatius",
+              "nav": "Mataró (mapa 10)",
+              "routes": [
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Escola Àngela Bransuela",
+                  "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Ronda Sant Oleguer, 76, Mataró",
+                  "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192926"
+                },
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Maria-Mercè Marçal",
+                  "info": "1,60 km · 20–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192658"
+                },
+                {
+                  "n": 5,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol Els Garrofers",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Josep Maria de Sagarra, 5, Mataró",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192855"
+                },
+                {
+                  "n": 6,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Les Cinc Sénies",
+                  "info": "2,40 km · 29–36 min caminant · 40–55 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Ronda de Rafael Estrany, 60, Mataró",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192914"
+                },
+                {
+                  "n": 7,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Vista Alegre",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Ronda Sant Oleguer, 91-101, Mataró",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191580"
+                },
+                {
+                  "n": 8,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Rocafonda",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Tàrrega, 41, Mataró",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191643"
+                },
+                {
+                  "n": 9,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Les Figueretes",
+                  "info": "1,50 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192051"
+                },
+                {
+                  "n": 10,
+                  "tipus": "centres-educatius",
+                  "name": "HDA Hospital de Mataró - HDA",
+                  "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carretera Cirera, 230 (Ed. Ambulatori, pl.0), Mataró",
+                  "desc": "Hospital de dia.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192536"
+                },
+                {
+                  "n": 11,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Joan Coromines",
+                  "info": "1,80 km · 21–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Sant Pere, 4, Mataró",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192770"
+                },
+                {
+                  "n": 12,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Montserrat Solà",
+                  "info": "1,50 km · 17–22 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192761"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-maresme-11",
+          "title": "Mataró",
+          "maps": [
+            {
+              "mid": "1VC1gxMD3TK4Ca1wDIbEhuaDx4g6X4tE",
+              "title": "Maresme · mapa 11 de 20 · Mataró",
+              "ll": "41.5453,2.4445",
+              "z": 14,
+              "label": "Maresme · mapa 11 de 20"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Mataró",
+              "id": "mataro-centres-educatius-3",
+              "route_prefix": "mataro-centres-educatius",
+              "nav": "Mataró (mapa 11)",
+              "routes": [
+                {
+                  "n": 13,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol Els Menuts",
+                  "info": "1,40 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Francisco de Herrera, 71, Mataró",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192773"
+                },
+                {
+                  "n": 14,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Anxaneta",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Antoni Solís, 2 bis, Mataró",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192152"
+                },
+                {
+                  "n": 15,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Rocafonda",
+                  "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Santiago Rusiñol, 1-23, Mataró",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192048"
+                },
+                {
+                  "n": 16,
+                  "tipus": "centres-educatius",
+                  "name": "CFA Can Noè",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Plaça del Canigó, 7, Mataró",
+                  "desc": "Centre públic de formació de persones adultes.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192517"
+                },
+                {
+                  "n": 17,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Germanes Bertomeu",
+                  "info": "1,10 km · 14–17 min caminant · 25–35 min amb pauses · circular",
+                  "address": "Carrer Colòmbia, 15, Mataró",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191464"
+                },
+                {
+                  "n": 18,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Thos i Codina",
+                  "info": "1,70 km · 20–26 min caminant · 30–45 min amb pauses · circular",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192062"
+                },
+                {
+                  "n": 19,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Antonio Machado",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Plaça d'Antonio Machado, 1, Mataró",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192589"
+                },
+                {
+                  "n": 20,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol Elna",
+                  "info": "2,00 km · 24–30 min caminant · 35–50 min amb pauses · circular",
+                  "address": "Carrer de Marià Ribas i Bertran, 79, Mataró",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192789"
+                },
+                {
+                  "n": 21,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Cirera",
+                  "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Avinguda Corregiment de Mataró, 67, Mataró",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192167"
+                },
+                {
+                  "n": 22,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Alexandre Satorras",
+                  "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Avinguda Velòdrom, s/n, Mataró",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191470"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-maresme-12",
+          "title": "Mataró",
+          "maps": [
+            {
+              "mid": "1llknYapwCVoO02Ch0OunoqhDP9LFwt8",
+              "title": "Maresme · mapa 12 de 20 · Mataró",
+              "ll": "41.5374,2.4363",
+              "z": 14,
+              "label": "Maresme · mapa 12 de 20"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Mataró",
+              "id": "mataro-centres-educatius-4",
+              "route_prefix": "mataro-centres-educatius",
+              "nav": "Mataró (mapa 12)",
+              "routes": [
+                {
+                  "n": 23,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Damià Campeny",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Plaça dels Bous, 5, Mataró",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191472"
+                },
+                {
+                  "n": 24,
+                  "tipus": "centres-educatius",
+                  "name": "CFA Can Marfà",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Plaça dels Bous, 5, Mataró",
+                  "desc": "Centre públic de formació de persones adultes.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192390"
+                },
+                {
+                  "n": 25,
+                  "tipus": "centres-educatius",
+                  "name": "EOI del Maresme",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Onofre Arnau, 32, Mataró",
+                  "desc": "Escola oficial d'idiomes.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192134"
+                },
+                {
+                  "n": 26,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Angeleta Ferrer",
+                  "info": "1,40 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191456"
+                },
+                {
+                  "n": 27,
+                  "tipus": "centres-educatius",
+                  "name": "CFA Alarona",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Sant Cugat, 169-173, Mataró",
+                  "desc": "Centre públic de formació de persones adultes.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192538"
+                },
+                {
+                  "n": 28,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Torre Llauder",
+                  "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Ciutat Freta, 31, Mataró",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191575"
+                },
+                {
+                  "n": 29,
+                  "tipus": "centres-educatius",
+                  "name": "Esc. de Música Municipal de Mataró",
+                  "info": "1,60 km · 20–24 min caminant · 30–45 min amb pauses · circular",
+                  "desc": "Escola pública de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192862"
+                },
+                {
+                  "n": 30,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Tabalet",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Ronda de Francesc Macià, 119, Mataró",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192060"
+                },
+                {
+                  "n": 31,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Miquel Biada",
+                  "info": "1,40 km · 16–21 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Puig i Cadafalch, 89, Mataró",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192983"
+                },
+                {
+                  "n": 32,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Escola Mar Mediterrània",
+                  "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Passeig de Ramon Berenguer III, 130, Mataró",
+                  "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192923"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-maresme-13",
+          "title": "Mataró",
+          "maps": [
+            {
+              "mid": "14DRG0lWNb1ALRnSKuPkZgk3bzQNFe3Q",
+              "title": "Maresme · mapa 13 de 20 · Mataró",
+              "ll": "41.5399,2.4276",
+              "z": 14,
+              "label": "Maresme · mapa 13 de 20"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Mataró",
+              "id": "mataro-centres-educatius-5",
+              "route_prefix": "mataro-centres-educatius",
+              "nav": "Mataró (mapa 13)",
+              "routes": [
+                {
+                  "n": 33,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Josep Manuel Peramàs",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Josep Montserrat i Quadrada, 11, Mataró",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191460"
+                },
+                {
+                  "n": 34,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Josep Montserrat",
+                  "info": "1,20 km · 15–18 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Josep Montserrat i Quadrada, 3, Mataró",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191467"
+                },
+                {
+                  "n": 35,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol Cerdanyola",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Pedraforca, 2, Mataró",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192042"
+                },
+                {
+                  "n": 36,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Camí del Mig",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Camí del Mig, 1 i 3, Mataró",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191640"
+                },
+                {
+                  "n": 37,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Laia l'Arquera",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Ciutat Freta, 26, Mataró",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192079"
+                },
+                {
+                  "n": 38,
+                  "tipus": "centres-educatius",
+                  "name": "CEE Les Aigües",
+                  "info": "0,90 km · 11–14 min caminant · 20–35 min amb pauses · circular",
+                  "address": "Ronda Cros, 1, Mataró",
+                  "desc": "Centre públic d'educació especial.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192023"
+                },
+                {
+                  "n": 39,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Camí del Cros",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Ronda Cros, s/n, Mataró",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191671"
+                },
+                {
+                  "n": 40,
+                  "tipus": "centres-educatius",
+                  "name": "CFA Els Tarongers",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "desc": "Centre públic de formació de persones adultes.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191981"
+                },
+                {
+                  "n": 41,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Josep Puig i Cadafalch",
+                  "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Sant Josep de Calassanç, 16, Mataró",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192136"
+                },
+                {
+                  "n": 42,
+                  "tipus": "centres-educatius",
+                  "name": "Escola La Llàntia",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer de Sant Sebastià, s/n, Mataró",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191578"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-maresme-14",
+          "title": "Mataró i Vilassar de Mar",
+          "maps": [
+            {
+              "mid": "17nxmezZcaWuXouJ-63Zd_KQNgT5TsCc",
+              "title": "Maresme · mapa 14 de 20 · Mataró, Vilassar de Mar",
+              "ll": "41.5239,2.4044",
+              "z": 12,
+              "label": "Maresme · mapa 14 de 20"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Mataró",
+              "id": "mataro-centres-educatius-6",
+              "route_prefix": "mataro-centres-educatius",
+              "nav": "Mataró (mapa 14)",
+              "routes": [
+                {
+                  "n": 43,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants La Llàntia",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer de Galícia, 3-9, Mataró",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192045"
+                }
+              ]
+            },
+            {
+              "title": "Vilassar de Mar",
+              "id": "vilassar-de-mar-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola del Mar",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Jeroni Anyé i Casanovas, Vilassar de Mar",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191958"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "CFA Els Ametllers",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Manuel de Falla, 1, Vilassar de Mar",
+                  "desc": "Centre públic de formació de persones adultes.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192174"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol del Barato",
+                  "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Montevideo, 253, Vilassar de Mar",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192881"
+                },
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol La Muralla",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda Arquitecte Eduard Ferrés, 168, Vilassar de Mar",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192820"
+                },
+                {
+                  "n": 5,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Vilatzara",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Avinguda Arquitecte Eduard Farrés, 101, Vilassar de Mar",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192083"
+                },
+                {
+                  "n": 6,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Vaixell Burriac",
+                  "info": "1,90 km · 22–28 min caminant · 30–50 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda Arquitecte Eduard Farrés, 81, Vilassar de Mar",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191970"
+                },
+                {
+                  "n": 7,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Pérez Sala",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Avinguda Montevideo, 40, Vilassar de Mar",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191497"
+                },
+                {
+                  "n": 8,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Pere Ribot",
+                  "info": "1,60 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Santa Eulàlia, 93-99, Vilassar de Mar",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192330"
+                },
+                {
+                  "n": 9,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Els Alocs",
+                  "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Santa Eulàlia, 101-103, Vilassar de Mar",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192338"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-maresme-15",
+          "title": "Cabrera de Mar, Cabrils i 1 municipi més",
+          "maps": [
+            {
+              "mid": "1e-jFOqr4HbubAeR6uFNz6vwTJAoJpgg",
+              "title": "Maresme · mapa 15 de 20 · Cabrera de Mar, Cabrils i 1 municipi més",
+              "ll": "41.5192,2.3802",
+              "z": 13,
+              "label": "Maresme · mapa 15 de 20"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Cabrera de Mar",
+              "id": "cabrera-de-mar-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol Municipal Marinada",
+                  "info": "1,20 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Ronda Catalunya, s/n, Cabrera de Mar",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192792"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Escola Pla de l'Avellà",
+                  "info": "1,10 km · 13–17 min caminant · 25–35 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda Burriac, 33, Cabrera de Mar",
+                  "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192932"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol Municipal El Castellet",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda de l'11 de setembre, s/n, Cabrera de Mar",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192433"
+                }
+              ]
+            },
+            {
+              "title": "Cabrils",
+              "id": "cabrils-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola agrària de Noves Tecnologies i Horticultura",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carretera de Cabrils, km. 2, Cabrils",
+                  "desc": "Escola agrària pública de formació professional.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192999"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Cabrils",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda de les escoles, 12, Cabrils",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192541"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Mas Maria",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda de les Escoles, 6-8, Cabrils",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192524"
+                },
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Escola L'Olivera",
+                  "info": "1,70 km · 20–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda de les Escoles, 20, Cabrils",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191422"
+                },
+                {
+                  "n": 5,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Rosa Aymerich",
+                  "info": "1,70 km · 20–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Emília Carles, 22-24, Cabrils",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192037"
+                },
+                {
+                  "n": 6,
+                  "tipus": "centres-educatius",
+                  "name": "Esc. de Música Municipal de Cabrils",
+                  "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Emília Carles, 1, Cabrils",
+                  "desc": "Escola pública de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192867"
+                }
+              ]
+            },
+            {
+              "title": "Vilassar de Dalt",
+              "id": "vilassar-de-dalt-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Francesc Macià",
+                  "info": "1,40 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Pius XII, 26-28, Vilassar de Dalt",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191495"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-maresme-16",
+          "title": "Vilassar de Dalt i Premià de Mar",
+          "maps": [
+            {
+              "mid": "1rMkjNcYtFBGhJJEz_rNeAqOkPbGO_Xg",
+              "title": "Maresme · mapa 16 de 20 · Vilassar de Dalt, Premià de Mar",
+              "ll": "41.5057,2.3631",
+              "z": 13,
+              "label": "Maresme · mapa 16 de 20"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Vilassar de Dalt",
+              "id": "vilassar-de-dalt-centres-educatius-2",
+              "route_prefix": "vilassar-de-dalt-centres-educatius",
+              "nav": "Vilassar de Dalt (mapa 16)",
+              "routes": [
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Jaume Almera",
+                  "info": "1,30 km · 16–19 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Rafart, 5, Vilassar de Dalt",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191966"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Can Roura",
+                  "info": "1,20 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Abat Oliba/c. Dr. Turró, Vilassar de Dalt",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192521"
+                }
+              ]
+            },
+            {
+              "title": "Premià de Mar",
+              "id": "premia-de-mar-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Premià de Mar",
+                  "info": "1,70 km · 20–26 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Rafael de Casanova, s/n, Premià de Mar",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192869"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Mar Nova",
+                  "info": "1,80 km · 21–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Rafael de Casanova, s/n, Premià de Mar",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192781"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Municipal de Premià de Mar",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer de la Plaça, 87-89, Premià de Mar",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192114"
+                },
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Sant Cristòfol",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer de la Mare de Déu de Núria, 61-71, Premià de Mar",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191485"
+                },
+                {
+                  "n": 5,
+                  "tipus": "centres-educatius",
+                  "name": "Esc. de Música Municipal",
+                  "info": "1,60 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carretera de Vilassar de Dalt, 52-54, Premià de Mar",
+                  "desc": "Escola pública de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192020"
+                },
+                {
+                  "n": 6,
+                  "tipus": "centres-educatius",
+                  "name": "Escola La Lió",
+                  "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Joan Prim, 30, Premià de Mar",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191984"
+                },
+                {
+                  "n": 7,
+                  "tipus": "centres-educatius",
+                  "name": "Escola El Dofí",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Jacint Verdaguer. 99-101, Premià de Mar",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191989"
+                },
+                {
+                  "n": 8,
+                  "tipus": "centres-educatius",
+                  "name": "CFA Premià de Mar",
+                  "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Torras i Bages, 16, Premià de Mar",
+                  "desc": "Centre públic de formació de persones adultes.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192392"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-maresme-17",
+          "title": "Premià de Mar, Alella i 1 municipi més",
+          "maps": [
+            {
+              "mid": "1q1y6j2AJVolvgvXk5aC8OKK1bYgdoj8",
+              "title": "Maresme · mapa 17 de 20 · Premià de Mar, Alella i 1 municipi més",
+              "ll": "41.4860,2.3232",
+              "z": 13,
+              "label": "Maresme · mapa 17 de 20"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Premià de Mar",
+              "id": "premia-de-mar-centres-educatius-2",
+              "route_prefix": "premia-de-mar-centres-educatius",
+              "nav": "Premià de Mar (mapa 17)",
+              "routes": [
+                {
+                  "n": 9,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Montserrat",
+                  "info": "1,20 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Avinguda Gaudí, 30, Premià de Mar",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191489"
+                }
+              ]
+            },
+            {
+              "title": "Alella",
+              "id": "alella-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Institut d'Alella",
+                  "info": "1,90 km · 23–28 min caminant · 35–50 min amb pauses · circular",
+                  "address": "Avinguda del Bosquet, 7, Alella",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192068"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Els Pinyons",
+                  "info": "1,90 km · 22–28 min caminant · 30–50 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda del Bosquet, 5, Alella",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192805"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Fabra",
+                  "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Avinguda del Bosquet, 1, Alella",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191398"
+                },
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Escola La Serreta",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Núria, 26-28, Alella",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192491"
+                }
+              ]
+            },
+            {
+              "title": "El Masnou",
+              "id": "el-masnou-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Escola Lluís Millet",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Constitució, s/n, El Masnou",
+                  "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192947"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Mediterrània",
+                  "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Rosa Sensat, s/n, El Masnou",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191453"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "CFA El Masnou",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer de la Segarra, 12, El Masnou",
+                  "desc": "Centre públic de formació de persones adultes.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192860"
+                },
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Esc. de Música Municipal del Masnou",
+                  "info": "1,10 km · 14–17 min caminant · 25–35 min amb pauses · circular",
+                  "address": "Carrer de la Segarra, 12, El Masnou",
+                  "desc": "Escola pública de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192929"
+                },
+                {
+                  "n": 5,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Rosa Sensat",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Plaça Ramon y Cajal, 11, El Masnou",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191652"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-maresme-18",
+          "title": "El Masnou, Teià i 1 municipi més",
+          "maps": [
+            {
+              "mid": "1bz569uGchN1yiAxIYefzTaDpBsUoSI4",
+              "title": "Maresme · mapa 18 de 20 · El Masnou, Teià i 1 municipi més",
+              "ll": "41.4910,2.3301",
+              "z": 13,
+              "label": "Maresme · mapa 18 de 20"
+            }
+          ],
+          "sections": [
+            {
+              "title": "El Masnou",
+              "id": "el-masnou-centres-educatius-2",
+              "route_prefix": "el-masnou-centres-educatius",
+              "nav": "El Masnou (mapa 18)",
+              "routes": [
+                {
+                  "n": 6,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Ocata",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Passeig Roman Fabra, 3, El Masnou",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191449"
+                },
+                {
+                  "n": 7,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Francesc Ferrer i Guàrdia",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Joan Llampallas, 51, El Masnou",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191669"
+                },
+                {
+                  "n": 8,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Sol solet",
+                  "info": "1,30 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Pere Genové, 13, El Masnou",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192753"
+                },
+                {
+                  "n": 9,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants La Barqueta",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192865"
+                },
+                {
+                  "n": 10,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Marinada",
+                  "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda Kennedy, 56, El Masnou",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192001"
+                },
+                {
+                  "n": 11,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Maremar",
+                  "info": "1,30 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Avinguda Cusí Fortunet, 52, El Masnou",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191451"
+                }
+              ]
+            },
+            {
+              "title": "Teià",
+              "id": "teia-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Els Galamons",
+                  "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer de Eric R. Svensson, Sector La Plana, Teià",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192807"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola El Cim",
+                  "info": "1,60 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Puigoriol, 86-98, Teià",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191541"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Turó d'en Baldiri",
+                  "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Charles Darwin, 19, Teià",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192511"
+                }
+              ]
+            },
+            {
+              "title": "Premià de Dalt",
+              "id": "premia-de-dalt-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Valerià Pujol i Bosch",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Passeig de Can Balet, s/n, Premià de Dalt",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192142"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-maresme-19",
+          "title": "Premià de Dalt i Tiana",
+          "maps": [
+            {
+              "mid": "1ylZ8Hta7rMV7RmskbaWRY_ECFtapiBA",
+              "title": "Maresme · mapa 19 de 20 · Premià de Dalt, Tiana",
+              "ll": "41.4919,2.3159",
+              "z": 12,
+              "label": "Maresme · mapa 19 de 20"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Premià de Dalt",
+              "id": "premia-de-dalt-centres-educatius-2",
+              "route_prefix": "premia-de-dalt-centres-educatius",
+              "nav": "Premià de Dalt (mapa 19)",
+              "routes": [
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Esc. de Música Municipal de Premià de Dalt",
+                  "info": "1,10 km · 14–17 min caminant · 25–35 min amb pauses · circular amb tram d'anada i tornada",
+                  "desc": "Escola pública de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192157"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Cristòfor Ferrer",
+                  "info": "1,10 km · 14–17 min caminant · 25–35 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carretera Enllaç, 37, Premià de Dalt",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192089"
+                },
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Marià Manent",
+                  "info": "1,50 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda de la Caritat, s/n, Premià de Dalt",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191648"
+                },
+                {
+                  "n": 5,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Santa Anna-Tió",
+                  "info": "1,10 km · 13–17 min caminant · 25–35 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda Girona, 33-35, Premià de Dalt",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192091"
+                },
+                {
+                  "n": 6,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Escola Santa Anna",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+                  "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192952"
+                }
+              ]
+            },
+            {
+              "title": "Tiana",
+              "id": "tiana-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants El més petit de tots",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Can Gaietà, 2-6, Tiana",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192787"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Lola Anglada",
+                  "info": "1,80 km · 22–28 min caminant · 30–50 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Castellar, 7-21, Tiana",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191545"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Tiziana",
+                  "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda Ciutadella, 9, Tiana",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192843"
+                },
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Esc. Mús. i D. Municipal de Tiana",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer del Centre, 9, Tiana",
+                  "desc": "Escola pública de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192838"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-maresme-20",
+          "title": "Tiana, Montgat i 1 municipi més",
+          "maps": [
+            {
+              "mid": "1EG8Yq8trMQ3YSTpMEZtFEA1lGgOwjVg",
+              "title": "Maresme · mapa 20 de 20 · Tiana, Montgat i 1 municipi més",
+              "ll": "41.5102,2.3093",
+              "z": 11,
+              "label": "Maresme · mapa 20 de 20"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Tiana",
+              "id": "tiana-centres-educatius-2",
+              "route_prefix": "tiana-centres-educatius",
+              "nav": "Tiana (mapa 20)",
+              "routes": [
+                {
+                  "n": 5,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Tiana",
+                  "info": "1,10 km · 13–16 min caminant · 25–35 min amb pauses · circular",
+                  "address": "Carrer Eduard Fontserè, s/n, Tiana",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192554"
+                }
+              ]
+            },
+            {
+              "title": "Montgat",
+              "id": "montgat-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Els Montgatets",
+                  "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Antònia Macià/ Pla de Montgat, Montgat",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192799"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Marina",
+                  "info": "1,30 km · 15–19 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer de Lola Anglada, s/n, Montgat",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192494"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Salvador Espriu",
+                  "info": "1,00 km · 12–15 min caminant · 20–35 min amb pauses · circular",
+                  "address": "Carrer Buenos Aires, s/n, Montgat",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191475"
+                },
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Thalassa",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Avinguda de la Unió , s/n, Montgat",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192035"
+                },
+                {
+                  "n": 5,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Norai",
+                  "info": "1,20 km · 15–18 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Ronda dels Països Catalans, 30, Montgat",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192917"
+                },
+                {
+                  "n": 6,
+                  "tipus": "centres-educatius",
+                  "name": "CFA Timó",
+                  "info": "1,60 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "desc": "Centre públic de formació de persones adultes.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192653"
+                }
+              ]
+            },
+            {
+              "title": "Òrrius",
+              "id": "orrius-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Les Orenetes",
+                  "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Pujada de Can Prat, s/n, Òrrius",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192651"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Òrrius",
+                  "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Camí Can Prat, s/n, Òrrius",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191477"
                 }
               ]
             }

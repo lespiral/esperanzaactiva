@@ -3,7 +3,7 @@
   "name": "El Prat de Llobregat",
   "title": "Caminar pel Prat de Llobregat",
   "region": "Baix Llobregat",
-  "summary": "7 rutes des dels CAP, el riu, la platja i l'Ajuntament; 7 des dels equipaments i 13 des d'entitats del Tercer Sector Social; 9 pel Delta, 17 circuits urbans i 11 des de miradors; i 15 des de l'economia social.",
+  "summary": "7 rutes des dels CAP, el riu, la platja i l'Ajuntament; 7 des dels equipaments, 13 des d'entitats del Tercer Sector Social i 28 des de centres educatius; 9 pel Delta, 17 circuits urbans i 11 des de miradors; i 15 des de l'economia social.",
   "intro": "Rutes a peu per fer el temps de reflexió de cada passa. Cada curs té les seves rutes: tria el teu i camina.",
   "blocks": [
     {
@@ -106,8 +106,8 @@
     },
     {
       "course": "cuidar",
-      "text": "Hi ha dos tipus de rutes: 7 rutes que surten d'equipaments municipals i 13 rutes circulars, de 3,7 a 4,6 km, que surten d'entitats del Tercer Sector Social. Totes comencen i acaben al mateix lloc.",
-      "summary": "20 rutes des d'equipaments i entitats socials",
+      "text": "Hi ha tres tipus de rutes: 7 rutes que surten d'equipaments municipals, 13 rutes circulars, de 3,70 a 4,60 km, que surten d'entitats del Tercer Sector Social i 28 rutes circulars, de 1,10 a 2,00 km, que surten de centres educatius públics. Totes comencen i acaben al mateix lloc.",
+      "summary": "48 rutes des d'equipaments, entitats socials i centres educatius",
       "parts": [
         {
           "id": "equipaments",
@@ -362,6 +362,352 @@
                   "note": "Passa per una zona industrial i a prop de la carretera de l'Aviació: vigila el trànsit.",
                   "desc": "La Fundación Conecta Más (abans Fundación Esplai) és una entitat sense ànim de lucre que impulsa projectes per enfortir la ciutadania des dels drets, la inclusió i la transformació social, amb atenció especial a la joventut. Treballa amb intervenció comunitària, acció socioeducativa, inclusió digital i treball en xarxa amb el tercer sector.",
                   "wikiloc": "https://ca.wikiloc.com/rutes-senderisme/ruta-desperanca-activa-28-passejada-urbana-des-de-fundacion-esplai-296951982"
+                }
+              ]
+            }
+          ],
+          "tele": true
+        },
+        {
+          "id": "centres-educatius",
+          "title": "Rutes des de centres educatius",
+          "nav": "Centres educatius",
+          "text": "Surten de centres educatius públics (escoles, instituts, llars d'infants, escoles de música i d'adults): espais on la gent aprèn, es troba i fa comunitat. Tria el centre que tinguis més a prop i fes-hi el temps de reflexió de cada passa. El centre només és el punt de sortida de la ruta: no l'organitza ni la recomana.",
+          "notice": {
+            "title": "Traçats orientatius",
+            "html": [
+              "Els traçats s'han reconstruït sobre OpenStreetMap a partir de la ubicació de cada centre: no són traçats oficials i no s'han revisat a peu. Algunes rutes tornen per una part del mateix camí (la fitxa de cada ruta ho diu). Camina amb atenció al trànsit i a l'estat dels camins. El centre només és el punt de sortida de la ruta: no l'organitza ni la recomana.",
+              "Més propostes i recursos a <a href=\"https://elarasocial.com/\" target=\"_blank\" rel=\"noopener\">elarasocial.com</a>."
+            ]
+          },
+          "groups": [
+            {
+              "id": "centres-educatius-1",
+              "title": "Mapa 19 de 34 (10 rutes)",
+              "maps": [
+                {
+                  "mid": "1kjGdfnHYWmKZbms9UxEHJ-W6SiLYIXE",
+                  "title": "Baix Llobregat · mapa 19 de 34 · El Prat de Llobregat",
+                  "ll": "41.3287,2.0969",
+                  "z": 14,
+                  "label": "Baix Llobregat · mapa 19 de 34",
+                  "routes": [
+                    21,
+                    22,
+                    23,
+                    24,
+                    25,
+                    26,
+                    27,
+                    28,
+                    29,
+                    30
+                  ]
+                }
+              ],
+              "routes": [
+                {
+                  "n": 21,
+                  "tipus": "centres-educatius",
+                  "name": "Escola del Parc",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Parc Fondo d'en Peixo, 3, El Prat de Llobregat",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298182904"
+                },
+                {
+                  "n": 22,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Sol Solet",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Avinguda del Canal, 114-116, El Prat de Llobregat",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298184353"
+                },
+                {
+                  "n": 23,
+                  "tipus": "centres-educatius",
+                  "name": "Esc. Mús. i D. Municipal L'Escola d'Arts en Viu",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Plaça Pau Casals, 2 (Torre Balcells), El Prat de Llobregat",
+                  "desc": "Escola pública de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298185955"
+                },
+                {
+                  "n": 24,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Joan Maragall",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Juan Maragall, 40, El Prat de Llobregat",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298182892"
+                },
+                {
+                  "n": 25,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Rosa Ribas Parellada",
+                  "info": "1,90 km · 23–28 min caminant · 35–50 min amb pauses · circular",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298185957"
+                },
+                {
+                  "n": 26,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Salvador Dalí",
+                  "info": "1,10 km · 13–17 min caminant · 25–35 min amb pauses · circular",
+                  "address": "Avinguda Pare Andreu de Palma de Mallorca, 1-3, El Prat de Llobregat",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298184244"
+                },
+                {
+                  "n": 27,
+                  "tipus": "centres-educatius",
+                  "name": "EOI del Prat de Llobregat",
+                  "info": "1,90 km · 22–28 min caminant · 30–50 min amb pauses · circular",
+                  "address": "Carrer Lo Gaiter de Llobregat, 140-144, El Prat de Llobregat",
+                  "desc": "Escola oficial d'idiomes.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298184582"
+                },
+                {
+                  "n": 28,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Illa dels Banyols",
+                  "info": "1,40 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Lo Gaiter del Llobregat, 121-123, El Prat de Llobregat",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298183132"
+                },
+                {
+                  "n": 29,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Charles Darwin",
+                  "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Pare Andreu de Palma de Mallorca, 30, El Prat de Llobregat",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298184171"
+                },
+                {
+                  "n": 30,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Honorable Josep Tarradellas",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Pau Casals 140-144, El Prat de Llobregat",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298183233"
+                }
+              ]
+            },
+            {
+              "id": "centres-educatius-2",
+              "title": "Mapa 20 de 34 (10 rutes)",
+              "maps": [
+                {
+                  "mid": "1yUIX1jyZJCU726RXw43E_IfXQ-X9mNg",
+                  "title": "Baix Llobregat · mapa 20 de 34 · El Prat de Llobregat",
+                  "ll": "41.3228,2.0954",
+                  "z": 14,
+                  "label": "Baix Llobregat · mapa 20 de 34",
+                  "routes": [
+                    31,
+                    32,
+                    33,
+                    34,
+                    35,
+                    36,
+                    37,
+                    38,
+                    39,
+                    40
+                  ]
+                }
+              ],
+              "routes": [
+                {
+                  "n": 31,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Sant Jaume",
+                  "info": "1,20 km · 15–18 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Pau Casals 134-138, El Prat de Llobregat",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298183980"
+                },
+                {
+                  "n": 32,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Estany de la Ricarda",
+                  "info": "1,20 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Salvador Espriu, 1-3, El Prat de Llobregat",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298184474"
+                },
+                {
+                  "n": 33,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol La Granota",
+                  "info": "2,00 km · 24–29 min caminant · 35–50 min amb pauses · circular",
+                  "address": "Carrer Sarajevo, 5, El Prat de Llobregat",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298185923"
+                },
+                {
+                  "n": 34,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Jacint Verdaguer",
+                  "info": "1,50 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Francesc Balcells, 1-3, El Prat de Llobregat",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298182938"
+                },
+                {
+                  "n": 35,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bernat Metge",
+                  "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Jaume Casanovas, 171, El Prat de Llobregat",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298184080"
+                },
+                {
+                  "n": 36,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol El Cabusset",
+                  "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Músic Blai Carmona, 4, El Prat de Llobregat",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298185353"
+                },
+                {
+                  "n": 37,
+                  "tipus": "centres-educatius",
+                  "name": "CEE Can Rigol",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Ribes de Freser, 18-20, El Prat de Llobregat",
+                  "desc": "Centre públic d'educació especial.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298182933"
+                },
+                {
+                  "n": 38,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Jaume Balmes",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Riu Ebre, 20-30, El Prat de Llobregat",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298182917"
+                },
+                {
+                  "n": 39,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Dumbo",
+                  "info": "1,50 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Riu Ebre, 15-B, El Prat de Llobregat",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298184383"
+                },
+                {
+                  "n": 40,
+                  "tipus": "centres-educatius",
+                  "name": "CFA Terra Baixa",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Plaça Pirineus, 1, El Prat de Llobregat",
+                  "desc": "Centre públic de formació de persones adultes.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298184522"
+                }
+              ]
+            },
+            {
+              "id": "centres-educatius-3",
+              "title": "Mapa 21 de 34 (8 rutes)",
+              "maps": [
+                {
+                  "mid": "1B0nhsmMZXQcZbol1SA4P0SqdR1baC0I",
+                  "title": "Baix Llobregat · mapa 21 de 34 · El Prat de Llobregat, Viladecans",
+                  "ll": "41.3195,2.0588",
+                  "z": 12,
+                  "label": "Baix Llobregat · mapa 21 de 34",
+                  "routes": [
+                    41,
+                    42,
+                    43,
+                    44,
+                    45,
+                    46,
+                    47,
+                    48
+                  ]
+                }
+              ],
+              "routes": [
+                {
+                  "n": 41,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Les Salines",
+                  "info": "1,50 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Avinguda 11 de setembre, 36, El Prat de Llobregat",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298185961"
+                },
+                {
+                  "n": 42,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Escola Pepa Colomer",
+                  "info": "1,60 km · 20–24 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Tibidabo, s/n, El Prat de Llobregat",
+                  "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298185969"
+                },
+                {
+                  "n": 43,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol La Blaveta",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Tibidabo, 1, El Prat de Llobregat",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298185935"
+                },
+                {
+                  "n": 44,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Baldiri Guilera",
+                  "info": "1,40 km · 16–21 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Mestre Vigo Garreta, 1, El Prat de Llobregat",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298182942"
+                },
+                {
+                  "n": 45,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Ramon Llull",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+                  "address": "Avinguda del Remolar, 82-84, El Prat de Llobregat",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298184020"
+                },
+                {
+                  "n": 46,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Ribera Baixa",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer de l'Aneto, 2-4, El Prat de Llobregat",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298184362"
+                },
+                {
+                  "n": 47,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Galileo Galilei",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Mare de Déu de Montserrat, 236-238, El Prat de Llobregat",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298184168"
+                },
+                {
+                  "n": 48,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Escola del Prat",
+                  "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer del Riu Túria, 2-4, El Prat de Llobregat",
+                  "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298185929"
                 }
               ]
             }

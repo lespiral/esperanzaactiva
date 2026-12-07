@@ -4,8 +4,8 @@
   "kind": "territory",
   "title": "Caminar per l'Anoia, el Penedès i el Garraf",
   "region": "Alt Penedès, Anoia, Baix Penedès i Garraf",
-  "summary": "9 rutes de l'economia social i solidària, 241 de centres educatius i 11 de miradors en 67 municipis.",
-  "intro": "Rutes a peu per fer el temps de reflexió de cada passa.",
+  "summary": "9 rutes de l'economia social i solidària, 304 de centres educatius i 11 de miradors en 70 municipis.",
+  "intro": "Rutes a peu per fer el temps de reflexió de cada passa, des d'entitats de l'economia social i solidària, de centres educatius i de miradors.",
   "zones": {
     "by": "section",
     "label": "Vés directament al teu poble",
@@ -149,7 +149,7 @@
     {
       "course": "cuidar",
       "text": "Surten de centres educatius públics (escoles, instituts, llars d'infants, escoles de música i d'adults): espais on la gent aprèn, es troba i fa comunitat. Tria el centre que tinguis més a prop i fes-hi el temps de reflexió de cada passa. El centre només és el punt de sortida de la ruta: no l'organitza ni la recomana.",
-      "summary": "241 rutes des de centres educatius",
+      "summary": "304 rutes des de centres educatius",
       "notice": {
         "title": "Traçats orientatius",
         "html": [
@@ -3216,6 +3216,751 @@
                   "address": "Carrer Major, 48, Masllorenç",
                   "desc": "Escola pública d'educació infantil i primària.",
                   "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298033939"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-garraf-1",
+          "title": "Cubelles i Vilanova i la Geltrú",
+          "maps": [
+            {
+              "mid": "1gRO4zMWYhKinmUW13c_LWbsPpXo9KhU",
+              "title": "Garraf · mapa 01 de 07 · Cubelles, Vilanova i la Geltrú",
+              "ll": "41.2125,1.6872",
+              "z": 13,
+              "label": "Garraf · mapa 1 de 7"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Cubelles",
+              "id": "cubelles-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Les Vinyes",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Avinguda Onze de Setembre, 66-67, Cubelles",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192767"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Cubelles",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Josep Pla, s/n, Cubelles",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192178"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Mar i Cel",
+                  "info": "1,10 km · 13–17 min caminant · 25–35 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Clot del Bassó, 20-24/av.Pompeu Fabra, Cubelles",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192655"
+                },
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Vora del Mar",
+                  "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Verge del Pilar, 10, Cubelles",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192437"
+                },
+                {
+                  "n": 5,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants La Draga",
+                  "info": "1,90 km · 22–28 min caminant · 30–50 min amb pauses · circular",
+                  "address": "Carrer Doctor Darius Huguet, 1, Cubelles",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192397"
+                },
+                {
+                  "n": 6,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants L'Estel",
+                  "info": "2,00 km · 24–30 min caminant · 35–50 min amb pauses · circular",
+                  "address": "Carrer Josep Mestres, 29, Cubelles",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192814"
+                },
+                {
+                  "n": 7,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Josep Andreu - Charlie Rivel",
+                  "info": "1,90 km · 22–28 min caminant · 30–50 min amb pauses · circular",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191439"
+                }
+              ]
+            },
+            {
+              "title": "Vilanova i la Geltrú",
+              "id": "vilanova-i-la-geltru-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Ítaca",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Rambla d'Arnau de Vilanova, 65, Vilanova i la Geltrú",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192486"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Dolors Mallafrè i Ros",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Dr. Zamenhof, 57, Vilanova i la Geltrú",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192030"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-garraf-2",
+          "title": "Vilanova i la Geltrú",
+          "maps": [
+            {
+              "mid": "1DIavAOTZAC6ZeANIU6nJUiZMf0bzp8U",
+              "title": "Garraf · mapa 02 de 07 · Vilanova i la Geltrú",
+              "ll": "41.2238,1.7158",
+              "z": 14,
+              "label": "Garraf · mapa 2 de 7"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Vilanova i la Geltrú",
+              "id": "vilanova-i-la-geltru-centres-educatius-2",
+              "route_prefix": "vilanova-i-la-geltru-centres-educatius",
+              "nav": "Vilanova i la Geltrú (mapa 2)",
+              "routes": [
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Cossetània",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Ronda Ibèrica, 200, Vilanova i la Geltrú",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191991"
+                },
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Francesc Xavier Lluch i Rafecas",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+                  "address": "Carrer Doctor Zamenhof, 30, Vilanova i la Geltrú",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191559"
+                },
+                {
+                  "n": 5,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants La Baldufa",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+                  "address": "Carrer del Pare Garí, 1, Vilanova i la Geltrú",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192564"
+                },
+                {
+                  "n": 6,
+                  "tipus": "centres-educatius",
+                  "name": "HDA Hospital de Dia de Vilanova i la Geltrú - HDA",
+                  "info": "1,20 km · 15–18 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Rambla Sant Josep, 21-23, 2n, Vilanova i la Geltrú",
+                  "desc": "Hospital de dia.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192560"
+                },
+                {
+                  "n": 7,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Pompeu Fabra",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Rambla Samà, 66, Vilanova i la Geltrú",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191552"
+                },
+                {
+                  "n": 8,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Canigó",
+                  "info": "1,80 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Canigó, 4, Vilanova i la Geltrú",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191557"
+                },
+                {
+                  "n": 9,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants El Drac",
+                  "info": "1,40 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Canigó, 6-8, Vilanova i la Geltrú",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192126"
+                },
+                {
+                  "n": 10,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Manuel de Cabanyes",
+                  "info": "1,20 km · 14–18 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Avinguda Francesc Macià, 110-114, Vilanova i la Geltrú",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191562"
+                },
+                {
+                  "n": 11,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Volerany",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Castellet, 15, Vilanova i la Geltrú",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192665"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-garraf-3",
+          "title": "Vilanova i la Geltrú",
+          "maps": [
+            {
+              "mid": "16QR4EuVnECG6Adv-HWfWVvBVm0u0MhA",
+              "title": "Garraf · mapa 03 de 07 · Vilanova i la Geltrú",
+              "ll": "41.2205,1.7228",
+              "z": 14,
+              "label": "Garraf · mapa 3 de 7"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Vilanova i la Geltrú",
+              "id": "vilanova-i-la-geltru-centres-educatius-3",
+              "route_prefix": "vilanova-i-la-geltru-centres-educatius",
+              "nav": "Vilanova i la Geltrú (mapa 3)",
+              "routes": [
+                {
+                  "n": 12,
+                  "tipus": "centres-educatius",
+                  "name": "Escola L'Aragai",
+                  "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Doctor Zamenhof, 20, Vilanova i la Geltrú",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191636"
+                },
+                {
+                  "n": 13,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Llebetx",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191995"
+                },
+                {
+                  "n": 14,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants El Gavot",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Canàries, 1-3, Vilanova i la Geltrú",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192123"
+                },
+                {
+                  "n": 15,
+                  "tipus": "centres-educatius",
+                  "name": "EOI Garraf",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Àncora, 29, Vilanova i la Geltrú",
+                  "desc": "Escola oficial d'idiomes.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192527"
+                },
+                {
+                  "n": 16,
+                  "tipus": "centres-educatius",
+                  "name": "Escola L'Arjau",
+                  "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Àncora, 28, Vilanova i la Geltrú",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191663"
+                },
+                {
+                  "n": 17,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Baix a mar",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Àncora, 29, Vilanova i la Geltrú",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192740"
+                },
+                {
+                  "n": 18,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Sant Jordi",
+                  "info": "1,30 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Mare Isabel Ventosa, s/n, Vilanova i la Geltrú",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192484"
+                },
+                {
+                  "n": 19,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants L'Escateret",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Rambla de Sant Jordi, 22, Vilanova i la Geltrú",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192823"
+                },
+                {
+                  "n": 20,
+                  "tipus": "centres-educatius",
+                  "name": "CFA Teresa Mañé",
+                  "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Unió, 81-83 baixos, Vilanova i la Geltrú",
+                  "desc": "Centre públic de formació de persones adultes.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192176"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-garraf-4",
+          "title": "Vilanova i la Geltrú i Canyelles",
+          "maps": [
+            {
+              "mid": "14CwptvzcMHNu3tj664Gqv-rb97SK0cE",
+              "title": "Garraf · mapa 04 de 07 · Vilanova i la Geltrú, Canyelles",
+              "ll": "41.2563,1.7110",
+              "z": 12,
+              "label": "Garraf · mapa 4 de 7"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Vilanova i la Geltrú",
+              "id": "vilanova-i-la-geltru-centres-educatius-4",
+              "route_prefix": "vilanova-i-la-geltru-centres-educatius",
+              "nav": "Vilanova i la Geltrú (mapa 4)",
+              "routes": [
+                {
+                  "n": 21,
+                  "tipus": "centres-educatius",
+                  "name": "EA de Vilanova i la Geltrú",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Plaça de les Casernes, 8, Vilanova i la Geltrú",
+                  "desc": "Escola d'art pública.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191659"
+                },
+                {
+                  "n": 22,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Joaquim Mir",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Avinguda Vilafranca, s/n, Vilanova i la Geltrú",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191987"
+                },
+                {
+                  "n": 23,
+                  "tipus": "centres-educatius",
+                  "name": "Esc. de Música Municipal Mestre Montserrat",
+                  "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Escorxador, 4, Vilanova i la Geltrú",
+                  "desc": "Escola pública de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191655"
+                },
+                {
+                  "n": 24,
+                  "tipus": "centres-educatius",
+                  "name": "Cons. de Música de Vilanova i la Geltrú",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer de l'Escorxador, s/n, Vilanova i la Geltrú",
+                  "desc": "Conservatori públic de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192812"
+                },
+                {
+                  "n": 25,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Ginesta",
+                  "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Rambla de Pep Ventura, 2, Vilanova i la Geltrú",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191555"
+                },
+                {
+                  "n": 26,
+                  "tipus": "centres-educatius",
+                  "name": "Escola El Margalló",
+                  "info": "1,80 km · 21–27 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Margalló, 43, Vilanova i la Geltrú",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191962"
+                }
+              ]
+            },
+            {
+              "title": "Canyelles",
+              "id": "canyelles-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Pla del Bosc",
+                  "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer de la Verge de Montserrat, 1, Canyelles",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192899"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Sant Nicolau",
+                  "info": "1,20 km · 14–17 min caminant · 25–35 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Camí de Romanguer, 80, Canyelles",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191437"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Els Patufets II",
+                  "info": "1,20 km · 15–18 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192825"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-garraf-5",
+          "title": "Sant Pere de Ribes",
+          "maps": [
+            {
+              "mid": "1vj0jVT6T674RcbtnajjPsazKSW2Q2Qs",
+              "title": "Garraf · mapa 05 de 07 · Sant Pere de Ribes",
+              "ll": "41.2461,1.7594",
+              "z": 13,
+              "label": "Garraf · mapa 5 de 7"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Sant Pere de Ribes",
+              "id": "sant-pere-de-ribes-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "CFA Les Roquetes",
+                  "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Antoni Gaudí, 24, Sant Pere de Ribes",
+                  "desc": "Centre públic de formació de persones adultes.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192159"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Els Tres Pins",
+                  "info": "1,20 km · 14–18 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Velázquez/Àng.Guimerà/Eugeni d'Ors, Sant Pere de Ribes",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192388"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Alexandre Galí",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Miquel Servet, s/n, Sant Pere de Ribes",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192119"
+                },
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Xaloc",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Guifré el Pilós, s/n, Sant Pere de Ribes",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192672"
+                },
+                {
+                  "n": 5,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants L'Espígol",
+                  "info": "1,10 km · 13–17 min caminant · 25–35 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carretera Sant Pere de Ribes a Sitges C-15, Sant Pere de Ribes",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192873"
+                },
+                {
+                  "n": 6,
+                  "tipus": "centres-educatius",
+                  "name": "Escola El Pi",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Ildefons Cerdà, 3, Sant Pere de Ribes",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191500"
+                },
+                {
+                  "n": 7,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Les Parellades",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Margarida Xirgú, 11, Sant Pere de Ribes",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192452"
+                },
+                {
+                  "n": 8,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Can Puig",
+                  "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Joan Maragall, s/n, Sant Pere de Ribes",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191976"
+                },
+                {
+                  "n": 9,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Riera de Ribes",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+                  "address": "Avinguda Onze de setembre, s/n, Sant Pere de Ribes",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192336"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-garraf-6",
+          "title": "Sant Pere de Ribes, Olivella i 1 municipi més",
+          "maps": [
+            {
+              "mid": "1mZBeSMWe1u4Ruw1_N2aIP8yrGPFz2fc",
+              "title": "Garraf · mapa 06 de 07 · Sant Pere de Ribes, Olivella i 1 municipi més",
+              "ll": "41.2632,1.7818",
+              "z": 12,
+              "label": "Garraf · mapa 6 de 7"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Sant Pere de Ribes",
+              "id": "sant-pere-de-ribes-centres-educatius-2",
+              "route_prefix": "sant-pere-de-ribes-centres-educatius",
+              "nav": "Sant Pere de Ribes (mapa 6)",
+              "routes": [
+                {
+                  "n": 10,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants El Cargol",
+                  "info": "1,20 km · 15–18 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carretera Carç, 100, Sant Pere de Ribes",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192382"
+                },
+                {
+                  "n": 11,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Montgròs",
+                  "info": "1,40 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Joan Cuadras i Marcer, 1, Sant Pere de Ribes",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192640"
+                },
+                {
+                  "n": 12,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Els Costerets",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer de Carç, 102, Sant Pere de Ribes",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192350"
+                },
+                {
+                  "n": 13,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Mediterrània",
+                  "info": "1,90 km · 23–29 min caminant · 35–50 min amb pauses · circular",
+                  "address": "Ronda de la Masia Nova, 7, Sant Pere de Ribes",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192547"
+                },
+                {
+                  "n": 14,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Santa Eulàlia",
+                  "info": "1,20 km · 15–18 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer de Puigmal, s/n, Sant Pere de Ribes",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191582"
+                },
+                {
+                  "n": 15,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Les Roquetes",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Miquel Servet, s/n, Sant Pere de Ribes",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191505"
+                }
+              ]
+            },
+            {
+              "title": "Olivella",
+              "id": "olivella-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Escola El Morsell",
+                  "info": "1,90 km · 23–29 min caminant · 35–50 min amb pauses · circular",
+                  "address": "Avinguda Mas Milà, s/n, Olivella",
+                  "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192942"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants El Castellot",
+                  "info": "1,20 km · 15–18 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Plaça Catalunya, s/n, Olivella",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192757"
+                }
+              ]
+            },
+            {
+              "title": "Sitges",
+              "id": "sitges-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Esteve Barrachina",
+                  "info": "2,00 km · 24–30 min caminant · 35–50 min amb pauses · circular",
+                  "address": "Carrer Rafael Llopart, s/n, Sitges",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191638"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-garraf-7",
+          "title": "Sitges",
+          "maps": [
+            {
+              "mid": "1gruhpR8hrZtlsOPXY0pWXu1YEGbTJ6Q",
+              "title": "Garraf · mapa 07 de 07 · Sitges",
+              "ll": "41.2400,1.8046",
+              "z": 13,
+              "label": "Garraf · mapa 7 de 7"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Sitges",
+              "id": "sitges-centres-educatius-2",
+              "route_prefix": "sitges-centres-educatius",
+              "nav": "Sitges (mapa 7)",
+              "routes": [
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Esc. de Música Montserrat Almirall",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Rafael Llopart, s/n, Sitges",
+                  "desc": "Escola pública de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192810"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants La Moixiganga",
+                  "info": "1,70 km · 20–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Devesa, s/n, Sitges",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192777"
+                },
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Agnès de Sitges",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Passeig Margalló / pg. Puig de Sant Isidre, Sitges",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192552"
+                },
+                {
+                  "n": 5,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants El Cercolet",
+                  "info": "1,90 km · 23–29 min caminant · 35–50 min amb pauses · circular",
+                  "address": "Carrer Samuel Barrachina. 3, Sitges",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192345"
+                },
+                {
+                  "n": 6,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Miquel Utrillo",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Camí de la Fita, s/n, Sitges",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298191539"
+                },
+                {
+                  "n": 7,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Joan Ramon Benaprès",
+                  "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Camí de la Fita, s/n, Sitges",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192003"
+                },
+                {
+                  "n": 8,
+                  "tipus": "centres-educatius",
+                  "name": "CFA de Sitges",
+                  "info": "1,10 km · 14–17 min caminant · 25–35 min amb pauses · circular",
+                  "address": "Carrer Josep Soler i Tasis, 4, Sitges",
+                  "desc": "Centre públic de formació de persones adultes.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192164"
+                },
+                {
+                  "n": 9,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Vinyet",
+                  "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Mestre Manel Torrens Girona, 2-6, Sitges",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192457"
+                },
+                {
+                  "n": 10,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Maria Ossó",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Ramon Dalmases, 2-10, Sitges",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298192148"
                 }
               ]
             }

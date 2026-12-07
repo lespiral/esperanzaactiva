@@ -155,7 +155,8 @@
   ],
 
   "subpages": [
-    {"slug": "barcelona/taula-tercer-sector", "file": "barcelona-taula", "name": "Barcelona · Mesa del Tercer Sector", "icon": "buildings", "source": "cat"}
+    {"slug": "barcelona/taula-tercer-sector", "file": "barcelona-taula", "name": "Barcelona · Mesa del Tercer Sector", "icon": "buildings", "source": "cat"},
+    {"slug": "barcelona/centres-educatius", "file": "barcelona-centres", "name": "Barcelona · Centros educativos", "icon": "buildings", "source": "cat"}
   ],
   "landing": {
     "slug": "bienvenida",

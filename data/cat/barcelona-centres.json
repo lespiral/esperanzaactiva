@@ -1,0 +1,4753 @@
+{
+ "slug": "barcelona/centres-educatius",
+ "name": "Barcelona · Centres educatius",
+ "region": "Barcelonès",
+ "title": "Rutes des de centres educatius públics de Barcelona",
+ "summary": "439 rutes des de centres educatius públics",
+ "intro": "Rutes circulars a peu que surten de centres educatius públics de Barcelona, dels 10 districtes. Tria el teu districte o busca un centre pel nom.",
+ "blocks": [
+  {
+   "course": "cuidar",
+   "text": "439 rutes circulars, de 1,00 a 2,60 km (uns 11–39 minuts caminant). Surten de centres educatius públics (escoles, instituts, llars d'infants, escoles de música i d'adults): espais on la gent aprèn, es troba i fa comunitat. Tria el centre que tinguis més a prop i fes-hi el temps de reflexió de cada passa. El centre només és el punt de sortida de la ruta: no l'organitza ni la recomana.",
+   "summary": "439 rutes des de centres educatius públics",
+   "zones": {
+    "by": "district"
+   },
+   "filter": {
+    "label": "Busca un centre",
+    "placeholder": "Escriu el nom del centre",
+    "empty": "Cap centre coincideix amb la cerca.",
+    "count": "{n} centres"
+   },
+   "see_also": [
+    {
+     "text": "Torna a Barcelona",
+     "city": "barcelona",
+     "course": "cuidar"
+    }
+   ],
+   "notice": {
+    "title": "Traçats orientatius",
+    "html": [
+     "Els traçats s'han reconstruït sobre OpenStreetMap a partir de la ubicació de cada centre: no són traçats oficials i no s'han revisat a peu. Algunes rutes tornen per una part del mateix camí (la fitxa de cada ruta ho diu). Camina amb atenció al trànsit i a l'estat dels camins. El centre només és el punt de sortida de la ruta: no l'organitza ni la recomana.",
+     "Més propostes i recursos a <a href=\"https://elarasocial.com/\" target=\"_blank\" rel=\"noopener\">elarasocial.com</a>."
+    ]
+   },
+   "groups": [
+    {
+     "id": "ciutat-vella-1",
+     "title": "Ciutat Vella · rutes 1 a 10",
+     "district": "Ciutat Vella",
+     "maps": [
+      {
+       "mid": "1umnJ2Lvx2tRnrtArUnhYVyu3eVceNG8",
+       "title": "Barcelona · Ciutat Vella · centres educatius (1/4)",
+       "ll": "41.3564,2.1509",
+       "z": 12,
+       "label": "Ciutat Vella: rutes 1 a 10"
+      }
+     ],
+     "routes": [
+      {
+       "n": 1,
+       "tipus": "centres-educatius",
+       "name": "Institut Mitjans Audiovisuals",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Gran Via de les Corts Catalanes, 173-175, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187957"
+      },
+      {
+       "n": 2,
+       "tipus": "centres-educatius",
+       "name": "Institut dels Aliments de Barcelona",
+       "info": "1,90 km · 22–28 min caminant · 30–50 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Longitudinal 4, 22, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190840"
+      },
+      {
+       "n": 3,
+       "tipus": "centres-educatius",
+       "name": "Institut de Logística de Barcelona",
+       "info": "1,90 km · 23–28 min caminant · 35–50 min amb pauses · circular amb tram d'anada i tornada",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190872"
+      },
+      {
+       "n": 4,
+       "tipus": "centres-educatius",
+       "name": "Institut de Nàutica de Barcelona",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer de l'Escar, 6-8, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190461"
+      },
+      {
+       "n": 5,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Carabassa",
+       "info": "1,60 km · 20–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Carabassa, 8, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190078"
+      },
+      {
+       "n": 6,
+       "tipus": "centres-educatius",
+       "name": "Escola Drassanes",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Nou de Sant Francesc, 9-13, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186403"
+      },
+      {
+       "n": 7,
+       "tipus": "centres-educatius",
+       "name": "EA Massana",
+       "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular",
+       "address": "Plaça de la Gardunya, 9, Barcelona",
+       "desc": "Escola d'art pública.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188453"
+      },
+      {
+       "n": 8,
+       "tipus": "centres-educatius",
+       "name": "CFA Maria Rubies",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Rambla del Raval, 29-35, 1r. pis, Barcelona",
+       "desc": "Centre públic de formació de persones adultes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189585"
+      },
+      {
+       "n": 9,
+       "tipus": "centres-educatius",
+       "name": "EOI de Barcelona",
+       "info": "1,20 km · 15–18 min caminant · 25–40 min amb pauses · circular",
+       "address": "Avinguda de les Drassanes, 14, Barcelona",
+       "desc": "Escola oficial d'idiomes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188455"
+      },
+      {
+       "n": 10,
+       "tipus": "centres-educatius",
+       "name": "CFA Barri Gòtic",
+       "info": "1,90 km · 22–28 min caminant · 30–50 min amb pauses · circular",
+       "address": "Passatge de Gutenberg, 6, Barcelona",
+       "desc": "Centre públic de formació de persones adultes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189350"
+      }
+     ]
+    },
+    {
+     "id": "ciutat-vella-2",
+     "title": "Ciutat Vella · rutes 11 a 20",
+     "district": "Ciutat Vella",
+     "maps": [
+      {
+       "mid": "1AKLbk99iWVFxDOtOcWJ_e4GrLzcUYFg",
+       "title": "Barcelona · Ciutat Vella · centres educatius (2/4)",
+       "ll": "41.3806,2.1681",
+       "z": 14,
+       "label": "Ciutat Vella: rutes 11 a 20"
+      }
+     ],
+     "routes": [
+      {
+       "n": 11,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Cadí",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer de l'Om, 11, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189027"
+      },
+      {
+       "n": 12,
+       "tipus": "centres-educatius",
+       "name": "Escola Collaso i Gil",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Sant Pau, 101, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186391"
+      },
+      {
+       "n": 13,
+       "tipus": "centres-educatius",
+       "name": "Institut Milà i Fontanals",
+       "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular",
+       "address": "Plaça Josep Ma. Folch i Torres, s/n, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187104"
+      },
+      {
+       "n": 14,
+       "tipus": "centres-educatius",
+       "name": "Escola Rubén Darío",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Ronda Sant Pau, 38, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186406"
+      },
+      {
+       "n": 15,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Mont Tàber",
+       "info": "1,90 km · 23–29 min caminant · 35–50 min amb pauses · circular",
+       "address": "Carrer Santa Elena, 4, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189074"
+      },
+      {
+       "n": 16,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Aurora",
+       "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Aurora, 24, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190780"
+      },
+      {
+       "n": 17,
+       "tipus": "centres-educatius",
+       "name": "Escola Castella",
+       "info": "1,60 km · 20–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Plaça Castella, 8, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186399"
+      },
+      {
+       "n": 18,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola Elisabets",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Elisabets, 8-10, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190843"
+      },
+      {
+       "n": 19,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Canigó",
+       "info": "1,80 km · 21–26 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer dels Àngels, 7, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188999"
+      },
+      {
+       "n": 20,
+       "tipus": "centres-educatius",
+       "name": "Institut Miquel Tarradell",
+       "info": "1,70 km · 20–26 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer dels Àngels, 1 bis, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189242"
+      }
+     ]
+    },
+    {
+     "id": "ciutat-vella-3",
+     "title": "Ciutat Vella · rutes 21 a 30",
+     "district": "Ciutat Vella",
+     "maps": [
+      {
+       "mid": "1l0BgxK7Lc27CsYiNpEtV6ptYYziDRBg",
+       "title": "Barcelona · Ciutat Vella · centres educatius (3/4)",
+       "ll": "41.3865,2.1780",
+       "z": 14,
+       "label": "Ciutat Vella: rutes 21 a 30"
+      }
+     ],
+     "routes": [
+      {
+       "n": 21,
+       "tipus": "centres-educatius",
+       "name": "Escola Milà i Fontanals",
+       "info": "1,80 km · 22–28 min caminant · 30–50 min amb pauses · circular",
+       "address": "Carrer Àngels, s/n, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186393"
+      },
+      {
+       "n": 22,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola Sant Felip Neri",
+       "info": "1,80 km · 21–26 min caminant · 30–45 min amb pauses · circular",
+       "address": "Plaça Sant Felip Neri, 6, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190880"
+      },
+      {
+       "n": 23,
+       "tipus": "centres-educatius",
+       "name": "Escola Pere Vila",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Passeig Lluís Companys, 18, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186385"
+      },
+      {
+       "n": 24,
+       "tipus": "centres-educatius",
+       "name": "Institut Pau Claris",
+       "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+       "address": "Passeig Lluís Companys, 18, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189247"
+      },
+      {
+       "n": 25,
+       "tipus": "centres-educatius",
+       "name": "Institut Verdaguer",
+       "info": "1,30 km · 16–19 min caminant · 25–40 min amb pauses · circular",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187160"
+      },
+      {
+       "n": 26,
+       "tipus": "centres-educatius",
+       "name": "CFA Francesc Layret",
+       "info": "1,30 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Sant Pere Més Baix, 55, Barcelona",
+       "desc": "Centre públic de formació de persones adultes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189981"
+      },
+      {
+       "n": 27,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Puigmal",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Mònec, 2, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190375"
+      },
+      {
+       "n": 28,
+       "tipus": "centres-educatius",
+       "name": "Escola Cervantes",
+       "info": "1,50 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Sant Pere Més Baix, 31, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186382"
+      },
+      {
+       "n": 29,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Portal Nou",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Portal Nou, 2, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189770"
+      },
+      {
+       "n": 30,
+       "tipus": "centres-educatius",
+       "name": "CFA Manuel Sacristán",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Via Laietana, 16-18, 8a. planta, Barcelona",
+       "desc": "Centre públic de formació de persones adultes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189376"
+      }
+     ]
+    },
+    {
+     "id": "ciutat-vella-4",
+     "title": "Ciutat Vella · rutes 31 a 39",
+     "district": "Ciutat Vella",
+     "maps": [
+      {
+       "mid": "1W4HCdfwWBP25E_UR9cG2DLuFqn_vLWU",
+       "title": "Barcelona · Ciutat Vella · centres educatius (4/4)",
+       "ll": "41.3822,2.1866",
+       "z": 14,
+       "label": "Ciutat Vella: rutes 31 a 39"
+      }
+     ],
+     "routes": [
+      {
+       "n": 31,
+       "tipus": "centres-educatius",
+       "name": "Escola Baixeras",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Salvador Aulet, 1, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186361"
+      },
+      {
+       "n": 32,
+       "tipus": "centres-educatius",
+       "name": "Institut Hospital del Mar FP Sanitària",
+       "info": "1,10 km · 13–16 min caminant · 25–35 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Passeig de Circumval·lació, 8, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188041"
+      },
+      {
+       "n": 33,
+       "tipus": "centres-educatius",
+       "name": "Escola Parc de la Ciutadella",
+       "info": "2,60 km · 31–39 min caminant · 40–60 min amb pauses · circular",
+       "address": "Passeig de Circumval.lació, 5, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186364"
+      },
+      {
+       "n": 34,
+       "tipus": "centres-educatius",
+       "name": "CFA Barceloneta",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Balboa, 11, Barcelona",
+       "desc": "Centre públic de formació de persones adultes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189667"
+      },
+      {
+       "n": 35,
+       "tipus": "centres-educatius",
+       "name": "Institut Joan Salvat i Papasseit",
+       "info": "1,90 km · 23–29 min caminant · 35–50 min amb pauses · circular",
+       "address": "Passeig Salvat Papasseit, s/n, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188019"
+      },
+      {
+       "n": 36,
+       "tipus": "centres-educatius",
+       "name": "Institut de Química i Biotecnologia de Barcelona",
+       "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+       "address": "Passeig Salvat Papasseit, s/n, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188024"
+      },
+      {
+       "n": 37,
+       "tipus": "centres-educatius",
+       "name": "Escola Alexandre Galí",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Passeig Marítim, s/n, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188355"
+      },
+      {
+       "n": 38,
+       "tipus": "centres-educatius",
+       "name": "Escola Mediterrània",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Passeig Marítim de la Barceloneta, 5, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189347"
+      },
+      {
+       "n": 39,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol La Mar",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Andrea Dòria, 40, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189054"
+      }
+     ]
+    },
+    {
+     "id": "eixample-1",
+     "title": "Eixample · rutes 1 a 10",
+     "district": "Eixample",
+     "maps": [
+      {
+       "mid": "18KgxLgLzKFP3aPSDPEvBojkHHKI7jyE",
+       "title": "Barcelona · Eixample · centres educatius (1/5)",
+       "ll": "41.4044,2.1770",
+       "z": 14,
+       "label": "Eixample: rutes 1 a 10"
+      }
+     ],
+     "routes": [
+      {
+       "n": 1,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Leonor Serrano",
+       "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Cartagena, 157-159, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190778"
+      },
+      {
+       "n": 2,
+       "tipus": "centres-educatius",
+       "name": "Escola dels Encants",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Consell de Cent, 556-560, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189986"
+      },
+      {
+       "n": 3,
+       "tipus": "centres-educatius",
+       "name": "Escola Gaia",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Consell de Cent, 550, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190486"
+      },
+      {
+       "n": 4,
+       "tipus": "centres-educatius",
+       "name": "Institut Angeleta Ferrer",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Marina, 193-195, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189766"
+      },
+      {
+       "n": 5,
+       "tipus": "centres-educatius",
+       "name": "Escola Ramon Llull",
+       "info": "1,40 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+       "address": "Avinguda Diagonal, 275, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186379"
+      },
+      {
+       "n": 6,
+       "tipus": "centres-educatius",
+       "name": "Escola Tabor",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Cartagena, 231-239, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188653"
+      },
+      {
+       "n": 7,
+       "tipus": "centres-educatius",
+       "name": "Institut d'FP Sanitària Sant Pau",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Lepant, 350, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190967"
+      },
+      {
+       "n": 8,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Barrufets",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer de la Marina, 356, interior, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188995"
+      },
+      {
+       "n": 9,
+       "tipus": "centres-educatius",
+       "name": "Escola Fructuós Gelabert",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Sardenya, 368, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189744"
+      },
+      {
+       "n": 10,
+       "tipus": "centres-educatius",
+       "name": "Escola Municipal de Música Eixample",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Sardenya, 368-378, Barcelona",
+       "desc": "Escola pública de música.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189368"
+      }
+     ]
+    },
+    {
+     "id": "eixample-2",
+     "title": "Eixample · rutes 11 a 20",
+     "district": "Eixample",
+     "maps": [
+      {
+       "mid": "1FwV1OsOHcD_YHkUU35cyT2ufxCe2igo",
+       "title": "Barcelona · Eixample · centres educatius (2/5)",
+       "ll": "41.4001,2.1593",
+       "z": 14,
+       "label": "Eixample: rutes 11 a 20"
+      }
+     ],
+     "routes": [
+      {
+       "n": 11,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol La Fassina",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Nàpols, 244, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190137"
+      },
+      {
+       "n": 12,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola Sicília",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Sicília, 249, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190847"
+      },
+      {
+       "n": 13,
+       "tipus": "centres-educatius",
+       "name": "Escola 9 Graons",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Roger de Flor, 217-219, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190484"
+      },
+      {
+       "n": 14,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Marina",
+       "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer de la Marina, 347, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190410"
+      },
+      {
+       "n": 15,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Casa dels Nens",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Roger de Llúria, 132, interior, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190408"
+      },
+      {
+       "n": 16,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola Eixample",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer València, 252, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190819"
+      },
+      {
+       "n": 17,
+       "tipus": "centres-educatius",
+       "name": "Institut Poeta Maragall",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Provença, 187, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187095"
+      },
+      {
+       "n": 18,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola Londres",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Comte d'Urgell, 262, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190851"
+      },
+      {
+       "n": 19,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Londres",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Londres, 56-58, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190049"
+      },
+      {
+       "n": 20,
+       "tipus": "centres-educatius",
+       "name": "Escola Mallorca",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Londres, 64, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186419"
+      }
+     ]
+    },
+    {
+     "id": "eixample-3",
+     "title": "Eixample · rutes 21 a 30",
+     "district": "Eixample",
+     "maps": [
+      {
+       "mid": "1N8llL5sfPgcB-KyZQEpEoeq5xSYDjr8",
+       "title": "Barcelona · Eixample · centres educatius (3/5)",
+       "ll": "41.3856,2.1502",
+       "z": 14,
+       "label": "Eixample: rutes 21 a 30"
+      }
+     ],
+     "routes": [
+      {
+       "n": 21,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola del Treball",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Comte d'Urgell, 187, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187182"
+      },
+      {
+       "n": 22,
+       "tipus": "centres-educatius",
+       "name": "EA La Industrial",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Comte d'Urgell, 187, Barcelona",
+       "desc": "Escola d'art pública.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188623"
+      },
+      {
+       "n": 23,
+       "tipus": "centres-educatius",
+       "name": "CFA Palau de Mar",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Cristóbal de Moura, 177-179, Barcelona",
+       "desc": "Centre públic de formació de persones adultes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189582"
+      },
+      {
+       "n": 24,
+       "tipus": "centres-educatius",
+       "name": "CFA Can Batlló",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Viladomat, 262, Barcelona",
+       "desc": "Centre públic de formació de persones adultes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189418"
+      },
+      {
+       "n": 25,
+       "tipus": "centres-educatius",
+       "name": "Escola Entença",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Provença, 11 (Recinte de La Model), Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190476"
+      },
+      {
+       "n": 26,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola Xirinacs",
+       "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Entença, 155, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190897"
+      },
+      {
+       "n": 27,
+       "tipus": "centres-educatius",
+       "name": "Institut Viladomat",
+       "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Consell de Cent, 148-154, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190018"
+      },
+      {
+       "n": 28,
+       "tipus": "centres-educatius",
+       "name": "Escola Diputació",
+       "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Diputació, 112-116, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186410"
+      },
+      {
+       "n": 29,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Germanetes",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Comte Borrell, 159, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190838"
+      },
+      {
+       "n": 30,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal L'Arbret de l'Eixample",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Avinguda de Roma, 102-104, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190377"
+      }
+     ]
+    },
+    {
+     "id": "eixample-4",
+     "title": "Eixample · rutes 31 a 39",
+     "district": "Eixample",
+     "maps": [
+      {
+       "mid": "1oHLngXikP3Iz9auJJm9EhEX6nnckfOU",
+       "title": "Barcelona · Eixample · centres educatius (4/5)",
+       "ll": "41.3812,2.1581",
+       "z": 14,
+       "label": "Eixample: rutes 31 a 39"
+      }
+     ],
+     "routes": [
+      {
+       "n": 31,
+       "tipus": "centres-educatius",
+       "name": "Escola Els Llorers",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Avinguda de Roma, 98-100, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186408"
+      },
+      {
+       "n": 32,
+       "tipus": "centres-educatius",
+       "name": "Escola Auró",
+       "info": "1,50 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Mallorca, 106, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189261"
+      },
+      {
+       "n": 33,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal El Roure",
+       "info": "1,60 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Urgell, 145, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190370"
+      },
+      {
+       "n": 34,
+       "tipus": "centres-educatius",
+       "name": "CFA Pere Calders",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Calàbria, 66-76, Barcelona",
+       "desc": "Centre públic de formació de persones adultes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189710"
+      },
+      {
+       "n": 35,
+       "tipus": "centres-educatius",
+       "name": "Escola Joan Miró",
+       "info": "1,50 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Diputació, 21-23, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188615"
+      },
+      {
+       "n": 36,
+       "tipus": "centres-educatius",
+       "name": "Institut Ernest Lluch",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Diputació, 15, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188655"
+      },
+      {
+       "n": 37,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Els Tres Tombs",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Manso, 28 bis, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189645"
+      },
+      {
+       "n": 38,
+       "tipus": "centres-educatius",
+       "name": "Escola Aldana",
+       "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Aldana, 1, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190854"
+      },
+      {
+       "n": 39,
+       "tipus": "centres-educatius",
+       "name": "Escola Ferran Sunyer",
+       "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Viladomat, 2-8, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189259"
+      }
+     ]
+    },
+    {
+     "id": "eixample-5",
+     "title": "Eixample · rutes 40 a 48",
+     "district": "Eixample",
+     "maps": [
+      {
+       "mid": "17KIZBaH0pXGvHIGEB3xmNnMafVRxseU",
+       "title": "Barcelona · Eixample · centres educatius (5/5)",
+       "ll": "41.3899,2.1745",
+       "z": 14,
+       "label": "Eixample: rutes 40 a 48"
+      }
+     ],
+     "routes": [
+      {
+       "n": 40,
+       "tipus": "centres-educatius",
+       "name": "Institut Lluïsa Cura",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Ronda Sant Antoni, 19, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188625"
+      },
+      {
+       "n": 41,
+       "tipus": "centres-educatius",
+       "name": "Institut Jaume Balmes",
+       "info": "1,50 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Pau Claris, 121, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187035"
+      },
+      {
+       "n": 42,
+       "tipus": "centres-educatius",
+       "name": "Cons. de Música Municipal de Barcelona",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Bruc, 110, Barcelona",
+       "desc": "Conservatori públic de música.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188415"
+      },
+      {
+       "n": 43,
+       "tipus": "centres-educatius",
+       "name": "Escola de la Concepció",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Bruc, 102, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186388"
+      },
+      {
+       "n": 44,
+       "tipus": "centres-educatius",
+       "name": "Escola Carlit",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Roger de Flor, 162, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188797"
+      },
+      {
+       "n": 45,
+       "tipus": "centres-educatius",
+       "name": "Institut Fort Pius",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Ausias March, 78, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188576"
+      },
+      {
+       "n": 46,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol El Tren de Fort Pienc",
+       "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer de Ribes, 10-12, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189755"
+      },
+      {
+       "n": 47,
+       "tipus": "centres-educatius",
+       "name": "Cent.Sup.Música Escola Superior de Música de Catalunya",
+       "info": "1,60 km · 20–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Padilla, 155, Edifici L'Auditori, Barcelona",
+       "desc": "Centre públic d'ensenyaments artístics superiors de música.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189323"
+      },
+      {
+       "n": 48,
+       "tipus": "centres-educatius",
+       "name": "Escola Fort Pienc",
+       "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer d'Alí Bei, 75, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189253"
+      }
+     ]
+    },
+    {
+     "id": "sants-montjuic-1",
+     "title": "Sants-Montjuïc · rutes 1 a 9",
+     "district": "Sants-Montjuïc",
+     "maps": [
+      {
+       "mid": "1wOJdrJ-xOfTiBD9fQi9PCG_QmHQyxo8",
+       "title": "Barcelona · Sants-Montjuïc · centres educatius (1/6)",
+       "ll": "41.3758,2.1507",
+       "z": 14,
+       "label": "Sants-Montjuïc: rutes 1 a 9"
+      }
+     ],
+     "routes": [
+      {
+       "n": 1,
+       "tipus": "centres-educatius",
+       "name": "Institut Sants",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Dolors Batlle i Sunyer, 9-13, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187070"
+      },
+      {
+       "n": 2,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol municipal El Fil",
+       "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Nicaragua, 45, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190207"
+      },
+      {
+       "n": 3,
+       "tipus": "centres-educatius",
+       "name": "Escola Mossèn Jacint Verdaguer",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Lleida, 32, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186366"
+      },
+      {
+       "n": 4,
+       "tipus": "centres-educatius",
+       "name": "Llar d'infants La Gavina",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Concòrdia, 82, Barcelona",
+       "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189157"
+      },
+      {
+       "n": 5,
+       "tipus": "centres-educatius",
+       "name": "Cons.Sup.Dansa Institut del Teatre",
+       "info": "1,50 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+       "address": "Plaça Margarida Xirgu, s/n, Barcelona",
+       "desc": "Escola municipal de dansa.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189567"
+      },
+      {
+       "n": 6,
+       "tipus": "centres-educatius",
+       "name": "E.S.Art Dramat. de l'Institut del Teatre",
+       "info": "1,80 km · 21–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Plaça Margarida Xirgu, s/n, Barcelona",
+       "desc": "Centre públic d'ensenyaments artístics de l'Institut del Teatre.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188448"
+      },
+      {
+       "n": 7,
+       "tipus": "centres-educatius",
+       "name": "IESA Institut del Teatre",
+       "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Plaça Margarida Xirgu, s/n, Barcelona",
+       "desc": "Centre públic d'ensenyaments artístics de l'Institut del Teatre.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189528"
+      },
+      {
+       "n": 8,
+       "tipus": "centres-educatius",
+       "name": "Escola De Bosc de Montjuïc",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Avinguda Miramar, 7-9, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186838"
+      },
+      {
+       "n": 9,
+       "tipus": "centres-educatius",
+       "name": "Institut Bosc de Montjuïc",
+       "info": "1,50 km · 17–22 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Avinguda Miramar, s/n, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189344"
+      }
+     ]
+    },
+    {
+     "id": "sants-montjuic-2",
+     "title": "Sants-Montjuïc · rutes 10 a 18",
+     "district": "Sants-Montjuïc",
+     "maps": [
+      {
+       "mid": "1zRq6fLXVmD8xubmzn2LLOH6aVzBVnOY",
+       "title": "Barcelona · Sants-Montjuïc · centres educatius (2/6)",
+       "ll": "41.3671,2.1498",
+       "z": 14,
+       "label": "Sants-Montjuïc: rutes 10 a 18"
+      }
+     ],
+     "routes": [
+      {
+       "n": 10,
+       "tipus": "centres-educatius",
+       "name": "Escola Tres Pins",
+       "info": "1,80 km · 21–27 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Tres Pins, s/n, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188607"
+      },
+      {
+       "n": 11,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Forestier",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer II Jocs Mediterranis, s/n, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189059"
+      },
+      {
+       "n": 12,
+       "tipus": "centres-educatius",
+       "name": "Institut de l'Esport de Barcelona",
+       "info": "1,70 km · 20–26 min caminant · 30–45 min amb pauses · circular",
+       "address": "Avinguda Francesc Ferrer i Guàrdia, 16, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190814"
+      },
+      {
+       "n": 13,
+       "tipus": "centres-educatius",
+       "name": "Institut XXV Olimpíada",
+       "info": "1,80 km · 21–26 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Dàlia, s/n, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189147"
+      },
+      {
+       "n": 14,
+       "tipus": "centres-educatius",
+       "name": "Escola La Muntanyeta",
+       "info": "1,90 km · 23–29 min caminant · 35–50 min amb pauses · circular",
+       "address": "Carrer Montfar, 24, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187969"
+      },
+      {
+       "n": 15,
+       "tipus": "centres-educatius",
+       "name": "EFTE Catalana de Montjuïc",
+       "info": "1,80 km · 21–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Avinguda de l'Estadi, s/n, Barcelona",
+       "desc": "Centre públic d'ensenyaments esportius.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190006"
+      },
+      {
+       "n": 16,
+       "tipus": "centres-educatius",
+       "name": "Escola El Polvorí",
+       "info": "2,00 km · 24–30 min caminant · 35–50 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Camí del Polvorí, 8-10, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186368"
+      },
+      {
+       "n": 17,
+       "tipus": "centres-educatius",
+       "name": "HDA Hospital de Dia Pere Claver - HDA",
+       "info": "2,00 km · 24–30 min caminant · 35–50 min amb pauses · circular",
+       "address": "Carrer Mare de Déu del Port, 344, Barcelona",
+       "desc": "Hospital de dia.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189712"
+      },
+      {
+       "n": 18,
+       "tipus": "centres-educatius",
+       "name": "Escola Pau Vila",
+       "info": "1,40 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Font Florida, s/n, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188605"
+      }
+     ]
+    },
+    {
+     "id": "sants-montjuic-3",
+     "title": "Sants-Montjuïc · rutes 19 a 27",
+     "district": "Sants-Montjuïc",
+     "maps": [
+      {
+       "mid": "1d39mWteHG7pwIV6o0C0FsoE83oPgvvU",
+       "title": "Barcelona · Sants-Montjuïc · centres educatius (3/6)",
+       "ll": "41.3745,2.1426",
+       "z": 14,
+       "label": "Sants-Montjuïc: rutes 19 a 27"
+      }
+     ],
+     "routes": [
+      {
+       "n": 19,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Bellmunt",
+       "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Font Florida, s/n, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188997"
+      },
+      {
+       "n": 20,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol municipal Guinbó",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Olzinelles, 73, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190215"
+      },
+      {
+       "n": 21,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol L'Esquirol",
+       "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Noguera Pallaresa, 32, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189065"
+      },
+      {
+       "n": 22,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Pau",
+       "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Muntadas, 1, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189085"
+      },
+      {
+       "n": 23,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola Arts",
+       "info": "1,40 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Miquel Bleach, 24, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190773"
+      },
+      {
+       "n": 24,
+       "tipus": "centres-educatius",
+       "name": "Escola Gayarre",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Gayarre, 54-56, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186434"
+      },
+      {
+       "n": 25,
+       "tipus": "centres-educatius",
+       "name": "Escola Francesc Macià",
+       "info": "1,80 km · 21–27 min caminant · 30–45 min amb pauses · circular",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186422"
+      },
+      {
+       "n": 26,
+       "tipus": "centres-educatius",
+       "name": "Escola Pràctiques",
+       "info": "1,60 km · 20–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Guitard, 8, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186428"
+      },
+      {
+       "n": 27,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal El Timbal",
+       "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Guitard, 23, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190389"
+      }
+     ]
+    },
+    {
+     "id": "sants-montjuic-4",
+     "title": "Sants-Montjuïc · rutes 28 a 35",
+     "district": "Sants-Montjuïc",
+     "maps": [
+      {
+       "mid": "1U_d7d7eoCrueUzjbwGMfgv7aqbWuubY",
+       "title": "Barcelona · Sants-Montjuïc · centres educatius (4/6)",
+       "ll": "41.3758,2.1331",
+       "z": 14,
+       "label": "Sants-Montjuïc: rutes 28 a 35"
+      }
+     ],
+     "routes": [
+      {
+       "n": 28,
+       "tipus": "centres-educatius",
+       "name": "Escola Jaume I",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Melcior de Palau, 134-136, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186431"
+      },
+      {
+       "n": 29,
+       "tipus": "centres-educatius",
+       "name": "EOI Barcelona V",
+       "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Comtes de Bell-lloc, 86, Barcelona",
+       "desc": "Escola oficial d'idiomes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189698"
+      },
+      {
+       "n": 30,
+       "tipus": "centres-educatius",
+       "name": "Escola Barrufet",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Passatge Vapor Vell, 7, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188795"
+      },
+      {
+       "n": 31,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Els Gats",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Roger, 48, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190876"
+      },
+      {
+       "n": 32,
+       "tipus": "centres-educatius",
+       "name": "Escola Cal Maiol",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Sagunt, 92-94, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186426"
+      },
+      {
+       "n": 33,
+       "tipus": "centres-educatius",
+       "name": "Escola Cavall Bernat",
+       "info": "1,50 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Badal, 113, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188988"
+      },
+      {
+       "n": 34,
+       "tipus": "centres-educatius",
+       "name": "Escola Lluís Vives",
+       "info": "1,60 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Canalejas, 107, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186424"
+      },
+      {
+       "n": 35,
+       "tipus": "centres-educatius",
+       "name": "Institut Lluís Vives",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Canalejas, 107, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189039"
+      }
+     ]
+    },
+    {
+     "id": "sants-montjuic-5",
+     "title": "Sants-Montjuïc · rutes 36 a 43",
+     "district": "Sants-Montjuïc",
+     "maps": [
+      {
+       "mid": "1r3KYx2tKYbeaTI7PiLC5OnNHkVO8TYg",
+       "title": "Barcelona · Sants-Montjuïc · centres educatius (5/6)",
+       "ll": "41.3555,2.1404",
+       "z": 14,
+       "label": "Sants-Montjuïc: rutes 36 a 43"
+      }
+     ],
+     "routes": [
+      {
+       "n": 36,
+       "tipus": "centres-educatius",
+       "name": "Institut Lluís Domènech i Montaner",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Alumini, 48-82/cantonada c. Coure, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189278"
+      },
+      {
+       "n": 37,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol El Cotxet",
+       "info": "1,50 km · 17–22 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer del Platí, 8, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190098"
+      },
+      {
+       "n": 38,
+       "tipus": "centres-educatius",
+       "name": "Escola Ramon Casas",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer del Platí, 6, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186779"
+      },
+      {
+       "n": 39,
+       "tipus": "centres-educatius",
+       "name": "Institut Mare de Déu de la Mercè",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Motors, 122-130, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187521"
+      },
+      {
+       "n": 40,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola Enric Granados",
+       "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Passeig de la Zona Franca, 98, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190962"
+      },
+      {
+       "n": 41,
+       "tipus": "centres-educatius",
+       "name": "Escola Seat",
+       "info": "1,50 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Passatge d'Antonio Ruiz Villalba, 6, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188362"
+      },
+      {
+       "n": 42,
+       "tipus": "centres-educatius",
+       "name": "Escola Can Clos",
+       "info": "1,90 km · 23–28 min caminant · 35–50 min amb pauses · circular",
+       "address": "Carrer Pedrera del Mussol, 10-14, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186371"
+      },
+      {
+       "n": 43,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Niu d'Infants",
+       "info": "1,90 km · 23–29 min caminant · 35–50 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer de la Pedrera del Mussol, 10-14, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189079"
+      }
+     ]
+    },
+    {
+     "id": "sants-montjuic-6",
+     "title": "Sants-Montjuïc · rutes 44 a 51",
+     "district": "Sants-Montjuïc",
+     "maps": [
+      {
+       "mid": "1VJ6HxOo4LLM6tJn_RRQj9O6VCjAWcBI",
+       "title": "Barcelona · Sants-Montjuïc · centres educatius (6/6)",
+       "ll": "41.3647,2.1589",
+       "z": 13,
+       "label": "Sants-Montjuïc: rutes 44 a 51"
+      }
+     ],
+     "routes": [
+      {
+       "n": 44,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Collserola",
+       "info": "1,00 km · 12–15 min caminant · 20–35 min amb pauses · circular",
+       "address": "Carrer Mare de Déu del Port, 183 bis, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190132"
+      },
+      {
+       "n": 45,
+       "tipus": "centres-educatius",
+       "name": "Institut Montjuïc",
+       "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Cisell, 19, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187007"
+      },
+      {
+       "n": 46,
+       "tipus": "centres-educatius",
+       "name": "CFA Sants-Sant Raimon de Penyafort",
+       "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+       "address": "Passeig Zona Franca, 56, 2n, Barcelona",
+       "desc": "Centre públic de formació de persones adultes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189571"
+      },
+      {
+       "n": 47,
+       "tipus": "centres-educatius",
+       "name": "Escola Bàrkeno",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Cisell, 15, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186891"
+      },
+      {
+       "n": 48,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Nic",
+       "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+       "address": "Passeig de l'Exposició, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190015"
+      },
+      {
+       "n": 49,
+       "tipus": "centres-educatius",
+       "name": "Escola Poble-sec",
+       "info": "1,20 km · 15–19 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Passeig de l'Exposició, 1-3, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187327"
+      },
+      {
+       "n": 50,
+       "tipus": "centres-educatius",
+       "name": "Institut Consell de Cent",
+       "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Carrera, 25, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189287"
+      },
+      {
+       "n": 51,
+       "tipus": "centres-educatius",
+       "name": "Institut Obert de Catalunya",
+       "info": "1,20 km · 15–18 min caminant · 25–40 min amb pauses · circular",
+       "address": "Avinguda del Paral·lel, 71-73, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188957"
+      }
+     ]
+    },
+    {
+     "id": "les-corts-1",
+     "title": "Les Corts · rutes 1 a 9",
+     "district": "Les Corts",
+     "maps": [
+      {
+       "mid": "1q8UnX9WzWwcm9KxwOrgxuSqckJLlKYY",
+       "title": "Barcelona · Les Corts · centres educatius (1/2)",
+       "ll": "41.4851,2.1970",
+       "z": 10,
+       "label": "Les Corts: rutes 1 a 9"
+      }
+     ],
+     "routes": [
+      {
+       "n": 1,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Can Rosés",
+       "info": "1,40 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Déu i Mata, 57, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190904"
+      },
+      {
+       "n": 2,
+       "tipus": "centres-educatius",
+       "name": "HDA Hospital Clínic - HDA",
+       "info": "1,20 km · 14–18 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Villarroel, 170, escala 11, 3r., Barcelona",
+       "desc": "Hospital de dia.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189742"
+      },
+      {
+       "n": 3,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Can Bacardí",
+       "info": "1,70 km · 20–26 min caminant · 30–45 min amb pauses · circular",
+       "address": "Travessera de les Corts, 86-94, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189983"
+      },
+      {
+       "n": 4,
+       "tipus": "centres-educatius",
+       "name": "Escola Pau Romeva",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Pisuerga, 1, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189250"
+      },
+      {
+       "n": 5,
+       "tipus": "centres-educatius",
+       "name": "Institut Les Corts",
+       "info": "1,90 km · 22–28 min caminant · 30–50 min amb pauses · circular",
+       "address": "Travessera de les Corts, 131-159, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188017"
+      },
+      {
+       "n": 6,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola Tres Fonts de les Corts",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Eugeni d'Ors, 2, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190811"
+      },
+      {
+       "n": 7,
+       "tipus": "centres-educatius",
+       "name": "Escola Lavínia",
+       "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Fígols, 20-24, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188815"
+      },
+      {
+       "n": 8,
+       "tipus": "centres-educatius",
+       "name": "Llar d'infants Municipal Can Novell",
+       "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Evarist Arnús, 6, Barcelona",
+       "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190386"
+      },
+      {
+       "n": 9,
+       "tipus": "centres-educatius",
+       "name": "Escola Barcelona",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Joan Güell, 126, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187325"
+      }
+     ]
+    },
+    {
+     "id": "les-corts-2",
+     "title": "Les Corts · rutes 10 a 17",
+     "district": "Les Corts",
+     "maps": [
+      {
+       "mid": "1O2xbcxQ_kE7VHmVAENep4Ek8KiRYqVg",
+       "title": "Barcelona · Les Corts · centres educatius (2/2)",
+       "ll": "41.3869,2.1200",
+       "z": 13,
+       "label": "Les Corts: rutes 10 a 17"
+      }
+     ],
+     "routes": [
+      {
+       "n": 10,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Can Bruixa",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Vallespir, 198, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188993"
+      },
+      {
+       "n": 11,
+       "tipus": "centres-educatius",
+       "name": "Escola Duran i Bas",
+       "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Vallespir, 198, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186572"
+      },
+      {
+       "n": 12,
+       "tipus": "centres-educatius",
+       "name": "HDA Hospital de Dia de Les Corts i Sarrià-Sant Gervasi",
+       "info": "1,30 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Via Augusta, 364-372, 5a planta, Barcelona",
+       "desc": "Hospital de dia.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190126"
+      },
+      {
+       "n": 13,
+       "tipus": "centres-educatius",
+       "name": "CFA Les Corts",
+       "info": "1,40 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Doctor Ibáñez, 38, Barcelona",
+       "desc": "Centre públic de formació de persones adultes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189683"
+      },
+      {
+       "n": 14,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Xiroi",
+       "info": "1,20 km · 15–18 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer de Francesc Pedra, 1-3, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190426"
+      },
+      {
+       "n": 15,
+       "tipus": "centres-educatius",
+       "name": "Escola Ítaca",
+       "info": "1,50 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Numància, 140-158, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188645"
+      },
+      {
+       "n": 16,
+       "tipus": "centres-educatius",
+       "name": "Escola Anglesola",
+       "info": "1,80 km · 21–26 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Numància, 153-161, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190493"
+      },
+      {
+       "n": 17,
+       "tipus": "centres-educatius",
+       "name": "Institut Pedralbes",
+       "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Avinguda Esplugues, 40, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190529"
+      }
+     ]
+    },
+    {
+     "id": "sarria-sant-gervasi-1",
+     "title": "Sarrià-Sant Gervasi · rutes 1 a 8",
+     "district": "Sarrià-Sant Gervasi",
+     "maps": [
+      {
+       "mid": "1PPON2YXOFhLEM3_xq3e-kFkjvlUgjsQ",
+       "title": "Barcelona · Sarrià-Sant Gervasi · centres educatius (1/3)",
+       "ll": "41.4107,2.1057",
+       "z": 14,
+       "label": "Sarrià-Sant Gervasi: rutes 1 a 8"
+      }
+     ],
+     "routes": [
+      {
+       "n": 1,
+       "tipus": "centres-educatius",
+       "name": "Escola Els Xiprers",
+       "info": "1,90 km · 23–29 min caminant · 35–50 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Camí del Salze, 13, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188617"
+      },
+      {
+       "n": 2,
+       "tipus": "centres-educatius",
+       "name": "CEE Municipal Vil·la Joana",
+       "info": "1,90 km · 23–29 min caminant · 35–50 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Major del Rectoret, 2-16, Barcelona",
+       "desc": "Centre públic d'educació especial.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187284"
+      },
+      {
+       "n": 3,
+       "tipus": "centres-educatius",
+       "name": "Escola Nabí",
+       "info": "1,10 km · 13–17 min caminant · 25–35 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Reis Catòlics, 38, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188826"
+      },
+      {
+       "n": 4,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol municipal La Puput",
+       "info": "1,90 km · 22–28 min caminant · 30–50 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Reis Catòlics, 37, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190325"
+      },
+      {
+       "n": 5,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola Costa i Llobera",
+       "info": "1,90 km · 23–29 min caminant · 35–50 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Camí de la Capella de Can Caralleu, s/n, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190161"
+      },
+      {
+       "n": 6,
+       "tipus": "centres-educatius",
+       "name": "Escola Tàber",
+       "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer dels Esports, 9, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188838"
+      },
+      {
+       "n": 7,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Can Caralleu",
+       "info": "1,80 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer de Can Caralleu, 1, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190363"
+      },
+      {
+       "n": 8,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol L'Oreneta",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Passeig de Santa Eulàlia, 18, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189650"
+      }
+     ]
+    },
+    {
+     "id": "sarria-sant-gervasi-2",
+     "title": "Sarrià-Sant Gervasi · rutes 9 a 15",
+     "district": "Sarrià-Sant Gervasi",
+     "maps": [
+      {
+       "mid": "15vWmqyn_b_7IIPWSQBEX3aTncEeR6lg",
+       "title": "Barcelona · Sarrià-Sant Gervasi · centres educatius (2/3)",
+       "ll": "41.4087,2.1319",
+       "z": 13,
+       "label": "Sarrià-Sant Gervasi: rutes 9 a 15"
+      }
+     ],
+     "routes": [
+      {
+       "n": 9,
+       "tipus": "centres-educatius",
+       "name": "Escola Dolors Monserdà-Santapau",
+       "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Avinguda Vallvidrera, 9, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186373"
+      },
+      {
+       "n": 10,
+       "tipus": "centres-educatius",
+       "name": "ESDAPC Esc.Sup.de Disseny i Arts Plàstiques de Catalunya",
+       "info": "1,30 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer de la Ciutat de Balaguer, 17, Barcelona",
+       "desc": "Escola superior pública de disseny i arts plàstiques.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190199"
+      },
+      {
+       "n": 11,
+       "tipus": "centres-educatius",
+       "name": "EA Llotja",
+       "info": "1,20 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Ciutat de Balaguer, 17, Barcelona",
+       "desc": "Escola d'art pública.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187238"
+      },
+      {
+       "n": 12,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola Projecte",
+       "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Avinguda Tibidabo, 16, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190867"
+      },
+      {
+       "n": 13,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol El Tramvia Blau",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Plaça d'Alfonso Comín, 15, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190109"
+      },
+      {
+       "n": 14,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol El Putxet",
+       "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Marmellà, 13, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190113"
+      },
+      {
+       "n": 15,
+       "tipus": "centres-educatius",
+       "name": "Institut Josep Serrat i Bonastre",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Marquès de Santa Anna, 4, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187511"
+      }
+     ]
+    },
+    {
+     "id": "sarria-sant-gervasi-3",
+     "title": "Sarrià-Sant Gervasi · rutes 16 a 22",
+     "district": "Sarrià-Sant Gervasi",
+     "maps": [
+      {
+       "mid": "1img2djsPxCC6p6PG658S0ivmNi1G5qc",
+       "title": "Barcelona · Sarrià-Sant Gervasi · centres educatius (3/3)",
+       "ll": "41.3999,2.1342",
+       "z": 13,
+       "label": "Sarrià-Sant Gervasi: rutes 16 a 22"
+      }
+     ],
+     "routes": [
+      {
+       "n": 16,
+       "tipus": "centres-educatius",
+       "name": "Institut Montserrat",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Copèrnic, 84, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187113"
+      },
+      {
+       "n": 17,
+       "tipus": "centres-educatius",
+       "name": "Escola Poeta Foix",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Balmes, 298, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186376"
+      },
+      {
+       "n": 18,
+       "tipus": "centres-educatius",
+       "name": "EOI Barcelona III",
+       "info": "1,40 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+       "address": "Avinguda de la Riera de Cassoles, 23-27, Barcelona",
+       "desc": "Escola oficial d'idiomes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189587"
+      },
+      {
+       "n": 19,
+       "tipus": "centres-educatius",
+       "name": "Institut Menéndez y Pelayo",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Via Augusta, 140, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187122"
+      },
+      {
+       "n": 20,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Can Canet",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Canet, 6-8, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190134"
+      },
+      {
+       "n": 21,
+       "tipus": "centres-educatius",
+       "name": "Escola Orlandai",
+       "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Domínguez Miralles, 1, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188828"
+      },
+      {
+       "n": 22,
+       "tipus": "centres-educatius",
+       "name": "Esc. de Música Municipal Can Ponsic",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Domínguez Miralles, s/n, Barcelona",
+       "desc": "Escola pública de música.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189546"
+      }
+     ]
+    },
+    {
+     "id": "gracia-1",
+     "title": "Gràcia · rutes 1 a 10",
+     "district": "Gràcia",
+     "maps": [
+      {
+       "mid": "1eR1sMZz28DLv8T-gPBPtCjM45O_ezqA",
+       "title": "Barcelona · Gràcia · centres educatius (1/3)",
+       "ll": "41.4121,2.1555",
+       "z": 13,
+       "label": "Gràcia: rutes 1 a 10"
+      }
+     ],
+     "routes": [
+      {
+       "n": 1,
+       "tipus": "centres-educatius",
+       "name": "Escola Sagrada Família Gràcia",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Sardenya, 339-345, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188836"
+      },
+      {
+       "n": 2,
+       "tipus": "centres-educatius",
+       "name": "Institut La Sedeta",
+       "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Indústria, 67-73, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188526"
+      },
+      {
+       "n": 3,
+       "tipus": "centres-educatius",
+       "name": "Escola La Sedeta",
+       "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Indústria, 67-73, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188500"
+      },
+      {
+       "n": 4,
+       "tipus": "centres-educatius",
+       "name": "Institut Montserrat Roig",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Pau Alsina, 25, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189142"
+      },
+      {
+       "n": 5,
+       "tipus": "centres-educatius",
+       "name": "Escola Josep Maria de Sagarra",
+       "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+       "address": "Passeig Vall d'Hebron, 64-70, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186450"
+      },
+      {
+       "n": 6,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Galatea",
+       "info": "1,80 km · 21–27 min caminant · 30–45 min amb pauses · circular",
+       "address": "Avinguda de Vallcarca, 229, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190128"
+      },
+      {
+       "n": 7,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Trencadís",
+       "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+       "address": "Travessera de Dalt, 94-98, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190467"
+      },
+      {
+       "n": 8,
+       "tipus": "centres-educatius",
+       "name": "Escola Baldiri Reixac",
+       "info": "1,20 km · 15–18 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Olot, s/n (Parc Güell), Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186442"
+      },
+      {
+       "n": 9,
+       "tipus": "centres-educatius",
+       "name": "Escola Turó del Cargol",
+       "info": "1,20 km · 14–18 min caminant · 25–40 min amb pauses · circular",
+       "address": "Avinguda Coll de Portell, 56, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188801"
+      },
+      {
+       "n": 10,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol El Gat Negre",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Camí de Can Mora, 13, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190218"
+      }
+     ]
+    },
+    {
+     "id": "gracia-2",
+     "title": "Gràcia · rutes 11 a 20",
+     "district": "Gràcia",
+     "maps": [
+      {
+       "mid": "1SggISsbSbm_OfCARxxa7Bk8O7g1spc8",
+       "title": "Barcelona · Gràcia · centres educatius (2/3)",
+       "ll": "41.4094,2.1471",
+       "z": 14,
+       "label": "Gràcia: rutes 11 a 20"
+      }
+     ],
+     "routes": [
+      {
+       "n": 11,
+       "tipus": "centres-educatius",
+       "name": "Escola Montseny",
+       "info": "1,90 km · 23–29 min caminant · 35–50 min amb pauses · circular",
+       "address": "Carrer Torrent del Remei, 2-10, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186448"
+      },
+      {
+       "n": 12,
+       "tipus": "centres-educatius",
+       "name": "Escola Mas Falcó",
+       "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Avinguda Vallcarca, 220, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186788"
+      },
+      {
+       "n": 13,
+       "tipus": "centres-educatius",
+       "name": "Institut Vallcarca",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Avinguda Vallcarca, 200-222, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190021"
+      },
+      {
+       "n": 14,
+       "tipus": "centres-educatius",
+       "name": "CEE Lexia",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Gomis, 102-104, Barcelona",
+       "desc": "Centre públic d'educació especial.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190985"
+      },
+      {
+       "n": 15,
+       "tipus": "centres-educatius",
+       "name": "Escola La Farigola de Vallcarca",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Sant Camil, 31, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186446"
+      },
+      {
+       "n": 16,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol La Fontana",
+       "info": "1,20 km · 14–18 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Gran de Gràcia, 123, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189052"
+      },
+      {
+       "n": 17,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Sant Medir",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Santa Rosa, 7, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190088"
+      },
+      {
+       "n": 18,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Enxaneta",
+       "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Jaén, 22, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190442"
+      },
+      {
+       "n": 19,
+       "tipus": "centres-educatius",
+       "name": "Escola Reina Violant",
+       "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Trilla, 18, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186894"
+      },
+      {
+       "n": 20,
+       "tipus": "centres-educatius",
+       "name": "CFA Rius i Taulet",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Avinguda de la Riera de Cassoles, 23-27, Barcelona",
+       "desc": "Centre públic de formació de persones adultes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189670"
+      }
+     ]
+    },
+    {
+     "id": "gracia-3",
+     "title": "Gràcia · rutes 21 a 30",
+     "district": "Gràcia",
+     "maps": [
+      {
+       "mid": "1gMuunvWHEA6L1kb6s2h7aASMrGuErtk",
+       "title": "Barcelona · Gràcia · centres educatius (3/3)",
+       "ll": "41.4033,2.1560",
+       "z": 14,
+       "label": "Gràcia: rutes 21 a 30"
+      }
+     ],
+     "routes": [
+      {
+       "n": 21,
+       "tipus": "centres-educatius",
+       "name": "Escola Rius i Taulet",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Plaça de Ferran Lesseps, 19, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186438"
+      },
+      {
+       "n": 22,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Gràcia",
+       "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Maignon, s/n, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189768"
+      },
+      {
+       "n": 23,
+       "tipus": "centres-educatius",
+       "name": "Escola Pau Casals-Gràcia",
+       "info": "1,40 km · 16–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Providència, 134, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188647"
+      },
+      {
+       "n": 24,
+       "tipus": "centres-educatius",
+       "name": "Escola Teixidores de Gràcia",
+       "info": "1,40 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Encarnació, 61, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190490"
+      },
+      {
+       "n": 25,
+       "tipus": "centres-educatius",
+       "name": "Escola l'Univers",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Bailèn, 225-231, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189988"
+      },
+      {
+       "n": 26,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol municipal Petit Univers",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Quevedo, 14-21, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190480"
+      },
+      {
+       "n": 27,
+       "tipus": "centres-educatius",
+       "name": "Escola Patronat Domènech",
+       "info": "1,60 km · 20–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Sant Pere Màrtir, 1, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186899"
+      },
+      {
+       "n": 28,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Caspolino",
+       "info": "1,60 km · 20–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Neptú, 6-12, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190447"
+      },
+      {
+       "n": 29,
+       "tipus": "centres-educatius",
+       "name": "Escola Josep Maria Jujol",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer riera Sant Miquel, 41-45, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188631"
+      },
+      {
+       "n": 30,
+       "tipus": "centres-educatius",
+       "name": "Institut Vila de Gràcia",
+       "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Riera de Sant Miquel, 58-62, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188969"
+      }
+     ]
+    },
+    {
+     "id": "horta-guinardo-1",
+     "title": "Horta-Guinardó · rutes 1 a 9",
+     "district": "Horta-Guinardó",
+     "maps": [
+      {
+       "mid": "1Ljl-_w22JtViCy-ftW44hFoF4mJIkSk",
+       "title": "Barcelona · Horta-Guinardó · centres educatius (1/6)",
+       "ll": "41.4010,1.8828",
+       "z": 9,
+       "label": "Horta-Guinardó: rutes 1 a 9"
+      }
+     ],
+     "routes": [
+      {
+       "n": 1,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola Coves d'en Cimany",
+       "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Coves d'en Cimany, 42-54, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190799"
+      },
+      {
+       "n": 2,
+       "tipus": "centres-educatius",
+       "name": "Institut d'FP Sanitària Vall d'Hebron",
+       "info": "1,30 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+       "address": "Passeig de la Vall d'Hebron, 93-95, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190947"
+      },
+      {
+       "n": 3,
+       "tipus": "centres-educatius",
+       "name": "Institut Teresa Pàmies",
+       "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+       "address": "Travessera de Gràcia, 357, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187976"
+      },
+      {
+       "n": 4,
+       "tipus": "centres-educatius",
+       "name": "Escola de les Aigües",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Sardenya, 420, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188518"
+      },
+      {
+       "n": 5,
+       "tipus": "centres-educatius",
+       "name": "Escola Mas Casanovas",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Mas Casanovas, 55, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186723"
+      },
+      {
+       "n": 6,
+       "tipus": "centres-educatius",
+       "name": "Escola Estel-Guinardó",
+       "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Telegraf, 58, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188985"
+      },
+      {
+       "n": 7,
+       "tipus": "centres-educatius",
+       "name": "Escola Torrent d'en Melis",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Varsòvia, 161, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188506"
+      },
+      {
+       "n": 8,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Montserrat",
+       "info": "1,30 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Gènova, 2 bis, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189071"
+      },
+      {
+       "n": 9,
+       "tipus": "centres-educatius",
+       "name": "Escola del Mar",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Gènova, 12, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186974"
+      }
+     ]
+    },
+    {
+     "id": "horta-guinardo-2",
+     "title": "Horta-Guinardó · rutes 10 a 18",
+     "district": "Horta-Guinardó",
+     "maps": [
+      {
+       "mid": "1qOjqfDgCgKH0RRWwgNWIVZMXusBcQxU",
+       "title": "Barcelona · Horta-Guinardó · centres educatius (2/6)",
+       "ll": "41.4213,2.1650",
+       "z": 14,
+       "label": "Horta-Guinardó: rutes 10 a 18"
+      }
+     ],
+     "routes": [
+      {
+       "n": 10,
+       "tipus": "centres-educatius",
+       "name": "CFA Guinardó",
+       "info": "1,40 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+       "address": "Avinguda Mare de Déu de Montserrat, 78, Barcelona",
+       "desc": "Centre públic de formació de persones adultes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189706"
+      },
+      {
+       "n": 11,
+       "tipus": "centres-educatius",
+       "name": "Institut Joan Brossa",
+       "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189399"
+      },
+      {
+       "n": 12,
+       "tipus": "centres-educatius",
+       "name": "EOI Barcelona-Guinardó",
+       "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Avinguda Mare de Déu de Montserrat, 78-84, Barcelona",
+       "desc": "Escola oficial d'idiomes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190355"
+      },
+      {
+       "n": 13,
+       "tipus": "centres-educatius",
+       "name": "Institut Ferran Tallada",
+       "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Gran Vista, 54, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187473"
+      },
+      {
+       "n": 14,
+       "tipus": "centres-educatius",
+       "name": "Escola Font d'en Fargas",
+       "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Passeig Font d'En Fargas, 65, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186578"
+      },
+      {
+       "n": 15,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Tres Turons",
+       "info": "1,80 km · 21–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Descans, 4-8, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190365"
+      },
+      {
+       "n": 16,
+       "tipus": "centres-educatius",
+       "name": "Escola Heura",
+       "info": "1,60 km · 20–24 min caminant · 30–45 min amb pauses · circular",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188840"
+      },
+      {
+       "n": 17,
+       "tipus": "centres-educatius",
+       "name": "Escola Torrent de Can Carabassa",
+       "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Llobregós, 17-23, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189387"
+      },
+      {
+       "n": 18,
+       "tipus": "centres-educatius",
+       "name": "Esc. de Música Municipal Can Fargues",
+       "info": "1,50 km · 17–22 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Avinguda de Frederic Rahola, 2-8, Barcelona",
+       "desc": "Escola pública de música.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190482"
+      }
+     ]
+    },
+    {
+     "id": "horta-guinardo-3",
+     "title": "Horta-Guinardó · rutes 19 a 27",
+     "district": "Horta-Guinardó",
+     "maps": [
+      {
+       "mid": "1ROuI7w65CuBWCLe88_mzQ3MzlzFzR-E",
+       "title": "Barcelona · Horta-Guinardó · centres educatius (3/6)",
+       "ll": "41.4941,2.0939",
+       "z": 11,
+       "label": "Horta-Guinardó: rutes 19 a 27"
+      }
+     ],
+     "routes": [
+      {
+       "n": 19,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Cargol",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Mossèn Josep Bundó, 6, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189030"
+      },
+      {
+       "n": 20,
+       "tipus": "centres-educatius",
+       "name": "Escola Àngels Garriga",
+       "info": "2,00 km · 24–30 min caminant · 35–50 min amb pauses · circular",
+       "address": "Carrer Gallecs, 22, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188663"
+      },
+      {
+       "n": 21,
+       "tipus": "centres-educatius",
+       "name": "Escola Pit-Roig",
+       "info": "1,90 km · 23–29 min caminant · 35–50 min amb pauses · circular",
+       "address": "Carrer Aguilar, 4, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188832"
+      },
+      {
+       "n": 22,
+       "tipus": "centres-educatius",
+       "name": "Escola Arc Iris",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Arc de Sant Martí, 78, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186950"
+      },
+      {
+       "n": 23,
+       "tipus": "centres-educatius",
+       "name": "Institut Francisco de Goya",
+       "info": "1,10 km · 14–17 min caminant · 25–35 min amb pauses · circular",
+       "address": "Carrer Garriga i Roca, 21, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189265"
+      },
+      {
+       "n": 24,
+       "tipus": "centres-educatius",
+       "name": "Escola Parc del Guinardó",
+       "info": "1,90 km · 23–29 min caminant · 35–50 min amb pauses · circular",
+       "address": "Carrer Garriga i Roca, s/n, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186979"
+      },
+      {
+       "n": 25,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Guinardó",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Teodor Llorente, 16-18, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190473"
+      },
+      {
+       "n": 26,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Teixonera",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Arenys, 83, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190911"
+      },
+      {
+       "n": 27,
+       "tipus": "centres-educatius",
+       "name": "C.Educ.Justícia Can Llupià",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer German Desvalls, 58-60, Barcelona",
+       "desc": "Centre educatiu de justícia juvenil.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190058"
+      }
+     ]
+    },
+    {
+     "id": "horta-guinardo-4",
+     "title": "Horta-Guinardó · rutes 28 a 36",
+     "district": "Horta-Guinardó",
+     "maps": [
+      {
+       "mid": "1sHLTI3JV9rCz0jOcUDVHbdf-3givHuA",
+       "title": "Barcelona · Horta-Guinardó · centres educatius (4/6)",
+       "ll": "41.4484,2.1167",
+       "z": 12,
+       "label": "Horta-Guinardó: rutes 28 a 36"
+      }
+     ],
+     "routes": [
+      {
+       "n": 28,
+       "tipus": "centres-educatius",
+       "name": "Institut de Formació Empresarial de Barcelona",
+       "info": "1,10 km · 13–16 min caminant · 25–35 min amb pauses · circular",
+       "address": "Avinguda Mare de Deu de Montserrat, 78, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190934"
+      },
+      {
+       "n": 29,
+       "tipus": "centres-educatius",
+       "name": "Escola Mare de Déu de Montserrat",
+       "info": "1,10 km · 13–17 min caminant · 25–35 min amb pauses · circular",
+       "address": "Carrer Natzaret, 83-85, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186444"
+      },
+      {
+       "n": 30,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Sant Genís",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Natzaret, 83, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190072"
+      },
+      {
+       "n": 31,
+       "tipus": "centres-educatius",
+       "name": "Institut Vall d'Hebron",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Passeig de la Vall d'Hebron, 93-95, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189263"
+      },
+      {
+       "n": 32,
+       "tipus": "centres-educatius",
+       "name": "URPIJ Hospital Universitari de la Vall d'Hebron - URPIJ",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Passeig de la Vall d'Hebron, 119-129, Barcelona",
+       "desc": "Unitat educativa d'un hospital.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190949"
+      },
+      {
+       "n": 33,
+       "tipus": "centres-educatius",
+       "name": "EOI Barcelona-Vall d'Hebron",
+       "info": "1,60 km · 20–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Avinguda del Jordà, 18, Barcelona",
+       "desc": "Escola oficial d'idiomes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188908"
+      },
+      {
+       "n": 34,
+       "tipus": "centres-educatius",
+       "name": "Institut Anna Gironella de Mundet",
+       "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Passeig Vall d'Hebron, s/n, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187004"
+      },
+      {
+       "n": 35,
+       "tipus": "centres-educatius",
+       "name": "CEE La Ginesta",
+       "info": "2,10 km · 25–32 min caminant · 35–50 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Passeig de la Vall d'Hebron, 171, Barcelona",
+       "desc": "Centre públic d'educació especial.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187468"
+      },
+      {
+       "n": 36,
+       "tipus": "centres-educatius",
+       "name": "Escola Baloo",
+       "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Harmonia, 37, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188661"
+      }
+     ]
+    },
+    {
+     "id": "horta-guinardo-5",
+     "title": "Horta-Guinardó · rutes 37 a 45",
+     "district": "Horta-Guinardó",
+     "maps": [
+      {
+       "mid": "1I9HFAiWAUX5CjLGHj66g1pJ_kPrGH_I",
+       "title": "Barcelona · Horta-Guinardó · centres educatius (5/6)",
+       "ll": "41.4325,2.1476",
+       "z": 14,
+       "label": "Horta-Guinardó: rutes 37 a 45"
+      }
+     ],
+     "routes": [
+      {
+       "n": 37,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol municipal L'Harmonia",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Harmonia, 37, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190322"
+      },
+      {
+       "n": 38,
+       "tipus": "centres-educatius",
+       "name": "Escola Els Pins",
+       "info": "2,10 km · 25–31 min caminant · 35–50 min amb pauses · circular",
+       "address": "Passeig Vall d'Hebron, 181, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188603"
+      },
+      {
+       "n": 39,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol L'Arboç",
+       "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Passeig Vall d'Hebrón, 171 (Llars Mundet), Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189061"
+      },
+      {
+       "n": 40,
+       "tipus": "centres-educatius",
+       "name": "Institut Narcís Monturiol",
+       "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Harmonia, s/n, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187118"
+      },
+      {
+       "n": 41,
+       "tipus": "centres-educatius",
+       "name": "AH Hospital Universitari de la Vall d'Hebron - AH",
+       "info": "1,80 km · 21–27 min caminant · 30–45 min amb pauses · circular",
+       "address": "Passeig de la Vall d'Hebron, 119-129, Barcelona",
+       "desc": "Aula hospitalària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189361"
+      },
+      {
+       "n": 42,
+       "tipus": "centres-educatius",
+       "name": "Escola Pau Casals",
+       "info": "1,80 km · 21–27 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Berruguete, 27, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187934"
+      },
+      {
+       "n": 43,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol L'Arquet",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Jorge Manrique, 12, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189591"
+      },
+      {
+       "n": 44,
+       "tipus": "centres-educatius",
+       "name": "CEE Folch i Camarasa",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Ventura Rodríguez, 14-16, Barcelona",
+       "desc": "Centre públic d'educació especial.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188556"
+      },
+      {
+       "n": 45,
+       "tipus": "centres-educatius",
+       "name": "Escola Mare Nostrum",
+       "info": "1,10 km · 14–17 min caminant · 25–35 min amb pauses · circular",
+       "address": "Passeig Valldaura, 12, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188078"
+      }
+     ]
+    },
+    {
+     "id": "horta-guinardo-6",
+     "title": "Horta-Guinardó · rutes 46 a 53",
+     "district": "Horta-Guinardó",
+     "maps": [
+      {
+       "mid": "17KrOI8AIjKA2G5ozSCKxWRFjk0jiUwU",
+       "title": "Barcelona · Horta-Guinardó · centres educatius (6/6)",
+       "ll": "41.4300,2.1560",
+       "z": 14,
+       "label": "Horta-Guinardó: rutes 46 a 53"
+      }
+     ],
+     "routes": [
+      {
+       "n": 46,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Valldaura",
+       "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+       "address": "Passeig Valldaura, 18, interior, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189663"
+      },
+      {
+       "n": 47,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Llar d'Infants",
+       "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Rectoria, 31, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189069"
+      },
+      {
+       "n": 48,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Tris-Tras",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Llobregós, 109, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189094"
+      },
+      {
+       "n": 49,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola Mirades",
+       "info": "1,30 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Farners, 60-72, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190808"
+      },
+      {
+       "n": 50,
+       "tipus": "centres-educatius",
+       "name": "CFA El Carmel",
+       "info": "1,90 km · 22–28 min caminant · 30–50 min amb pauses · circular",
+       "address": "Carrer Farnés, 54, Barcelona",
+       "desc": "Centre públic de formació de persones adultes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189703"
+      },
+      {
+       "n": 51,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Xarlot",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Pantà de Tremp, 66, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189137"
+      },
+      {
+       "n": 52,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Albí",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Bernat Bransi, 3-9, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190435"
+      },
+      {
+       "n": 53,
+       "tipus": "centres-educatius",
+       "name": "Escola El Carmel",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Llobregós, 154, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186589"
+      }
+     ]
+    },
+    {
+     "id": "nou-barris-1",
+     "title": "Nou Barris · rutes 1 a 10",
+     "district": "Nou Barris",
+     "maps": [
+      {
+       "mid": "1KMuW2w5yjIJrpMpoetCK3bi4QxJur2g",
+       "title": "Barcelona · Nou Barris · centres educatius (1/6)",
+       "ll": "41.4306,2.1811",
+       "z": 14,
+       "label": "Nou Barris: rutes 1 a 10"
+      }
+     ],
+     "routes": [
+      {
+       "n": 1,
+       "tipus": "centres-educatius",
+       "name": "CEE Pont del Dragó",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Sagrera, 179, Barcelona",
+       "desc": "Centre públic d'educació especial.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188628"
+      },
+      {
+       "n": 2,
+       "tipus": "centres-educatius",
+       "name": "Institut Manuel Carrasco i Formiguera",
+       "info": "1,70 km · 20–26 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Santa Fe, 2, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188973"
+      },
+      {
+       "n": 3,
+       "tipus": "centres-educatius",
+       "name": "Escola Timbaler del Bruc",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Arnau Oms, 4, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186472"
+      },
+      {
+       "n": 4,
+       "tipus": "centres-educatius",
+       "name": "Esc. de Música Municipal Nou Barris",
+       "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Manuel de Sancho, 15-17, Barcelona",
+       "desc": "Escola pública de música.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190044"
+      },
+      {
+       "n": 5,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola d'Hoteleria i Turisme de Barcelona",
+       "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Pintor Alsamora, 3-5, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188937"
+      },
+      {
+       "n": 6,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Can Dragó",
+       "info": "1,20 km · 14–18 min caminant · 25–40 min amb pauses · circular",
+       "address": "Avinguda Rio de Janeiro, 16, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190406"
+      },
+      {
+       "n": 7,
+       "tipus": "centres-educatius",
+       "name": "Institut Valldemossa",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Pintor Alsamora, 7-9, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187937"
+      },
+      {
+       "n": 8,
+       "tipus": "centres-educatius",
+       "name": "Escola Palma de Mallorca",
+       "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+       "address": "Passeig de la Ciutat de Mallorca, 31, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187932"
+      },
+      {
+       "n": 9,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Ciutat de Mallorca",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Deià, 12, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189647"
+      },
+      {
+       "n": 10,
+       "tipus": "centres-educatius",
+       "name": "Escola Calderón de la Barca",
+       "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Orduña, s/n, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186452"
+      }
+     ]
+    },
+    {
+     "id": "nou-barris-2",
+     "title": "Nou Barris · rutes 11 a 20",
+     "district": "Nou Barris",
+     "maps": [
+      {
+       "mid": "1MWib7WSKZ29KzGN9ia3eGwkvppdZal4",
+       "title": "Barcelona · Nou Barris · centres educatius (2/6)",
+       "ll": "41.4354,2.1691",
+       "z": 14,
+       "label": "Nou Barris: rutes 11 a 20"
+      }
+     ],
+     "routes": [
+      {
+       "n": 11,
+       "tipus": "centres-educatius",
+       "name": "CFA Madrid",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Deià, 28-38, Barcelona",
+       "desc": "Centre públic de formació de persones adultes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189677"
+      },
+      {
+       "n": 12,
+       "tipus": "centres-educatius",
+       "name": "Escola Splai",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Maladeta, 75-77, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188357"
+      },
+      {
+       "n": 13,
+       "tipus": "centres-educatius",
+       "name": "Institut Barcelona-Congrés",
+       "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Baró d'Esponellà, 1-15, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188045"
+      },
+      {
+       "n": 14,
+       "tipus": "centres-educatius",
+       "name": "Escola El Turó",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer de Peñalara, 19-55, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186470"
+      },
+      {
+       "n": 15,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Turó",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Aneto, 15, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190062"
+      },
+      {
+       "n": 16,
+       "tipus": "centres-educatius",
+       "name": "Institut Josep Pla",
+       "info": "1,90 km · 22–28 min caminant · 30–50 min amb pauses · circular",
+       "address": "Carrer Vall d'Ordesa, 24-34, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188940"
+      },
+      {
+       "n": 17,
+       "tipus": "centres-educatius",
+       "name": "CEE Josep Pla",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Passeig Fabra i Puig, 406, Barcelona",
+       "desc": "Centre públic d'educació especial.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188085"
+      },
+      {
+       "n": 18,
+       "tipus": "centres-educatius",
+       "name": "Escola Àgora",
+       "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Marne, 2, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186593"
+      },
+      {
+       "n": 19,
+       "tipus": "centres-educatius",
+       "name": "Inst-Esc Art. Oriol Martorell",
+       "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Artesania, 39-41, Barcelona",
+       "desc": "Institut escola públic.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189331"
+      },
+      {
+       "n": 20,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol L'Argimon",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Artesanía, 39-41, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189063"
+      }
+     ]
+    },
+    {
+     "id": "nou-barris-3",
+     "title": "Nou Barris · rutes 21 a 30",
+     "district": "Nou Barris",
+     "maps": [
+      {
+       "mid": "1v4zc6dmGTJ4s7ito_2DrYkIGrJpmMzc",
+       "title": "Barcelona · Nou Barris · centres educatius (3/6)",
+       "ll": "41.4446,2.1703",
+       "z": 14,
+       "label": "Nou Barris: rutes 21 a 30"
+      }
+     ],
+     "routes": [
+      {
+       "n": 21,
+       "tipus": "centres-educatius",
+       "name": "Escola Marinada",
+       "info": "1,60 km · 20–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Rambla Caçador, 17-19, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189338"
+      },
+      {
+       "n": 22,
+       "tipus": "centres-educatius",
+       "name": "HDA Hospital de Dia Nou Barris - HDA",
+       "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Almansa, 43-45, Barcelona",
+       "desc": "Hospital de dia.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190055"
+      },
+      {
+       "n": 23,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola Turó de Roquetes",
+       "info": "1,30 km · 16–19 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Alcàntara, 22, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190332"
+      },
+      {
+       "n": 24,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol El Torrent",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Alcàntara, 22, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190075"
+      },
+      {
+       "n": 25,
+       "tipus": "centres-educatius",
+       "name": "EA Deià",
+       "info": "2,00 km · 24–30 min caminant · 35–50 min amb pauses · circular",
+       "address": "Carrer Ignasi Agustí, 4, Barcelona",
+       "desc": "Escola d'art pública.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188873"
+      },
+      {
+       "n": 26,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Nenes i Nens",
+       "info": "1,90 km · 23–29 min caminant · 35–50 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Ignasi Agustí, 4, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189077"
+      },
+      {
+       "n": 27,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol El Vent",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Miguel Hernández, 20, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189037"
+      },
+      {
+       "n": 28,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola Canyelles",
+       "info": "1,90 km · 23–29 min caminant · 35–50 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Miguel Hernández, 11, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190964"
+      },
+      {
+       "n": 29,
+       "tipus": "centres-educatius",
+       "name": "CFA Canyelles",
+       "info": "2,00 km · 24–30 min caminant · 35–50 min amb pauses · circular",
+       "address": "Carrer Juan Ramón Jiménez, 14, Barcelona",
+       "desc": "Centre públic de formació de persones adultes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189353"
+      },
+      {
+       "n": 30,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola Antaviana",
+       "info": "1,00 km · 12–16 min caminant · 20–35 min amb pauses · circular",
+       "address": "Carrer Nou Barris, 12, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190496"
+      }
+     ]
+    },
+    {
+     "id": "nou-barris-4",
+     "title": "Nou Barris · rutes 31 a 40",
+     "district": "Nou Barris",
+     "maps": [
+      {
+       "mid": "1c9ATin-IjdDh7GGhXj-mB9KxKODZHWE",
+       "title": "Barcelona · Nou Barris · centres educatius (4/6)",
+       "ll": "41.4478,2.1829",
+       "z": 14,
+       "label": "Nou Barris: rutes 31 a 40"
+      }
+     ],
+     "routes": [
+      {
+       "n": 31,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol municipal Pla de Fornells",
+       "info": "1,80 km · 21–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Nou Barris, 14, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190211"
+      },
+      {
+       "n": 32,
+       "tipus": "centres-educatius",
+       "name": "Institut Tecnològic de Barcelona",
+       "info": "1,00 km · 11–14 min caminant · 20–35 min amb pauses · circular",
+       "address": "Carrer Aiguablava, 121, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190515"
+      },
+      {
+       "n": 33,
+       "tipus": "centres-educatius",
+       "name": "ESCRBC de Catalunya",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Aiguablava, 109-113, Barcelona",
+       "desc": "Escola superior pública de conservació i restauració de béns culturals.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188943"
+      },
+      {
+       "n": 34,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Torre del Rellotge",
+       "info": "2,00 km · 23–29 min caminant · 35–50 min amb pauses · circular",
+       "address": "Carrer Palamós, 70, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189091"
+      },
+      {
+       "n": 35,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola Trinitat Nova",
+       "info": "1,80 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Pedrosa, 16, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190501"
+      },
+      {
+       "n": 36,
+       "tipus": "centres-educatius",
+       "name": "Llar d'infants L'Airet",
+       "info": "1,20 km · 15–18 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Pedrosa, s/n, Barcelona",
+       "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189154"
+      },
+      {
+       "n": 37,
+       "tipus": "centres-educatius",
+       "name": "Escola Mercè Rodoreda",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Vesubi, 35, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188484"
+      },
+      {
+       "n": 38,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Colometa",
+       "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Avinguda Meridiana, 573, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190381"
+      },
+      {
+       "n": 39,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Ralet",
+       "info": "1,70 km · 20–26 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer de Joaquim Valls, 10, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189088"
+      },
+      {
+       "n": 40,
+       "tipus": "centres-educatius",
+       "name": "Escola Tibidabo",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Joaquim Valls, 10(Barriada Roquetes), Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186502"
+      }
+     ]
+    },
+    {
+     "id": "nou-barris-5",
+     "title": "Nou Barris · rutes 41 a 49",
+     "district": "Nou Barris",
+     "maps": [
+      {
+       "mid": "1Vxx6_6WmQjGytuuN09Em2heR-vH7UMQ",
+       "title": "Barcelona · Nou Barris · centres educatius (5/6)",
+       "ll": "41.4489,2.1784",
+       "z": 13,
+       "label": "Nou Barris: rutes 41 a 49"
+      }
+     ],
+     "routes": [
+      {
+       "n": 41,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola El Molí",
+       "info": "1,30 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Molí, 57, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190869"
+      },
+      {
+       "n": 42,
+       "tipus": "centres-educatius",
+       "name": "CFA Freire",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Marin, 55/Via Favència, 254, Barcelona",
+       "desc": "Centre públic de formació de persones adultes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188868"
+      },
+      {
+       "n": 43,
+       "tipus": "centres-educatius",
+       "name": "Escola Marta Mata",
+       "info": "1,20 km · 14–18 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Casals i Cuberó, s/n, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186481"
+      },
+      {
+       "n": 44,
+       "tipus": "centres-educatius",
+       "name": "CFA Prosperitat",
+       "info": "1,40 km · 16–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Joaquim Valls, 82, Barcelona",
+       "desc": "Centre públic de formació de persones adultes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189679"
+      },
+      {
+       "n": 45,
+       "tipus": "centres-educatius",
+       "name": "Institut Nou Barris",
+       "info": "1,50 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Badosa, 10-14, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187298"
+      },
+      {
+       "n": 46,
+       "tipus": "centres-educatius",
+       "name": "Escola Víctor Català",
+       "info": "1,30 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Font d'en Canyelles, 35, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186505"
+      },
+      {
+       "n": 47,
+       "tipus": "centres-educatius",
+       "name": "Escola Santiago Rusiñol",
+       "info": "1,50 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Passeig Valldaura, 261, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188080"
+      },
+      {
+       "n": 48,
+       "tipus": "centres-educatius",
+       "name": "Institut Flos i Calcat",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Avinguda Rio de Janeiro, 92, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188971"
+      },
+      {
+       "n": 49,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol La Muntanya",
+       "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Sant Feliu de Codines, 4, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189140"
+      }
+     ]
+    },
+    {
+     "id": "nou-barris-6",
+     "title": "Nou Barris · rutes 50 a 58",
+     "district": "Nou Barris",
+     "maps": [
+      {
+       "mid": "1RK3UGTKRx-1vrCWz0IfNHSuFcQKPCsM",
+       "title": "Barcelona · Nou Barris · centres educatius (6/6)",
+       "ll": "41.4378,2.1358",
+       "z": 11,
+       "label": "Nou Barris: rutes 50 a 58"
+      }
+     ],
+     "routes": [
+      {
+       "n": 50,
+       "tipus": "centres-educatius",
+       "name": "Institut Pablo R. Picasso",
+       "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Avinguda Escolapi Càncer, 8, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188047"
+      },
+      {
+       "n": 51,
+       "tipus": "centres-educatius",
+       "name": "AFA Ciutat Meridiana",
+       "info": "1,90 km · 23–29 min caminant · 35–50 min amb pauses · circular",
+       "address": "Carrer Perafita, 1-3, Barcelona",
+       "desc": "Centre públic de formació de persones adultes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189686"
+      },
+      {
+       "n": 52,
+       "tipus": "centres-educatius",
+       "name": "CEE El Nus",
+       "info": "1,20 km · 15–18 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Mare de Déu de Lorda, 25, Barcelona",
+       "desc": "Centre públic d'educació especial.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186754"
+      },
+      {
+       "n": 53,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Aqüeducte",
+       "info": "2,30 km · 28–35 min caminant · 40–55 min amb pauses · circular",
+       "address": "Carrer de Perafita, 48, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190329"
+      },
+      {
+       "n": 54,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola Ciutat Comtal",
+       "info": "2,10 km · 26–32 min caminant · 35–50 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Pujalt, 6-8, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190921"
+      },
+      {
+       "n": 55,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola Elisenda de Montcada",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Vallcivera, 1, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190923"
+      },
+      {
+       "n": 56,
+       "tipus": "centres-educatius",
+       "name": "Institut de Seguretat i Mobilitat de Barcelona Guineueta",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Artesania, 55, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190936"
+      },
+      {
+       "n": 57,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola Ferrer i Guàrdia",
+       "info": "1,90 km · 22–28 min caminant · 30–50 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Pedraforca, 5, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190925"
+      },
+      {
+       "n": 58,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola Mestre Morera",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Perafita, 48, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190931"
+      }
+     ]
+    },
+    {
+     "id": "sant-andreu-1",
+     "title": "Sant Andreu · rutes 1 a 9",
+     "district": "Sant Andreu",
+     "maps": [
+      {
+       "mid": "11zAO3nDwD_DlpiZ1-O6wMvI0qsew-Ok",
+       "title": "Barcelona · Sant Andreu · centres educatius (1/5)",
+       "ll": "41.4309,2.1911",
+       "z": 14,
+       "label": "Sant Andreu: rutes 1 a 9"
+      }
+     ],
+     "routes": [
+      {
+       "n": 1,
+       "tipus": "centres-educatius",
+       "name": "Esc. de Música Municipal Sant Andreu - Mestre Pich Santasusana",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Segadors, 2, Barcelona",
+       "desc": "Escola pública de música.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189363"
+      },
+      {
+       "n": 2,
+       "tipus": "centres-educatius",
+       "name": "CFA Pegaso",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Segadors, 2, 2n, Barcelona",
+       "desc": "Centre públic de formació de persones adultes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189557"
+      },
+      {
+       "n": 3,
+       "tipus": "centres-educatius",
+       "name": "Institut Martí Pous",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189996"
+      },
+      {
+       "n": 4,
+       "tipus": "centres-educatius",
+       "name": "Escola Segre",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Segre, 35, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190884"
+      },
+      {
+       "n": 5,
+       "tipus": "centres-educatius",
+       "name": "Escola Can Fabra",
+       "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer de Sant Adrià/c. del Segre, 34-56, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190119"
+      },
+      {
+       "n": 6,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal La Filadora",
+       "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Parellada, 25, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190437"
+      },
+      {
+       "n": 7,
+       "tipus": "centres-educatius",
+       "name": "Escola Turó Blau",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Gran de San Andreu, 2, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186913"
+      },
+      {
+       "n": 8,
+       "tipus": "centres-educatius",
+       "name": "Escola Congrés-Indians",
+       "info": "1,40 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Açores, 1, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189994"
+      },
+      {
+       "n": 9,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola Els 30 Passos",
+       "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Berenguer de Palou, 68, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190863"
+      }
+     ]
+    },
+    {
+     "id": "sant-andreu-2",
+     "title": "Sant Andreu · rutes 10 a 18",
+     "district": "Sant Andreu",
+     "maps": [
+      {
+       "mid": "1GU7cBPHF5HlPKfXGcbhQIwrGifF4Sbs",
+       "title": "Barcelona · Sant Andreu · centres educatius (2/5)",
+       "ll": "41.4200,2.1857",
+       "z": 14,
+       "label": "Sant Andreu: rutes 10 a 18"
+      }
+     ],
+     "routes": [
+      {
+       "n": 10,
+       "tipus": "centres-educatius",
+       "name": "Escola El Sagrer",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Costa Rica, s/n, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188951"
+      },
+      {
+       "n": 11,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol municipal Icària",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Costa Rica, 22, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190222"
+      },
+      {
+       "n": 12,
+       "tipus": "centres-educatius",
+       "name": "Escola L'Estel",
+       "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Felip II, 54, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188658"
+      },
+      {
+       "n": 13,
+       "tipus": "centres-educatius",
+       "name": "Escola Octavio Paz",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Mallorca, 659, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189238"
+      },
+      {
+       "n": 14,
+       "tipus": "centres-educatius",
+       "name": "Institut Dolors Aleu",
+       "info": "1,40 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+       "address": "Plaça Ferran Reyes, 2-3, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189342"
+      },
+      {
+       "n": 15,
+       "tipus": "centres-educatius",
+       "name": "Escola Emili Juncadella",
+       "info": "1,40 km · 16–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Juan de Garay, 12, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186456"
+      },
+      {
+       "n": 16,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Alchemika",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Sant Antoni Maria Claret, 358 bis, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190440"
+      },
+      {
+       "n": 17,
+       "tipus": "centres-educatius",
+       "name": "Escola Pompeu Fabra",
+       "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer d'Olesa, 19, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188650"
+      },
+      {
+       "n": 18,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal La Morera",
+       "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Cardenal Tedeschini, 24, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190527"
+      }
+     ]
+    },
+    {
+     "id": "sant-andreu-3",
+     "title": "Sant Andreu · rutes 19 a 26",
+     "district": "Sant Andreu",
+     "maps": [
+      {
+       "mid": "1nnZsUJcC9Fn8KDJG383hcIeVhDxKK08",
+       "title": "Barcelona · Sant Andreu · centres educatius (3/5)",
+       "ll": "41.4279,2.1833",
+       "z": 14,
+       "label": "Sant Andreu: rutes 19 a 26"
+      }
+     ],
+     "routes": [
+      {
+       "n": 19,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol El Parc de la Pegaso",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Portugal, 60, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189753"
+      },
+      {
+       "n": 20,
+       "tipus": "centres-educatius",
+       "name": "Institut Príncep de Viana",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Torroella de Montgrí, 6-18, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189042"
+      },
+      {
+       "n": 21,
+       "tipus": "centres-educatius",
+       "name": "Escola Doctor Ferran i Clua",
+       "info": "1,60 km · 20–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Manigua, 25-39, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188481"
+      },
+      {
+       "n": 22,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Manigua",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Garcilaso, 232, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190086"
+      },
+      {
+       "n": 23,
+       "tipus": "centres-educatius",
+       "name": "Institut L'Alzina",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Passatge Salvador Riera, s/n, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188463"
+      },
+      {
+       "n": 24,
+       "tipus": "centres-educatius",
+       "name": "Escola Pegaso",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Dublin, 5-15, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187396"
+      },
+      {
+       "n": 25,
+       "tipus": "centres-educatius",
+       "name": "Escola Mestre Enric Gibert i Camins",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Irlanda, 15/Vallès, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188586"
+      },
+      {
+       "n": 26,
+       "tipus": "centres-educatius",
+       "name": "Llar d'infants El Mar",
+       "info": "1,80 km · 21–26 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Castellbell, 1, Barcelona",
+       "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189162"
+      }
+     ]
+    },
+    {
+     "id": "sant-andreu-4",
+     "title": "Sant Andreu · rutes 27 a 34",
+     "district": "Sant Andreu",
+     "maps": [
+      {
+       "mid": "1R6FLKunVijsZHzZuWBYlEaekzGmHqtU",
+       "title": "Barcelona · Sant Andreu · centres educatius (4/5)",
+       "ll": "41.4412,2.1932",
+       "z": 14,
+       "label": "Sant Andreu: rutes 27 a 34"
+      }
+     ],
+     "routes": [
+      {
+       "n": 27,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol El Palomar",
+       "info": "1,90 km · 22–28 min caminant · 30–50 min amb pauses · circular",
+       "address": "Carrer Malats, 45, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189082"
+      },
+      {
+       "n": 28,
+       "tipus": "centres-educatius",
+       "name": "Institut Sagrera Sant Andreu",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Fernando Pessoa, 10, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190031"
+      },
+      {
+       "n": 29,
+       "tipus": "centres-educatius",
+       "name": "Escola La Maquinista",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer de Sao Paulo, 1-9, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190042"
+      },
+      {
+       "n": 30,
+       "tipus": "centres-educatius",
+       "name": "Escola Ignasi Iglésias",
+       "info": "1,60 km · 20–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Passeig Torras i Bages, 108, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186998"
+      },
+      {
+       "n": 31,
+       "tipus": "centres-educatius",
+       "name": "Escola Eulàlia Bota",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Fernando Pessoa, 59, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189576"
+      },
+      {
+       "n": 32,
+       "tipus": "centres-educatius",
+       "name": "Institut Dr. Puigvert",
+       "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+       "address": "Passeig de Santa Coloma, 46-54, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188917"
+      },
+      {
+       "n": 33,
+       "tipus": "centres-educatius",
+       "name": "Escola Baró de Viver",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Tucuman, 1, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186479"
+      },
+      {
+       "n": 34,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol El Caminet del Besòs",
+       "info": "1,20 km · 15–18 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Quito, 2, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189652"
+      }
+     ]
+    },
+    {
+     "id": "sant-andreu-5",
+     "title": "Sant Andreu · rutes 35 a 42",
+     "district": "Sant Andreu",
+     "maps": [
+      {
+       "mid": "1U6R8vGIi6zgHNvuDRTau4sdJgswMudk",
+       "title": "Barcelona · Sant Andreu · centres educatius (5/5)",
+       "ll": "41.4211,2.1991",
+       "z": 12,
+       "label": "Sant Andreu: rutes 35 a 42"
+      }
+     ],
+     "routes": [
+      {
+       "n": 35,
+       "tipus": "centres-educatius",
+       "name": "CFA Bon Pastor",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Sas, 35-39, locals 3, 4, 5 i 6, Barcelona",
+       "desc": "Centre públic de formació de persones adultes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189674"
+      },
+      {
+       "n": 36,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola El Til·ler",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Passeig de Mollerussa, 1, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190498"
+      },
+      {
+       "n": 37,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Les Quatre Torres",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer d'Augusto César Sandino, 9, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189775"
+      },
+      {
+       "n": 38,
+       "tipus": "centres-educatius",
+       "name": "Institut de Sostenibilitat i Medi Ambient de Barcelona",
+       "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Passeig Mollerussa, 71, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190891"
+      },
+      {
+       "n": 39,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol El Tren",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer de Palafrugell, 4, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189032"
+      },
+      {
+       "n": 40,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola Rec Comtal",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Via Barcino, 90, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190338"
+      },
+      {
+       "n": 41,
+       "tipus": "centres-educatius",
+       "name": "CFA Trinitat Vella",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer de la Madriguera, 38-42, Barcelona",
+       "desc": "Centre públic de formació de persones adultes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189402"
+      },
+      {
+       "n": 42,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola Tramuntana",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Guardiola i Feliu, 9, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190916"
+      }
+     ]
+    },
+    {
+     "id": "sant-marti-1",
+     "title": "Sant Martí · rutes 1 a 10",
+     "district": "Sant Martí",
+     "maps": [
+      {
+       "mid": "1FVLXl07S9IVXmfcMOufCSfdRRtyuw18",
+       "title": "Barcelona · Sant Martí · centres educatius (1/8)",
+       "ll": "41.4179,2.2059",
+       "z": 14,
+       "label": "Sant Martí: rutes 1 a 10"
+      }
+     ],
+     "routes": [
+      {
+       "n": 1,
+       "tipus": "centres-educatius",
+       "name": "Escola Joaquim Ruyra",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Llull, 377, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186775"
+      },
+      {
+       "n": 2,
+       "tipus": "centres-educatius",
+       "name": "Escola Concepción Arenal",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Cristobal de Moura, 240, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186514"
+      },
+      {
+       "n": 3,
+       "tipus": "centres-educatius",
+       "name": "Llar d'infants Cascavell",
+       "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Perpinyà, s/n, Barcelona",
+       "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189222"
+      },
+      {
+       "n": 4,
+       "tipus": "centres-educatius",
+       "name": "Escola Els Horts",
+       "info": "1,40 km · 16–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Prim, 217, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188486"
+      },
+      {
+       "n": 5,
+       "tipus": "centres-educatius",
+       "name": "Institut Salvador Seguí",
+       "info": "1,50 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Santander, 7-9, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188844"
+      },
+      {
+       "n": 6,
+       "tipus": "centres-educatius",
+       "name": "CFA La Verneda",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Almacelles, 1, Barcelona",
+       "desc": "Centre públic de formació de persones adultes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189692"
+      },
+      {
+       "n": 7,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol La Verneda de Sant Martí",
+       "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer de Josep Miret, 22, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189778"
+      },
+      {
+       "n": 8,
+       "tipus": "centres-educatius",
+       "name": "Escola L'Arc de Sant Martí",
+       "info": "1,60 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Almacelles, 1-11, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186476"
+      },
+      {
+       "n": 9,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Margalló",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Concili de Trento, 249, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190400"
+      },
+      {
+       "n": 10,
+       "tipus": "centres-educatius",
+       "name": "Escola La Palmera",
+       "info": "1,50 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Concili de Trento, 253, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188492"
+      }
+     ]
+    },
+    {
+     "id": "sant-marti-2",
+     "title": "Sant Martí · rutes 11 a 20",
+     "district": "Sant Martí",
+     "maps": [
+      {
+       "mid": "1QelyCUaL9y5_Orl099U49zhqMLKtoZM",
+       "title": "Barcelona · Sant Martí · centres educatius (2/8)",
+       "ll": "41.4214,2.2078",
+       "z": 14,
+       "label": "Sant Martí: rutes 11 a 20"
+      }
+     ],
+     "routes": [
+      {
+       "n": 11,
+       "tipus": "centres-educatius",
+       "name": "Institut Bernat Metge",
+       "info": "1,80 km · 21–27 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Menorca, 55, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187100"
+      },
+      {
+       "n": 12,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol municipal El Gronxador",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Rambla Prim, 215, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190209"
+      },
+      {
+       "n": 13,
+       "tipus": "centres-educatius",
+       "name": "Llar d'infants El Vuit",
+       "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+       "address": "Via Trajana, 24, Barcelona",
+       "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189167"
+      },
+      {
+       "n": 14,
+       "tipus": "centres-educatius",
+       "name": "EOI Barcelona IV",
+       "info": "1,60 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Empordà, s/n, Barcelona",
+       "desc": "Escola oficial d'idiomes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189695"
+      },
+      {
+       "n": 15,
+       "tipus": "centres-educatius",
+       "name": "Escola La Pau",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Extremadura, 15, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186510"
+      },
+      {
+       "n": 16,
+       "tipus": "centres-educatius",
+       "name": "CFA La Pau",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Pere Vergès, 1, 4t., Barcelona",
+       "desc": "Centre públic de formació de persones adultes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189785"
+      },
+      {
+       "n": 17,
+       "tipus": "centres-educatius",
+       "name": "Escola Prim",
+       "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Bernat Metge, 20-26, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186563"
+      },
+      {
+       "n": 18,
+       "tipus": "centres-educatius",
+       "name": "Escola Eduard Marquina",
+       "info": "1,90 km · 22–28 min caminant · 30–50 min amb pauses · circular",
+       "address": "Carrer Jaume Huguet, 22, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186531"
+      },
+      {
+       "n": 19,
+       "tipus": "centres-educatius",
+       "name": "Institut d'Indústria Sostenible de Barcelona",
+       "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Cristòbal de Moura, 223, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187460"
+      },
+      {
+       "n": 20,
+       "tipus": "centres-educatius",
+       "name": "CEE Concha Espina",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Prim, 121-123, Barcelona",
+       "desc": "Centre públic d'educació especial.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186565"
+      }
+     ]
+    },
+    {
+     "id": "sant-marti-3",
+     "title": "Sant Martí · rutes 21 a 30",
+     "district": "Sant Martí",
+     "maps": [
+      {
+       "mid": "1m8Pkj79hHyEuAAHBI76kwcnzsKL1ViA",
+       "title": "Barcelona · Sant Martí · centres educatius (3/8)",
+       "ll": "41.4099,2.2078",
+       "z": 14,
+       "label": "Sant Martí: rutes 21 a 30"
+      }
+     ],
+     "routes": [
+      {
+       "n": 21,
+       "tipus": "centres-educatius",
+       "name": "Escola La Caixa",
+       "info": "1,40 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Andrade, 182, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188601"
+      },
+      {
+       "n": 22,
+       "tipus": "centres-educatius",
+       "name": "Escola Brasil",
+       "info": "2,00 km · 23–29 min caminant · 35–50 min amb pauses · circular",
+       "address": "Gran Via de les Corts Catalanes 1108, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186772"
+      },
+      {
+       "n": 23,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Dolors Canals",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Perú, 251, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190368"
+      },
+      {
+       "n": 24,
+       "tipus": "centres-educatius",
+       "name": "Institut Barri Besòs",
+       "info": "1,60 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Pujadas, 397, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187465"
+      },
+      {
+       "n": 25,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Diagonal Mar",
+       "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Josep Pla, 57, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190373"
+      },
+      {
+       "n": 26,
+       "tipus": "centres-educatius",
+       "name": "Institut de Gastronomia i Restauració",
+       "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Passeig del Taulat, 243, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190980"
+      },
+      {
+       "n": 27,
+       "tipus": "centres-educatius",
+       "name": "Institut Front Marítim",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Espronceda, 18-34, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189423"
+      },
+      {
+       "n": 28,
+       "tipus": "centres-educatius",
+       "name": "Escola L'Arenal de Llevant",
+       "info": "1,40 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Bac de Roda, 33, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189414"
+      },
+      {
+       "n": 29,
+       "tipus": "centres-educatius",
+       "name": "Escola Les Acàcies",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Pujadas, 252-270, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186549"
+      },
+      {
+       "n": 30,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Júpiter",
+       "info": "1,50 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Lope de Vega, 78, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190414"
+      }
+     ]
+    },
+    {
+     "id": "sant-marti-4",
+     "title": "Sant Martí · rutes 31 a 40",
+     "district": "Sant Martí",
+     "maps": [
+      {
+       "mid": "11VwHBNEoIhICms5asbb5XdSbyhih5OM",
+       "title": "Barcelona · Sant Martí · centres educatius (4/8)",
+       "ll": "41.4048,2.2015",
+       "z": 14,
+       "label": "Sant Martí: rutes 31 a 40"
+      }
+     ],
+     "routes": [
+      {
+       "n": 31,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol El Xalet de la Paperera",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Plaça Julio González, 14, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189659"
+      },
+      {
+       "n": 32,
+       "tipus": "centres-educatius",
+       "name": "Institut Joncar",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer del Joncar, 35, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190002"
+      },
+      {
+       "n": 33,
+       "tipus": "centres-educatius",
+       "name": "Institut Maria Espinalt",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Camí antic de València, 82-90, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190000"
+      },
+      {
+       "n": 34,
+       "tipus": "centres-educatius",
+       "name": "Escola Fluvià",
+       "info": "1,60 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Fluvià, 60, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189998"
+      },
+      {
+       "n": 35,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol El Bressol del Poblenou",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer de Perú, 139, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190096"
+      },
+      {
+       "n": 36,
+       "tipus": "centres-educatius",
+       "name": "Escola Pere IV",
+       "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Bilbao, 103-117, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189740"
+      },
+      {
+       "n": 37,
+       "tipus": "centres-educatius",
+       "name": "Institut Quatre Cantons",
+       "info": "1,90 km · 22–28 min caminant · 30–50 min amb pauses · circular",
+       "address": "Camí Antic de València, 37-39, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189757"
+      },
+      {
+       "n": 38,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal L'Aliança",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Llull, 163, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190432"
+      },
+      {
+       "n": 39,
+       "tipus": "centres-educatius",
+       "name": "Escola La Llacuna del Poblenou",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Pallars, 207, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189764"
+      },
+      {
+       "n": 40,
+       "tipus": "centres-educatius",
+       "name": "Institut Escola La Flor de Maig",
+       "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Sancho d'Àvila, 154, Barcelona",
+       "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190960"
+      }
+     ]
+    },
+    {
+     "id": "sant-marti-5",
+     "title": "Sant Martí · rutes 41 a 50",
+     "district": "Sant Martí",
+     "maps": [
+      {
+       "mid": "1kV7HflCrCwhkd6qLWxC2EKJZXzm_8NY",
+       "title": "Barcelona · Sant Martí · centres educatius (5/8)",
+       "ll": "41.4069,2.1933",
+       "z": 14,
+       "label": "Sant Martí: rutes 41 a 50"
+      }
+     ],
+     "routes": [
+      {
+       "n": 41,
+       "tipus": "centres-educatius",
+       "name": "CFA Montserrat Roig",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Rambla del Poblenou, 128-130, Barcelona",
+       "desc": "Centre públic de formació de persones adultes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189708"
+      },
+      {
+       "n": 42,
+       "tipus": "centres-educatius",
+       "name": "Escola Sant Martí",
+       "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Sant Joan de Malta, 130, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189761"
+      },
+      {
+       "n": 43,
+       "tipus": "centres-educatius",
+       "name": "Institut TIC de Barcelona",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Sancho de Ávila, 131, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190887"
+      },
+      {
+       "n": 44,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol La Farinera",
+       "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer d'Hernán Cortés, s/n, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190009"
+      },
+      {
+       "n": 45,
+       "tipus": "centres-educatius",
+       "name": "Escola Provençals",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Perú, 105/c. Sant Joan de Malta, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188642"
+      },
+      {
+       "n": 46,
+       "tipus": "centres-educatius",
+       "name": "Escola Casas",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Sant Joan de Malta, 44, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186940"
+      },
+      {
+       "n": 47,
+       "tipus": "centres-educatius",
+       "name": "Escola Rambleta del Clot",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Aragó, 620, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186544"
+      },
+      {
+       "n": 48,
+       "tipus": "centres-educatius",
+       "name": "CFA El Clot",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Bilbao, 214/ c. Concili de Trento, Barcelona",
+       "desc": "Centre públic de formació de persones adultes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189555"
+      },
+      {
+       "n": 49,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol municipal El Clot de la Mel",
+       "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Andrade 9 interior, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190204"
+      },
+      {
+       "n": 50,
+       "tipus": "centres-educatius",
+       "name": "Escola Poblenou",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Perú, 139, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186560"
+      }
+     ]
+    },
+    {
+     "id": "sant-marti-6",
+     "title": "Sant Martí · rutes 51 a 60",
+     "district": "Sant Martí",
+     "maps": [
+      {
+       "mid": "1wkBwkhbn1ui2lJpKRlRvYHRHRVcABkM",
+       "title": "Barcelona · Sant Martí · centres educatius (6/8)",
+       "ll": "41.4147,2.1901",
+       "z": 14,
+       "label": "Sant Martí: rutes 51 a 60"
+      }
+     ],
+     "routes": [
+      {
+       "n": 51,
+       "tipus": "centres-educatius",
+       "name": "Escola Catalònia",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Perú, 195, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188076"
+      },
+      {
+       "n": 52,
+       "tipus": "centres-educatius",
+       "name": "Escola Els Porxos",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Plaça Eduard Torroja, 12-20, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186557"
+      },
+      {
+       "n": 53,
+       "tipus": "centres-educatius",
+       "name": "Institut Infanta Isabel d'Aragó",
+       "info": "1,60 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+       "address": "Plaça d'Angeleta Ferrer, 1, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187089"
+      },
+      {
+       "n": 54,
+       "tipus": "centres-educatius",
+       "name": "Institut Joan d'Àustria",
+       "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Selva de Mar, 211, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187021"
+      },
+      {
+       "n": 55,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Pere Calafell",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer d'Andrade, 184-196, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189067"
+      },
+      {
+       "n": 56,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal L'Estació",
+       "info": "1,80 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Fluvià, 253, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190379"
+      },
+      {
+       "n": 57,
+       "tipus": "centres-educatius",
+       "name": "Escola Bac de Roda",
+       "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Fluvià, 253, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186741"
+      },
+      {
+       "n": 58,
+       "tipus": "centres-educatius",
+       "name": "Escola Antoni Balmanya",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Plaça Margarita Brender Rubira, 3, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188640"
+      },
+      {
+       "n": 59,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Els Patufets de Navas",
+       "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Navas de Tolosa, 312, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190445"
+      },
+      {
+       "n": 60,
+       "tipus": "centres-educatius",
+       "name": "Escola Miralletes",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Indústria, 255, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186583"
+      }
+     ]
+    },
+    {
+     "id": "sant-marti-7",
+     "title": "Sant Martí · rutes 61 a 70",
+     "district": "Sant Martí",
+     "maps": [
+      {
+       "mid": "12sWcsYs5iySSYbb0Mmt1TQMsih2ehlU",
+       "title": "Barcelona · Sant Martí · centres educatius (7/8)",
+       "ll": "41.4021,2.1864",
+       "z": 13,
+       "label": "Sant Martí: rutes 61 a 70"
+      }
+     ],
+     "routes": [
+      {
+       "n": 61,
+       "tipus": "centres-educatius",
+       "name": "Institut Moisès Broggi",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Sant Quintí, 32-50, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187062"
+      },
+      {
+       "n": 62,
+       "tipus": "centres-educatius",
+       "name": "Institut Caterina Albert",
+       "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Rogent, 51, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187514"
+      },
+      {
+       "n": 63,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol Municipal Arrels",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer del Degà Bahí, 88, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190404"
+      },
+      {
+       "n": 64,
+       "tipus": "centres-educatius",
+       "name": "Escola Dovella",
+       "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Mallorca, 595, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188880"
+      },
+      {
+       "n": 65,
+       "tipus": "centres-educatius",
+       "name": "Escola La Farigola del Clot",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Hernán Cortés, s/n, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188065"
+      },
+      {
+       "n": 66,
+       "tipus": "centres-educatius",
+       "name": "Institut Salvador Espriu",
+       "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+       "address": "Plaça de les Glòries Catalanes, 20, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189274"
+      },
+      {
+       "n": 67,
+       "tipus": "centres-educatius",
+       "name": "Institut del Disseny i Arts Gràfiques de Barcelona",
+       "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Gran de la Sagrera, 179, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190944"
+      },
+      {
+       "n": 68,
+       "tipus": "centres-educatius",
+       "name": "HDA Hospital de Dia Litoral Mar - HDA",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Davant del Portal Nou, s/n, Barcelona",
+       "desc": "Hospital de dia.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190822"
+      },
+      {
+       "n": 69,
+       "tipus": "centres-educatius",
+       "name": "Escola Antoni Brusi",
+       "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+       "address": "Carrer Sardenya, 27, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187967"
+      },
+      {
+       "n": 70,
+       "tipus": "centres-educatius",
+       "name": "Escola Bogatell",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Ramon Turró, 60-74, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188067"
+      }
+     ]
+    },
+    {
+     "id": "sant-marti-8",
+     "title": "Sant Martí · rutes 71 a 79",
+     "district": "Sant Martí",
+     "maps": [
+      {
+       "mid": "10sdGBJjlE_4IXRu7ubY_Ci6-02oL2ds",
+       "title": "Barcelona · Sant Martí · centres educatius (8/8)",
+       "ll": "41.3966,2.1978",
+       "z": 14,
+       "label": "Sant Martí: rutes 71 a 79"
+      }
+     ],
+     "routes": [
+      {
+       "n": 71,
+       "tipus": "centres-educatius",
+       "name": "Institut de Tècniques Audiovisuals i de l'Espectacle de BCN",
+       "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer dels Almogàvers, 131, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190894"
+      },
+      {
+       "n": 72,
+       "tipus": "centres-educatius",
+       "name": "Escola Auditori",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Zamora, 115, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190507"
+      },
+      {
+       "n": 73,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol municipal Cobi",
+       "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Àlaba, 37, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298190402"
+      },
+      {
+       "n": 74,
+       "tipus": "centres-educatius",
+       "name": "Institut Icària",
+       "info": "1,60 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Doctor Trueta, 81, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298188541"
+      },
+      {
+       "n": 75,
+       "tipus": "centres-educatius",
+       "name": "CFA Concepció Arenal",
+       "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Doctor Trueta, 76-98, Barcelona",
+       "desc": "Centre públic de formació de persones adultes.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189783"
+      },
+      {
+       "n": 76,
+       "tipus": "centres-educatius",
+       "name": "Escola Vila Olímpica",
+       "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+       "address": "Carrer Carmen Amaya, 2, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189271"
+      },
+      {
+       "n": 77,
+       "tipus": "centres-educatius",
+       "name": "Escola Bressol La Mar Xica",
+       "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+       "address": "Carrer Carmen Amaya, 2, Barcelona",
+       "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298189655"
+      },
+      {
+       "n": 78,
+       "tipus": "centres-educatius",
+       "name": "Institut Poblenou",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Carrer Doctor Josep Trueta, 206, Barcelona",
+       "desc": "Institut públic d'educació secundària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298187988"
+      },
+      {
+       "n": 79,
+       "tipus": "centres-educatius",
+       "name": "Escola La Mar Bella",
+       "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+       "address": "Plaça Sant Bernat Calbó, 2, Barcelona",
+       "desc": "Escola pública d'educació infantil i primària.",
+       "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298186507"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

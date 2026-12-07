@@ -4,8 +4,8 @@
   "kind": "territory",
   "title": "Caminar per Ponent",
   "region": "Ponent",
-  "summary": "12 rutes de l'economia social i solidària, 193 de centres educatius i 5 de miradors en 81 municipis.",
-  "intro": "Rutes a peu per fer el temps de reflexió de cada passa.",
+  "summary": "12 rutes de l'economia social i solidària, 353 de centres educatius i 5 de miradors en 115 municipis.",
+  "intro": "Rutes a peu per fer el temps de reflexió de cada passa, des d'entitats de l'economia social i solidària, de centres educatius i de miradors.",
   "zones": {
     "by": "section",
     "label": "Vés directament al teu poble",
@@ -201,7 +201,7 @@
     {
       "course": "cuidar",
       "text": "Surten de centres educatius públics (escoles, instituts, llars d'infants, escoles de música i d'adults): espais on la gent aprèn, es troba i fa comunitat. Tria el centre que tinguis més a prop i fes-hi el temps de reflexió de cada passa. El centre només és el punt de sortida de la ruta: no l'organitza ni la recomana.",
-      "summary": "193 rutes des de centres educatius",
+      "summary": "353 rutes des de centres educatius",
       "notice": {
         "title": "Traçats orientatius",
         "html": [
@@ -2218,6 +2218,1966 @@
                   "address": "Avinguda de la Font, s/n, Sant Ramon",
                   "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
                   "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=297847161"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-segria-1",
+          "title": "Els Alamús, Vilanova de la Barca i 2 municipis més",
+          "maps": [
+            {
+              "mid": "1A70lgWnJoxcjai4FMyY1VdDMpArzGxo",
+              "title": "Segrià · mapa 01 de 16 · Els Alamús, Vilanova de la Barca i 2 municipis més",
+              "ll": "41.6529,0.7005",
+              "z": 12,
+              "label": "Segrià · mapa 1 de 16"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Els Alamús",
+              "id": "els-alamus-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol Les Arreletes",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer de Lleida, s/n, Els Alamús",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194087"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Arrels - ZER L'Horta de Lleida",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Escolar, s/n, Els Alamús",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193498"
+                }
+              ]
+            },
+            {
+              "title": "Vilanova de la Barca",
+              "id": "vilanova-de-la-barca-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Ramon Blanch i Verdú",
+                  "info": "1,10 km · 13–17 min caminant · 25–35 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Major, s/n, Vilanova de la Barca",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194010"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Mestral - ZER Argelaga",
+                  "info": "1,50 km · 17–22 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Major, 1, Vilanova de la Barca",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193737"
+                }
+              ]
+            },
+            {
+              "title": "Corbins",
+              "id": "corbins-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants municipal de Corbins",
+                  "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Plaça de la Vila, s/n, Corbins",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194202"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Sol Ixent",
+                  "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Calvari, s/n, Corbins",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193582"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Alba",
+                  "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carretera de Corbins, Km. 6, Corbins",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193842"
+                }
+              ]
+            },
+            {
+              "title": "Alcoletge",
+              "id": "alcoletge-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Esc. de Música Municipal Julià Carbonell",
+                  "info": "1,30 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Miralbó, 38, Alcoletge",
+                  "desc": "Escola pública de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194101"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Mare de Déu del Carme",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Bassa Bona, 43, Alcoletge",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193514"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Lo Tossalet",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer del Mirador del Segrià, 3, Alcoletge",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193973"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-segria-2",
+          "title": "Torre-serona, Benavent de Segrià i 2 municipis més",
+          "maps": [
+            {
+              "mid": "1naYn8y9FpVC-2PFebgW3oMXQFdyUjkg",
+              "title": "Segrià · mapa 02 de 16 · Torre-serona, Benavent de Segrià i 2 municipis més",
+              "ll": "41.6815,0.6140",
+              "z": 13,
+              "label": "Segrià · mapa 2 de 16"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Torre-serona",
+              "id": "torre-serona-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola El Roser - ZER Alt Segrià",
+                  "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Plaça del Dr. Serés, s/n, Torre-serona",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193727"
+                }
+              ]
+            },
+            {
+              "title": "Benavent de Segrià",
+              "id": "benavent-de-segria-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants de Benavent de Segrià",
+                  "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Plaça de l'Ajuntament, 2, Benavent de Segrià",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193955"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Sant Joan",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Avinguda de Lleida, 15, Benavent de Segrià",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193579"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Esc. de Música Municipal de Benavent de Segrià",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda Segrià, 8, Benavent de Segrià",
+                  "desc": "Escola pública de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194107"
+                }
+              ]
+            },
+            {
+              "title": "Rosselló",
+              "id": "rossello-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Esc. de Música Municipal de Rosselló",
+                  "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda Ponent, 12, Rosselló",
+                  "desc": "Escola pública de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194098"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol Pas a Pas",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda de Ponent, s/n, Rosselló",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194154"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Escola La Rosella",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Avinguda Ponent, 12, Rosselló",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193694"
+                }
+              ]
+            },
+            {
+              "title": "Torrefarrera",
+              "id": "torrefarrera-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Ralet ralet",
+                  "info": "1,20 km · 15–18 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Camí d'Alpicat, s/n, Torrefarrera",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193926"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola la Creu",
+                  "info": "1,60 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Avinguda Europa, 92, Torrefarrera",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193719"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Joan Solà",
+                  "info": "1,90 km · 22–28 min caminant · 30–50 min amb pauses · circular",
+                  "address": "Carrer Corts Catalanes, 31, Torrefarrera",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194118"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-segria-3",
+          "title": "Torrefarrera, Alpicat i 1 municipi més",
+          "maps": [
+            {
+              "mid": "1-jZ5WSrbE5pKQe7orP7eI3f46nZryxs",
+              "title": "Segrià · mapa 03 de 16 · Torrefarrera, Alpicat i 1 municipi més",
+              "ll": "41.6171,0.5635",
+              "z": 11,
+              "label": "Segrià · mapa 3 de 16"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Torrefarrera",
+              "id": "torrefarrera-centres-educatius-2",
+              "route_prefix": "torrefarrera-centres-educatius",
+              "nav": "Torrefarrera (mapa 3)",
+              "routes": [
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Esc. de Música de Torrefarrera",
+                  "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda Europa, 92 (dintre Escola La Creu), Torrefarrera",
+                  "desc": "Escola pública de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194130"
+                }
+              ]
+            },
+            {
+              "title": "Alpicat",
+              "id": "alpicat-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants L'Estel",
+                  "info": "1,80 km · 22–28 min caminant · 30–50 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer de Pompeu Fabra, s/n, Alpicat",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193998"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Institut d'Alpicat",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Pompeu Fabra, 1, Alpicat",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194110"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Doctor Serés",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193560"
+                },
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Esc. de Música d'Alpicat",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Major, 28, Alpicat",
+                  "desc": "Escola pública de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194104"
+                },
+                {
+                  "n": 5,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol La Lluna",
+                  "info": "1,80 km · 21–27 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Avinguda del Parc, 280, Alpicat",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194148"
+                }
+              ]
+            },
+            {
+              "title": "Alcarràs",
+              "id": "alcarras-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Esc. de Música C.M. d'Alcarràs, de Torres de Segre i d'Aitona",
+                  "info": "1,40 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Major, 82-84, Alcarràs",
+                  "desc": "Escola pública de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194171"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Comtes de Torregrossa",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Escoles Noves, s/n, Alcarràs",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193511"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Parc del Saladar",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Avinguda Devesa, 50, Alcarràs",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193996"
+                },
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Nou Alcarràs",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer de Fraga, 115, Alcarràs",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194214"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-segria-4",
+          "title": "Alcarràs, Sudanell i 4 municipis més",
+          "maps": [
+            {
+              "mid": "1IWkITVNQVdV0zHjX5DnfcRybM-f06eA",
+              "title": "Segrià · mapa 04 de 16 · Alcarràs, Sudanell i 4 municipis més",
+              "ll": "41.5258,0.6122",
+              "z": 11,
+              "label": "Segrià · mapa 4 de 16"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Alcarràs",
+              "id": "alcarras-centres-educatius-2",
+              "route_prefix": "alcarras-centres-educatius",
+              "nav": "Alcarràs (mapa 4)",
+              "routes": [
+                {
+                  "n": 5,
+                  "tipus": "centres-educatius",
+                  "name": "Institut d'Alcarràs",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Plaça de l'Arquitecte Ignasi Miquel, 1, Alcarràs",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193905"
+                },
+                {
+                  "n": 6,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants d'Alcarràs",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer del doctor Castells, s/n, Alcarràs",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193982"
+                }
+              ]
+            },
+            {
+              "title": "Sudanell",
+              "id": "sudanell-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola El Roser - ZER La Coma",
+                  "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Mare de Déu del Roser, Sudanell",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193706"
+                }
+              ]
+            },
+            {
+              "title": "Montoliu de Lleida",
+              "id": "montoliu-de-lleida-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Sant Isidre - ZER La Coma",
+                  "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer de la Creu, s/n, Montoliu de Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193680"
+                }
+              ]
+            },
+            {
+              "title": "Albatàrrec",
+              "id": "albatarrec-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Sant Salvador",
+                  "info": "1,80 km · 22–28 min caminant · 30–50 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Sudanell, 2, Albatàrrec",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193503"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants El Carrilet",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Joan Miró, s/n, Albatàrrec",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193957"
+                }
+              ]
+            },
+            {
+              "title": "Artesa de Lleida",
+              "id": "artesa-de-lleida-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Esc. de Música d'Artesa de Lleida",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Lleida, 5, Artesa de Lleida",
+                  "desc": "Escola pública de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194121"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Rialles",
+                  "info": "2,00 km · 24–30 min caminant · 35–50 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Jacint Verdaguer, s/n, Artesa de Lleida",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193929"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Els Til·lers",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Sant Ramon, 16, Artesa de Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193574"
+                }
+              ]
+            },
+            {
+              "title": "Alcanó",
+              "id": "alcano-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola La Dula - ZER L'Eral",
+                  "info": "1,10 km · 13–16 min caminant · 25–35 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer de les Escoles, 37, Alcanó",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193507"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-segria-5",
+          "title": "Alfés, Sunyer i 2 municipis més",
+          "maps": [
+            {
+              "mid": "1lWggy4z19tuGCuhb8_oSV_E6ehF2yOY",
+              "title": "Segrià · mapa 05 de 16 · Alfés, Sunyer i 2 municipis més",
+              "ll": "41.5753,0.5760",
+              "z": 11,
+              "label": "Segrià · mapa 5 de 16"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Alfés",
+              "id": "alfes-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola d'Alfés - ZER L'Eral",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Camí de Sunyer, s/n, Alfés",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193528"
+                }
+              ]
+            },
+            {
+              "title": "Sunyer",
+              "id": "sunyer-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola de Sunyer - ZER L'Eral",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer de les Escoles, s/n, Sunyer",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193709"
+                }
+              ]
+            },
+            {
+              "title": "Torres de Segre",
+              "id": "torres-de-segre-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Carrassumada",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Vinyes de Dalt, s/n, Torres de Segre",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194037"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Carrassumada",
+                  "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Canal, 20, Torres de Segre",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193723"
+                }
+              ]
+            },
+            {
+              "title": "Lleida",
+              "id": "lleida-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol Municipal de Pardinyes",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Enginyer Cellers, 2, Lleida",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193883"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol Municipal La Mitjana",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Vicenç Ximenis, 2, Lleida",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194160"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Institut La Mitjana",
+                  "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Vicenç Ximenis, 4, Lleida",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194142"
+                },
+                {
+                  "n": 4,
+                  "tipus": "centres-educatius",
+                  "name": "Escola La Mitjana",
+                  "info": "1,50 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Josep Pallach, 1-9, Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194051"
+                },
+                {
+                  "n": 5,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants del Secà de Sant Pere",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Llibertat, 1, Lleida",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193903"
+                },
+                {
+                  "n": 6,
+                  "tipus": "centres-educatius",
+                  "name": "EOI de Lleida",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Corregidor Escofet, 53, Lleida",
+                  "desc": "Escola oficial d'idiomes.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193769"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-segria-6",
+          "title": "Lleida",
+          "maps": [
+            {
+              "mid": "1CqFoE1ryC0hU5E9eqs7OIMe8fSBv_IY",
+              "title": "Segrià · mapa 06 de 16 · Lleida",
+              "ll": "41.6380,0.6235",
+              "z": 13,
+              "label": "Segrià · mapa 6 de 16"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Lleida",
+              "id": "lleida-centres-educatius-2",
+              "route_prefix": "lleida-centres-educatius",
+              "nav": "Lleida (mapa 6)",
+              "routes": [
+                {
+                  "n": 7,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Torre Vicens",
+                  "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda Torre Vicens, 3, Lleida",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193852"
+                },
+                {
+                  "n": 8,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Països Catalans",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Rambla Corregidor Escofet, 92, Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194023"
+                },
+                {
+                  "n": 9,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol Municipal Balàfia",
+                  "info": "1,30 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Lérida de Colombia, 1, Lleida",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193985"
+                },
+                {
+                  "n": 10,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Minerva",
+                  "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer de les Valls d'Andorra, 43-45, Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194208"
+                },
+                {
+                  "n": 11,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Escola Torre Queralt",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda Sant Pere, 54, Lleida",
+                  "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194177"
+                },
+                {
+                  "n": 12,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol Municipal de Llívia",
+                  "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Grealó, 5, Lleida",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194034"
+                },
+                {
+                  "n": 13,
+                  "tipus": "centres-educatius",
+                  "name": "Escola El Segrià - ZER L'Horta de Lleida",
+                  "info": "1,30 km · 15–19 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Gran, 58 (Partida de Llívia), Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193660"
+                },
+                {
+                  "n": 14,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Sant Jordi",
+                  "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193829"
+                },
+                {
+                  "n": 15,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Manuel de Montsuar",
+                  "info": "1,80 km · 21–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193845"
+                },
+                {
+                  "n": 16,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Espiga",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193827"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-segria-7",
+          "title": "Lleida",
+          "maps": [
+            {
+              "mid": "1xfQsTdqq0TavIVOUiYNuzqQ9Mnduet0",
+              "title": "Segrià · mapa 07 de 16 · Lleida",
+              "ll": "41.6211,0.6110",
+              "z": 14,
+              "label": "Segrià · mapa 7 de 16"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Lleida",
+              "id": "lleida-centres-educatius-3",
+              "route_prefix": "lleida-centres-educatius",
+              "nav": "Lleida (mapa 7)",
+              "routes": [
+                {
+                  "n": 17,
+                  "tipus": "centres-educatius",
+                  "name": "AH Hospital Universitari Arnau de Vilanova - AH",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda Alcalde Rovira Roure, 80, Lleida",
+                  "desc": "Aula hospitalària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193944"
+                },
+                {
+                  "n": 18,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Guindàvols",
+                  "info": "1,50 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Eugeni d'Ors, s/n, Lleida",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193650"
+                },
+                {
+                  "n": 19,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Pràctiques II",
+                  "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda Alcalde Rovira Roure, 46, Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193931"
+                },
+                {
+                  "n": 20,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Joc de la Bola",
+                  "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Segovia, s/n, Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193832"
+                },
+                {
+                  "n": 21,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol Municipal Gargot",
+                  "info": "1,50 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Bisbe Irurita, 3, Lleida",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193990"
+                },
+                {
+                  "n": 22,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol Municipal Ronda",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+                  "address": "Rambla La Mercè, s/n, Lleida",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194137"
+                },
+                {
+                  "n": 23,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Ronda",
+                  "info": "1,50 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Henri Dunant, 3, Lleida",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193865"
+                },
+                {
+                  "n": 24,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Santa Maria de Gardeny",
+                  "info": "1,20 km · 15–19 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Rossinyol, 2, Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193593"
+                },
+                {
+                  "n": 25,
+                  "tipus": "centres-educatius",
+                  "name": "CEE Les Basses",
+                  "info": "2,10 km · 25–31 min caminant · 35–50 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Til·ler, 1, Lleida",
+                  "desc": "Centre públic d'educació especial.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193877"
+                },
+                {
+                  "n": 26,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Ciutat Jardí",
+                  "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Carmel Fenech, s/n, Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194007"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-segria-8",
+          "title": "Lleida",
+          "maps": [
+            {
+              "mid": "1pcl1kUAP3XASawoeAaJ3Da-uadYrFLQ",
+              "title": "Segrià · mapa 08 de 16 · Lleida",
+              "ll": "41.6072,0.5980",
+              "z": 13,
+              "label": "Segrià · mapa 8 de 16"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Lleida",
+              "id": "lleida-centres-educatius-4",
+              "route_prefix": "lleida-centres-educatius",
+              "nav": "Lleida (mapa 8)",
+              "routes": [
+                {
+                  "n": 27,
+                  "tipus": "centres-educatius",
+                  "name": "CFA Enric Granados",
+                  "info": "1,60 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Victòria Kent, s/n, Lleida",
+                  "desc": "Centre públic de formació de persones adultes.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194000"
+                },
+                {
+                  "n": 28,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Castell dels Templers",
+                  "info": "1,70 km · 20–26 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Mart, 7, Lleida",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194166"
+                },
+                {
+                  "n": 29,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Magí Morera i Galícia",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Passeig Onze de Setembre, 139, Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193608"
+                },
+                {
+                  "n": 30,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol Municipal Parc de Gardeny",
+                  "info": "1,70 km · 20–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Passeig Onze de Setembre, 76, Lleida",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193961"
+                },
+                {
+                  "n": 31,
+                  "tipus": "centres-educatius",
+                  "name": "CFA Victorina Vila",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "desc": "Centre públic de formació de persones adultes.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193916"
+                },
+                {
+                  "n": 32,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Joan XXIII",
+                  "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer de Pius XII, 4, Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193745"
+                },
+                {
+                  "n": 33,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Joan Oró",
+                  "info": "1,90 km · 23–28 min caminant · 35–50 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carretera de Saragossa km. 464, 2, Lleida",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193653"
+                },
+                {
+                  "n": 34,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Creu del Batlle - ZER L'Horta de Lleida",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193616"
+                },
+                {
+                  "n": 35,
+                  "tipus": "centres-educatius",
+                  "name": "C.Educ.Justícia El Segre",
+                  "info": "1,40 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "desc": "Centre educatiu de justícia juvenil.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194004"
+                },
+                {
+                  "n": 36,
+                  "tipus": "centres-educatius",
+                  "name": "Institut d'Hoteleria i Turisme",
+                  "info": "1,60 km · 20–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193847"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-segria-9",
+          "title": "Lleida",
+          "maps": [
+            {
+              "mid": "1q4PJbfJcUZAkGEB5Ouc7rEqpsS0EG1k",
+              "title": "Segrià · mapa 09 de 16 · Lleida",
+              "ll": "41.5944,0.6072",
+              "z": 12,
+              "label": "Segrià · mapa 9 de 16"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Lleida",
+              "id": "lleida-centres-educatius-5",
+              "route_prefix": "lleida-centres-educatius",
+              "nav": "Lleida (mapa 9)",
+              "routes": [
+                {
+                  "n": 37,
+                  "tipus": "centres-educatius",
+                  "name": "CEE Escoles Especials de la Llar de Sant Josep",
+                  "info": "1,10 km · 13–17 min caminant · 25–35 min amb pauses · circular",
+                  "desc": "Centre públic d'educació especial.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193751"
+                },
+                {
+                  "n": 38,
+                  "tipus": "centres-educatius",
+                  "name": "EFTE Catalana de la Caparrella",
+                  "info": "1,20 km · 14–18 min caminant · 25–40 min amb pauses · circular",
+                  "desc": "Centre públic d'ensenyaments esportius.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194030"
+                },
+                {
+                  "n": 39,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Caparrella",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193656"
+                },
+                {
+                  "n": 40,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Antoni Bergós - ZER L'Horta de Lleida",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193590"
+                },
+                {
+                  "n": 41,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Enric Farreny",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer de Barbastre, 2 (La Bordeta), Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193587"
+                },
+                {
+                  "n": 42,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Parc de l'Aigua",
+                  "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer de Sant Paulí de Nola, s/n, Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193980"
+                },
+                {
+                  "n": 43,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol Municipal Albarés",
+                  "info": "1,40 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Miquel Batllori, 62, Lleida",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194093"
+                },
+                {
+                  "n": 44,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Samuel Gili i Gaya",
+                  "info": "1,80 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Ton Sirera, s/n, Lleida",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193641"
+                },
+                {
+                  "n": 45,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Màrius Torres",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Narcís Monturiol, 2, Lleida",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193643"
+                },
+                {
+                  "n": 46,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Frederic Godàs",
+                  "info": "2,00 km · 23–29 min caminant · 35–50 min amb pauses · circular",
+                  "address": "Carrer de la Doctora Castells, s/n, Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193758"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-segria-10",
+          "title": "Lleida",
+          "maps": [
+            {
+              "mid": "1ju-DC-P_4DazMI_lguw9SQjnXF-xRqE",
+              "title": "Segrià · mapa 10 de 16 · Lleida",
+              "ll": "41.6176,0.6210",
+              "z": 14,
+              "label": "Segrià · mapa 10 de 16"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Lleida",
+              "id": "lleida-centres-educatius-6",
+              "route_prefix": "lleida-centres-educatius",
+              "nav": "Lleida (mapa 10)",
+              "routes": [
+                {
+                  "n": 47,
+                  "tipus": "centres-educatius",
+                  "name": "Escola La Seu Vella",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Cavallers, 42, Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193601"
+                },
+                {
+                  "n": 48,
+                  "tipus": "centres-educatius",
+                  "name": "EA Municipal Leandre Cristòfol",
+                  "info": "1,60 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer La Palma, 12, Lleida",
+                  "desc": "Escola d'art pública.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193762"
+                },
+                {
+                  "n": 49,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol Municipal del Centre Històric",
+                  "info": "1,30 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Tallada, 34-36, Lleida",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193933"
+                },
+                {
+                  "n": 50,
+                  "tipus": "centres-educatius",
+                  "name": "Escola de Pràctiques I",
+                  "info": "1,60 km · 20–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Ballester, 21, Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193639"
+                },
+                {
+                  "n": 51,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol Municipal El Rellotge",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Roca Labrador, 2, Lleida",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193888"
+                },
+                {
+                  "n": 52,
+                  "tipus": "centres-educatius",
+                  "name": "Escola d'Art Aula Municipal de Teatre",
+                  "info": "1,30 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Roca Labrador, s/n, Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194174"
+                },
+                {
+                  "n": 53,
+                  "tipus": "centres-educatius",
+                  "name": "URPIJ-UCA Hospital Universitari de Santa Maria - URPIJ-UCA",
+                  "info": "1,40 km · 16–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda Alcalde Rovira Roure, 44, Lleida",
+                  "desc": "Unitat educativa d'un hospital.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193964"
+                },
+                {
+                  "n": 54,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants La Faldeta",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular",
+                  "address": "Camp de Mart, 30, Lleida",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193911"
+                },
+                {
+                  "n": 55,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Sant Josep de Calassanç",
+                  "info": "1,20 km · 15–19 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Pau Claris, 5, Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193637"
+                },
+                {
+                  "n": 56,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Escola del Treball",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Pi i Margall, 49, Lleida",
+                  "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193749"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-segria-11",
+          "title": "Lleida",
+          "maps": [
+            {
+              "mid": "1mMUD2UKHAlLxFg6-NAaAeUoutysxOTc",
+              "title": "Segrià · mapa 11 de 16 · Lleida",
+              "ll": "41.6179,0.6340",
+              "z": 14,
+              "label": "Segrià · mapa 11 de 16"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Lleida",
+              "id": "lleida-centres-educatius-7",
+              "route_prefix": "lleida-centres-educatius",
+              "nav": "Lleida (mapa 11)",
+              "routes": [
+                {
+                  "n": 57,
+                  "tipus": "centres-educatius",
+                  "name": "Cons. de Música Ricard Viñes",
+                  "info": "1,10 km · 14–17 min caminant · 25–35 min amb pauses · circular",
+                  "address": "Carrer de Pi i Margall/pl. Jacint Verdaguer, , Lleida",
+                  "desc": "Conservatori públic de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193760"
+                },
+                {
+                  "n": 58,
+                  "tipus": "centres-educatius",
+                  "name": "Esc. de Música Municipal de Lleida",
+                  "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer de Pi i Margall / Pl.Jacint Verdaguer, Lleida",
+                  "desc": "Escola pública de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193921"
+                },
+                {
+                  "n": 59,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Príncep de Viana",
+                  "info": "1,40 km · 16–21 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Anselm Clavé, 22, Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193614"
+                },
+                {
+                  "n": 60,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Josep Lladonosa",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Jeroni Pujades, 16, Lleida",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193839"
+                },
+                {
+                  "n": 61,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Pardinyes",
+                  "info": "1,40 km · 16–21 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Anastasi Pinós, 33, Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193611"
+                },
+                {
+                  "n": 62,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Riu Segre",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda Tortosa, 86, Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193606"
+                },
+                {
+                  "n": 63,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Francesco Tonucci",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Pont de Suert, 4, Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193969"
+                },
+                {
+                  "n": 64,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol Municipal Cappont",
+                  "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Santa Cecília, 9, Lleida",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193894"
+                },
+                {
+                  "n": 65,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Camps Elisis",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Santa Cecilia, s/n, Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193596"
+                },
+                {
+                  "n": 66,
+                  "tipus": "centres-educatius",
+                  "name": "CFA Segrià",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Juneda, 16, Lleida",
+                  "desc": "Centre públic de formació de persones adultes.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193835"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-segria-12",
+          "title": "Lleida",
+          "maps": [
+            {
+              "mid": "1-CxeWsPU_plcLoB3UKDdDyw_iH2cYW4",
+              "title": "Segrià · mapa 12 de 16 · Lleida",
+              "ll": "41.6521,0.5376",
+              "z": 10,
+              "label": "Segrià · mapa 12 de 16"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Lleida",
+              "id": "lleida-centres-educatius-8",
+              "route_prefix": "lleida-centres-educatius",
+              "nav": "Lleida (mapa 12)",
+              "routes": [
+                {
+                  "n": 67,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Escola Magraners",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Vila-Rodona, 34, Lleida",
+                  "desc": "Institut escola públic, amb educació infantil, primària i secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194180"
+                },
+                {
+                  "n": 68,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol Municipal Magraners",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Vila-rodona, 2, Lleida",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193885"
+                },
+                {
+                  "n": 69,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Maria Rúbies",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Boqué/av. Pla d'Urgell, s/n, Lleida",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193908"
+                },
+                {
+                  "n": 70,
+                  "tipus": "centres-educatius",
+                  "name": "CEE Esperança",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Juneda, 2, Lleida",
+                  "desc": "Centre públic d'educació especial.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193861"
+                },
+                {
+                  "n": 71,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Joan Maragall",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Ignasi Bastus, 16 (La Bordeta), Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193754"
+                },
+                {
+                  "n": 72,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol Municipal Bordeta",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Hostal de la Bordeta, 68, Lleida",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193890"
+                },
+                {
+                  "n": 73,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Josep Mañé i Gavaldà - ZER Ponent",
+                  "info": "1,20 km · 14–18 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194164"
+                },
+                {
+                  "n": 74,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol Municipal Raimat",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Les Escoles, s/n, Lleida",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194134"
+                },
+                {
+                  "n": 75,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol Municipal Suchs",
+                  "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Bou, 1, Lleida",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193900"
+                },
+                {
+                  "n": 76,
+                  "tipus": "centres-educatius",
+                  "name": "Escola El Vilot - ZER Ponent",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer de Suquets, Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193664"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-segria-13",
+          "title": "Sarroca de Lleida, Torrebesses i 3 municipis més",
+          "maps": [
+            {
+              "mid": "1dBZz_9OxwmOlgOzmmPSVbH8VgaZxtuM",
+              "title": "Segrià · mapa 13 de 16 · Sarroca de Lleida, Torrebesses i 3 municipis més",
+              "ll": "41.4539,0.6197",
+              "z": 10,
+              "label": "Segrià · mapa 13 de 16"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Sarroca de Lleida",
+              "id": "sarroca-de-lleida-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants de Sarroca de Lleida",
+                  "info": "1,50 km · 17–22 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Esports, s/n, Sarroca de Lleida",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193863"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola La Roca - ZER L'Eral",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Plaça Escoles, s/n, Sarroca de Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193699"
+                }
+              ]
+            },
+            {
+              "title": "Torrebesses",
+              "id": "torrebesses-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola de Torrebesses - ZER L'Eral",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Escoles, s/n, Torrebesses",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193711"
+                }
+              ]
+            },
+            {
+              "title": "Puigverd de Lleida",
+              "id": "puigverd-de-lleida-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants de Puigverd de Lleida",
+                  "info": "1,30 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Carretera, 12, Puigverd de Lleida",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194044"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Esc. de Música Municipal de Puigverd de Lleida",
+                  "info": "1,30 km · 15–19 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Lleida, 1 (dintre Escola Sant Jordi), Puigverd de Lleida",
+                  "desc": "Escola pública de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194146"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Sant Jordi",
+                  "info": "1,20 km · 14–18 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Lleida, 1, Puigverd de Lleida",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193691"
+                }
+              ]
+            },
+            {
+              "title": "Llardecans",
+              "id": "llardecans-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants de Llardecans",
+                  "info": "1,50 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer del Raval, s/n, Llardecans",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194158"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Arc d'Adà - ZER L'Oliver",
+                  "info": "1,90 km · 23–28 min caminant · 35–50 min amb pauses · circular",
+                  "address": "Carrer Raval, s/n, Llardecans",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193668"
+                }
+              ]
+            },
+            {
+              "title": "Maials",
+              "id": "maials-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants de Maials",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Plaça Eliseo Sales, 32, Maials",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193992"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Otogesa - ZER L'Oliver",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Plaça Eliseo Sales, s/n, Maials",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193677"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-segria-14",
+          "title": "La Granja d'Escarp, Massalcoreig i 3 municipis més",
+          "maps": [
+            {
+              "mid": "1tthrv8wmlzoVfyXaORpaDLuILqWT_KI",
+              "title": "Segrià · mapa 14 de 16 · La Granja d'Escarp, Massalcoreig i 3 municipis més",
+              "ll": "41.4753,0.4195",
+              "z": 11,
+              "label": "Segrià · mapa 14 de 16"
+            }
+          ],
+          "sections": [
+            {
+              "title": "La Granja d'Escarp",
+              "id": "la-granja-d-escarp-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants El Niu",
+                  "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194169"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Sant Jaume - ZER L'Oliver",
+                  "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer de Barcelona, s/n, La Granja d'Escarp",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193584"
+                }
+              ]
+            },
+            {
+              "title": "Massalcoreig",
+              "id": "massalcoreig-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola de Massalcoreig - ZER L'Oliver",
+                  "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Nou, s/n, Massalcoreig",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193672"
+                }
+              ]
+            },
+            {
+              "title": "Seròs",
+              "id": "seros-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Miquel Baró Daban",
+                  "info": "1,80 km · 22–27 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Mercat, 2, Seròs",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193701"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Seròs",
+                  "info": "1,70 km · 21–26 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Plaça de les Escoles, s/n, Seròs",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193914"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Municipal Quitxalla",
+                  "info": "1,20 km · 15–18 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer de les Eres, 17, Seròs",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193976"
+                }
+              ]
+            },
+            {
+              "title": "Aitona",
+              "id": "aitona-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Els Tabolets",
+                  "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Joan XXIII, 19, Aitona",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194042"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Francesc Feliu",
+                  "info": "1,50 km · 18–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Joan Maragall, 25, Aitona",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193577"
+                }
+              ]
+            },
+            {
+              "title": "Soses",
+              "id": "soses-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants El Jardí de la Mainada",
+                  "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Sant Llorenç, s/n, Soses",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194095"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Jaume Miret",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Santiago Miret, s/n, Soses",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193704"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-segria-15",
+          "title": "Gimenells i el Pla de la Font, Almacelles i 2 municipis més",
+          "maps": [
+            {
+              "mid": "1EydvSJrmL1_0zYg0Uu6R0BwzKiqpZT4",
+              "title": "Segrià · mapa 15 de 16 · Gimenells i el Pla de la Font, Almacelles i 2 municipis més",
+              "ll": "41.7407,0.4677",
+              "z": 10,
+              "label": "Segrià · mapa 15 de 16"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Gimenells i el Pla de la Font",
+              "id": "gimenells-i-el-pla-de-la-font-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Sant Isidre - ZER Ponent",
+                  "info": "1,30 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Lleida, 2-6, Gimenells i el Pla de la Font",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193562"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants de Gimenells i el Pla de la Font",
+                  "info": "1,60 km · 19–23 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Rentadors, 12, Gimenells i el Pla de la Font",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193939"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Inocencio Pardos - ZER Ponent",
+                  "info": "1,00 km · 12–15 min caminant · 20–35 min amb pauses · circular",
+                  "address": "Carrer Escoles, 1 i 3, Gimenells i el Pla de la Font",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193567"
+                }
+              ]
+            },
+            {
+              "title": "Almacelles",
+              "id": "almacelles-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Antònia Simó Arnó",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Tossal de les Creus, s/n, Almacelles",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193554"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Vensi",
+                  "info": "1,20 km · 14–18 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Balmes, s/n (c.Nebrija/c.Pitàgores), Almacelles",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193871"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Institut Canigó",
+                  "info": "1,50 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Canigó, s/n, Almacelles",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193837"
+                }
+              ]
+            },
+            {
+              "title": "Alguaire",
+              "id": "alguaire-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Teresa Bergadà",
+                  "info": "1,40 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+                  "address": "Carrer Bassa, s/n, Alguaire",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193742"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Merli",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Bassa, s/n, Alguaire",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193867"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Esc. de Música Municipal d'Alguaire",
+                  "info": "1,50 km · 18–22 min caminant · 30–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Bassa, s/n (Esc. Teresa Bergadà), Alguaire",
+                  "desc": "Escola pública de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194048"
+                }
+              ]
+            },
+            {
+              "title": "Alfarràs",
+              "id": "alfarras-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Pinyana",
+                  "info": "1,90 km · 22–28 min caminant · 30–50 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer de la Sisquella, 4, Alfarràs",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193739"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "centres-educatius-segria-16",
+          "title": "Alfarràs, Almenar i 2 municipis més",
+          "maps": [
+            {
+              "mid": "1Z_oJlaMLoZ2JGPztG_63Iy3ohW1Qflg",
+              "title": "Segrià · mapa 16 de 16 · Alfarràs, Almenar i 2 municipis més",
+              "ll": "41.7711,0.6036",
+              "z": 11,
+              "label": "Segrià · mapa 16 de 16"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Alfarràs",
+              "id": "alfarras-centres-educatius-2",
+              "route_prefix": "alfarras-centres-educatius",
+              "nav": "Alfarràs (mapa 16)",
+              "routes": [
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Bressol Municipal Les Llavoretes",
+                  "info": "1,40 km · 16–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer Sisquella, 4, Alfarràs",
+                  "desc": "Escola bressol pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193966"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Escola agrària d'Alfarràs",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "desc": "Escola agrària pública de formació professional.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193526"
+                }
+              ]
+            },
+            {
+              "title": "Almenar",
+              "id": "almenar-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Institut d'Almenar",
+                  "info": "1,50 km · 19–23 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Espadós, 75, Almenar",
+                  "desc": "Institut públic d'educació secundària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193766"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants Bambarol",
+                  "info": "1,80 km · 21–27 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Carretera, 1, Almenar",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194054"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Escola d'Almenar",
+                  "info": "1,30 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer de la Central, s/n, Almenar",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193924"
+                }
+              ]
+            },
+            {
+              "title": "La Portella",
+              "id": "la-portella-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants La Portella",
+                  "info": "1,70 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+                  "address": "Carrer Escoles / c. La Bassa, La Portella",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194151"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola Blanca de Villalonga - ZER Alt Segrià",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Carrer de les Escoles, s/n, La Portella",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193687"
+                }
+              ]
+            },
+            {
+              "title": "Vilanova de Segrià",
+              "id": "vilanova-de-segria-centres-educatius",
+              "routes": [
+                {
+                  "n": 1,
+                  "tipus": "centres-educatius",
+                  "name": "Aula de Música Municipal de Vilanova de Segrià",
+                  "info": "1,40 km · 17–21 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda Catalunya, s/n, Vilanova de Segrià",
+                  "desc": "Aula municipal de música.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194125"
+                },
+                {
+                  "n": 2,
+                  "tipus": "centres-educatius",
+                  "name": "Escola de Vilanova de Segrià - ZER Alt Segrià",
+                  "info": "1,40 km · 16–20 min caminant · 25–40 min amb pauses · circular amb tram d'anada i tornada",
+                  "address": "Avinguda de Catalunya, s/n, Vilanova de Segrià",
+                  "desc": "Escola pública d'educació infantil i primària.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298193729"
+                },
+                {
+                  "n": 3,
+                  "tipus": "centres-educatius",
+                  "name": "Llar d'infants de Vilanova de Segrià",
+                  "info": "1,60 km · 19–24 min caminant · 30–45 min amb pauses · circular amb tram d'anada i tornada",
+                  "desc": "Llar d'infants pública d'educació infantil de 0 a 3 anys.",
+                  "wikiloc": "https://ca.wikiloc.com/wikiloc/view.do?id=298194090"
                 }
               ]
             }
