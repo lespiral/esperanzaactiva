@@ -450,7 +450,7 @@
     "entities": {
       "kicker": "Para entidades",
       "title": "¿Queréis hacer este camino con vuestro equipo?",
-      "text": "Si sois una cooperativa, asociación o colectivo, podemos adaptar los 7 pasos y las caminatas a vuestro espacio. Estamos empezando y buscamos las primeras entidades aliadas.",
+      "text": "Si sois una cooperativa, asociación o colectivo, podemos adaptar los 7 pasos y las caminatas a vuestro espacio.",
       "pending": "La primera conversación es sin compromiso: os explicamos cómo lo haríamos en vuestro espacio.",
       "buttons": [["Ver qué os proponemos", "https://elarasocial.com/es/entidades/caminos/", true]],
       "external_note": "se abre en Elara Social"
