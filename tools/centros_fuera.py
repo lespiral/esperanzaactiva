@@ -184,7 +184,8 @@ def build(render, ROOT, DATA, OUT, site_t, lang):
     # Cataluña (y, en la .cat, también Cataluña): las rutas están en las páginas de cada ciudad y territorio (T["cat"]: [página, nº de rutas, ancla])
     names = {c["slug"]: c["name"] for c in site_t["cities"] if c.get("slug")}
     names.update({c["slug"]: c["name"] for c in site_t.get("territories", []) if c.get("slug")})
-    cat_cards = [{"name": names[sl], "n": n, "path": sl, "anchor": an} for sl, n, an in T.get("cat", [])]
+    # un quart valor opcional és el nom de la targeta (p. ex. «Barcelona» per a la subpàgina barcelona/centres-educatius)
+    cat_cards = [{"name": (rest[0] if rest else names[sl]), "n": n, "path": sl, "anchor": an} for sl, n, an, *rest in T.get("cat", [])]
     cat_cards.sort(key=lambda c: sort_key(c["name"]))
     cat_total = sum(c["n"] for c in cat_cards)
     total = len(rows) + cat_total

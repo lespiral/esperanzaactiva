@@ -132,7 +132,7 @@
     ],
     [
       "anoia-penedes-i-garraf",
-      241,
+      304,
       "cuando-cuidarnos"
     ],
     [
@@ -147,7 +147,7 @@
     ],
     [
       "ponent",
-      193,
+      353,
       "cuando-cuidarnos"
     ],
     [
@@ -184,6 +184,47 @@
       "vic",
       19,
       "centres-educatius"
+    ],
+    [
+      "baix-llobregat",
+      311,
+      "cuando-cuidarnos"
+    ],
+    [
+      "el-prat",
+      28,
+      "centres-educatius"
+    ],
+    [
+      "barcelona/centres-educatius",
+      439,
+      "cuando-cuidarnos",
+      "Barcelona"
+    ],
+    [
+      "barcelones-nord",
+      122,
+      "cuando-cuidarnos"
+    ],
+    [
+      "l-hospitalet",
+      73,
+      "cuando-cuidarnos"
+    ],
+    [
+      "maresme",
+      198,
+      "cuando-cuidarnos"
+    ],
+    [
+      "valles-oriental",
+      224,
+      "cuando-cuidarnos"
+    ],
+    [
+      "valles-occidental",
+      369,
+      "cuando-cuidarnos"
     ]
   ],
   "cities": {
