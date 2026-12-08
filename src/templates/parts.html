@@ -401,8 +401,8 @@
 {%- endmacro %}
 
 {# Tarjetas de curso con foto (portada): cuadrícula 4 → 2 → 1 columnas, sin carrusel #}
-{% macro course_cards_photo(courses, root, label='', heading_level=3, btn=None) -%}
-<ul class="pcards" aria-label="{{ label }}">
+{% macro course_cards_photo(courses, root, label='', heading_level=3, btn=None, cls='') -%}
+<ul class="pcards{{ ' ' ~ cls if cls }}" aria-label="{{ label }}">
   {% for c in courses %}
   <li class="pcard">
     <div class="pcard__ph">{{ photo(c.key, root, '(max-width: 640px) 92vw, (max-width: 1020px) 46vw, 280px') }}</div>

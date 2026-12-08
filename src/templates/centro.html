@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "parts.html" import art, course_cards_art, route_item, map_box %}
+{% from "parts.html" import art, course_cards_photo, route_item, map_box %}
 {# Página de un centro (/centros/<slug>/), 4 de diciembre de 2026 (docs 66 y 67 del Gestor de diseño). Una sola plantilla para todos los sectores:
    cada sector es un fichero de data/centros/<slug>.json y una escena (src/templates/ilustracions/centre-<escena>.svg).
    Un centro real lleva "consentiment": true. Un ejemplo lleva "exemple": true (rótulo visible, noindex, fuera del sitemap) y nunca "consentiment".
@@ -67,7 +67,7 @@
 <section class="band" id="cursos" aria-labelledby="h-courses">
   <div class="wrap">
     <h2 class="band__title" id="h-courses">{{ ce.courses_title }}</h2>
-    {{ course_cards_art(centre.cursos_l, root, label=ce.courses_title, btn=h.course_btn) }}
+    {{ course_cards_photo(centre.cursos_l, root, cls='pcards--fit', label=ce.courses_title, btn=h.course_btn) }}
   </div>
 </section>
 

@@ -1348,3 +1348,6 @@ a.tpill:hover { border-color: var(--green-800); background: var(--sun-50); }
   .facts--hero { justify-content: center; }
 }
 .wcards__hint { margin: 0 0 18px; text-align: center; color: var(--muted); font: 700 1rem/1.4 var(--font-head); }
+
+/* Pàgines d'exemple de centres: 2 o 4 targetes amb foto, centrades */
+.pcards--fit { grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 280px)); justify-content: center; }
