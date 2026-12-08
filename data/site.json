@@ -378,6 +378,43 @@
   },
 
   "mosaic_close": "Empiezas escuchando y sigues caminando: el camino se hace poco a poco, a tu ritmo.",
+  "photos": {
+    "hero": {
+      "stem": "parc",
+      "w": 1920,
+      "h": 915,
+      "pos": "50% 50%",
+      "alt": "Una persona sentada en un banco de un parque, con auriculares, y otra que camina por el camino"
+    },
+    "vida": {
+      "stem": "terrassa",
+      "w": 1920,
+      "h": 1076,
+      "pos": "70% 50%",
+      "alt": "Una persona sentada en la terraza de un bar, con auriculares, de espaldas; al fondo, el ayuntamiento"
+    },
+    "cuidar": {
+      "stem": "dones",
+      "w": 1920,
+      "h": 1122,
+      "pos": "50% 60%",
+      "alt": "Un grupo de mujeres caminando juntas por una plaza del barrio"
+    },
+    "mon": {
+      "stem": "riu",
+      "w": 1920,
+      "h": 1072,
+      "pos": "75% 55%",
+      "alt": "Una persona sentada en un banco mirando el río y una fábrica con chimenea"
+    },
+    "dia": {
+      "stem": "bus",
+      "w": 1920,
+      "h": 1072,
+      "pos": "50% 55%",
+      "alt": "Gente esperando el autobús de madrugada en la parada del barrio"
+    }
+  },
   "visuals": {
     "_nota": "Imatges de la portada. Cada clau té una il·lustració SVG com a reserva. Per posar-hi una foto: copia-la a src/img/ i escriu 'src' (webp o jpg, menys de 200 KB), 'alt', i si cal 'src_m' (versió de mòbil), 'w' i 'h', 'pos' (object-position) i 'caption' (peu, només al mosaic). Hero: 'foto': false torna a la il·lustració (la foto es manté a la configuració). Claus: hero, vida, cuidar, mon, dia, entitats, carrer, jardi, cami, mans.",
     "hero": {"src": "ambient/parc-hero.webp", "src_m": "ambient/parc-hero-m.webp", "w": 840, "h": 1046, "pos": "50% 55%", "foto": true, "alt": "Camino de grava por un parque de ciudad con árboles y bancos"},
@@ -434,6 +471,7 @@
     ],
     "nus_title": "¿Qué es la Esperanza Activa?",
     "nus_lead": "**La Esperanza Activa** es mirar de frente lo que nos preocupa y elegir un paso concreto. No es optimismo ni esperar que todo vaya bien.",
+    "hero": {"small": "Detente, reflexiona y da un paso.", "lead": "Siete pasos para reconectar contigo, con los demás y con el mundo, y cultivar una esperanza que se transforma en acción.", "line": "Prácticas guiadas y caminatas de cercanía. Acceso gratuito."},
     "hero_actions": {
       "soon": ["Encuentra una ruta cerca de ti"],
       "open": ["Descubre los cursos", "Elige dónde quieres caminar"]
@@ -467,7 +505,8 @@
 
   "courses_page": {
     "title": "Los cursos",
-    "intro": "Elige el tema que te preocupa. Cada curso es **gratuito**, tiene **7 pasos** y sus propias **rutas a pie**."
+    "intro": "Elige el tema que te preocupa. Cada curso es **gratuito**, tiene **7 pasos** y sus propias **rutas a pie**.",
+    "hint": "Toca un curso para ver de qué va."
   },
 
   "cities_page": {

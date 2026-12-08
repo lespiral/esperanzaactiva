@@ -1267,3 +1267,84 @@ a.tpill:hover { border-color: var(--green-800); background: var(--sun-50); }
 /* Al mòbil el .picker és una columna: el «flex: 1 1 280px» feia el quadre 280 px d'ALT (espai en blanc sota el camp); aquí cal flex: none */
 @media (max-width: 560px) { .picker--tipus .picker__box, .picker--tipus .picker__box.tsel { flex: none; max-width: none; } }
 @media (prefers-reduced-motion: reduce) { .tsel__caret { transition: none; } }
+
+/* ---------- Fotos realistes (8/12/2026): portada, «Els cursos» i capçalera de cada curs ---------- */
+/* Portada: foto a dalt (cantons 8 px, proporció ≈ 2,1:1) i text centrat a sota, sobre el verd del tema */
+.hero--photo { text-align: center; background: var(--green-800); }
+.hero--photo::before, .hero--photo::after { display: none; }
+.hero--photo .hero__in { max-width: 1080px; padding-top: clamp(20px, 3vw, 32px); padding-bottom: clamp(96px, 9vw, 112px); }
+.hero__pic { margin: 0; }
+.hero__pic img { display: block; width: 100%; height: auto; aspect-ratio: 2.1 / 1; object-fit: cover; border-radius: 8px; background: var(--green-900); }
+.hero--photo .hero__text { margin-top: clamp(24px, 4vw, 40px); }
+.hero__small { margin: 0 0 12px; font: 700 .95rem/1.4 var(--font-head); letter-spacing: .03em; color: var(--green-100); }
+.hero--photo .hero__title { font-size: clamp(1.9rem, 5.6vw, 3.4rem); margin-bottom: 16px; }
+.hero--photo .hero__lead { margin: 0 auto 12px; max-width: 720px; }
+.hero__line { margin: 0 auto 30px; max-width: 720px; color: var(--sun-200); font: 700 1rem/1.5 var(--font-head); }
+.hero--photo .hero__actions { justify-content: center; }
+@media (max-width: 640px) {
+  .hero--photo .hero__in { padding-top: 14px; padding-bottom: 96px; }
+  .hero--photo .hero__title { font-size: 1.95rem; }
+  .hero__pic img { aspect-ratio: 16 / 9; }
+  .hero--photo .hero__actions { flex-direction: column; align-items: stretch; }
+  .hero--photo .hero__actions .btn { width: 100%; }
+}
+
+/* Portada: targetes de curs amb foto 3:2 (4 → 2 → 1 columnes, sense carrusel) */
+.pcards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(14px, 2vw, 22px); }
+.pcard { display: flex; flex-direction: column; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-sm); overflow: hidden; }
+.pcard__ph { aspect-ratio: 3 / 2; background: var(--green-100); }
+.pcard__ph img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.pcard__body { display: flex; flex-direction: column; flex: 1; padding: 16px 16px 18px; }
+.pcard__body .card__sub { margin: 0 0 14px; font: 700 .98rem/1.45 var(--font-head); color: var(--green-800); }
+.pcard__body .btn { margin-top: auto; }
+@media (max-width: 1020px) { .pcards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .pcards { grid-template-columns: minmax(0, 1fr); } }
+
+/* Portada: foto de les mans, rectangular (sense arc ni línia de punts) */
+.seven__head:has(.seven__ph) { grid-template-columns: minmax(0, 1fr) minmax(0, 340px); }
+.seven__ph { display: block; width: min(340px, 100%); justify-self: end; }
+.seven__ph img { display: block; width: 100%; height: auto; aspect-ratio: 760 / 680; object-fit: cover; border-radius: 8px; box-shadow: 0 20px 44px rgba(0, 0, 0, .3); }
+@media (max-width: 899px) {
+  .seven__head:has(.seven__ph) { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+  .seven__ph { order: -1; justify-self: center; width: min(320px, 82vw); }
+}
+
+/* «Els cursos»: targetes horitzontals, foto a l'esquerra (a dalt al mòbil) */
+.wcards { list-style: none; margin: 0; padding: 0; display: grid; gap: clamp(16px, 2.4vw, 24px); }
+.wcard { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-sm); overflow: hidden; }
+.wcard__ph { background: var(--green-100); min-height: 220px; }
+.wcard__ph img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.wcard__body { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: clamp(20px, 3vw, 34px); }
+.wcard__body .card__title { font-size: clamp(1.25rem, 2.4vw, 1.55rem); }
+.wcard__body .card__sub { margin: 0 0 18px; font: 700 1.02rem/1.45 var(--font-head); color: var(--green-800); }
+@media (max-width: 760px) {
+  .wcard { grid-template-columns: minmax(0, 1fr); }
+  .wcard__ph { min-height: 0; aspect-ratio: 3 / 2; }
+  .wcard__body .btn { width: 100%; }
+}
+
+/* Capçalera de cada curs: la foto de fons amb un degradat verd (el text sempre es llegeix) */
+.chero--photo { background: var(--green-800); }
+.chero--photo::before { display: none; }
+.chero__bg { position: absolute; inset: 0; z-index: 0; }
+.chero__img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.chero--photo::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(90deg, rgba(26, 77, 64, .94) 0%, rgba(26, 77, 64, .86) 45%, rgba(26, 77, 64, .35) 100%); }
+.chero--photo .chero__in { display: block; z-index: 2; }
+.chero--photo .chero__text { max-width: 600px; }
+.chero__cta { margin: 22px 0 0; }
+.facts--hero { margin: 22px 0 0; gap: 8px; }
+.facts--hero li { background: rgba(255, 255, 255, .13); border-color: rgba(255, 255, 255, .28); color: #fff; }
+.facts--hero .i { color: var(--sun); }
+/* Cura col·lectiva: la foto a la dreta (≈ 64 %) i verd ple a l'esquerra, perquè el text no tapi les dones */
+.chero--cuidar .chero__bg { left: auto; width: 64%; }
+.chero--cuidar .chero__img { object-position: 50% 60%; }
+.chero--cuidar::after { background: linear-gradient(90deg, var(--green-800) 0%, var(--green-800) 36%, rgba(26, 77, 64, 0) 60%); }
+.chero--cuidar .chero__text { max-width: 520px; }
+@media (max-width: 760px) {
+  .chero--photo::after, .chero--cuidar::after { background: linear-gradient(180deg, rgba(26, 77, 64, .90) 0%, rgba(26, 77, 64, .80) 100%); }
+  .chero--photo .chero__kicker { text-align: center; }
+  .chero--cuidar .chero__bg { left: 0; width: 100%; }
+  .chero--photo .chero__text { max-width: none; align-items: center; }
+  .facts--hero { justify-content: center; }
+}
+.wcards__hint { margin: 0 0 18px; text-align: center; color: var(--muted); font: 700 1rem/1.4 var(--font-head); }

@@ -1,13 +1,11 @@
 {% extends "base.html" %}
-{% from "parts.html" import page_head, art, city_cards, territory_cards, place_nav, safety, nearby, waitlist %}
+{% from "parts.html" import page_head, art, photo, city_cards, territory_cards, place_nav, safety, nearby, waitlist %}
 
 {# Botó d'inscripció (porta directament al formulari de Thinkific), «Próximamente» si el curs encara no està obert, o «En construcción» (sense enllaç) mentre cc.cta_building sigui true #}
 {% macro cta(course, note=True) -%}
 {% if course.soon %}
-<p class="panel__cta"><span class="btn btn--soon btn--lg">{{ cc.soon_label }}</span></p>
 <p class="soon-note">{{ cc.soon_text }}</p>
 {% elif cc.cta_building %}
-<p class="panel__cta"><span class="btn btn--soon btn--lg">{{ cc.building_label }}</span></p>
 <p class="soon-note">{{ cc.building_html|safe }}</p>
 {% elif not course.enroll %}
 <p class="panel__cta"><span class="btn btn--soon btn--lg">{{ cc.soon_label }}</span></p>
@@ -20,15 +18,19 @@
 
 {% block content %}
 {# Pàgina de curs (3/12/2026): hero verd compacte amb arc il·lustrat, targeta flotant d'avís, pastilles, bandes alternades i camí de passes. Els textos són els de sempre. #}
-<section class="chero" aria-labelledby="curs-h1">
+<section class="chero chero--photo chero--{{ course.key }}" aria-labelledby="curs-h1">
+  <div class="chero__bg">{{ photo(course.key, root, '100vw', 'chero__img', eager=True) }}</div>
   <div class="wrap chero__in">
     <div class="chero__text">
       <p class="chero__back"><a href="{{ root }}cursos/">{{ icon('arrow') }}Todos los cursos</a></p>
       <p class="chero__kicker">{{ cc.kicker }}</p>
       <h1 class="chero__title" id="curs-h1">{{ course.title }}</h1>
       {% if course.subtitle %}<p class="chero__sub">{{ course.subtitle }}</p>{% endif %}
+      {% if course.soon or cc.cta_building %}<p class="chero__cta"><a class="btn btn--light btn--lg" href="{% if site.waitlist %}#t-avisem{% else %}mailto:{{ site.contact.email }}?subject={{ ("Avísame cuando se abra el curso: " ~ course.title)|urlencode }}{% endif %}">{{ cc.notify_label }}</a></p>{% endif %}
+      <ul class="facts facts--hero" aria-label="El curso, de un vistazo">
+        {% for ic, t in cc.facts %}<li>{{ icon(ic) }}<span>{{ t }}</span></li>{% endfor %}
+      </ul>
     </div>
-    {% call art(course.key, root, 'arc--course') %}{% include "ilustracions/curs-" ~ course.key ~ ".svg" %}{% endcall %}
   </div>
 </section>
 
@@ -39,9 +41,6 @@
 
 <div class="cintro{% if (course.soon or cc.cta_building) and site.waitlist %} cintro--float{% endif %}">
   <div class="wrap wrap--mid">
-    <ul class="facts facts--c" aria-label="El curso, de un vistazo">
-      {% for ic, t in cc.facts %}<li>{{ icon(ic) }}<span>{{ t }}</span></li>{% endfor %}
-    </ul>
     <p class="center cintro__lead">{{ course.passes_lead }}</p>
     <div class="infografia infografia--head">{% with escena = course.key %}{% include "infografies/infografia-capcalera-curs.html" %}{% endwith %}</div>
     <nav class="pills" aria-label="Cambia de curso">
@@ -150,7 +149,6 @@
 <section class="band band--deep band--wave band--wave-green cfinal" aria-label="{{ cc.kicker }}">
   <div class="wrap wrap--mid cfinal__in">
     {% if course.soon %}
-    <p class="panel__cta"><span class="btn btn--soon btn--lg">{{ cc.soon_label }}</span></p>
     <p class="soon-note">{{ cc.soon_text }}</p>
     <p class="cfinal__btn"><a class="btn btn--light btn--lg" href="{% if site.waitlist %}#t-avisem{% else %}mailto:{{ site.contact.email }}?subject={{ ("Avísame cuando se abra el curso: " ~ course.title)|urlencode }}{% endif %}">{{ icon('mail') }}{{ cc.notify_label }}</a></p>
     {% else %}

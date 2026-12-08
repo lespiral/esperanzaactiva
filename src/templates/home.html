@@ -1,15 +1,17 @@
 {% extends "base.html" %}
-{% from "parts.html" import course_cards, art, mosaic, course_cards_art, num, stat_icon, faq_item, place_nav, nearby, waitlist, therapy_box %}
+{% from "parts.html" import course_cards, art, mosaic, course_cards_art, course_cards_photo, photo, num, stat_icon, faq_item, place_nav, nearby, waitlist, therapy_box %}
 {% block content %}
 {# Mientras algún curso sea «Próximamente» (soon), el hero solo tiene el botón que lleva a las rutas (la lista de espera tiene su banda más abajo); si ninguno lo es, vuelven los textos de siempre (h.hero_actions.open) #}
 {% set soon = site.courses|selectattr('soon')|list|length > 0 %}
 {% set pt = place_tree() if site.cities else none %}
-<section class="hero hero--arc">
+<section class="hero hero--photo">
   <div class="wrap hero__in">
+    <div class="hero__pic">{{ photo('hero', root, '(max-width: 1100px) 100vw, 1080px', eager=True) }}</div>
     <div class="hero__text">
-    <p class="hero__kicker">{{ h.kicker }}</p>
+    <p class="hero__small">{{ h.hero.small }}</p>
     <h1 class="hero__title">{{ site.brand[0] }} <span>{{ site.brand[1] }}</span></h1>
-    <p class="hero__lead">{{ h.lead }}</p>
+    <p class="hero__lead">{{ h.hero.lead }}</p>
+    <p class="hero__line">{{ h.hero.line }}</p>
     <div class="hero__actions">
       {% if soon %}
       <a class="btn btn--light" href="#donde-quieres-caminar">{{ h.hero_actions.soon[0] }}</a>
@@ -19,7 +21,6 @@
       {% endif %}
     </div>
     </div>
-    {% call art('hero', root, 'arc--hero', eager=True) %}{% include "ilustracions/hero.svg" %}{% endcall %}
   </div>
 </section>
 
@@ -58,7 +59,7 @@
 <section class="band band--white band--wave band--wave-cream" id="que-te-trae-aqui" aria-labelledby="h-q1">
   <div class="wrap">
     <h2 class="band__title" id="h-q1">{{ h.q1 }}</h2>
-    {{ course_cards_art(site.courses, root, label=h.q1, btn=h.course_btn) }}
+    {{ course_cards_photo(site.courses, root, label=h.q1, btn=h.course_btn) }}
     {% if soon and site.waitlist %}{{ waitlist(site.waitlist, site.waitlist.subject) }}{% endif %}
   </div>
 </section>
@@ -92,7 +93,7 @@
         <h2 class="band__title band__title--left" id="h-seven">{{ h.seven_title }}</h2>
         <p>{{ h.seven_text }}</p>
       </div>
-      {% call art('mans', root, 'arc--mans') %}{% endcall %}
+      {% set mv = (site.visuals or {}).get('mans') %}{% if mv and mv.src %}<picture class="seven__ph"><source media="(max-width: 899px)" srcset="{{ root }}assets/img/{{ mv.src_m }}"><img src="{{ root }}assets/img/{{ mv.src }}" width="{{ mv.w }}" height="{{ mv.h }}" alt="{{ mv.alt }}" loading="lazy" decoding="async" style="object-position: {{ mv.pos }}"></picture>{% endif %}
     </div>
     {# Els quatre moments de cada passa ara surten a la llegenda de la infografia (abans, h.seven_moments) #}
     {% include "infografies/infografia-7-passes.html" %}

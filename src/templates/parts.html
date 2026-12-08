@@ -392,3 +392,42 @@
   <figcaption><a href="https://www.google.com/maps/d/viewer?mid={{ m.mid }}" target="_blank" rel="noopener">{{ icon('external') }}Abrir el mapa a pantalla completa</a></figcaption>
 </figure>
 {%- endmacro %}
+
+{# ---------- Fotos realistes (8/12/2026) ----------
+   photo(): <img> responsive (webp 480/960/1600; la de la portada 960/1600/1920) amb mides, alt i posició de data/site.json › photos › <clau> #}
+{% macro photo(key, root, sizes='100vw', cls='', eager=False) -%}
+{% set p = (site.photos or {}).get(key) %}
+{% if p %}{% set ws = [960, 1600, 1920] if p.stem == 'parc' else [480, 960, 1600] %}<img{% if cls %} class="{{ cls }}"{% endif %} src="{{ root }}assets/img/fotos/{{ p.stem }}-{{ ws[1] }}.webp" srcset="{% for w in ws %}{{ root }}assets/img/fotos/{{ p.stem }}-{{ w }}.webp {{ w }}w{{ ', ' if not loop.last }}{% endfor %}" sizes="{{ sizes }}" width="{{ p.w }}" height="{{ p.h }}" alt="{{ p.alt }}" {% if eager %}loading="eager" fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async" style="object-position: {{ p.pos }}">{% endif %}
+{%- endmacro %}
+
+{# Tarjetas de curso con foto (portada): cuadrícula 4 → 2 → 1 columnas, sin carrusel #}
+{% macro course_cards_photo(courses, root, label='', heading_level=3, btn=None) -%}
+<ul class="pcards" aria-label="{{ label }}">
+  {% for c in courses %}
+  <li class="pcard">
+    <div class="pcard__ph">{{ photo(c.key, root, '(max-width: 640px) 92vw, (max-width: 1020px) 46vw, 280px') }}</div>
+    <div class="pcard__body">
+      <h{{ heading_level }} class="card__title">{{ c.title }}</h{{ heading_level }}>
+      {% if c.subtitle %}<p class="card__sub"><span>{{ c.subtitle }}</span></p>{% endif %}
+      <a class="btn btn--soft btn--block" href="{{ root }}{{ c.slug }}/" aria-label="{{ btn or 'Ver este curso' }}: {{ c.title }}">{{ btn or 'Ver este curso' }}</a>
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+{%- endmacro %}
+
+{# Targetes horitzontals de la pàgina «Els cursos»: foto a l'esquerra i text a la dreta (a dalt al mòbil), sense icones ni etiqueta «Properament» #}
+{% macro course_cards_wide(courses, root, heading_level=2, btn=None) -%}
+<ul class="wcards">
+  {% for c in courses %}
+  <li class="wcard">
+    <div class="wcard__ph">{{ photo(c.key, root, '(max-width: 760px) 92vw, 420px') }}</div>
+    <div class="wcard__body">
+      <h{{ heading_level }} class="card__title">{{ c.title }}</h{{ heading_level }}>
+      {% if c.subtitle %}<p class="card__sub"><span>{{ c.subtitle }}</span></p>{% endif %}
+            <a class="btn btn--primary" href="{{ root }}{{ c.slug }}/" aria-label="{{ btn or 'Ver este curso' }}: {{ c.title }}">{{ btn or 'Ver este curso' }}</a>
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+{%- endmacro %}

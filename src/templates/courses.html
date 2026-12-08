@@ -1,11 +1,11 @@
 {% extends "base.html" %}
-{% from "parts.html" import page_head, course_cards %}
+{% from "parts.html" import page_head, course_cards_wide %}
 {% block content %}
-{{ page_head(site.course_common.kicker, cp.title, cp.intro) }}
+{{ page_head(site.course_common.kicker, cp.title, cp.intro, green=True) }}
 <section class="band band--tight">
   <div class="wrap">
-    <div class="infografia infografia--top">{% include "infografies/infografia-cursos.html" %}</div>
-    {{ course_cards(site.courses, root, 2) }}
+    {% if cp.hint %}<p class="wcards__hint">{{ cp.hint }}</p>{% endif %}
+    {{ course_cards_wide(site.courses, root, 2) }}
   </div>
 </section>
 <section class="band band--green" aria-labelledby="h-seven">
