@@ -379,6 +379,9 @@
 
   "mosaic_close": "Empiezas escuchando y sigues caminando: el camino se hace poco a poco, a tu ritmo.",
   "photos": {
+    "centre-escola": {"stem": "centre-escola", "w": 2752, "h": 1536, "pos": "50% 50%", "alt": "La entrada de una escuela del barrio, con un grupo de adultos conversando delante de la puerta"},
+    "centre-salut": {"stem": "centre-salut", "w": 2752, "h": 1536, "pos": "50% 50%", "alt": "La entrada de un centro de salud del barrio, con gente que llega caminando y una persona sentada en un banco"},
+    "centre-entitat": {"stem": "centre-entitat", "w": 2752, "h": 1536, "pos": "50% 50%", "alt": "Una sala comunitaria con sillas en círculo y personas que llegan o se sientan"},
     "hero": {
       "stem": "parc",
       "w": 1920,

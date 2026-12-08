@@ -1351,3 +1351,8 @@ a.tpill:hover { border-color: var(--green-800); background: var(--sun-50); }
 
 /* Pàgines d'exemple de centres: 2 o 4 targetes amb foto, centrades */
 .pcards--fit { grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 280px)); justify-content: center; }
+
+/* Capçalera dels centres amb foto: text a l'esquerra, foto rectangular de 8 px a la dreta (sense arc ni línia de punts) */
+.hero__photo { justify-self: end; width: 100%; max-width: 520px; }
+.hero__photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 8px; box-shadow: 0 18px 40px rgba(0, 0, 0, .28); background: var(--green-900); }
+@media (max-width: 899px) { .hero--arc .hero__photo { order: -1; justify-self: center; max-width: 560px; } }
