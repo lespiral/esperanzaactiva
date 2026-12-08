@@ -24,7 +24,9 @@
   },
   "cursos": [
     "vida",
-    "cuidar"
+    "cuidar",
+    "mon",
+    "dia"
   ],
   "limits": {
     "frase": "Si estás pasando un momento muy difícil, habla con tu centro de salud o llama:",
