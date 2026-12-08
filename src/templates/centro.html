@@ -67,7 +67,7 @@
 <section class="band" id="cursos" aria-labelledby="h-courses">
   <div class="wrap">
     <h2 class="band__title" id="h-courses">{{ ce.courses_title }}</h2>
-    {{ course_cards_photo(centre.cursos_l, root, cls='pcards--fit', label=ce.courses_title, btn=h.course_btn) }}
+    {{ course_cards_photo(centre.cursos_l, root, cls=('pcards--fit' if centre.cursos_l|length < 4 else ''), label=ce.courses_title, btn=h.course_btn) }}
   </div>
 </section>
 
