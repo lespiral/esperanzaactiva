@@ -1367,3 +1367,39 @@ a.tpill:hover { border-color: var(--green-800); background: var(--sun-50); }
 @media (min-width: 641px) and (max-width: 1020px) { .pcards--5 .pcard:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 11px); } }
 /* Espais afins i exemples: amb 5 targetes, l'última ocupa el centre de la fila */
 @media (min-width: 641px) { #els-cursos .cards--3 > .card--course:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 8px); } }
+
+/* ---------- Canvi 22 (9/12/2026) ---------- */
+/* B. Portada, escriptori: capçalera en dues columnes (text, subtítol i botó a l'esquerra; foto a la dreta). Tauleta vertical i mòbil, com abans. */
+@media (min-width: 1000px) {
+  .hero--photo { text-align: left; }
+  .hero--photo .hero__in { max-width: 1180px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr); align-items: center; column-gap: clamp(32px, 4vw, 56px); padding-top: 28px; padding-bottom: 88px; }
+  .hero--photo .hero__pic { grid-column: 2; grid-row: 1; }
+  .hero--photo .hero__pic img { aspect-ratio: 8 / 5; }
+  .hero--photo .hero__text { grid-column: 1; grid-row: 1; margin-top: 0; }
+  .hero--photo .hero__small { margin-bottom: 10px; }
+  .hero--photo .hero__title { font-size: clamp(2.1rem, 3.4vw, 3rem); margin-bottom: 14px; }
+  .hero--photo .hero__lead { margin: 0 0 10px; max-width: 520px; }
+  .hero--photo .hero__line { margin: 0 0 22px; max-width: 520px; }
+  .hero--photo .hero__actions { justify-content: flex-start; }
+}
+/* A. Targetes de curs compactes a mòbil (portada, /cursos/ i exemples de centre): foto en una franja baixa i tota la targeta clicable */
+@media (max-width: 640px) {
+  .pcards { gap: 12px; }
+  .pcard { position: relative; }
+  .pcard__ph { aspect-ratio: auto; height: 140px; }
+  .pcard__body { padding: 12px 14px 14px; }
+  .pcard__body .card__title { font-size: 1.1rem; margin-bottom: 4px; }
+  .pcard__body .card__sub { margin: 0 0 10px; font-size: .92rem; line-height: 1.4; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+  .pcard__body .btn::after { content: ""; position: absolute; inset: 0; }
+}
+@media (max-width: 760px) {
+  .wcards { gap: 12px; }
+  .wcard { position: relative; }
+  .wcard__ph { aspect-ratio: auto; height: 140px; }
+  .wcard__body { padding: 12px 14px 14px; align-items: stretch; }
+  .wcard__body .card__title { font-size: 1.1rem; margin-bottom: 4px; }
+  .wcard__body .card__sub { margin: 0 0 10px; font-size: .92rem; line-height: 1.4; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+  .wcard__body .btn::after { content: ""; position: absolute; inset: 0; }
+}
+/* Canvi 22: enquadrament propi de la franja baixa de mòbil (photos › pos_m, si n'hi ha) */
+@media (max-width: 760px) { .pcard__ph img[style*="--pos-m"], .wcard__ph img[style*="--pos-m"] { object-position: var(--pos-m) !important; } }

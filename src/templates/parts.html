@@ -1,5 +1,5 @@
 {% macro page_head(kicker, title, lead=None, center=True, cls=None, sub=False, green=False, summary=None) -%}
-<section class="pagehead{% if center %} pagehead--center{% endif %}{% if cls %} {{ cls }}{% endif %}{% if green %} pagehead--green{% endif %}">
+<section class="pagehead{% if center %} pagehead--center{% endif %}{% if cls %} {{ cls }}{% endif %}{% if green or not (cls and 'pagehead--land' in cls) %} pagehead--green{% endif %}">
   <div class="wrap">
     {% if kicker %}<p class="kicker">{{ kicker }}</p>{% endif %}
     <h1>{{ title }}</h1>
@@ -397,7 +397,7 @@
    photo(): <img> responsive (webp 480/960/1600; la de la portada 960/1600/1920) amb mides, alt i posició de data/site.json › photos › <clau> #}
 {% macro photo(key, root, sizes='100vw', cls='', eager=False) -%}
 {% set p = (site.photos or {}).get(key) %}
-{% if p %}{% set ws = [960, 1600, 1920] if p.stem == 'parc' else [480, 960, 1600] %}<img{% if cls %} class="{{ cls }}"{% endif %} src="{{ root }}assets/img/fotos/{{ p.stem }}-{{ ws[1] }}.webp" srcset="{% for w in ws %}{{ root }}assets/img/fotos/{{ p.stem }}-{{ w }}.webp {{ w }}w{{ ', ' if not loop.last }}{% endfor %}" sizes="{{ sizes }}" width="{{ p.w }}" height="{{ p.h }}" alt="{{ p.alt }}" {% if eager %}loading="eager" fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async" style="object-position: {{ p.pos }}">{% endif %}
+{% if p %}{% set ws = [960, 1600, 1920] if p.stem == 'parc' else [480, 960, 1600] %}<img{% if cls %} class="{{ cls }}"{% endif %} src="{{ root }}assets/img/fotos/{{ p.stem }}-{{ ws[1] }}.webp" srcset="{% for w in ws %}{{ root }}assets/img/fotos/{{ p.stem }}-{{ w }}.webp {{ w }}w{{ ', ' if not loop.last }}{% endfor %}" sizes="{{ sizes }}" width="{{ p.w }}" height="{{ p.h }}" alt="{{ p.alt }}" {% if eager %}loading="eager" fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async" style="object-position: {{ p.pos }}{% if p.pos_m %}; --pos-m: {{ p.pos_m }}{% endif %}">{% endif %}
 {%- endmacro %}
 
 {# Tarjetas de curso con foto (portada): cuadrícula 4 → 2 → 1 columnas, sin carrusel #}

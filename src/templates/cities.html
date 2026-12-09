@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "parts.html" import page_head, place_nav, before_walk, nearby %}
+{% from "parts.html" import page_head, place_nav, before_walk, nearby, course_cards_photo %}
 {% block content %}
 {{ page_head(None, cp.title, cp.intro) }}
 <div class="wrap pagehead__after">
@@ -26,4 +26,11 @@
 <div class="wrap wrap--mid stack stack--bottom">
   {{ before_walk(site.before_walk) }}
 </div>
+{# Canvi 22 (D): al final de la pàgina, les targetes dels cursos (les de la portada), perquè no calgui tornar al menú #}
+<section class="band band--white" id="elige-tu-curso" aria-labelledby="h-courses-end">
+  <div class="wrap">
+    <h2 class="band__title" id="h-courses-end">{{ cp.courses_title }}</h2>
+    {{ course_cards_photo(site.courses, root, label=cp.courses_title, btn=h.course_btn) }}
+  </div>
+</section>
 {% endblock %}
