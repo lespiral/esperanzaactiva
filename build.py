@@ -1085,6 +1085,9 @@ for _pair in _hl["pairs"]:
 HL_SEEN = set()
 
 
+OG_USED = {}   # fitxer de la imatge per compartir -> clau de la foto (data/site.json › photos)
+
+
 def render(template, path, **ctx):
     depth = len([p for p in path.split("/") if p])
     root = ctx.pop("root", "../" * depth)
@@ -1104,12 +1107,21 @@ def render(template, path, **ctx):
         _own = dict(alternates)["ca" if _HL_IDX == 0 else "es"]
         if _own != canonical:
             raise SystemExit(f"hreflang: l'adreça pròpia de «{path}» ({_own}) no coincideix amb el canonical ({canonical})")
-    # Imatge per compartir (og:image / twitter:image): la del curs a la pàgina del curs (lligada a la clau del curs, no a l'adreça); la general a la resta.
+    # Imatge per compartir (og:image / twitter:image): la foto de la capçalera de la pàgina (la del curs, la de la portada, la del
+    # centre d'exemple) i, a la resta, la foto per defecte (la de la portada). El JPG de 1200 x 630 es genera en construir la web
+    # (vegeu més avall) amb el mateix punt focal que la capçalera; el nom és nou per pàgina (og-camins-<pagina>.jpg).
     _og = site["og_image"]
     _course = ctx.get("course") if template == "course.html" else None
-    _og_file = _og["cursos"][_course["key"]] if _course else _og["general"]
+    _cen = ctx.get("centre") if template == "centre.html" else None
+    if _course:
+        _og_key, _og_file = _course["key"], f"og-camins-{_course['slug']}.jpg"
+    elif _cen and ("centre-" + str(_cen.get("escena"))) in site["photos"]:
+        _og_key, _og_file = "centre-" + _cen["escena"], f"og-camins-centre-{_cen['escena']}.jpg"
+    else:
+        _og_key, _og_file = _og["default"], "og-camins-portada.jpg"
+    OG_USED[_og_file] = _og_key
     og_image = SITE_URL + _og["carpeta"] + _og_file
-    og_alt = _course["title"] if _course else site["name"]
+    og_alt = site["photos"][_og_key]["alt"]
     html = env.get_template(template).render(root=root, canonical=canonical, alternates=alternates, og_image=og_image, og_alt=og_alt, **ctx)
     dest = OUT / path / "index.html" if not path.endswith(".html") else OUT / path
     dest.parent.mkdir(parents=True, exist_ok=True)
@@ -1345,11 +1357,33 @@ if not any(c["enroll"] for c in site["courses"]):
         sys.exit(f"Cap curs és disponible, però hi ha enllaços d'inscripció a Thinkific a: {_bad[:5]}")
 shutil.copy(SRC / "site.css", OUT / "assets" / "site.css")
 shutil.copy(SRC / "site.js", OUT / "assets" / "site.js")
-# Imatges per compartir (src/og/ → assets/og/), els noms del fitxer són els de data/site.json › og_image
-for _f in [site["og_image"]["general"], *site["og_image"]["cursos"].values()]:
-    if not (SRC / "og" / _f).exists():
-        sys.exit(f"og_image: falta src/og/{_f}")
-shutil.copytree(SRC / "og", OUT / "assets" / "og")
+# Imatges per compartir: JPG 1200 x 630 (< 300 KB) generats a partir de la foto de la capçalera (src/img/fotos/), amb el seu punt
+# focal (site.photos › pos, com l'object-position de la capçalera). Si es canvia la foto, es canvia també aquí en tornar a compilar.
+OG_W, OG_H, OG_MAX = 1200, 630, 290_000
+(OUT / "assets" / "og").mkdir(parents=True)
+from PIL import Image
+
+
+def _og_jpg(key, dest):
+    _p = site["photos"][key]
+    _ws = [960, 1600, 1920] if _p["stem"] == "parc" else [480, 960, 1600]
+    im = Image.open(SRC / "img" / "fotos" / f"{_p['stem']}-{_ws[-1]}.webp").convert("RGB")
+    W, H = im.size
+    cw, ch = W, round(W * OG_H / OG_W)   # el retall més gran possible amb la proporció 1200 x 630
+    if ch > H:
+        cw, ch = round(H * OG_W / OG_H), H
+    px, py = [float(v.strip().rstrip("%")) / 100 for v in (_p.get("pos") or "50% 50%").split()]
+    x0, y0 = round((W - cw) * px), round((H - ch) * py)
+    im = im.crop((x0, y0, x0 + cw, y0 + ch)).resize((OG_W, OG_H), Image.LANCZOS)
+    for q in range(88, 40, -4):
+        im.save(dest, "JPEG", quality=q, optimize=True, progressive=True)
+        if dest.stat().st_size <= OG_MAX:
+            return
+    sys.exit(f"og_image: {dest.name} pesa massa")
+
+
+for _f, _k in sorted(OG_USED.items()):
+    _og_jpg(_k, OUT / "assets" / "og" / _f)
 if (SRC / "img").exists():
     shutil.copytree(SRC / "img", OUT / "assets" / "img")
 if (SRC / "fonts").exists():
