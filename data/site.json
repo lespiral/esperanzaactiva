@@ -341,7 +341,8 @@
         "slug definitivo",
         "textos de cada paso",
         "rutas del curso (ningún pueblo)",
-        "foto e ilustración del curso",
+        "ilustración del curso",
+        "derechos y procedencia de la foto (personas generadas con IA: no presentarlas como participantes reales)",
         "nombre corto (short)"
       ]
     }
@@ -417,6 +418,7 @@
 
   "mosaic_close": "Empiezas escuchando y sigues caminando: el camino se hace poco a poco, a tu ritmo.",
   "photos": {
+    "comu": {"stem": "curs5_capcalera", "w": 1600, "h": 900, "pos": "50% 50%", "alt": "Un grupo de vecinos y vecinas reunidos en una esquina del barrio; una persona explica algo y el resto escucha"},
     "centre-administracio": {"stem": "centre-administracio", "w": 2752, "h": 1536, "pos": "50% 50%", "alt": "La entrada de un edificio municipal, con personas que llegan caminando o conversan delante de la puerta"},
     "centre-escola": {"stem": "centre-escola", "w": 2752, "h": 1536, "pos": "50% 50%", "alt": "La entrada de una escuela del barrio, con un grupo de adultos conversando delante de la puerta"},
     "centre-salut": {"stem": "centre-salut", "w": 2752, "h": 1536, "pos": "50% 50%", "alt": "La entrada de un centro de salud del barrio, con gente que llega caminando y una persona sentada en un banco"},
