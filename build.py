@@ -1298,7 +1298,7 @@ render("centros.html", "centros-colaboradores", section="entidades", page_title=
 _lp = site["landing"]
 render("landing.html", _lp["slug"], section=_lp["section"], page_title=_lp["title"], page_description=_lp["lead"], lp=_lp)
 for c in site["courses"]:
-    render("course.html", c["slug"], section="cursos", page_title=c["title"], page_description=c["subtitle"], course=c, noindex=bool(c.get("proposta")), nositemap=bool(c.get("proposta")))
+    render("course.html", c["slug"], section="cursos", page_title=c["title"], page_description=c["subtitle"], course=c)
     # Adreces velles del curs (data/site.json › courses › old_slugs): pàgina de redirecció a l'adreça nova (meta refresh,
     # canonical a la nova i enllaç visible), com les de data/site.json › redirects. No surten al sitemap.
     for _old in c.get("old_slugs", []):
@@ -1365,17 +1365,10 @@ def _cursos_json(routes):
 for _c in cities:   # Canvi 15 · Fase A: la cerca per ubicació de cada pàgina de ciutat només busca entre les rutes d'aquella ciutat
     if _c.get("c15"):
         (OUT / "assets" / f"rutas-{_c['slug']}.json").write_text(json.dumps({"courses": _cursos_json(RUTAS_CITY.get(_c["slug"], [])), "cats": [{"k": c["k"], "t": c["label"]} for c in _c["c15"]["cats"]], "routes": RUTAS_CITY.get(_c["slug"], [])}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-# Canvi 21: un curs «proposta» (curs 5) té la pàgina amb noindex i fora del sitemap, i pot dur marques [PENDENT]/[PENDIENTE];
-# cap altra pàgina en pot dur cap. Si en porta, la compilació s'atura.
-_prop = {c["slug"]: c for c in site["courses"] if c.get("proposta")}
-_pend = [str(f.relative_to(OUT)) for f in OUT.rglob("*.html") if re.search(r"\[(PENDENT|PENDIENTE)\]", f.read_text(encoding="utf-8")) and f.parent.name not in _prop]
+# Canvi 21b: cap pàgina pot dur una marca [PENDENT]/[PENDIENTE] visible (el curs 5 es publica com els altres quatre). Si en porta, la compilació s'atura.
+_pend = [str(f.relative_to(OUT)) for f in OUT.rglob("*.html") if re.search(r"\[(PENDENT|PENDIENTE)\]", f.read_text(encoding="utf-8"))]
 if _pend:
-    sys.exit(f"Canvi 21: hi ha marques [PENDENT] a pàgines que no són de cap curs en proposta: {_pend[:8]}")
-for _s, _c in _prop.items():
-    _t = (OUT / _s / "index.html").read_text(encoding="utf-8")
-    if 'name="robots" content="noindex"' not in _t:
-        sys.exit(f"Canvi 21: la pàgina del curs en proposta «{_s}» ha de portar noindex")
-    print(f"AVÍS (Canvi 21): el curs «{_c['key']}» és una proposta: pàgina /{_s}/ amb noindex i fora del sitemap; pendent: {'; '.join(_c.get('pendents') or [])}")
+    sys.exit(f"Canvi 21b: hi ha marques [PENDENT] visibles a: {_pend[:8]}")
 if not any(c["enroll"] for c in site["courses"]):
     _bad = [str(f.relative_to(OUT)) for f in OUT.rglob("*.html") if "thinkific.com/enroll" in f.read_text(encoding="utf-8")]
     if _bad:

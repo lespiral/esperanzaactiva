@@ -64,7 +64,7 @@
       <span class="panel__icon" aria-hidden="true">{{ icon(course.icon) }}</span>
       <h2 id="h-for">{{ cc.for_title }}</h2>
     </div>
-    <p class="cband__lead">{{ course.for_lead }} {{ cc.for_after }}</p>
+    <p class="cband__lead">{{ (course.for_lead ~ ' ' ~ cc.for_after)|trim }}</p>
     <ul class="ccards">
       {% for i in course.for_list %}<li class="ccard">{{ icon('check') }}<span>{{ i }}</span></li>{% endfor %}
     </ul>
@@ -75,7 +75,7 @@
 <section class="band cband cband--gains" id="que-te-puede-aportar" aria-labelledby="h-gains">
   <div class="wrap wrap--mid">
     <h2 id="h-gains">{{ cc.gains_title }}</h2>
-    <p class="cband__lead">{{ course.gains_intro }}</p>
+    {% if course.gains_intro %}<p class="cband__lead">{{ course.gains_intro }}</p>{% endif %}
     <ul class="cdots">
       {% for i in course.gains %}<li>{{ i }}</li>{% endfor %}
     </ul>
@@ -104,11 +104,13 @@
   <div class="wrap wrap--mid stack">
   {{ safety(site.safety_html, cc.before_title, cc.before_text) }}
 
+  {# Canvi 21b: un curs sense rutes (curs 5) no mostra el bloc de rutes; hi surt sol quan en tingui #}
+  {% set pt = place_tree(course.key) %}
+  {% if pt.n %}
   <section class="walk-c" id="donde-quieres-caminar" aria-labelledby="h-walk">
     <h2 id="h-walk">{{ cc.walk_title }}</h2>
     <p>{{ cc.walk_intro }}</p>
     {% if course.walk_note %}<p>{{ course.walk_note|hl }}</p>{% endif %}
-    {% set pt = place_tree(course.key) %}
     {% if pt.n %}{{ place_nav('elige-lugar', pt, root, site.place_nav, course=True) }}{{ nearby(site.nearby, root, course.key) }}{% else %}<p>{{ site.cities_page.empty }}</p>{% endif %}
     {% if course.key == 'cuidar' and site.centros_fuera %}{% set cf = site.centros_fuera %}
     <aside class="note cfuera__link" aria-label="{{ cf.T.link_title }}">
@@ -118,6 +120,7 @@
     </aside>
     {% endif %}
   </section>
+  {% endif %}
   </div>
 </div>
 
