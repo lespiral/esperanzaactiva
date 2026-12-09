@@ -713,7 +713,7 @@ for c in site["cities"] + site.get("territories", []) + site.get("subpages", [])
     by_course = {b["course"]: b for b in city["blocks"]}
     blocks = []
     for key, course in courses.items():
-        if (is_territory or is_subpage) and key not in by_course:
+        if (is_territory or is_subpage or course.get("only_with_routes")) and key not in by_course:   # Canvi 21: un curs amb «only_with_routes» (curs 5) no surt a un lloc on no té rutes
             continue
         b = by_course.get(key, {"course": key, "text": f"Todavía no hay rutas de este curso en {city['name']}. Mientras tanto, puedes hacer el tiempo de reflexión de cada paso caminando cerca de casa o en un lugar tranquilo."})
         b = dict(b, course=course)
@@ -739,6 +739,8 @@ for c in site["cities"] + site.get("territories", []) + site.get("subpages", [])
             if city["kind"] == "city":
                 neutral_part(city, p)
             add_zones(p, p["groups"], course, cfg, pid=None if i == 0 else f"{p['id']}-tria")
+        if course.get("only_with_routes") and not total:   # Canvi 21: ni targeta ni secció ni recompte d'un curs sense rutes en aquest lloc
+            continue
         for nk in ("notice", "notice_pafes"):
             if b.get(nk):
                 b[nk] = dict(b[nk], html=[Markup(neutral_note(h)) for h in b[nk]["html"]])
@@ -1113,7 +1115,7 @@ def render(template, path, **ctx):
     _og = site["og_image"]
     _course = ctx.get("course") if template == "course.html" else None
     _cen = ctx.get("centre") if template == "centre.html" else None
-    if _course:
+    if _course and _course["key"] in site["photos"]:   # Canvi 21: un curs sense foto (curs 5) fa servir la imatge general
         _og_key, _og_file = _course["key"], f"og-camins-{_course['slug']}.jpg"
     elif _cen and ("centre-" + str(_cen.get("escena"))) in site["photos"]:
         _og_key, _og_file = "centre-" + _cen["escena"], f"og-camins-centre-{_cen['escena']}.jpg"
@@ -1296,7 +1298,7 @@ render("centros.html", "centros-colaboradores", section="entidades", page_title=
 _lp = site["landing"]
 render("landing.html", _lp["slug"], section=_lp["section"], page_title=_lp["title"], page_description=_lp["lead"], lp=_lp)
 for c in site["courses"]:
-    render("course.html", c["slug"], section="cursos", page_title=c["title"], page_description=c["subtitle"], course=c)
+    render("course.html", c["slug"], section="cursos", page_title=c["title"], page_description=c["subtitle"], course=c, noindex=bool(c.get("proposta")), nositemap=bool(c.get("proposta")))
     # Adreces velles del curs (data/site.json › courses › old_slugs): pàgina de redirecció a l'adreça nova (meta refresh,
     # canonical a la nova i enllaç visible), com les de data/site.json › redirects. No surten al sitemap.
     for _old in c.get("old_slugs", []):
@@ -1346,11 +1348,34 @@ def _llocs():
             if len(lst) == 1 and len(lst[0][1]) == 1:
                 out[key][k] = [lst[0][0], next(iter(lst[0][1]))]
     return out
+def _cursos_json(routes):
+    """Canvi 21: llista de cursos del cercador. Un curs amb «only_with_routes» sense cap ruta en aquest conjunt no hi surt
+    (només si és darrere dels que hi surten: la posició del curs és l'índex de les rutes)."""
+    used = {r[2] for r in routes}
+    keep = list(courses.items())
+    while keep and keep[-1][1].get("only_with_routes") and (len(keep) - 1) not in used:
+        keep.pop()
+    for i, (k, c) in enumerate(keep):
+        assert not (c.get("only_with_routes") and i not in used and any(j > i for j in used)), f"Canvi 21: el curs «{k}» no té rutes però no és l'últim del cercador"
+    return [{"k": k, "t": c["title"], "s": c["slug"]} for k, c in keep]
+
+
 (OUT / "assets" / "llocs.json").write_text(json.dumps(_llocs(), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-(OUT / "assets" / "rutas.json").write_text(json.dumps({"courses": [{"k": k, "t": c["title"], "s": c["slug"]} for k, c in courses.items()], "routes": RUTAS}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+(OUT / "assets" / "rutas.json").write_text(json.dumps({"courses": _cursos_json(RUTAS), "routes": RUTAS}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 for _c in cities:   # Canvi 15 · Fase A: la cerca per ubicació de cada pàgina de ciutat només busca entre les rutes d'aquella ciutat
     if _c.get("c15"):
-        (OUT / "assets" / f"rutas-{_c['slug']}.json").write_text(json.dumps({"courses": [{"k": k, "t": c["title"], "s": c["slug"]} for k, c in courses.items()], "cats": [{"k": c["k"], "t": c["label"]} for c in _c["c15"]["cats"]], "routes": RUTAS_CITY.get(_c["slug"], [])}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        (OUT / "assets" / f"rutas-{_c['slug']}.json").write_text(json.dumps({"courses": _cursos_json(RUTAS_CITY.get(_c["slug"], [])), "cats": [{"k": c["k"], "t": c["label"]} for c in _c["c15"]["cats"]], "routes": RUTAS_CITY.get(_c["slug"], [])}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+# Canvi 21: un curs «proposta» (curs 5) té la pàgina amb noindex i fora del sitemap, i pot dur marques [PENDENT]/[PENDIENTE];
+# cap altra pàgina en pot dur cap. Si en porta, la compilació s'atura.
+_prop = {c["slug"]: c for c in site["courses"] if c.get("proposta")}
+_pend = [str(f.relative_to(OUT)) for f in OUT.rglob("*.html") if re.search(r"\[(PENDENT|PENDIENTE)\]", f.read_text(encoding="utf-8")) and f.parent.name not in _prop]
+if _pend:
+    sys.exit(f"Canvi 21: hi ha marques [PENDENT] a pàgines que no són de cap curs en proposta: {_pend[:8]}")
+for _s, _c in _prop.items():
+    _t = (OUT / _s / "index.html").read_text(encoding="utf-8")
+    if 'name="robots" content="noindex"' not in _t:
+        sys.exit(f"Canvi 21: la pàgina del curs en proposta «{_s}» ha de portar noindex")
+    print(f"AVÍS (Canvi 21): el curs «{_c['key']}» és una proposta: pàgina /{_s}/ amb noindex i fora del sitemap; pendent: {'; '.join(_c.get('pendents') or [])}")
 if not any(c["enroll"] for c in site["courses"]):
     _bad = [str(f.relative_to(OUT)) for f in OUT.rglob("*.html") if "thinkific.com/enroll" in f.read_text(encoding="utf-8")]
     if _bad:

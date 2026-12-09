@@ -402,10 +402,10 @@
 
 {# Tarjetas de curso con foto (portada): cuadrícula 4 → 2 → 1 columnas, sin carrusel #}
 {% macro course_cards_photo(courses, root, label='', heading_level=3, btn=None, cls='') -%}
-<ul class="pcards{{ ' ' ~ cls if cls }}" aria-label="{{ label }}">
+<ul class="pcards{{ ' ' ~ cls if cls }}{{ ' pcards--5' if courses|length == 5 }}" aria-label="{{ label }}">
   {% for c in courses %}
   <li class="pcard">
-    <div class="pcard__ph">{{ photo(c.key, root, '(max-width: 640px) 92vw, (max-width: 1020px) 46vw, 280px') }}</div>
+    {% set _ph = (site.photos or {}).get(c.key) %}<div class="pcard__ph{{ '' if _ph else ' pcard__ph--none' }}">{{ photo(c.key, root, '(max-width: 640px) 92vw, (max-width: 1020px) 46vw, 280px') }}{% if not _ph %}{{ icon(c.icon) }}{% endif %}</div>
     <div class="pcard__body">
       <h{{ heading_level }} class="card__title">{{ c.title }}</h{{ heading_level }}>
       {% if c.subtitle %}<p class="card__sub"><span>{{ c.subtitle }}</span></p>{% endif %}
@@ -421,7 +421,7 @@
 <ul class="wcards">
   {% for c in courses %}
   <li class="wcard">
-    <div class="wcard__ph">{{ photo(c.key, root, '(max-width: 760px) 92vw, 420px') }}</div>
+    {% set _ph = (site.photos or {}).get(c.key) %}<div class="wcard__ph{{ '' if _ph else ' wcard__ph--none' }}">{{ photo(c.key, root, '(max-width: 760px) 92vw, 420px') }}{% if not _ph %}{{ icon(c.icon) }}{% endif %}</div>
     <div class="wcard__body">
       <h{{ heading_level }} class="card__title">{{ c.title }}</h{{ heading_level }}>
       {% if c.subtitle %}<p class="card__sub"><span>{{ c.subtitle }}</span></p>{% endif %}

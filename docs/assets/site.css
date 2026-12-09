@@ -1354,3 +1354,16 @@ a.tpill:hover { border-color: var(--green-800); background: var(--sun-50); }
 .hero__photo { justify-self: end; width: 100%; max-width: 520px; }
 .hero__photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 8px; box-shadow: 0 18px 40px rgba(0, 0, 0, .28); background: var(--green-900); }
 @media (max-width: 899px) { .hero--arc .hero__photo { order: -1; justify-self: center; max-width: 560px; } }
+
+/* Canvi 21: curs 5. Targetes sense foto (icona sobre fons verd clar) i 5 targetes en 3 + 2 centrades */
+.pcard__ph--none, .wcard__ph--none { display: flex; align-items: center; justify-content: center; color: var(--green-600); }
+.pcard__ph--none .i, .wcard__ph--none .i { width: 56px; height: 56px; }
+@media (min-width: 1021px) {
+  .pcards--5 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .pcards--5 .pcard { grid-column: span 2; }
+  .pcards--5 .pcard:nth-child(4) { grid-column: 2 / span 2; }
+  .pcards--5 .pcard:nth-child(5) { grid-column: 4 / span 2; }
+}
+@media (min-width: 641px) and (max-width: 1020px) { .pcards--5 .pcard:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 11px); } }
+/* Espais afins i exemples: amb 5 targetes, l'última ocupa el centre de la fila */
+@media (min-width: 641px) { #els-cursos .cards--3 > .card--course:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 8px); } }

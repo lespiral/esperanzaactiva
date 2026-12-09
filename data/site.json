@@ -305,6 +305,45 @@
         "explorar qué papel puedes tener dentro de una respuesta más colectiva y concretar un primer paso realista y coherente con lo que te importa."
       ],
       "gains_end": "Al final, no necesariamente habrás resuelto el problema que te preocupa. Pero puedes haber cambiado la posición desde la que te relacionas con él: con un poco más de espacio, apoyo, claridad y posibilidad de respuesta."
+    },
+    {
+      "key": "comu",
+      "slug": "lo-que-es-de-todos",
+      "anchor": "cuando-lo-que-es-de-todos",
+      "title": "Cuando lo que es de todos te importa",
+      "short": "[PENDIENTE]",
+      "subtitle": "Un curso en línea para escuchar lo que te importa y dar un primer paso, por pequeño que sea.",
+      "card": "Lo que cuidamos entre todos y te importa: salud, escuela, igualdad, derechos de las personas y otras cosas tuyas.",
+      "use": "[PENDIENTE]",
+      "origin_generic": "[PENDIENTE]",
+      "passes_lead": "[PENDIENTE]",
+      "icon": "heart",
+      "soon": true,
+      "disponible": false,
+      "inscripcio": {
+        "ca": "",
+        "es": ""
+      },
+      "for_lead": "[PENDIENTE]",
+      "for_list": [
+        "[PENDIENTE]"
+      ],
+      "gains_intro": "[PENDIENTE]",
+      "gains": [
+        "[PENDIENTE]"
+      ],
+      "proposta": true,
+      "only_with_routes": true,
+      "pendents": [
+        "textos aprobados (párrafo de entrada, Es para ti si…, Qué te puede aportar)",
+        "precio y si es gratuito",
+        "fecha de apertura",
+        "slug definitivo",
+        "textos de cada paso",
+        "rutas del curso (ningún pueblo)",
+        "foto e ilustración del curso",
+        "nombre corto (short)"
+      ]
     }
   ],
 
@@ -860,7 +899,7 @@
       "Cada curso va acompañado de **rutas a pie, cortas y con mapa**, que parten de entidades, equipamientos y espacios como este. La persona las hace sola y a su ritmo, y así conoce lugares reales donde hay gente que hace una tarea colectiva."
     ],
     "courses_btn": "Ver los cursos",
-    "courses_title": "Los cuatro cursos",
+    "courses_title": "Los cursos",
     "nearby": {
       "title": "Encuentra el espacio más cercano a ti",
       "intro": "Usa tu ubicación o escribe una dirección y te mostramos los espacios con ruta, del más cercano al más lejano.",
