@@ -3,8 +3,7 @@
   "brand": ["Caminos de Esperanza", "[Activa]"],
   "og_image": {
     "carpeta": "assets/og/",
-    "general": "camins-og-general.jpg",
-    "cursos": {"vida": "camins-og-curs1.jpg", "cuidar": "camins-og-curs2.jpg", "mon": "camins-og-curs3.jpg", "dia": "camins-og-curs4.jpg"}
+    "default": "hero"
   },
   "publish": {
     "url": "https://esperanzaactiva.org/",
