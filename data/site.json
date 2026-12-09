@@ -1021,7 +1021,7 @@
       {
         "title": "Sobre los cursos",
         "items": [
-          ["¿Tengo que tener experiencia previa?", "No. Las prácticas están pensadas para que sean accesibles y progresivas."],
+          ["¿Hace falta experiencia previa?", "No. Las prácticas están pensadas para que sean accesibles y progresivas."],
           ["¿Y si necesito acompañamiento?", "Si en algún momento necesitas que alguien te acompañe, en L'Espiral hay psicólogos y terapeutas que pueden atenderte, de forma presencial y online: <a href=\"tel:+34626626127\">626 626 127</a> · <a href=\"mailto:lespiral@lespiral.cat\">lespiral@lespiral.cat</a>. Si estás pasando un momento muy difícil, habla con tu centro de salud. Si piensas en hacerte daño, llama al <a href=\"tel:024\">024</a>."],
           ["¿Y si me preocupa desbordarme emocionalmente?", "Es una preocupación habitual. El curso está planteado como un espacio seguro y respetuoso donde tú marcas el ritmo: puedes parar, respirar o dejarlo cuando lo necesites. Si estás en un momento especialmente sensible, nos lo puedes comentar antes y lo valoramos juntos."],
           ["¿Es realmente gratuito?", "Sí. Solo tienes que darte de alta en nuestra plataforma. Guardaremos tus datos para enviarte futuras comunicaciones, y siempre podrás darte de baja."],
@@ -1049,7 +1049,7 @@
       }
     ],
     "contact_title": "Tengo otra duda",
-    "contact_html": "Escríbenos a <a href=\"mailto:esperanza.activa@elarasocial.com\">esperanza.activa@elarasocial.com</a> o envíanos un mensaje por Instagram, <a href=\"https://www.instagram.com/esperanzaactiva_org/\">@esperanzaactiva_org</a>."
+    "contact_html": "Escríbenos a <a href=\"mailto:esperanza.activa@elarasocial.com\">esperanza.activa@elarasocial.com</a>."
   }
 ,
   "centre_page": {
