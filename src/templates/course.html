@@ -42,14 +42,21 @@
 <div class="cintro{% if (course.soon or cc.cta_building) and site.waitlist %} cintro--float{% endif %}">
   <div class="wrap wrap--mid">
     <p class="center cintro__lead">{{ course.passes_lead }}</p>
-    <div class="infografia infografia--head">{% with escena = course.key %}{% include "infografies/infografia-capcalera-curs.html" %}{% endwith %}</div>
-    <nav class="pills" aria-label="Cambia de curso">
-      {% for c in site.courses %}
-      <a class="pill" href="{{ root }}{{ c.slug }}/"{% if c.key == course.key %} aria-current="page"{% endif %}>{{ icon(c.icon) }}{{ c.short }}</a>
-      {% endfor %}
-    </nav>
   </div>
 </div>
+
+<section class="band band--green band--wave band--wave-cream cband cband--passes" id="los-7-pasos" aria-labelledby="h-passes">
+  <div class="wrap wrap--mid">
+    <h2 id="h-passes">{{ cc.passes_title }}</h2>
+    <p class="cband__lead">{{ cc.passes_intro }}</p>
+    <div class="infografia infografia--in">{% with curs = course.key %}{% include "infografies/infografia-7-passes.html" %}{% endwith %}</div>
+    {# Camí de passes: substitueix la llista plana de les 7 passes #}
+    <ol class="cpath" aria-label="{{ cc.passes_list_title }}">
+      {% for t, q in cc.passes %}<li class="cpath__i{% if loop.last %} cpath__i--last{% endif %}"><span class="cpath__n" aria-hidden="true">{{ loop.index }}</span><p class="cpath__t"><strong>{{ t }}</strong> {{ q }}</p></li>{% endfor %}
+    </ol>
+    <div class="cband__cta">{{ cta(course, note=False) }}</div>
+  </div>
+</section>
 
 <section class="band band--white cband" id="es-para-ti" aria-labelledby="h-for">
   <div class="wrap wrap--mid">
@@ -76,19 +83,6 @@
   </div>
 </section>
 {% endif %}
-
-<section class="band band--green band--wave band--wave-cream cband cband--passes" id="los-7-pasos" aria-labelledby="h-passes">
-  <div class="wrap wrap--mid">
-    <h2 id="h-passes">{{ cc.passes_title }}</h2>
-    <p class="cband__lead">{{ cc.passes_intro }}</p>
-    <div class="infografia infografia--in">{% with curs = course.key %}{% include "infografies/infografia-7-passes.html" %}{% endwith %}</div>
-    {# Camí de passes: substitueix la llista plana de les 7 passes #}
-    <ol class="cpath" aria-label="{{ cc.passes_list_title }}">
-      {% for t, q in cc.passes %}<li class="cpath__i{% if loop.last %} cpath__i--last{% endif %}"><span class="cpath__n" aria-hidden="true">{{ loop.index }}</span><p class="cpath__t"><strong>{{ t }}</strong> {{ q }}</p></li>{% endfor %}
-    </ol>
-    <div class="cband__cta">{{ cta(course, note=False) }}</div>
-  </div>
-</section>
 
 <section class="band band--white cband cband--about" id="sobre-el-facilitador" aria-labelledby="h-about">
   <div class="wrap wrap--mid">

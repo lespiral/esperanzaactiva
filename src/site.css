@@ -478,7 +478,6 @@ html:not(.js) .placenav__list[data-name]::before { content: attr(data-name); dis
 .infografia--in { margin: 18px 0 16px; }
 /* Al mòbil, dins d'un quadre, la infografia agafa una mica del marge perquè els noms no es tallin tant */
 @media (max-width: 560px) { .note .infografia--in, .panel .infografia--in { margin-left: -14px; margin-right: -14px; } }
-.infografia--head { margin: 0 0 28px; }
 /* Dins la resposta d'una pregunta: una mica més ampla, perquè a l'ordinador es vegi en horitzontal */
 .faq__body .infografia--in { margin: 16px -10px 4px; }
 /* Pàgina de curs: el curs d'un cop d'ull, la nota sota el botó, el que pot aportar i el facilitador */
@@ -992,7 +991,6 @@ a.tpill:hover { border-color: var(--green-800); background: var(--sun-50); }
 .facts--c { justify-content: center; margin: 0 0 26px; gap: 10px; }
 .facts--c li { padding: 10px 18px 10px 14px; background: var(--paper); border-color: var(--green-200); box-shadow: var(--shadow-sm); font-size: .98rem; }
 .facts--c .i { width: 1.3em; height: 1.3em; }
-.cintro .pills { margin: 8px 0 0; }
 
 /* Bandes */
 .cband h2 { margin-top: 0; }
