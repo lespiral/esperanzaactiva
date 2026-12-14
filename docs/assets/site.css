@@ -1403,3 +1403,11 @@ a.tpill:hover { border-color: var(--green-800); background: var(--sun-50); }
 }
 /* Canvi 22: enquadrament propi de la franja baixa de mòbil (photos › pos_m, si n'hi ha) */
 @media (max-width: 760px) { .pcard__ph img[style*="--pos-m"], .wcard__ph img[style*="--pos-m"] { object-position: var(--pos-m) !important; } }
+
+/* Fitxa de ruta (14/12/2026): lloc, desnivell, accessibilitat i per a qui és, en text visible */
+.route__facts { margin: 6px 0 8px; padding: 0; display: grid; gap: 4px; font-size: .95rem; }
+.route__fact { display: grid; grid-template-columns: minmax(7.5rem, 9.5rem) 1fr; gap: 2px 12px; }
+.route__fact dt { font: 700 .88rem/1.5 var(--font-head); color: var(--green-700); }
+.route__fact dd { margin: 0; color: var(--ink, inherit); }
+.note__help { margin: 8px 0 12px; }
+@media (max-width: 560px) { .route__fact { grid-template-columns: 1fr; } }

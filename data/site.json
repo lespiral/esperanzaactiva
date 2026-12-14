@@ -399,6 +399,11 @@
   "before_walk": {
     "title": "Antes de salir",
     "intro": "Caminar es una propuesta, no una obligación. Si hoy no es el día, también puedes hacer la práctica en un lugar tranquilo.",
+    "help_title": "Caminos no es terapia ni un servicio de urgencias.",
+    "help_html": "Son cursos y rutas gratuitos para acompañarte, y no sustituyen la atención sanitaria. Si estás pasando un momento muy difícil, habla con tu centro de salud. Si piensas en hacerte daño, llama al <a href=\"tel:024\">024</a>. En una emergencia, al <a href=\"tel:112\">112</a>.",
+    "help_html_cat": "Son cursos y rutas gratuitos para acompañarte, y no sustituyen la atención sanitaria. Si estás pasando un momento muy difícil, habla con tu centro de salud o llama al <a href=\"tel:061\">061</a>. Si piensas en hacerte daño, llama al <a href=\"tel:024\">024</a>. En una emergencia, al <a href=\"tel:112\">112</a>.",
+    "help_html_fr": "Son cursos y rutas gratuitos para acompañarte, y no sustituyen la atención sanitaria. En una emergencia, llama al <a href=\"tel:112\">112</a>.",
+    "help_fr_slugs": ["catalunya-nord", "iparralde"],
     "list_title": "Presta atención",
     "list": [
       "Consulta el mapa y comprueba que el itinerario se adapta a tus posibilidades.",
@@ -406,6 +411,16 @@
       "Presta atención al entorno, a los vehículos y a los pasos de peatones.",
       "Si las condiciones no son adecuadas, elige otra ruta o déjalo para otro día."
     ]
+  },
+
+  "route_facts": {
+    "labels": {
+      "city": "Ciudad",
+      "ascent": "Desnivel",
+      "access": "Accesibilidad",
+      "for": "Para quién es"
+    },
+    "for_fmt": "Curso «{title}»: {use}"
   },
 
   "mosaic_close": "Empiezas escuchando y sigues caminando: el camino se hace poco a poco, a tu ritmo.",

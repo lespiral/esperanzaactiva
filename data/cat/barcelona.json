@@ -1275,7 +1275,8 @@
                   "name": "Biblioteca El Poble-sec – Francesc Boix",
                   "info": "1,81 km · 22–27 min caminant · 30–45 min amb pauses · circular",
                   "address": "Carrer Blai, 34, Barcelona",
-                  "note": "Recorregut amb pujades i baixades (uns 61 m de desnivell entre el punt més baix i el més alt). Hi ha trams amb escales (al parc de la Primavera), que no són accessibles amb cadira de rodes.",
+                  "ascent": "Uns 61 m entre el punt més baix i el més alt, amb pujades i baixades.",
+                  "access": "Hi ha trams amb escales (al parc de la Primavera), que no són accessibles amb cadira de rodes.",
                   "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=296961318"
                 }
               ]

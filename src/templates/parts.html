@@ -155,10 +155,11 @@
 </details>
 {%- endmacro %}
 
-{% macro before_walk(bw) -%}
+{% macro before_walk(bw, help=None) -%}
 <aside class="note note--info" aria-labelledby="antes-de-salir">
   <h2 id="antes-de-salir" class="note__title">{{ icon('info') }}{{ bw.title }}</h2>
   <p>{{ bw.intro }}</p>
+  {% set h = help or bw.help_html %}{% if h %}<p class="note__help"><strong>{{ bw.help_title }}</strong> {{ h }}</p>{% endif %}
   <div class="infografia infografia--in">{% include "infografies/infografia-abans-de-sortir.html" %}</div>
   {# La llista, en text, plegada a sota de la infografia #}
   <details class="faq faq--text">
@@ -348,6 +349,7 @@
     {% if r.type_label %}<p class="route__type">{{ r.type_label }}</p>{% endif %}
     <p class="route__info">{% for t in (r.info|string).split(' · ') %}{% if t|trim %}<span class="route__chip">{{ t }}</span>{% if not loop.last %}<span class="sr"> · </span>{% endif %}{% endif %}{% endfor %}</p>
     {% if r.address %}<p class="route__addr">{{ icon('pin') }}<span{% if '[' in r.address %} class="pending"{% endif %}>{{ r.address }}</span></p>{% endif %}
+    {% if r.facts %}<dl class="route__facts">{% for k, label, val in r.facts %}<div class="route__fact route__fact--{{ k }}"><dt>{{ label }}</dt><dd>{{ val }}</dd></div>{% endfor %}</dl>{% endif %}
     {% if r.note %}<p class="route__note{% if '[' in r.note %} pending{% endif %}">{{ r.note }}</p>{% endif %}
     {% if r.desc %}<p class="route__desc">{{ r.desc }}</p>{% endif %}
     {% if r.map_url or r.wikiloc %}<div class="route__links">

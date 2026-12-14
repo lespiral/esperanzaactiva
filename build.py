@@ -78,7 +78,7 @@ ZONES_TEXT = {
 # ---------- Ciutats de Catalunya: dades de la .cat amb els textos traduïts ----------
 # Es tradueixen els textos d'aquestes claus. Els noms de les rutes i les adreces
 # («name», «address») són noms propis i es deixen com són, si no hi ha traducció.
-TR_KEYS = {"title", "summary", "intro", "text", "note", "desc", "start", "label", "zone",
+TR_KEYS = {"title", "summary", "intro", "text", "note", "desc", "start", "label", "zone", "ascent", "access",
            "nav", "placeholder", "back", "html", "district", "map_pending", "empty", "count", "credit"}
 TR_OPTIONAL = {"name", "address"}
 
@@ -261,6 +261,9 @@ for c in site["courses"]:
 # HTML fields (written by us in site.json) are trusted markup
 site["safety_html"] = Markup(site["safety_html"])
 bw = site["before_walk"]
+for _k in ("help_html", "help_html_cat", "help_html_fr"):
+    if bw.get(_k):
+        bw[_k] = Markup(bw[_k])
 bw_html = Markup("<p>{}</p><ul class=\"ticks\">{}</ul>").format(
     bw["intro"], Markup("").join(Markup("<li>{}</li>").format(i) for i in bw["list"]))
 fp = site["faq_page"]
@@ -621,6 +624,41 @@ def flatten_city_block(b, parts):
                 m["title"] = f"{t} · mapa {done[t]} de {cnt[t]}"
 
 
+ROUTE_FACTS = site.get("route_facts")
+FACTS_MISSING = collections.Counter()
+
+
+def route_facts(city, b):
+    """Fitxa de ruta (14/12/2026): cada ruta porta, en text HTML, les dades que els cercadors i els assistents d'IA han de poder llegir
+    sense obrir el mapa: lloc, desnivell, accessibilitat i per a qui és. Només es mostra el que la ruta té de debò (camps «ascent» i «access»
+    de data/*.json): res no se suposa ni s'inventa. «Per a qui és» surt del camp «use» del curs (data/site.json › courses).
+    Les rutes que encara no tenen desnivell o accessibilitat es compten i el build ho diu al final."""
+    F = ROUTE_FACTS
+    if not F:
+        return
+    course = b["course"]
+    use = (course.get("use") or "").strip()
+    for_whom = ""
+    if use:
+        use = use[:1].lower() + use[1:] if not use[:2].isupper() else use
+        for_whom = F["for_fmt"].format(title=course["title"], use=use)
+    for p in b["parts"]:
+        for g in p["groups"]:
+            for s in (g.get("sections") or [g]):
+                for r in s["routes"]:
+                    rows = []
+                    if city["kind"] == "city":
+                        rows.append(("city", F["labels"]["city"], city["name"]))
+                    for k in ("ascent", "access"):
+                        if r.get(k):
+                            rows.append((k, F["labels"][k], r[k]))
+                        else:
+                            FACTS_MISSING[k] += 1
+                    if for_whom:
+                        rows.append(("for", F["labels"]["for"], for_whom))
+                    r["facts"] = rows
+
+
 C15 = site.get("c15")
 
 
@@ -699,6 +737,11 @@ for c in site["cities"] + site.get("territories", []) + site.get("subpages", [])
         city = json.loads((DATA / f"{fname}.json").read_text(encoding="utf-8"))
     city.setdefault("title", f"Caminar por {city['name']}")
     city["icon"] = c["icon"]
+    # Bloque de ayuda de «Antes de salir»: el 061 es solo de Cataluña y el 024 es de España; en la Cataluña Norte y en Iparralde solo va el 112
+    if c["slug"] in bw.get("help_fr_slugs", []) and bw.get("help_html_fr"):
+        city["help"] = bw["help_html_fr"]
+    elif c.get("source") == "cat" and bw.get("help_html_cat"):
+        city["help"] = bw["help_html_cat"]
     city["kind"] = "territory" if is_territory else "subpage" if is_subpage else "city"
     if C15 and city["kind"] == "territory":   # Canvi 18 · Fase B: el tipus de lloc de sortida de les rutes de territori (si en tenen) ha de ser del diccionari
         for _b in city["blocks"]:
@@ -749,6 +792,7 @@ for c in site["cities"] + site.get("territories", []) + site.get("subpages", [])
             flatten_city_block(b, parts)
             if C15:
                 c15_block(city, b)
+        route_facts(city, b)
         b["groups"] = [g for p in parts for g in p["groups"]]
         b["total"] = total
         BLOCK_TOTALS[(city["slug"], key)] = total
@@ -1431,3 +1475,5 @@ for f in (DATA / "traducciones").glob("*.pendientes.json"):
 
 print(f"Centros de fuera de Cataluña: {CF_STATS}")
 print(f"Fet: {len(cities)} ciutats, {len(territories)} territoris, {n_routes} rutes, {sum(len(g['maps']) for c in cities + territories for b in c['blocks'] for g in b['groups'])} mapes. adreça={SITE_URL} cercadors={'no' if NOINDEX else 'sí'}")
+if ROUTE_FACTS:
+    print(f"Ficha de ruta: {FACTS_MISSING['ascent']} rutas todavía sin «desnivel» y {FACTS_MISSING['access']} sin «accesibilidad» (no se muestran; las tiene que entregar el proyecto de Rutas).")

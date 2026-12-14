@@ -1035,7 +1035,7 @@
                   "start": "Inici i final: Mirador de la Platja",
                   "info": "1,32 km · 16–20 min caminant · 25–40 min amb pauses · circular",
                   "desc": "El recorregut transcorre pel passeig de la Platja, amb una volta pels accessos 9 i 10 a la platja i per camins de vianants i un carril bici paral·lels al passeig, abans de tornar al mirador de la Platja.",
-                  "note": "Accessibilitat i seguretat: Camins de vianants i passeig asfaltat al costat de la platja; alguns trams de grava fina. Tram compartit amb carril bici.",
+                  "access": "Camins de vianants i passeig asfaltat al costat de la platja; alguns trams de grava fina. Tram compartit amb carril bici.",
                   "dest": "41.280910,2.084410",
                   "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=297833438"
                 },
