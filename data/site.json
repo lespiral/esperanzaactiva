@@ -1130,7 +1130,10 @@
   },
   "contact_form": {
     "endpoint": "",
-    "privacy_html": "",
+    "published_on": "",
+    "privacy_label": "He leído y acepto la <a href=\"../politica-de-privacidad/\" target=\"_blank\" rel=\"noopener\">política de privacidad</a>.",
+    "news_label": "Quiero recibir por correo información de cursos y actividades de L'Espiral - Elara Social. Puede incluir descuentos, acceso preferente a cursos y recursos gratuitos. Puedo darme de baja cuando quiera.",
+    "privacy_note": "Responsable: Aleix Boronat Monfort. Usamos tus datos solo para responderte, porque nos lo pides (art. 6.1.b RGPD). Google nos presta el correo y el formulario, y puede tratar datos fuera de la UE con las garantías del RGPD. Puedes ver, corregir o borrar tus datos escribiendo a <a href=\"mailto:lespiral@lespiral.cat\">lespiral@lespiral.cat</a>. Más información en la <a href=\"../politica-de-privacidad/\" target=\"_blank\" rel=\"noopener\">Política de privacidad</a>.",
     "slug": "contacto",
     "web": "esperanzaactiva.org",
     "lang": "es",

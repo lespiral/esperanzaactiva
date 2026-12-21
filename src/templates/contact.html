@@ -37,12 +37,19 @@
       <div class="cform__field">
         <div class="cform__check">
           <input id="cf-privacitat" name="privacitat" type="checkbox" value="1" required>
-          <label for="cf-privacitat">{{ cf_privacy }}</label>
+          <label for="cf-privacitat">{{ cf_label }}</label>
         </div>
         <p class="cform__err" id="cf-privacitat-err" hidden></p>
       </div>
+      <div class="cform__field">
+        <div class="cform__check">
+          <input id="cf-novetats" name="novetats" type="checkbox" value="1">
+          <label for="cf-novetats">{{ cf.news_label }} <span class="cform__opt">{{ cf.optional }}</span></label>
+        </div>
+      </div>
       <p class="cform__status" role="status" aria-live="polite"></p>
       <button class="btn btn--primary btn--lg" type="submit">{{ cf.send }}</button>
+      <p class="cform__note">{{ cf_note }}</p>
     </form>
     <p class="cform__done" tabindex="-1" hidden></p>
   </section>
