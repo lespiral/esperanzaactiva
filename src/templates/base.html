@@ -101,7 +101,7 @@
         <p class="footer__h">Contacto</p>
         <ul class="footer__contact">
           <li>{{ icon('mail') }}<a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a></li>
-          {% if contact_on %}<li>{{ icon('arrow') }}<a href="{{ root }}{{ site.contact_form.slug }}/">{{ site.contact_form.link }}</a></li>{% endif %}
+          {% if contact_on %}<li>{{ icon('arrow') }}<a href="{{ root }}{{ site.contact_form.slug }}/">{{ site.contact_form.title if site.contact_form.paused else site.contact_form.link }}</a></li>{% endif %}
           <li>{{ icon('instagram') }}<a href="{{ site.contact.instagram_url }}">{{ site.contact.instagram }}</a></li>
           <li>{{ icon('phone') }}{% if site.contact.phone_tel %}<a href="tel:{{ site.contact.phone_tel }}">{{ site.contact.phone }}</a>{% else %}Teléfono: {{ site.contact.phone }}{% endif %}</li>
         </ul>
