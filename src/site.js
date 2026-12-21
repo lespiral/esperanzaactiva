@@ -617,7 +617,7 @@
   var sending = false;
   var fields = [
     ['nom', function (el) { return el.value.trim() !== ''; }, T.err_name],
-    ['correu', function (el) { return /^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(el.value.trim()); }, T.err_email],
+    ['email', function (el) { return /^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(el.value.trim()); }, T.err_email],
     ['missatge', function (el) { return el.value.trim() !== ''; }, T.err_message],
     ['privacitat', function (el) { return el.checked; }, T.privacitat]
   ];
@@ -678,7 +678,7 @@
     // El servei ignora els enviaments de menys de 3 segons
     setTimeout(function () {
       form.elements.t.value = String(Math.floor((Date.now() - start) / 1000));
-      var email = form.elements.correu.value.trim();
+      var email = form.elements.email.value.trim();
       var control = window.AbortController ? new AbortController() : null;
       var limit = control && setTimeout(function () { control.abort(); }, 20000);
       fetch(form.getAttribute('data-endpoint'), { method: 'POST', body: new URLSearchParams(new FormData(form)), signal: control ? control.signal : undefined })
@@ -692,6 +692,6 @@
           done.focus();
         })
         .catch(function () { clearTimeout(limit); fail(); });
-    }, Math.max(0, 3000 - (Date.now() - start)));
+    }, Math.max(0, 3200 - (Date.now() - start)));
   });
 })();
