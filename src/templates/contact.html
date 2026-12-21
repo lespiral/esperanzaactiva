@@ -4,6 +4,8 @@
 {% block content %}
 {{ page_head(None, cf.title, cf.lead) }}
 <div class="wrap wrap--narrow stack stack--bottom">
+  {# Formulari en pausa: data/site.json › contact_form.paused. Amb false torna a sortir. #}
+  {% if not cf.paused %}
   <section class="cform" aria-labelledby="h-form">
     <h2 id="h-form">{{ cf.form_title }}</h2>
     <form id="cform" method="post" novalidate hidden data-endpoint="{{ cf.endpoint }}"
@@ -55,6 +57,7 @@
     </form>
     <p class="cform__done" tabindex="-1" hidden></p>
   </section>
+  {% endif %}
   <section class="contact-box cform__box" aria-labelledby="cf-direct">
     <h2 id="cf-direct">{{ cf.direct_title }}</h2>
     <ul class="cform__direct">
