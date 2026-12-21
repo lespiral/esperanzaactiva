@@ -1409,6 +1409,7 @@ a.tpill:hover { border-color: var(--green-800); background: var(--sun-50); }
 .cform__field { margin-bottom: 18px; }
 .cform label { display: block; margin-bottom: 6px; font: 700 1rem/1.35 var(--font-head); color: var(--green-900); }
 .cform__opt { font: 400 .95rem var(--font-body); color: var(--muted); }
+.cform__help { margin: -2px 0 6px; font-size: .95rem; color: var(--muted); }
 .cform input[type="text"], .cform input[type="email"], .cform input[type="tel"], .cform textarea { width: 100%; min-height: 48px; padding: 11px 14px; font: 400 1rem/1.5 var(--font-body); color: var(--ink); background: var(--paper); border: 1px solid #7d8a84; border-radius: var(--radius-sm); }
 .cform textarea { resize: vertical; }
 .cform [aria-invalid="true"] { border-color: var(--care-ink); }

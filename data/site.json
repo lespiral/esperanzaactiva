@@ -1145,6 +1145,7 @@
     "name": "Nombre",
     "email": "Correo electrónico",
     "phone": "Teléfono",
+    "phone_help": "Por si hace falta llamarte para responderte.",
     "optional": "(opcional)",
     "message": "Mensaje",
     "send": "Enviar mensaje",
@@ -1158,6 +1159,8 @@
       "limit": "Hemos recibido demasiados envíos seguidos. Vuelve a probarlo dentro de un rato o llámanos al {phone}.",
       "fail": "Ahora mismo no hemos podido enviar el mensaje. Tu texto sigue aquí. Llámanos al {phone} o escríbenos a {email}.",
       "err_name": "Escribe tu nombre.",
+      "err_phone": "Escribe tu teléfono.",
+      "err_phone_bad": "Escribe un teléfono válido, con al menos 9 cifras.",
       "err_email": "Escribe un correo válido, como nombre@ejemplo.com.",
       "err_message": "Escribe tu mensaje."
     }

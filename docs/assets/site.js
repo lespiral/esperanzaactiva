@@ -618,6 +618,11 @@
   var fields = [
     ['nom', function (el) { return el.value.trim() !== ''; }, T.err_name],
     ['email', function (el) { return /^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(el.value.trim()); }, T.err_email],
+    ['telefon', function (el) {
+      // De 9 a 15 xifres; admet espais, +, guions, punts i parèntesis
+      var v = el.value.trim(), digits = v.replace(/\D/g, '').length;
+      return /^[0-9 +().-]+$/.test(v) && digits >= 9 && digits <= 15;
+    }, function (el) { return el.value.trim() === '' ? T.err_phone : T.err_phone_bad; }],
     ['missatge', function (el) { return el.value.trim() !== ''; }, T.err_message],
     ['privacitat', function (el) { return el.checked; }, T.privacitat]
   ];
@@ -640,14 +645,17 @@
     var err = document.getElementById('cf-' + name + '-err');
     err.textContent = message || '';
     err.hidden = !message;
-    if (message) { el.setAttribute('aria-invalid', 'true'); el.setAttribute('aria-describedby', err.id); }
-    else { el.removeAttribute('aria-invalid'); el.removeAttribute('aria-describedby'); }
+    var help = document.getElementById('cf-' + name + '-help');
+    var described = [help && help.id, message && err.id].filter(Boolean).join(' ');
+    if (message) el.setAttribute('aria-invalid', 'true'); else el.removeAttribute('aria-invalid');
+    if (described) el.setAttribute('aria-describedby', described); else el.removeAttribute('aria-describedby');
   }
+  function text(f) { return typeof f[2] === 'function' ? f[2](form.elements[f[0]]) : f[2]; }
   function validate() {
     var first = null;
     fields.forEach(function (f) {
       var ok = f[1](form.elements[f[0]]);
-      mark(f[0], ok ? '' : f[2]);
+      mark(f[0], ok ? '' : text(f));
       if (!ok && !first) first = form.elements[f[0]];
     });
     return first;
@@ -655,7 +663,7 @@
   fields.forEach(function (f) {
     var el = form.elements[f[0]];
     el.addEventListener(el.type === 'checkbox' ? 'change' : 'input', function () {
-      if (el.getAttribute('aria-invalid') && f[1](el)) mark(f[0], '');
+      if (el.getAttribute('aria-invalid')) mark(f[0], f[1](el) ? '' : text(f));
     });
   });
   function fail(code) {

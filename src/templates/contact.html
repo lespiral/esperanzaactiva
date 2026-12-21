@@ -26,8 +26,10 @@
         <p class="cform__err" id="cf-email-err" hidden></p>
       </div>
       <div class="cform__field">
-        <label for="cf-telefon">{{ cf.phone }} <span class="cform__opt">{{ cf.optional }}</span></label>
-        <input id="cf-telefon" name="telefon" type="tel" autocomplete="tel">
+        <label for="cf-telefon">{{ cf.phone }}</label>
+        <p class="cform__help" id="cf-telefon-help">{{ cf.phone_help }}</p>
+        <input id="cf-telefon" name="telefon" type="tel" autocomplete="tel" aria-describedby="cf-telefon-help" required>
+        <p class="cform__err" id="cf-telefon-err" hidden></p>
       </div>
       <div class="cform__field">
         <label for="cf-missatge">{{ cf.message }}</label>
