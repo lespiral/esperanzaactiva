@@ -1403,3 +1403,27 @@ a.tpill:hover { border-color: var(--green-800); background: var(--sun-50); }
 }
 /* Canvi 22: enquadrament propi de la franja baixa de mòbil (photos › pos_m, si n'hi ha) */
 @media (max-width: 760px) { .pcard__ph img[style*="--pos-m"], .wcard__ph img[style*="--pos-m"] { object-position: var(--pos-m) !important; } }
+
+/* ---------- Formulari de contacte (21/12/2026). Mateix bloc a la .cat i a la .org ---------- */
+.cform form[hidden], .cform__done[hidden], .cform__err[hidden] { display: none; }
+.cform__field { margin-bottom: 18px; }
+.cform label { display: block; margin-bottom: 6px; font: 700 1rem/1.35 var(--font-head); color: var(--green-900); }
+.cform__opt { font: 400 .95rem var(--font-body); color: var(--muted); }
+.cform input[type="text"], .cform input[type="email"], .cform input[type="tel"], .cform textarea { width: 100%; min-height: 48px; padding: 11px 14px; font: 400 1rem/1.5 var(--font-body); color: var(--ink); background: var(--paper); border: 1px solid #7d8a84; border-radius: var(--radius-sm); }
+.cform textarea { resize: vertical; }
+.cform [aria-invalid="true"] { border-color: var(--care-ink); }
+.cform__check { display: flex; align-items: flex-start; gap: 12px; }
+.cform__check input { flex: none; width: 24px; height: 24px; margin: 0; accent-color: var(--green-800); }
+.cform__check label { margin: 0; font: 400 1rem/1.5 var(--font-body); color: var(--ink); }
+.cform__err { margin: 6px 0 0; color: var(--care-ink); font-weight: 700; font-size: .95rem; }
+.cform__status:empty { margin: 0; }
+.cform__status.is-error, .cform__done { padding: 14px 16px; border-radius: var(--radius-sm); }
+.cform__status.is-error { background: var(--care); border: 1px solid var(--care-line); color: var(--care-ink); }
+.cform__status a { color: inherit; font-weight: 700; }
+.cform__done { background: var(--green-100); border: 1px solid var(--green-200); color: var(--green-900); font-weight: 700; }
+.cform__trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.cform .btn[disabled] { opacity: .65; cursor: default; transform: none; }
+.cform__direct { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 28px; }
+.cform__direct li { display: flex; align-items: center; gap: 8px; }
+.cform__direct a { display: inline-block; padding: 10px 0; overflow-wrap: anywhere; }
+@media (max-width: 560px) { .cform .btn { width: 100%; } .cform__box { padding: 24px 12px; } .cform__direct { font-size: 1rem; } }

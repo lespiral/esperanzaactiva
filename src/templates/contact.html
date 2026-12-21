@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{# Formulari de contacte (21/12/2026). Textos a data/site.json › contact_form. Mateixa plantilla a la .cat i a la .org. #}
+{% from "parts.html" import page_head %}
+{% block content %}
+{{ page_head(None, cf.title, cf.lead) }}
+<div class="wrap wrap--narrow stack stack--bottom">
+  <section class="cform" aria-labelledby="h-form">
+    <h2 id="h-form">{{ cf.form_title }}</h2>
+    <form id="cform" method="post" novalidate hidden data-endpoint="{{ cf.endpoint }}"
+      data-phone="{{ site.contact.phone }}" data-phone-tel="{{ site.contact.phone_tel }}" data-email="{{ site.contact.email }}"
+      data-texts="{{ cf.msg|tojson|forceescape }}">
+      <p>{{ cf.intro }}</p>
+      <input type="hidden" name="web" value="{{ cf.web }}">
+      <input type="hidden" name="lang" value="{{ cf.lang }}">
+      <input type="hidden" name="pagina" value="/{{ cf.slug }}/">
+      <input type="hidden" name="t" value="0">
+      <div class="cform__trap" aria-hidden="true"><label>empresa <input type="text" name="empresa" tabindex="-1" autocomplete="off"></label></div>
+      <div class="cform__field">
+        <label for="cf-nom">{{ cf.name }}</label>
+        <input id="cf-nom" name="nom" type="text" autocomplete="name" required>
+        <p class="cform__err" id="cf-nom-err" hidden></p>
+      </div>
+      <div class="cform__field">
+        <label for="cf-correu">{{ cf.email }}</label>
+        <input id="cf-correu" name="correu" type="email" autocomplete="email" required>
+        <p class="cform__err" id="cf-correu-err" hidden></p>
+      </div>
+      <div class="cform__field">
+        <label for="cf-telefon">{{ cf.phone }} <span class="cform__opt">{{ cf.optional }}</span></label>
+        <input id="cf-telefon" name="telefon" type="tel" autocomplete="tel">
+      </div>
+      <div class="cform__field">
+        <label for="cf-missatge">{{ cf.message }}</label>
+        <textarea id="cf-missatge" name="missatge" rows="6" required></textarea>
+        <p class="cform__err" id="cf-missatge-err" hidden></p>
+      </div>
+      <div class="cform__field">
+        <div class="cform__check">
+          <input id="cf-privacitat" name="privacitat" type="checkbox" value="1" required>
+          <label for="cf-privacitat">{{ cf_privacy }}</label>
+        </div>
+        <p class="cform__err" id="cf-privacitat-err" hidden></p>
+      </div>
+      <p class="cform__status" role="status" aria-live="polite"></p>
+      <button class="btn btn--primary btn--lg" type="submit">{{ cf.send }}</button>
+    </form>
+    <p class="cform__done" tabindex="-1" hidden></p>
+  </section>
+  <section class="contact-box cform__box" aria-labelledby="cf-direct">
+    <h2 id="cf-direct">{{ cf.direct_title }}</h2>
+    <ul class="cform__direct">
+      <li>{{ icon('phone') }}<a href="tel:{{ site.contact.phone_tel }}">{{ site.contact.phone }}</a></li>
+      <li>{{ icon('mail') }}<a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a></li>
+    </ul>
+  </section>
+</div>
+{% endblock %}

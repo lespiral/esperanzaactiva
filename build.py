@@ -1074,6 +1074,17 @@ env.globals.update(c15_L=(site_t["c15"]["L"] if C15 else None), icon=icon, miler
                    h=site_t["home"], cc=site_t["course_common"], hp=hp)
 
 
+# ---- Formulari de contacte (data/site.json › contact_form) ----
+# Només es publica quan hi ha l'adreça del servei («endpoint») i el text de privacitat validat («privacy_html»).
+# CONTACTE_PREVIA=1 el genera igualment per ensenyar-lo (amb noindex i un text provisional). Aquesta sortida no es puja mai.
+CF = dict(site["contact_form"])
+CF_PREVIEW = os.environ.get("CONTACTE_PREVIA") == "1"
+CF_ON = bool(CF["endpoint"] and CF["privacy_html"]) or CF_PREVIEW
+_cf_privacy = CF["privacy_html"] or "Text de privacitat PENDENT (el prepara «Protecció de dades»)."
+if CF_PREVIEW:
+    CF["endpoint"] = CF["endpoint"] or "https://previa.invalid/formulari"
+env.globals["contact_on"] = CF_ON
+
 PAGES = []
 # ---- hreflang (data/hreflang.json): etiquetes només a les pàgines amb parella real a l'altra web ----
 # Cada pàgina de la taula porta una etiqueta per llengua (ca i es), amb la seva pròpia inclosa; l'adreça de la seva llengua
@@ -1282,6 +1293,8 @@ render("home.html", "", section="inicio", page_description=site_t["home"]["meta_
 render("courses.html", "cursos", section="cursos", page_title="Los cursos", cp=site_t["courses_page"])
 render("cities.html", "ciudades", section="ciudades", page_title=site_t["cities_page"]["title"], cp=site_t["cities_page"])
 render("faq.html", "preguntas", section="preguntas", page_title="Preguntas", fp=fp)
+if CF_ON:
+    render("contact.html", CF["slug"], section="contacte", page_title=CF["title"], page_description=CF["description"], cf=CF, cf_privacy=Markup(_cf_privacy), noindex=NOINDEX or CF_PREVIEW, nositemap=CF_PREVIEW)
 ep = site["edu_page"]
 ep["safety_html"] = Markup(ep["safety_html"])
 render("educ.html", "centros-educativos", section="educativos", page_title="Para centros educativos", page_description=ep["lead"].replace("**", ""), ep=ep)
@@ -1407,7 +1420,7 @@ if (SRC / "img").exists():
 if (SRC / "fonts").exists():
     shutil.copytree(SRC / "fonts", OUT / "assets" / "fonts")
 (OUT / ".nojekyll").write_text("")
-_hl_falten = sorted(set(HL) - HL_SEEN)
+_hl_falten = sorted(set(HL) - HL_SEEN - (set() if CF_ON else {CF["slug"]}))
 if _hl_falten:
     raise SystemExit("hreflang: pàgines de data/hreflang.json que no existeixen en aquesta web: " + ", ".join(_hl_falten))
 print(f"hreflang: {len(HL_SEEN)} pàgines amb etiquetes")

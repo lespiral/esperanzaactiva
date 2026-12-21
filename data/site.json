@@ -1128,6 +1128,37 @@
       ["centros-educativos", "https://elarasocial.com/es/entidades/caminos/#escuelas"]
     ]
   },
+  "contact_form": {
+    "endpoint": "",
+    "privacy_html": "",
+    "slug": "contacto",
+    "web": "esperanzaactiva.org",
+    "lang": "es",
+    "title": "Contacto",
+    "description": "Escríbenos tus dudas sobre los cursos y las rutas a pie de Caminos de Esperanza [Activa].",
+    "lead": "Dudas sobre los cursos y las rutas de Caminos de Esperanza [Activa].",
+    "form_title": "Escríbenos",
+    "intro": "Déjanos tu mensaje y te responderemos por correo.",
+    "name": "Nombre",
+    "email": "Correo electrónico",
+    "phone": "Teléfono",
+    "optional": "(opcional)",
+    "message": "Mensaje",
+    "send": "Enviar mensaje",
+    "direct_title": "Teléfono y correo",
+    "link": "Formulario de contacto",
+    "msg": {
+      "sending": "Enviando…",
+      "ok": "Mensaje enviado. Te hemos enviado un correo de confirmación a {sender}. Si no lo ves, mira la carpeta de spam.",
+      "dades": "Revisa los campos marcados.",
+      "privacitat": "Marca la casilla de privacidad para poder enviar.",
+      "limit": "Hemos recibido demasiados envíos seguidos. Vuelve a probarlo dentro de un rato o llámanos al {phone}.",
+      "fail": "Ahora mismo no hemos podido enviar el mensaje. Tu texto sigue aquí. Llámanos al {phone} o escríbenos a {email}.",
+      "err_name": "Escribe tu nombre.",
+      "err_email": "Escribe un correo válido, como nombre@ejemplo.com.",
+      "err_message": "Escribe tu mensaje."
+    }
+  },
   "consent": {
       "text": "Si aceptas, verás aquí los mapas de Google My Maps: tu navegador se conectará a Google (recibe tu IP y puede usar cookies). Si no, puedes seguir cada ruta con su enlace de Wikiloc, cuando lo hay.",
       "link": "Política de cookies",

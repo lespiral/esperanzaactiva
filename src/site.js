@@ -603,3 +603,95 @@
     update();
   });
 })();
+
+// Formulari de contacte (data/site.json › contact_form). Sense JavaScript queda amagat i es veuen el telèfon i el correu.
+(function () {
+  var form = document.getElementById('cform');
+  if (!form || !window.fetch || !window.URLSearchParams) return;
+  var T = JSON.parse(form.getAttribute('data-texts'));
+  var start = Date.now();
+  var status = form.querySelector('.cform__status');
+  var button = form.querySelector('button[type="submit"]');
+  var label = button.textContent;
+  var done = form.parentNode.querySelector('.cform__done');
+  var sending = false;
+  var fields = [
+    ['nom', function (el) { return el.value.trim() !== ''; }, T.err_name],
+    ['correu', function (el) { return /^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(el.value.trim()); }, T.err_email],
+    ['missatge', function (el) { return el.value.trim() !== ''; }, T.err_message],
+    ['privacitat', function (el) { return el.checked; }, T.privacitat]
+  ];
+  form.hidden = false;
+
+  // Posa el text amb {phone} i {email} com a enllaços
+  function say(box, text) {
+    box.textContent = '';
+    text.split(/(\{phone\}|\{email\})/).forEach(function (part) {
+      if (part !== '{phone}' && part !== '{email}') { box.appendChild(document.createTextNode(part)); return; }
+      var a = document.createElement('a');
+      var phone = part === '{phone}';
+      a.href = phone ? 'tel:' + form.getAttribute('data-phone-tel') : 'mailto:' + form.getAttribute('data-email');
+      a.textContent = form.getAttribute(phone ? 'data-phone' : 'data-email');
+      box.appendChild(a);
+    });
+  }
+  function mark(name, message) {
+    var el = form.elements[name];
+    var err = document.getElementById('cf-' + name + '-err');
+    err.textContent = message || '';
+    err.hidden = !message;
+    if (message) { el.setAttribute('aria-invalid', 'true'); el.setAttribute('aria-describedby', err.id); }
+    else { el.removeAttribute('aria-invalid'); el.removeAttribute('aria-describedby'); }
+  }
+  function validate() {
+    var first = null;
+    fields.forEach(function (f) {
+      var ok = f[1](form.elements[f[0]]);
+      mark(f[0], ok ? '' : f[2]);
+      if (!ok && !first) first = form.elements[f[0]];
+    });
+    return first;
+  }
+  fields.forEach(function (f) {
+    var el = form.elements[f[0]];
+    el.addEventListener(el.type === 'checkbox' ? 'change' : 'input', function () {
+      if (el.getAttribute('aria-invalid') && f[1](el)) mark(f[0], '');
+    });
+  });
+  function fail(code) {
+    sending = false;
+    button.disabled = false;
+    button.textContent = label;
+    say(status, code === 'dades' ? T.dades : code === 'privacitat' ? T.privacitat : code === 'limit' ? T.limit : T.fail);
+    status.classList.add('is-error');
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (sending) return;
+    status.textContent = '';
+    status.classList.remove('is-error');
+    var bad = validate();
+    if (bad) { say(status, bad.name === 'privacitat' ? T.privacitat : T.dades); status.classList.add('is-error'); bad.focus(); return; }
+    sending = true;
+    button.disabled = true;
+    button.textContent = T.sending;
+    // El servei ignora els enviaments de menys de 3 segons
+    setTimeout(function () {
+      form.elements.t.value = String(Math.floor((Date.now() - start) / 1000));
+      var email = form.elements.correu.value.trim();
+      var control = window.AbortController ? new AbortController() : null;
+      var limit = control && setTimeout(function () { control.abort(); }, 20000);
+      fetch(form.getAttribute('data-endpoint'), { method: 'POST', body: new URLSearchParams(new FormData(form)), signal: control ? control.signal : undefined })
+        .then(function (r) { return r.json(); })
+        .then(function (data) {
+          clearTimeout(limit);
+          if (!data || data.ok !== true) { fail(data && data.error); return; }
+          form.hidden = true;
+          done.textContent = T.ok.replace('{sender}', function () { return email; });
+          done.hidden = false;
+          done.focus();
+        })
+        .catch(function () { clearTimeout(limit); fail(); });
+    }, Math.max(0, 3000 - (Date.now() - start)));
+  });
+})();
