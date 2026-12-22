@@ -1470,4 +1470,5 @@ a.tpill:hover { border-color: var(--green-800); background: var(--sun-50); }
   .cpage__grid { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 32px; max-width: none; align-items: start; }
   .cpage__grid--solo { grid-template-columns: minmax(0, 520px); justify-content: center; }
   .cside { position: sticky; top: calc(var(--topbar-h) + 24px); }
+  .cway__v--mail { font-size: .9375rem; }
 }
