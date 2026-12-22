@@ -57,8 +57,8 @@
           {% if site.nav.entities_external %}<li><a class="menu__ext" href="{{ site.nav.entities_url }}" target="_blank" rel="noopener" title="{{ site.nav.entities_note }}">{{ site.nav.entities }}{{ icon('external', 'ext__i') }}<span class="ext__note">{{ site.nav.entities_note }}</span></a></li>
           {% else %}<li><a href="{{ root }}{{ site.nav.entities_url }}"{% if section == site.nav.entities_section %} aria-current="page"{% endif %}>{{ site.nav.entities }}</a></li>{% endif %}
           {% endif %}
-          {# Solo en el menú del móvil: botón final para apuntarse a la lista de espera, mientras haya cursos «Próximamente» #}
-          {% if site.nav and site.nav.notify and site.waitlist and site.courses|selectattr('soon')|list|length > 0 %}<li class="menu__cta"><a href="{{ root }}#t-avisem">{{ site.nav.notify }}</a></li>{% endif %}
+          {# Botó verd final del menú: porta a la pàgina de contacte (22/12/2026). Només surt si la pàgina existeix. #}
+          {% if site.nav and site.nav.contact and contact_on %}<li class="menu__cta"><a href="{{ root }}{{ site.contact_form.slug }}/">{{ site.nav.contact }}</a></li>{% endif %}
         </ul>
       </nav>
     </div>

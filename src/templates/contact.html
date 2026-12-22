@@ -3,7 +3,14 @@
 {% from "parts.html" import page_head %}
 {% block content %}
 {{ page_head(None, cf.title, cf.lead) }}
-<div class="wrap wrap--narrow stack stack--bottom">
+<div class="wrap cpage">
+  {# Mòbil: tres botons grans abans del formulari (22/12/2026). A l'escriptori s'amaguen: hi ha la targeta verda. #}
+  <div class="cquick" role="group" aria-label="{{ cf.direct_title }}">
+    <a class="cquick__b" href="tel:{{ site.contact.phone_tel }}">{{ icon('phone') }}<span>{{ cf.quick_call }}<span class="sr"> · {{ site.contact.phone }}</span></span></a>
+    <a class="cquick__b" href="https://wa.me/{{ site.contact.phone_tel|replace('+', '') }}" target="_blank" rel="noopener">{{ icon('chat') }}<span>{{ cf.quick_wa }}<span class="sr"> · {{ site.contact.phone }}</span></span></a>
+    <a class="cquick__b" href="mailto:{{ site.contact.email }}">{{ icon('mail') }}<span>{{ cf.quick_mail }}<span class="sr"> · {{ site.contact.email }}</span></span></a>
+  </div>
+  <div class="cpage__grid{% if cf.paused %} cpage__grid--solo{% endif %}">
   {# Formulari en pausa: data/site.json › contact_form.paused. Amb false torna a sortir. #}
   {% if not cf.paused %}
   <section class="cform" aria-labelledby="h-form">
@@ -58,12 +65,18 @@
     <p class="cform__done" tabindex="-1" hidden></p>
   </section>
   {% endif %}
-  <section class="contact-box cform__box" aria-labelledby="cf-direct">
+  <aside class="cside" aria-labelledby="cf-direct">
     <h2 id="cf-direct">{{ cf.direct_title }}</h2>
-    <ul class="cform__direct">
-      <li>{{ icon('phone') }}<a href="tel:{{ site.contact.phone_tel }}">{{ site.contact.phone }}</a></li>
-      <li>{{ icon('mail') }}<a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a></li>
+    <ul class="cside__ways">
+      <li><a class="cway" href="tel:{{ site.contact.phone_tel }}"><span class="cway__i">{{ icon('phone') }}</span><span class="cway__t"><span class="cway__k">{{ cf.way_call }}</span><span class="sr"> · </span><span class="cway__v">{{ site.contact.phone }}</span></span></a></li>
+      <li><a class="cway" href="https://wa.me/{{ site.contact.phone_tel|replace('+', '') }}" target="_blank" rel="noopener"><span class="cway__i">{{ icon('chat') }}</span><span class="cway__t"><span class="cway__k">{{ cf.way_wa }}</span><span class="sr"> · </span><span class="cway__v">{{ site.contact.phone }}</span></span></a></li>
+      <li><a class="cway" href="mailto:{{ site.contact.email }}"><span class="cway__i">{{ icon('mail') }}</span><span class="cway__t"><span class="cway__k">{{ cf.way_mail }}</span><span class="sr"> · </span><span class="cway__v cway__v--mail">{{ site.contact.email }}</span></span></a></li>
     </ul>
-  </section>
+    <div class="cside__more">
+      <p>{{ cf.faq_html|safe }}</p>
+      {% if site.nav and site.nav.entities and site.nav.entities_external %}<p>{{ cf.ent_before }} <a href="{{ site.nav.entities_url }}" target="_blank" rel="noopener" title="{{ site.nav.entities_note }}">{{ cf.ent_link }}</a> <span class="cside__note">({{ site.nav.entities_note }})</span></p>{% endif %}
+    </div>
+  </aside>
+  </div>
 </div>
 {% endblock %}

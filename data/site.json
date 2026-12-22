@@ -39,7 +39,7 @@
     "entities_external": true,
     "entities_note": "se abre en Elara Social",
     "entities_section": "entidades",
-    "notify": "Avísame cuando se abra"
+    "contact": "Contacto"
   },
 
 
@@ -1150,7 +1150,16 @@
     "optional": "(opcional)",
     "message": "Mensaje",
     "send": "Enviar mensaje",
-    "direct_title": "Teléfono y correo",
+        "direct_title": "Otras formas de escribirnos",
+    "quick_call": "Llamar",
+    "quick_wa": "WhatsApp",
+    "quick_mail": "Correo",
+    "way_call": "Llámanos",
+    "way_wa": "WhatsApp",
+    "way_mail": "Correo",
+    "faq_html": "¿Una duda rápida? Quizá ya está en las <a href=\"../preguntas/\">preguntas frecuentes</a>.",
+    "ent_before": "¿Sois una entidad?",
+    "ent_link": "Mirad qué os proponemos.",
     "link": "Formulario de contacto",
     "msg": {
       "sending": "Enviando…",
