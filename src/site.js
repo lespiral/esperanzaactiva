@@ -696,6 +696,15 @@
           if (!data || data.ok !== true) { fail(data && data.error); return; }
           form.hidden = true;
           done.textContent = T.ok.replace('{sender}', function () { return email; });
+          // Butlletí (casella opcional): només el correu, al formulari públic de Brevo, i només si el missatge s'ha enviat bé.
+          // no-cors: no es pot llegir la resposta; Brevo envia el correu per confirmar l'alta. Sense galetes ni clau API.
+          var news = document.getElementById('cf-butlleti');
+          var brevo = news && news.getAttribute('data-brevo');
+          if (news && news.checked && brevo && brevo.indexOf('https://') === 0) {
+            fetch(brevo, { method: 'POST', mode: 'no-cors', credentials: 'omit', keepalive: true,
+              body: new URLSearchParams({ EMAIL: email, OPT_IN: '1', email_address_check: '', locale: 'en' }) }).catch(function () {});
+            done.textContent += ' ' + T.newsletter_ok;
+          }
           done.hidden = false;
           done.focus();
         })

@@ -1133,7 +1133,11 @@
     "published_on": "22 de diciembre de 2026",
     "paused": false,
     "privacy_label": "He leído y acepto la <a href=\"../politica-de-privacidad/\" target=\"_blank\" rel=\"noopener\">política de privacidad</a>.",
-    "news_label": "Quiero recibir por correo información de cursos y actividades de L'Espiral - Elara Social. Puede incluir descuentos, acceso preferente a cursos y recursos gratuitos. Puedo darme de baja cuando quiera.",
+    "newsletter_label": "Quiero recibir por correo el boletín de L'Espiral - Elara Social, con artículos y actividades (como máximo un correo a la semana).",
+    "offers_label": "Quiero recibir ofertas de cursos y actividades de L'Espiral - Elara Social por correo o WhatsApp.",
+    "privacy_url": "../politica-de-privacidad/",
+    "privacy_link": "Política de privacidad",
+    "brevo_url": "https://c0c05098.sibforms.com/v2/serve/MUIFAOlvDLtJJJu2G6RJOKZGiUBkuTuGU8SeUMkYP5WVUthXms1kcJG3mDdHdQMYD7N7wQ_DpQDC0bdULEDauES4mzV5CjuL_TkpJwm24prfVeRaZ302V6YdxyM1JmMdgXARpMPnI0mS8_xUOAUhhjvIUsY0zHbnnyVOWrpSIyUX3J1yiloBe7BYYwTHCGztt01xKkRPic22OW85Uw==",
     "privacy_note": "Usamos tus datos para responderte por correo y, si hace falta, por teléfono o WhatsApp. Más información y tus derechos en la <a href=\"../politica-de-privacidad/\" target=\"_blank\" rel=\"noopener\">Política de privacidad</a>.",
     "slug": "contacto",
     "web": "esperanzaactiva.org",
@@ -1172,7 +1176,7 @@
       "err_phone": "Escribe tu teléfono.",
       "err_phone_bad": "Escribe un teléfono válido, con al menos 9 cifras.",
       "err_email": "Escribe un correo válido, como nombre@ejemplo.com.",
-      "err_message": "Escribe tu mensaje."
+      "err_message": "Escribe tu mensaje.", "newsletter_ok": "Para el boletín recibirás, aparte, un correo para confirmar el alta. Si no lo ves, mira la carpeta de spam."
     }
   },
   "consent": {

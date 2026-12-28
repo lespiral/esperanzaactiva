@@ -52,10 +52,17 @@
         </div>
         <p class="cform__err" id="cf-privacitat-err" hidden></p>
       </div>
+      {# Dues caselles opcionals i sense marcar (28/12/2026), com a lespiral.cat. Butlletí: sense «name», no va a l'Apps Script; si es marca i el missatge s'envia bé, site.js passa només el correu al formulari públic de Brevo (data-brevo). Ofertes: name="novetats", va a l'Apps Script i no a Brevo. #}
+      <div class="cform__field">
+        <div class="cform__check">
+          <input id="cf-butlleti" type="checkbox" value="1" data-brevo="{{ cf.brevo_url }}">
+          <label for="cf-butlleti">{{ cf.newsletter_label }} <a href="{{ cf.privacy_url }}" target="_blank" rel="noopener">{{ cf.privacy_link }}</a> <span class="cform__opt">{{ cf.optional }}</span></label>
+        </div>
+      </div>
       <div class="cform__field">
         <div class="cform__check">
           <input id="cf-novetats" name="novetats" type="checkbox" value="1">
-          <label for="cf-novetats">{{ cf.news_label }} <span class="cform__opt">{{ cf.optional }}</span></label>
+          <label for="cf-novetats">{{ cf.offers_label }} <a href="{{ cf.privacy_url }}" target="_blank" rel="noopener">{{ cf.privacy_link }}</a> <span class="cform__opt">{{ cf.optional }}</span></label>
         </div>
       </div>
       <p class="cform__status" role="status" aria-live="polite"></p>
