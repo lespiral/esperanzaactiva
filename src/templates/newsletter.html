@@ -1,0 +1,36 @@
+{# Bloc de butlletí (28/12/2026): al final de /cursos/ i de /preguntes(as)/. Mateixa plantilla a la .cat i a la .org. Textos a data/site.json › newsletter.
+   Alta a Brevo: contact_form.brevo_url (un sol lloc). Res de Brevo es carrega abans de prémer el botó: l'adreça només és un atribut i un enllaç (no es carrega fins que algú hi clica). #}
+{% set nl = site.newsletter %}
+<section class="band nl" id="butlleti" aria-labelledby="h-newsletter">
+  <div class="wrap">
+    <div class="nl__card">
+      <p class="nl__kicker">{{ nl.kicker }}</p>
+      <h2 id="h-newsletter">{{ nl.title }}</h2>
+      <p class="nl__text" id="nl-intro">{{ nl.text }}</p>
+      <form class="nl__form" id="nlform" method="post" novalidate hidden data-brevo="{{ site.contact_form.brevo_url }}" data-texts="{{ nl.msg|tojson|forceescape }}">
+        <div class="nl__trap" aria-hidden="true"><label>empresa <input type="text" name="empresa" tabindex="-1" autocomplete="off"></label></div>
+        <div class="nl__field">
+          <label for="nl-email">{{ nl.email }}</label>
+          <input id="nl-email" name="email" type="email" autocomplete="email" required aria-describedby="nl-email-err">
+          <p class="nl__err" id="nl-email-err" hidden></p>
+        </div>
+        <div class="nl__field">
+          <div class="nl__check">
+            <input id="nl-check" name="acord" type="checkbox" value="1" required aria-describedby="nl-check-err">
+            <label for="nl-check">{{ nl.check }}</label>
+          </div>
+          <p class="nl__err" id="nl-check-err" hidden></p>
+        </div>
+        <p class="nl__status" role="alert" hidden></p>
+        <button class="btn btn--primary nl__send" type="submit">{{ nl.button }}</button>
+        <p class="nl__legal">{{ nl.legal }} <a href="{{ root }}{{ nl.privacy_slug }}/" target="_blank" rel="noopener">{{ nl.privacy_link }}</a></p>
+      </form>
+      <div class="nl__done" hidden>
+        <h2 class="nl__done-t" tabindex="-1"></h2>
+        <p class="nl__done-p"></p>
+        <p class="nl__done-l"><a href="{{ site.contact_form.brevo_url }}" target="_blank" rel="noopener noreferrer">{{ nl.msg.done_link }}</a></p>
+      </div>
+      <p class="nl__nojs"><a href="{{ site.contact_form.brevo_url }}" target="_blank" rel="noopener noreferrer">{{ nl.nojs }}</a></p>
+    </div>
+  </div>
+</section>

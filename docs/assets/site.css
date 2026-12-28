@@ -1472,3 +1472,32 @@ a.tpill:hover { border-color: var(--green-800); background: var(--sun-50); }
   .cside { position: sticky; top: calc(var(--topbar-h) + 24px); }
   .cway__v--mail { font-size: .9375rem; }
 }
+
+/* Bloc de butlletí (28/12/2026): al final de /cursos/ i /preguntes(as)/. Targeta blanca, franja verda a dalt, títol amb l'ona (main h2[id^="h-"]). */
+.nl { padding: clamp(40px, 6vw, 64px) 0 clamp(52px, 8vw, 84px); }
+.nl__card { max-width: 760px; margin: 0 auto; background: var(--paper); border: 1px solid var(--line); border-top: 4px solid var(--green-700); border-radius: var(--radius-lg); box-shadow: var(--shadow); padding: 28px 34px; }
+.nl__kicker { margin: 0 0 8px; font: 800 .8rem/1.3 var(--font-head); letter-spacing: .14em; text-transform: uppercase; color: var(--green-700); }
+.nl__card h2 { margin: 0; }
+.nl__text { margin: 18px 0 20px; font-size: 1.05rem; }
+.nl__form[hidden], .nl__done[hidden], .nl__err[hidden], .nl__status[hidden], .nl__nojs[hidden] { display: none; }
+.nl__field { margin-bottom: 16px; }
+.nl__field > label { display: block; margin-bottom: 6px; font: 700 1rem/1.35 var(--font-head); color: var(--green-900); }
+.nl__field input[type="email"] { width: 100%; min-height: 48px; padding: 11px 14px; font: 400 1rem/1.5 var(--font-body); color: var(--ink); background: var(--paper); border: 1px solid #7f8f88; border-radius: 14px; }
+.nl [aria-invalid="true"] { border-color: var(--care-ink); }
+.nl__check { display: flex; align-items: flex-start; gap: 12px; }
+.nl__check input { flex: none; width: 24px; height: 24px; margin: 1px 0 0; accent-color: var(--green-800); }
+.nl__check label { margin: 0; font: 400 1rem/1.5 var(--font-body); color: var(--ink); }
+.nl__err { margin: 6px 0 0; color: var(--care-ink); font-weight: 700; font-size: .95rem; }
+.nl__status { margin: 0 0 14px; padding: 12px 14px; background: var(--care); border: 1px solid var(--care-line); border-radius: var(--radius-sm); color: var(--care-ink); font-weight: 700; }
+.nl__status a { color: inherit; }
+.nl__send[disabled] { opacity: .65; cursor: default; transform: none; }
+.nl__legal { margin: 16px 0 0; font-size: .9rem; line-height: 1.55; color: var(--muted); }
+.nl__trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.nl__done { padding-top: 6px; }
+.nl__done-t { margin: 0 0 18px; font: 800 clamp(1.4rem, 3.2vw, 1.8rem)/1.2 var(--font-head); letter-spacing: -.014em; color: var(--green-900); }
+.nl__done-t::after { content: ""; display: block; width: 104px; height: 16px; margin: 12px 0 0; background: var(--onada) no-repeat left center / contain; }
+.nl--done .nl__card > h2, .nl--done .nl__text { display: none; }
+.nl__done-t:focus { outline: none; }
+.nl__done-p, .nl__done-l { margin: 0 0 10px; }
+.nl__nojs { margin: 0; }
+@media (max-width: 560px) { .nl__card { padding: 24px 18px; } .nl__send { width: 100%; } }

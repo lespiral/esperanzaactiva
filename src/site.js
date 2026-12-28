@@ -712,3 +712,74 @@
     }, Math.max(0, 3200 - (Date.now() - start)));
   });
 })();
+
+// Bloc de butlletí (/cursos/ i /preguntes/): només el correu, al formulari públic de Brevo (contact_form.brevo_url), i només en prémer el botó.
+// Res de Brevo es carrega abans (cap script, iframe, imatge ni preconnexió). no-cors: no es pot llegir la resposta, així que mai es diu «ja estàs apuntat»:
+// Brevo envia un correu per confirmar l'alta. Sense galetes ni clau API; no es desa res al navegador.
+(function () {
+  var form = document.getElementById('nlform');
+  if (!form || !window.fetch || !window.URLSearchParams) return;
+  var T = JSON.parse(form.getAttribute('data-texts'));
+  var brevo = form.getAttribute('data-brevo') || '';
+  if (brevo.indexOf('https://') !== 0) return;
+  var card = form.parentNode;
+  var email = form.elements.email, check = form.elements.acord;
+  var status = form.querySelector('.nl__status');
+  var button = form.querySelector('.nl__send');
+  var label = button.textContent;
+  var done = card.querySelector('.nl__done');
+  var sending = false;
+  card.querySelector('.nl__nojs').hidden = true;
+  form.hidden = false;
+
+  function mark(el, ok, msg) {
+    var err = document.getElementById(el.id + '-err');
+    if (ok) { el.removeAttribute('aria-invalid'); err.hidden = true; err.textContent = ''; }
+    else { el.setAttribute('aria-invalid', 'true'); err.textContent = msg; err.hidden = false; }
+    return ok;
+  }
+  function checkEmail() { return mark(email, /^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(email.value.trim()), T.err_email); }
+  function checkBox() { return mark(check, check.checked, T.err_check); }
+  email.addEventListener('input', function () { if (email.getAttribute('aria-invalid')) checkEmail(); });
+  check.addEventListener('change', function () { if (check.getAttribute('aria-invalid')) checkBox(); });
+
+  function fail() {
+    sending = false;
+    button.disabled = false;
+    button.textContent = label;
+    status.textContent = T.fail + ' ';
+    var a = document.createElement('a');
+    a.href = brevo; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = T.fail_link;
+    status.appendChild(a);
+    status.hidden = false;
+  }
+  function success(mail) {
+    form.hidden = true;
+    document.getElementById('butlleti').className += ' nl--done';
+    var t = done.querySelector('.nl__done-t');
+    t.textContent = T.done_title;
+    done.querySelector('.nl__done-p').textContent = T.done_text.replace('{correu}', function () { return mail; });
+    done.hidden = false;
+    t.focus();
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (sending) return;
+    status.hidden = true;
+    var okEmail = checkEmail(), okBox = checkBox();
+    if (!okEmail) { email.focus(); return; }
+    if (!okBox) { check.focus(); return; }
+    var mail = email.value.trim();
+    // Camp trampa: si un robot l'omple, es fa veure que ha anat bé i no s'envia res
+    if (form.elements.empresa.value !== '') { success(mail); return; }
+    sending = true;
+    button.disabled = true;
+    button.textContent = T.sending;
+    var control = window.AbortController ? new AbortController() : null;
+    var limit = control && setTimeout(function () { control.abort(); }, 15000);
+    fetch(brevo, { method: 'POST', mode: 'no-cors', credentials: 'omit', keepalive: true, signal: control ? control.signal : undefined,
+      body: new URLSearchParams({ EMAIL: mail, OPT_IN: '1', email_address_check: '', locale: 'en' }) })
+      .then(function () { clearTimeout(limit); success(mail); })
+      .catch(function () { clearTimeout(limit); fail(); });
+  });
+})();

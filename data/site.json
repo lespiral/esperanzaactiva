@@ -1128,6 +1128,29 @@
       ["centros-educativos", "https://elarasocial.com/es/entidades/caminos/#escuelas"]
     ]
   },
+  "newsletter": {
+    "_nota": "Bloc de butlletí (28/12/2026), al final de /cursos/ i /preguntas/. Textos del document «Butlletí a les altres webs» del Gestor de disseny. L'alta a Brevo és la de contact_form.brevo_url (un sol lloc). Res de Brevo es carrega abans de prémer el botó.",
+    "kicker": "Boletín",
+    "title": "¿Quieres que te avisemos cuando haya algo nuevo?",
+    "text": "Te enviamos artículos y actividades por correo, como máximo una vez a la semana. Puedes darte de baja cuando quieras.",
+    "email": "Correo electrónico",
+    "check": "Quiero recibir por correo el boletín de L'Espiral - Elara Social, con artículos y actividades (como máximo un correo a la semana).",
+    "button": "Apuntarme al boletín",
+    "legal": "Responsable: Aleix Boronat Monfort. Usamos tu correo solo para enviarte el boletín, con la herramienta Brevo, porque lo consientes. Puedes darte de baja desde cada correo y ejercer tus derechos en lespiral@lespiral.cat.",
+    "privacy_slug": "politica-de-privacidad",
+    "privacy_link": "Política de privacidad",
+    "nojs": "Apúntate al boletín ↗",
+    "msg": {
+      "sending": "Enviando…",
+      "done_title": "Falta un paso: confirma el alta desde tu correo",
+      "done_text": "Abre el correo de confirmación que enviamos a {correu}. Hasta que no lo confirmes, no recibirás el boletín. Puede tardar unos minutos. Mira también la carpeta de spam.",
+      "done_link": "Si no llega, apúntate desde este enlace ↗",
+      "err_email": "Escribe un correo válido, como nombre@ejemplo.com.",
+      "err_check": "Marca la casilla para poder apuntarte.",
+      "fail": "No hemos podido enviarlo. Vuelve a probarlo o",
+      "fail_link": "apúntate desde este enlace ↗"
+    }
+  },
   "contact_form": {
     "endpoint": "https://script.google.com/macros/s/AKfycbxgur7xJoMUv-9Jwinsni7uSuyHP4H1lC4OxiOut9XwwBOqQ4YNQrHbRWMqbeY-ZMGM/exec",
     "published_on": "28 de diciembre de 2026",
