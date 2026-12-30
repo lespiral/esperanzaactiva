@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% from "parts.html" import course_cards, art, mosaic, course_cards_art, course_cards_photo, photo, num, stat_icon, faq_item, place_nav, nearby, therapy_box %}
 {% block content %}
-{# Mientras algún curso sea «Próximamente» (soon), el hero solo tiene el botón que lleva a las rutas (la lista de espera tiene su banda más abajo); si ninguno lo es, vuelven los textos de siempre (h.hero_actions.open) #}
+{# Mientras algún curso sea «Próximamente» (soon), el hero solo tiene el botón que lleva a las rutas (el boletín tiene su tarjeta más abajo); si ninguno lo es, vuelven los textos de siempre (h.hero_actions.open) #}
 {% set soon = site.courses|selectattr('soon')|list|length > 0 %}
 {% set pt = place_tree() if site.cities else none %}
 <section class="hero hero--photo">
