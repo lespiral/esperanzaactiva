@@ -9,7 +9,7 @@ from PIL import Image
 from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parent.parent; HERE = ROOT / "src"; OUT = ROOT / "src" / "og"; OUT.mkdir(exist_ok=True)
 FOT = ROOT / "src" / "img" / "fotos"
-LANGS = ("ca",) if "cat" in ROOT.name else ("es",)   # una web, una llengua (esperancaactiva = ca, esperanzaactiva = es)
+LANGS = ("es",) if "esperanza" in ROOT.name else ("ca",)   # una web, una llengua (esperancaactiva = ca, esperanzaactiva = es)
 PH_W = 610
 PANEL, BAR, TITLE, SEC = "#11352c", "#e2c668", "#ffffff", "#e3eee9"
 TAG = {"ca": "Atura't, reflexiona i fes un pas", "es": "Detente, reflexiona y da un paso"}
