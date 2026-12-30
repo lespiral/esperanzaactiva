@@ -3,7 +3,25 @@
   "brand": ["Caminos de Esperanza", "[Activa]"],
   "og_image": {
     "carpeta": "assets/og/",
-    "default": "hero"
+    "default": "hero",
+    "v2": {
+      "": "og-camins-portada-v2-es.jpg",
+      "cursos": "og-camins-cursos-v2-es.jpg",
+      "bienvenida": "og-camins-bienvenida-v2-es.jpg",
+      "preguntas": "og-camins-preguntas-v2-es.jpg",
+      "contacto": "og-camins-contacto-v2-es.jpg",
+      "centros-colaboradores": "og-camins-centros-colaboradores-v2-es.jpg",
+      "ciudades": "og-camins-ciudades-v2-es.jpg",
+      "rutas-centros-educativos": "og-camins-rutas-centros-educativos-v2-es.jpg",
+      "accion-climatica": "og-camins-accion-climatica-v2-es.jpg",
+      "cuidado-colectivo": "og-camins-cuidado-colectivo-v2-es.jpg",
+      "lo-que-es-de-todos": "og-camins-lo-que-es-de-todos-v2-es.jpg",
+      "malestar-emocional": "og-camins-malestar-emocional-v2-es.jpg",
+      "sostener-la-vida": "og-camins-sostener-la-vida-v2-es.jpg",
+      "aviso-legal": "og-camins-portada-v2-es.jpg",
+      "politica-de-privacidad": "og-camins-portada-v2-es.jpg",
+      "politica-de-cookies": "og-camins-portada-v2-es.jpg"
+    }
   },
   "publish": {
     "url": "https://esperanzaactiva.org/",

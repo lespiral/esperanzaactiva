@@ -1133,6 +1133,10 @@ def render(template, path, **ctx):
         _og_key, _og_file = _og["default"], "og-camins-portada.jpg"
     OG_USED[_og_file] = _og_key
     og_image = SITE_URL + _og["carpeta"] + _og_file
+    # Imatges de compartir v2 (30/12/2026): fetes amb la plantilla d'El Trabajo (tools/genera-og-camins.py), ja fetes a src/og/. Les pàgines que no hi són
+    # (ciutats…) segueixen amb la d'abans. El fitxer vell es continua generant perquè els enllaços ja compartits no es quedin sense imatge.
+    if _og.get("v2", {}).get(path):
+        og_image = SITE_URL + _og["carpeta"] + _og["v2"][path]
     og_alt = site["photos"][_og_key]["alt"]
     html = env.get_template(template).render(root=root, canonical=canonical, alternates=alternates, og_image=og_image, og_alt=og_alt, **ctx)
     dest = OUT / path / "index.html" if not path.endswith(".html") else OUT / path
@@ -1423,6 +1427,11 @@ def _og_jpg(key, dest):
 
 for _f, _k in sorted(OG_USED.items()):
     _og_jpg(_k, OUT / "assets" / "og" / _f)
+for _f in sorted(set(site["og_image"].get("v2", {}).values())):   # imatges v2 ja fetes (src/og/)
+    _d = OUT / "assets" / "og" / _f
+    shutil.copy(SRC / "og" / _f, _d)
+    if _d.stat().st_size > OG_MAX + 10_000:
+        sys.exit(f"og_image v2: {_f} pesa massa")
 if (SRC / "img").exists():
     shutil.copytree(SRC / "img", OUT / "assets" / "img")
 if (SRC / "fonts").exists():
