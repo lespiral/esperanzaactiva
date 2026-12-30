@@ -69,6 +69,7 @@
 </div></div>
 
 <div class="band band--wave band--wave-green tband tband--blocks"><div class="wrap wrap--mid stack">
+  {% set avisem = namespace(on=false) %}
   {% for b in city.blocks %}
   <section class="panel block{% if not b.groups %} block--empty{% endif %}" id="{{ b.course.anchor }}" aria-labelledby="h-{{ b.course.anchor }}">
     <div class="panel__head">
@@ -76,7 +77,7 @@
       <h2 id="h-{{ b.course.anchor }}">{{ b.course.title }}</h2>
     </div>
     {% if city.tele and b.total %}
-    {% if is_territory and b.course.soon %}<p class="soon-note"><span class="btn btn--soon">{{ cc.soon_label }}</span> {{ cc.soon_text }} <a class="soon-note__btn" href="mailto:{{ site.contact.email }}?subject={{ ("Avísame cuando se abra el curso: " ~ b.course.title)|urlencode }}">{{ cc.notify_label }}</a></p>{% endif %}
+    {% if is_territory and b.course.soon %}<p class="soon-note"><span class="btn btn--soon">{{ cc.soon_label }}</span> {{ cc.soon_text }} <a class="soon-note__btn" href="#t-avisem">{{ cc.notify_label }}</a></p>{% set avisem.on = true %}{% endif %}
     <p>{{ b.course.use }}</p>
     {% set line = b.tele if b.page_total is not defined else (b.page_tele if b.page_total else site.c15.ui.other_page|replace('{name}', city.name)) %}
     <p><strong>{{ line }}</strong></p>
@@ -217,4 +218,6 @@
 <div class="band band--white tband tband--walk"><div class="wrap wrap--mid">
   {{ before_walk(site.before_walk) }}
 </div></div>
+{# Pàgines de zona amb algun curs encara tancat: un sol bloc de butlletí al final; els botons «Avisa'm» hi baixen #}
+{% if avisem.on %}{% with nl_courses=true %}{% include "newsletter.html" %}{% endwith %}{% endif %}
 {% endblock %}

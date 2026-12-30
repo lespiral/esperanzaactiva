@@ -71,7 +71,7 @@ Cada ruta té el botó «Abrir el mapa», que obre a pantalla completa el mapa d
 Tot és a `data/site.json` i les plantilles; el mateix codi a la .cat i a la .org.
 - **Botons del hero:** `home.hero_actions`. `soon` (si hi ha algun curs amb `"soon": true`) o `open` (quan tots els cursos estiguin oberts).
 - **Franja de xifres:** `home.stats`. Les xifres es calculen en generar (llocs, àrees, cursos, passes); `areas_by` és `leaf` (comarques, .cat) o `top` (comunitats, .org). No s'escriu cap xifra a mà.
-- **Avís «Avisa'm quan s'obri»:** `waitlist` (macro `waitlist` a `parts.html`). `mode: "mailto"` obre un correu a `contact.email` amb l'assumpte; `mode: "form"` mostra un camp de correu que envia a `action`. L'aspecte és el mateix. `opening` (data d'obertura) i `privacy` buits = no es mostren.
+- **Avís «Avisa'm quan s'obri»:** els botons baixen al bloc de butlletí (`src/templates/newsletter.html`, textos a `data/site.json` › `newsletter.courses_title` i `courses_text`): a la portada i als cursos tancats substitueix la targeta `#t-avisem`; a les pàgines de zona n'hi ha un de sol al final. Alta a Brevo: `contact_form.brevo_url`.
 - **Banda «Per a entitats»:** `home.entities` (text, botons i, a la .org, `mail`). La pregunta d'entitats és a `home.faq` i a `faq_page`.
 - **Caixa «No és teràpia»:** `home.therapy`. La .cat porta 061/024/112; la .org, només 024/112 (el 061 és de Catalunya).
 - **Menú:** `nav.entities*` i `nav.notify` (botó d'avís al mòbil). **.org:** franja superior `langbar` amb enllaç a la .cat. **.cat:** `place_nav.none_link` als resultats buits del cercador.

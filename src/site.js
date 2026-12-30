@@ -755,7 +755,9 @@
   }
   function success(mail) {
     form.hidden = true;
-    document.getElementById('butlleti').className += ' nl--done';
+    var sec = card.parentNode;
+    while (sec && !/(^| )nl( |$)/.test(sec.className)) sec = sec.parentNode;
+    if (sec) sec.className += ' nl--done';
     var t = done.querySelector('.nl__done-t');
     t.textContent = T.done_title;
     done.querySelector('.nl__done-p').textContent = T.done_text.replace('{correu}', function () { return mail; });

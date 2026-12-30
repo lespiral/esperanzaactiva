@@ -43,19 +43,6 @@
   },
 
 
-  "waitlist": {
-    "mode": "mailto",
-    "action": "",
-    "title": "Te avisamos cuando se abra el primer curso",
-    "field": "Tu correo electrónico",
-    "button": "Avísame cuando se abra",
-    "note": "Solo usaremos tu correo para avisarte cuando se abra el primer curso. Puedes darte de baja cuando quieras, escribiéndonos.",
-    "privacy": "Más información: <a href=\"/politica-de-privacidad/#lista-de-espera\">política de privacidad</a>.",
-    "opening_label": "Fecha de apertura del primer curso:",
-    "opening": "",
-    "subject": "Avísame cuando se abra el primer curso",
-    "subject_course": "Avísame cuando se abra el curso: {curs}"
-  },
 
   "cities": [
     {"slug": "a-coruna", "name": "A Coruña", "region": "Galicia", "icon": "buildings"},
@@ -1129,10 +1116,12 @@
     ]
   },
   "newsletter": {
-    "_nota": "Bloc de butlletí (28/12/2026), al final de /cursos/ i /preguntas/. Textos del document «Butlletí a les altres webs» del Gestor de disseny. L'alta a Brevo és la de contact_form.brevo_url (un sol lloc). Res de Brevo es carrega abans de prémer el botó.",
+    "_nota": "Bloc de butlletí (28/12/2026; courses_title i courses_text, 30/12/2026, per a la portada, els cursos i les zones), al final de /cursos/ i /preguntas/. Textos del document «Butlletí a les altres webs» del Gestor de disseny. L'alta a Brevo és la de contact_form.brevo_url (un sol lloc). Res de Brevo es carrega abans de prémer el botó.",
     "kicker": "Boletín",
     "title": "¿Quieres que te avisemos cuando haya algo nuevo?",
     "text": "Te enviamos artículos y actividades por correo, como máximo una vez a la semana. Puedes darte de baja cuando quieras.",
+    "courses_title": "¿Quieres saber cuándo se abren los cursos?",
+    "courses_text": "Apúntate al boletín: lo avisaremos por ahí. También recibirás artículos y actividades, como máximo un correo a la semana.",
     "email": "Correo electrónico",
     "check": "Quiero recibir por correo el boletín de L'Espiral - Elara Social, con artículos y actividades (como máximo un correo a la semana).",
     "button": "Apuntarme al boletín",

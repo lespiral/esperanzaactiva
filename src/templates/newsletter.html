@@ -1,12 +1,16 @@
 {# Bloc de butlletí (28/12/2026): al final de /cursos/ i de /preguntes(as)/. Mateixa plantilla a la .cat i a la .org. Textos a data/site.json › newsletter.
+   30/12/2026: amb nl_courses=true (portada, pàgines de curs i de zona) porta el títol i el text «quan s'obren els cursos» i id="t-avisem", on baixen els botons «Avisa'm»;
+   amb nl_bare=true no porta banda ni .wrap (ja és dins d'un). Un sol bloc per pàgina (els ids són fixos).
    Alta a Brevo: contact_form.brevo_url (un sol lloc). Res de Brevo es carrega abans de prémer el botó: l'adreça només és un atribut i un enllaç (no es carrega fins que algú hi clica). #}
 {% set nl = site.newsletter %}
-<section class="band nl" id="butlleti" aria-labelledby="h-newsletter">
-  <div class="wrap">
+{% set for_courses = nl_courses|default(false) %}
+{% set bare = nl_bare|default(false) %}
+<section class="{{ 'nl nl--bare' if bare else 'band nl' }}" id="{{ 't-avisem' if for_courses else 'butlleti' }}" aria-labelledby="h-newsletter">
+  {% if not bare %}<div class="wrap">{% endif %}
     <div class="nl__card">
       <p class="nl__kicker">{{ nl.kicker }}</p>
-      <h2 id="h-newsletter">{{ nl.title }}</h2>
-      <p class="nl__text" id="nl-intro">{{ nl.text }}</p>
+      <h2 id="h-newsletter">{{ nl.courses_title if for_courses else nl.title }}</h2>
+      <p class="nl__text" id="nl-intro">{{ nl.courses_text if for_courses else nl.text }}</p>
       <form class="nl__form" id="nlform" method="post" novalidate hidden data-brevo="{{ site.contact_form.brevo_url }}" data-texts="{{ nl.msg|tojson|forceescape }}">
         <div class="nl__trap" aria-hidden="true"><label>empresa <input type="text" name="empresa" tabindex="-1" autocomplete="off"></label></div>
         <div class="nl__field">
@@ -32,5 +36,5 @@
       </div>
       <p class="nl__nojs"><a href="{{ site.contact_form.brevo_url }}" target="_blank" rel="noopener noreferrer">{{ nl.nojs }}</a></p>
     </div>
-  </div>
+  {% if not bare %}</div>{% endif %}
 </section>
