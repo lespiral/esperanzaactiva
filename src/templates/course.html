@@ -16,6 +16,9 @@
 {% endif %}
 {%- endmacro %}
 
+{# Espai dur entre les dues últimes paraules: cap paraula sola a l'última línia, en qualsevol navegador (el text no canvia) #}
+{% macro nbsp_last(s) -%}{%- set p = s.rsplit(' ', 1) -%}{{ p[0] }}{% if p|length > 1 %}&nbsp;{{ p[1] }}{% endif %}{%- endmacro %}
+
 {% block content %}
 {# Pàgina de curs (3/12/2026): hero verd compacte amb arc il·lustrat, targeta flotant d'avís, pastilles, bandes alternades i camí de passes. Els textos són els de sempre. #}
 <section class="chero chero--photo chero--{{ course.key }}" aria-labelledby="curs-h1">
@@ -41,13 +44,17 @@
 
 <div class="cintro{% if course.soon or cc.cta_building %} cintro--float{% endif %}">
   <div class="wrap wrap--mid">
-    <p class="center cintro__lead">{{ course.passes_lead }}</p>
+    <div class="cintro__lead">
+      <p class="cintro__q"><strong>{{ nbsp_last(course.intro_q) }}</strong></p>
+      <p class="cintro__text">{{ nbsp_last(course.intro_text) }}</p>
+    </div>
   </div>
 </div>
 
 <section class="band band--green band--wave band--wave-cream cband cband--passes" id="los-7-pasos" aria-labelledby="h-passes">
   <div class="wrap wrap--mid">
     <h2 id="h-passes">{{ cc.passes_title }}</h2>
+    {% if course.passes_lead %}<p class="cband__lead">{{ course.passes_lead }}</p>{% endif %}
     <p class="cband__lead">{{ cc.passes_intro }}</p>
     <div class="infografia infografia--in">{% with curs = course.key %}{% include "infografies/infografia-7-passes.html" %}{% endwith %}</div>
     {# Camí de passes: substitueix la llista plana de les 7 passes #}
